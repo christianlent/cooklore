@@ -22,9 +22,6 @@ ingredients:
   - ingredient: vanilla
     quantity: 1
     unit: tablespoon
-    or:
-      - ingredient: anise-extract
-    text: 1 tablespoon vanilla extract or you can use anise, almond, lemon, etc.
   - ingredient: milk
     quantity: 1
     unit: cup
@@ -42,3 +39,4 @@ directions:
   - Bake in preheated 350° oven 35 minutes or until cake tests done.
   - When cool, ice with icing made with 1 1/2 cups confectioners' sugar mixed with small amount of milk and about a teaspoon of flavoring, until it is the consistency of very heavy cream.
   - Spread on top of cake.
+notes: Instead of the vanilla extract you can use anise, almond, lemon, etc.

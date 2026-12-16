@@ -12,10 +12,10 @@ imageCredit:
 ingredients:
   - ingredient: flounder
     quantityRange:
-      min: 6
-      max: 8
-    unit: approx.
-    text: 6 to 8 pieces flounder fillets (approx. 3/4 to 1 pound)
+      min: 0.75
+      max: 1
+    unit: pound
+    quantityNote: 6 to 8 fillets
   - ingredient: crab
     quantity: 6.5
     unit: ounce
@@ -58,8 +58,8 @@ directions:
   - Place generous amount of crab meat stuffing on fillets.
   - Divide stuffing equally.
   - Roll each fillet, tie with toothpick (it will look like cannoli).
-  - Pam deep frying pan and place rolled fillets in pan.
+  - Spray a deep frying pan with cooking spray and place rolled fillets in pan.
   - Mix remaining mushrooms with the rest of the soup, adding enough mushroom liquid to thin to just barely pouring consistency.
   - Spoon soup over fillets.
-  - Cover pan and cook approx. 3-5 minutes or it can be cooked in the oven for about 15 minutes at 350°.
+  - Cover pan and cook about 3-5 minutes, or bake in the oven for about 15 minutes at 350°.
   - Serve hot.

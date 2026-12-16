@@ -13,8 +13,8 @@ ingredients:
   - ingredient: cabbage
     quantity: 1
     unit: head
+    quantityNote: about 12 cups
     preparation: shredded
-    text: 1 head cabbage approx. 12 cups, shredded
   - ingredient: onion
     quantity: 1
     unit: large
@@ -27,9 +27,8 @@ ingredients:
     quantityRange:
       min: 2
       max: 3
-    unit: large
+    unit: large carrot
     preparation: grated
-    text: 2 to 3 carrots  large, grated
   - ingredient: tomato
     quantity: 1
     unit: small

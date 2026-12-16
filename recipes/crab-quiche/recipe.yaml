@@ -36,13 +36,13 @@ ingredients:
   - ingredient: pie-crust
     quantity: 1
     unit: crust
-    text: 1 pie crust (9")
+    quantityNote: 9-inch
   - ingredient: salt
     quantity: 1
     unit: teaspoon
   - ingredient: pepper
     unit: to taste
-    text: pepper to taste
+    preparation: to taste
 directions:
   - Sprinkle cheese in pie shell sprayed with Pam.
   - In blender, mix eggs, milk, onion, salt and pepper. Puree.

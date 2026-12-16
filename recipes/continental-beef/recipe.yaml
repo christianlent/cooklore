@@ -15,15 +15,16 @@ ingredients:
       min: 1.5
       max: 2
     unit: pound
-    preparation: cut
-    text: 1 1/2 to 2 pounds stew meat cut in cubes
+    preparation: cut in cubes
   - ingredient: oil
     quantityRange:
       min: 2
       max: 3
     unit: tablespoon
   - ingredient: salt
-    text: salt and pepper
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
   - ingredient: onion
     quantity: 1
     unit: small onion
@@ -37,34 +38,41 @@ ingredients:
       min: 2
       max: 3
     unit: tablespoon
-    preparation: chopped fresh
-    text: 2 to 3 tablespoons parsley chopped (fresh or dried)
+    preparation: (1 teaspoon for the beef, 1 for the dressing)
   - ingredient: paprika
-    quantity: 1
+    quantity: 2
     unit: teaspoon
+    preparation: 1 teaspoon for the beef, 1 for the dressing
   - ingredient: mushrooms
     quantity: 4
     unit: ounce
     quantityNote: 1 can
-    preparation: sliced
+    preparation: sliced, drained, liquid reserved
   - ingredient: green-beans
     quantity: 32
     unit: ounce
     quantityNote: 2 cans
-    preparation: French-style
+    preparation: drained, liquid reserved
+  - ingredient: flour
+    quantityRange:
+      min: 2
+      max: 3
+    unit: tablespoon
+  - ingredient: noodles
+    preparation: cooked, for serving
   - ingredient: italian-dressing
     text: Italian dressing
 directions:
   - Sprinkle beef with salt and pepper.
   - Brown well in oil in pressure cooker.
   - While the meat is browning, add onion, celery and parsley mixing well.
-  - Sprinkle with paprika, then add fluid from the cans of drained mushrooms and green beans, saving one cup fluid.
+  - Sprinkle with 1 teaspoon paprika, then add the liquid from the drained mushrooms and green beans, saving one cup of it.
   - Cover and cook 15 minutes.
   - Uncover and add mushrooms.
-  - Stir 2 - 3 tablespoons flour into liquid remaining.
+  - Stir the flour into the reserved liquid.
   - Add this to the cooked beef and stir over medium heat until thickened.
   - Serve over cooked noodles.
-  - Refrigerate green beans for 2 -3 hours.
-  - Make Italian dressing, to which you add 1 teaspoon paprika.
+  - Refrigerate the green beans for 2 to 3 hours.
+  - Make Italian dressing, to which you add the other teaspoon of paprika.
   - Pour over green beans and refrigerate again until ready to eat.
   - Serve as a green bean salad with the Continental Beef.

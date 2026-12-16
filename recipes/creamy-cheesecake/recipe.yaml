@@ -10,6 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/new-york-cheese-cake-cheese-cake-7500156/
   license: pixabay
 ingredients:
+  - section: For the crust
   - ingredient: butter
     quantity: 0.25
     unit: pound
@@ -23,11 +24,12 @@ ingredients:
     quantity: 0.5
     unit: cup
     preparation: crushed
+  - section: For the filling
   - ingredient: cream-cheese
     quantity: 24
     unit: ounce
     quantityNote: 3 packages
-    text: 3 8 oz. packages cream cheese (I use light)
+    preparation: light (I use light)
   - ingredient: sugar
     quantity: 1
     unit: cup
@@ -37,21 +39,20 @@ ingredients:
   - ingredient: egg
     quantity: 4
     unit: egg
+  - section: For the topping
   - ingredient: sour-cream
     quantity: 1
     unit: pint
 directions:
-  - "Crust:"
+  - section: Crust
   - Melt butter and add to graham cracker crumbs, sugar and crushed pecans.
   - Line bottom and sides of springform pan with mixture, packing it down firmly.
-  - "Filling:"
+  - section: Filling
   - Put all ingredients into a food processor and mix well, using metal blade. Pour into springform pan and bake at 350° for 50 minutes.
   - Remove Cheesecake.
   - Do not turn oven off.
-  - "Topping:"
+  - section: Topping
   - Top cheesecake with sour cream and return to oven for 5 more minutes.
   - Let cool.
   - Chill overnight.
-notes: |-
-  Recipe is from"Eat This...It'll Make You Feel Better"by Dom Deluise
-  Crust:
+notes: Recipe is from "Eat This... It'll Make You Feel Better" by Dom DeLuise.

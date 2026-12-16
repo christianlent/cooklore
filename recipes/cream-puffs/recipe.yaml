@@ -9,6 +9,7 @@ imageCredit:
   source: https://www.rawpixel.com/image/5905211/photo-image-background-public-domain-food
   license: cc0-1.0
 ingredients:
+  - section: For the pastry
   - ingredient: water
     quantity: 1
     unit: cup
@@ -26,6 +27,7 @@ ingredients:
     quantity: 4
     unit: egg
     preparation: beaten
+  - section: For the filling
   - ingredient: ricotta-cheese
     quantity: 2
     unit: pound
@@ -37,18 +39,20 @@ ingredients:
     unit: tablespoon
   - ingredient: cinnamon
     unit: to taste
-    text: cinnamon  to taste
+    preparation: to taste
   - ingredient: heavy-cream
     quantity: 2
     unit: pint
+  - ingredient: powdered-sugar
+    preparation: for sprinkling
 directions:
-  - "For pastry: In a saucepan on low flame, combine water, butter, flour and baking powder."
+  - In a saucepan on low flame, combine water, butter, flour and baking powder.
   - When mixed well, put in a bowl.
   - Add 4 eggs, one at a time, mixing well after each egg (completely before adding another egg).
-  - On ungreased cookie sheet, place scant tsp of batter about 2"apart.
+  - On an ungreased cookie sheet, place a scant teaspoon of batter about 2" apart.
   - Bake at 350° until very light tan.
-  - "For Filling:"
-  - Start with first ingredient.
+  - section: Filling
+  - Start with the ricotta.
   - Mix in each until smooth and whipped.
   - When you come to the heavy cream, add only one pint and whip for about 10 minutes until thick and creamy.
   - Add part of the other pint, beat 5 to 10 minutes.
@@ -58,5 +62,6 @@ directions:
   - Sprinkle with powdered sugar.
   - The filling is for two batches.
 notes: |-
-  I believe this is Aunt Gerry's recipe
-  Pastry:
+  I believe this is Aunt Gerry's recipe.
+
+  The filling is for two batches of puffs.

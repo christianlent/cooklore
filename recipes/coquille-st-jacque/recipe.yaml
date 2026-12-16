@@ -22,8 +22,7 @@ ingredients:
     quantity: 4
     unit: ounce
     quantityNote: 1 can
-    preparation: sliced
-    text: 1 4 oz. can mushrooms sliced or button
+    preparation: sliced or button
   - ingredient: cream-of-mushroom-soup
     quantity: 10.75
     unit: ounce
@@ -32,8 +31,7 @@ ingredients:
   - ingredient: garlic
     quantity: 1
     unit: tablespoon
-    preparation: minced
-    text: 1 tablespoon garlic minced or crushed
+    preparation: minced or crushed
   - ingredient: white-wine
     quantity: 0.5
     unit: cup
@@ -43,8 +41,9 @@ ingredients:
     quantity: 1
     unit: tablespoon
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
 directions:
   - About 2 hours before cooking (or longer), marinate scallops in white wine, lemon juice, garlic, salt and pepper and refrigerate.
   - PAM a skillet well, when hot, add scallops, cream of mushroom soup with marinade.
