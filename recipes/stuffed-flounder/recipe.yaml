@@ -10,27 +10,31 @@ imageCredit:
   source: https://pixabay.com/photos/fish-fillet-vegetables-redfish-8031138/
   license: pixabay
 ingredients:
+  - ingredient: flounder
+    preparation: fillets (or sole)
   - ingredient: crab
+    preparation: chopped
     or:
       - ingredient: imitation-crab
         preparation: chopped
-    text: crab meat or imitation crab, chopped
   - ingredient: parmesan-cheese
-    preparation: grated baked
-    text: grated Parmesan cheese (not as much as in baked clams)
+    preparation: grated (not as much as in baked clams)
   - ingredient: cracker-meal
     text: cracker meal
   - ingredient: olive-oil
-    text: olive oil to moisten mixture
+    preparation: to moisten the mixture
   - ingredient: lemon-juice
-    preparation: fresh
-    text: squeeze of fresh lemon
+    preparation: fresh, a squeeze
+  - ingredient: paprika
+    preparation: for sprinkling
+  - ingredient: lemon
+    preparation: cut in wedges, for serving
 directions:
-  - Mixture should be tight but not too dry.
+  - Mix the crab meat, Parmesan, cracker meal, olive oil and lemon juice.
+  - The mixture should be tight but not too dry.
   - Cut fillets into half pieces and put filling onto each slice.
   - Roll closed and line up on a Teflon baking sheet.
   - Sprinkle top with olive oil or use a brush, but don't use too much or it will be too oily.
   - Bake at 350° until fillets are opaque.
   - Sprinkle with paprika and serve with lemon wedges.
-  - Salt should be unnecessary.
-notes: flounder fillet, or sole
+notes: Salt should be unnecessary.

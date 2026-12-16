@@ -28,13 +28,12 @@ ingredients:
       max: 6
     unit: clove
     preparation: minced
-  - ingredient: hot-pepper
+  - ingredient: fresh-cayenne-pepper
     quantityRange:
       min: 1
       max: 2
-    unit: and
-    preparation: seeded chopped
-    text: 1 to 2 cayenne peppers seeded and chopped
+    unit: pepper
+    preparation: seeded and chopped
   - ingredient: tomato-paste
     quantity: 13
     unit: ounce
@@ -47,11 +46,11 @@ ingredients:
     unit: cup
   - ingredient: beef-bouillon
     quantity: 2
-    unit: bouillon
-    text: 2 cubes beef bouillon
+    unit: cube
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
 directions:
   - Saute onions, garlic and peppers in olive oil.
   - Add tomato paste, wine, water, and bouillon cubes.

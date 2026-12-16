@@ -1,5 +1,6 @@
 id: 3ff3cf1e-11c3-40af-833a-4378736ac495
 title: Sticky Chicken (Fricassee)
+contributor: Emily Magnani
 categories:
   - Poultry
 servings: 3
@@ -11,15 +12,27 @@ imageCredit:
   license: pixabay
 ingredients:
   - ingredient: whole-chicken
-    quantity: 1
-    unit: chicken
+    quantityRange:
+      min: 2.5
+      max: 3
+    unit: pound
+    quantityNote: 1 chicken
     preparation: cut up
   - ingredient: onion
     quantity: 2
     unit: onion
     preparation: sliced
   - ingredient: garlic-powder
-    text: garlic powder oregano, salt and pepper
+    preparation: to taste
+  - ingredient: oregano
+    preparation: to taste
+  - ingredient: salt
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
+  - ingredient: oil
+  - ingredient: water
+  - ingredient: white-wine
 directions:
   - Brown chicken well in small amounts of oil in deep heavy skillet (electric fry pan is perfect).
   - Remove chicken to separate plate.
@@ -28,5 +41,4 @@ directions:
   - Add enough water and white wine to half cover chicken.
   - Simmer covered until tender.
   - Serve with green vegetables and fluffy white rice.
-  - Great to make ahead and freezes very well.
-notes: submitted by Emily Magnani
+notes: Great to make ahead and freezes very well.

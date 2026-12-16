@@ -12,8 +12,7 @@ imageCredit:
 ingredients:
   - ingredient: artichoke
     quantity: 4
-    unit: size
-    text: 4 artichokes  medium size
+    unit: medium artichoke
   - ingredient: bread-crumbs
     quantity: 1
     unit: cup
@@ -24,19 +23,20 @@ ingredients:
   - ingredient: anchovy
     quantity: 2
     unit: fillet
-    preparation: chopped optional
+    preparation: chopped (optional)
   - ingredient: parsley
     quantity: 1
     unit: tablespoon
-    preparation: fresh chopped
+    preparation: fresh chopped (or dried)
     or:
       - ingredient: dried-parsley
   - ingredient: parmesan-cheese
     quantity: 4
     unit: tablespoon
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
   - ingredient: olive-oil
     quantity: 0.25
     unit: cup
@@ -45,7 +45,7 @@ ingredients:
     unit: cup
     preparation: cold
 directions:
-  - Wash and remove large out leaves around base.
+  - Wash and remove large outer leaves around base.
   - Cut off stems and with a pair of scissors trim point 1 1/2" down from the top.
   - Spread leaves apart gently.
   - Combine crumbs, garlic, anchovies, parsley, cheese, salt and pepper and oil, and mix thoroughly.
@@ -54,4 +54,4 @@ directions:
   - "Cover pan and simmer until leaves pull off easily: about 1/2 hour."
   - If further cooking time is needed (some artichokes are tougher than others), make sure water has not evaporated too much.
   - Add more if needed and cook until done.
-  - Lift our gently and serve hot.
+  - Lift out gently and serve hot.

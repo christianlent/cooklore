@@ -14,12 +14,10 @@ ingredients:
     unit: ounce
     quantityNote: 1 package
     preparation: fresh
-    text: 1 10 oz. package fresh spinach or 1 10 oz. pkg frozen chopped spinach
   - ingredient: potato
     quantity: 4
-    unit: sized
+    unit: medium potato
     preparation: peeled
-    text: 4 potatoes  medium sized, peeled
   - ingredient: olive-oil
     quantity: 1
     unit: tablespoon
@@ -47,8 +45,7 @@ ingredients:
   - ingredient: rosemary
     quantity: 1
     unit: teaspoon
-    preparation: fresh minced
-    text: 1 teaspoon fresh rosemary minced, or 1/2 tsp. dried
+    preparation: fresh, minced (or 1/2 teaspoon dried)
   - ingredient: white-pepper
     quantity: 1
     unit: pinch
@@ -73,3 +70,4 @@ directions:
   - Brush with additional olive oil and place patties in pan without crowding.
   - Cook 5 to 6 minutes making sure center is heated through.
   - Repeat until all patties are cooked.
+notes: Instead of the fresh spinach, you can use a 10-ounce package of frozen chopped spinach.

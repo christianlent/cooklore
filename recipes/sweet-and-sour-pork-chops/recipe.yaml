@@ -11,9 +11,9 @@ imageCredit:
   license: pixabay
 ingredients:
   - ingredient: pork-chop
-    quantity: 4
-    unit: about
-    text: 4 pork chops about 1 pound
+    quantity: 1
+    unit: pound
+    quantityNote: 4 chops
   - ingredient: beef-broth
     quantity: 10.75
     unit: ounce
@@ -51,4 +51,4 @@ directions:
   - Remove chops.
   - Cook sauce until thickened.
   - Serve over chops.
-notes: from Campbell's "Cooking with Soup"
+notes: From Campbell's "Cooking with Soup".

@@ -16,10 +16,12 @@ ingredients:
   - ingredient: round-steak
     quantity: 1.5
     unit: pound
+  - ingredient: shortening
   - ingredient: onion-soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
+    preparation: (Campbell's)
   - ingredient: sour-cream
     quantity: 0.5
     unit: cup
@@ -27,6 +29,6 @@ ingredients:
 directions:
   - Pound flour into the round steak.
   - Brown both sides in shortening in a heavy skillet.
-  - Pour in 1 can Campbell's onion soup (add the sour cream if you like).
+  - Pour in the onion soup (add the sour cream if you like).
   - Cover.
   - Cook over low heat for about 1 hour or until meat is tender.

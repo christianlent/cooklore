@@ -1,5 +1,5 @@
 id: c0958f23-ab17-4ed9-95bd-48b77d76ed32
-title: Stufolli
+title: Struffoli
 categories:
   - Desserts
 servings: 1
@@ -20,32 +20,38 @@ ingredients:
     quantity: 2
     unit: teaspoon
   - ingredient: flour
-    text: flour
+    preparation: sifted, enough to make a soft, pliable dough
   - ingredient: salt
     quantity: 0.25
     unit: teaspoon
+  - ingredient: oil
+    preparation: for deep frying
+  - section: For the coating
   - ingredient: honey
     quantity: 1.5
     unit: cup
   - ingredient: sugar
     quantity: 0.5
     unit: cup
+  - ingredient: butter
+    preparation: for greasing the plates and gloves
+  - ingredient: sprinkles
+    preparation: colored confetti
 directions:
   - In a large bowl beat eggs, oil, baking powder, and salt.
   - Gradually add flour (sifting as you add), a little at a time until the dough becomes a soft, pliable consistency.
   - Roll a small piece on bread board, the thickness of a finger.
-  - Cut in 1/4" pieces and fry in deep fryer at 375° .
+  - Cut in 1/4" pieces and fry in deep fryer at 375°.
   - Drain on paper.
   - If oil is too hot or not hot enough, the struffoli will not puff up properly.
-  - "COATING:"
+  - section: Coating
   - Place the sugar and honey in a very large pot.
   - Bring to a boil.
   - When the sugar is dissolved and the mixture turns light brown, add struffoli.
   - Turn off the heat, but on the hot burner, stir struffoli into honey mixture gently with a wooden spoon, for about 3 minutes so that all will be covered evenly with honey mixture.
-  - Grease or PAM plates or pie tins, small tart tins, very well.
-  - With rubber gloves (or you'll burn your hands), which have been well buttered, work quickly and shape properly.
+  - Grease plates or pie tins and small tart tins very well.
+  - Wearing well-buttered rubber gloves (or you'll burn your hands), work quickly and shape properly.
   - In the plates or pie tins, shape into a circle like a Christmas wreath and sprinkle with colored confetti while still warm.
   - The tart tins can be shaped like a cone to simulate a Christmas tree.
   - If you double the recipe you must coat in two separate operations, because you won't be able to shape all the struffoli without their becoming cold.
-  - "Double recipe makes:"
-  - 6 wreaths plus 2 trees or 8 wreaths in 8" pie plates or tins.
+notes: A double recipe makes 6 wreaths plus 2 trees, or 8 wreaths in 8" pie plates or tins.

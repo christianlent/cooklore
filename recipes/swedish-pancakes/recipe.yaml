@@ -29,11 +29,14 @@ ingredients:
     quantity: 1
     unit: pinch
     text: pinch of salt
+  - ingredient: jam
+    preparation: for serving
+  - ingredient: maple-syrup
+    preparation: for serving
 directions:
   - Mix all ingredients together in a bowl until most of the lumps are gone.
   - Batter will be thin.
-  - Heat non-stick frypan prayed with cooking spray nice and hot.
+  - Heat a non-stick frypan sprayed with cooking spray nice and hot.
   - Pour batter from ladle for small pancakes or pour in enough to cover bottom of frypan for one large pancake.
   - Flip when bubbled and roll up pancake onto plate.
-  - We put our favorite jam and maple syrup on top.
-  - They are delicious and slide down so easy.
+notes: We put our favorite jam and maple syrup on top. They are delicious and slide down so easy.
