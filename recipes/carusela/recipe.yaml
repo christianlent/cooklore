@@ -9,15 +9,24 @@ imageCredit:
   source: https://www.rawpixel.com/image/5967139/grilled-cheese-sandwich
   license: cc0-1.0
 ingredients:
+  - ingredient: french-bread
+    quantity: 1
+    unit: loaf
+    or:
+      - ingredient: italian-bread
   - ingredient: egg
-    text: egg  -4 eggs per loaf of French bread
+    quantity: 4
+    unit: egg
+    preparation: per loaf of bread
   - ingredient: milk
-    text: milk
   - ingredient: salt
-    text: salt and pepper
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
   - ingredient: mozzarella-cheese
-    preparation: cut
-    text: mozzarella cheese cut in small slices
+    preparation: cut in small slices
+  - ingredient: olive-oil
+    preparation: for frying
 directions:
   - Cut bread into thin slices.
   - Scramble eggs and milk and salt and pepper.
@@ -26,6 +35,4 @@ directions:
   - Remove when browned on both sides.
   - Make a sandwich while bread is still hot.
   - Stack in a shallow pan and cover until served.
-notes: |-
-  (Mozzarella Bread)
-  Italian bread, or French bread - I prefer French bread
+notes: (Mozzarella Bread) Italian bread or French bread; I prefer French bread.

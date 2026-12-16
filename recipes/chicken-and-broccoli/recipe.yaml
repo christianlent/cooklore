@@ -15,20 +15,31 @@ ingredients:
       min: 0.5
       max: 0.75
     unit: pound
-    preparation: cut up, cut in bite-size pieces
+    preparation: cut in bite-size pieces
   - ingredient: broccoli
     quantity: 10
     unit: ounce
     quantityNote: 1 package
-    preparation: frozen chopped
-    text: 1 10 oz. package frozen chopped broccoli defrosted (place box in microwave 2 min.)
+    preparation: chopped, defrosted (2 minutes in the microwave, in the box)
   - ingredient: chicken-broth
     quantity: 12
     unit: ounce
     quantityNote: 1 can
-    text: 1 12 oz. can chicken broth adding enough water to make 2 1/2 cups
+    preparation: plus enough water to make 2 1/2 cups
   - ingredient: rice-mix
     quantity: 1
     unit: package
-directions:
-  - or cheddar broccoli with rice 1,cup,thin spaghetti, cut up in 1" pieces 1,small,onion, sliced 4,cloves,garlic, minced
+  - ingredient: spaghetti
+    quantity: 1
+    unit: cup
+    preparation: thin, cut up in 1-inch pieces
+  - ingredient: onion
+    quantity: 1
+    unit: small onion
+    preparation: sliced
+  - ingredient: garlic
+    quantity: 4
+    unit: clove
+    preparation: minced
+directions: []
+notes: Instead of the chicken and broccoli rice mix, you can use cheddar broccoli rice mix.

@@ -52,7 +52,6 @@ ingredients:
     unit: ounce
     quantityNote: 2 cans
     preparation: French-style
-    text: 2 16 oz. cans French style green beans
   - ingredient: italian-dressing
     text: Italian dressing
 directions:

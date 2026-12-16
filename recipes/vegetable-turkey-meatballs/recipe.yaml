@@ -48,7 +48,6 @@ ingredients:
     unit: ounce
     quantityNote: 2 cans
     preparation: crushed
-    text: 2 16 oz. cans stewed tomatoes crushed
   - ingredient: mushrooms
     quantity: 6.5
     unit: ounce

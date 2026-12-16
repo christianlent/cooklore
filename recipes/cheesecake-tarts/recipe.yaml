@@ -14,7 +14,6 @@ ingredients:
     quantity: 16
     unit: ounce
     quantityNote: 2 packages
-    text: 2 8 oz. packages cream cheese (I use light cream cheese)
   - ingredient: sugar
     quantity: 0.5
     unit: cup
@@ -25,16 +24,16 @@ ingredients:
     quantity: 1
     unit: teaspoon
   - ingredient: vanilla-wafers
-    text: vanilla wafers
   - ingredient: fruit-pie-filling
-    text: fruit pie filling
 directions:
   - Blend cream cheese with sugar, eggs, and vanilla.
   - Beat until smooth.
   - Place a vanilla wafer in each paper muffin cup.
   - Fill cups 2/3 full with cream cheese mixture.
   - Bake at 400° for 10 minutes.
-  - After cool, to with fruit pie filling.
+  - After cooling, top with fruit pie filling.
   - Refrigerate.
-  - If you don't have vanilla wafers, use 1 1/2 cups graham cracker crumbs mixed with 1/4 cup melted butter.
-  - Put one teaspoon in each muffin cup.
+notes: |-
+  I use light cream cheese.
+
+  If you don't have vanilla wafers, use 1 1/2 cups graham cracker crumbs mixed with 1/4 cup melted butter. Put one teaspoon in each muffin cup.

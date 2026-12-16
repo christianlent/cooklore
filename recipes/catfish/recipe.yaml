@@ -11,13 +11,13 @@ imageCredit:
   license: public-domain-us-government
 ingredients:
   - ingredient: vegetable-oil
-    text: vegetable oil
+    or:
+      - ingredient: margarine
   - ingredient: catfish
-    text: catfish fillets
+  - ingredient: flour
+    preparation: seasoned, if desired
 directions:
-  - "Pan-frying directions:"
   - Heat a small amount of vegetable oil or margarine or both in a frying pan until very hot but not smoking. (set electric skillet to 350°).
   - Coat fish with seasoned flour if desired.
   - Fry fish 10 minutes for each inch of thickness, turning it halfway through cooking time.
   - Cook until fish is firm, flaky and tender.
-notes: seasoned flour

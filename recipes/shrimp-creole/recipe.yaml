@@ -22,16 +22,14 @@ ingredients:
     quantity: 1
     unit: clove
     preparation: minced
-  - ingredient: tomatoes
+  - ingredient: crushed-tomatoes
     quantity: 28
     unit: ounce
     quantityNote: 1 can
-    preparation: crushed
   - ingredient: tomato-sauce
     quantity: 16
     unit: ounce
     quantityNote: 2 cans
-    text: 2 8 oz. cans tomato sauce
   - ingredient: salt
     quantity: 3
     unit: teaspoon

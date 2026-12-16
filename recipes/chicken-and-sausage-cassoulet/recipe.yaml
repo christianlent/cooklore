@@ -58,8 +58,13 @@ ingredients:
   - ingredient: paprika
     quantity: 0.5
     unit: teaspoon
+  - ingredient: salt
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
 directions:
-  - "In Advance: Cook navy beans for 1 1/2 hours."
+  - section: In advance
+  - Cook navy beans for 1 1/2 hours.
   - Pour beans and liquid in bowl.
   - Refrigerate over night.
   - Shape sausage into 18 balls; brown in skillet.
@@ -68,7 +73,7 @@ directions:
   - Sprinkle chicken with salt and pepper; brown in drippings.
   - Remove chicken.
   - Cover and refrigerate over night.
-  - "Before serving:"
+  - section: Before serving
   - In crock pot, place chicken, meatballs, carrot, celery and onion.
   - Drain beans; mix with remaining ingredients.
   - Pour over meat.
@@ -76,5 +81,6 @@ directions:
   - Remove chicken and meatballs.
   - Mash bean mixture slightly.
 notes: |-
-  crock pot recipe
-  This recipe takes a little more time than most other crock pot recipes, but its worth the time, and a wonderful meal for company with a crusty loaf of bread.
+  Crock pot recipe.
+
+  This recipe takes a little more time than most other crock pot recipes, but it's worth the time, and a wonderful meal for company with a crusty loaf of bread.

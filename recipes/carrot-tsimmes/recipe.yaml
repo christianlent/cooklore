@@ -19,11 +19,11 @@ ingredients:
     unit: pound
     preparation: drained
   - ingredient: honey
-    unit: to taste
-    text: honey  to taste, start with 1/4 cup
-  - ingredient: lemon-juice
+    quantity: 0.25
+    unit: cup
+    preparation: or to taste
+  - ingredient: raisins
     preparation: for a little lemon juice and butter
-    text: some recipes call for a little lemon juice and butter
 directions:
   - Clean, cut and boil carrots in salted water until tender.
   - Drain.
@@ -33,3 +33,4 @@ directions:
   - Stir in raisins.
   - Serve hot.
   - Enjoy!
+notes: Some recipes call for a little lemon juice and butter.

@@ -1,5 +1,6 @@
 id: 7dc52fe5-e4a6-434a-b147-a5e17ea6a86d
-title: Cappelletti - filling
+title: Cappelletti Filling
+author: Nanny
 categories:
   - Pasta, Sauces, Rice, and Grains
 servings: 1
@@ -19,20 +20,20 @@ ingredients:
   - ingredient: prosciutto
     quantity: 0.5
     unit: pound
-  - ingredient: chicken-bouillon
+  - ingredient: italian-bread
     quantity: 0.5
-    unit: bouillon
-    preparation: softened
+    unit: loaf
+    preparation: stale, softened in chicken bouillon
   - ingredient: butter
     quantity: 0.125
     unit: pound
   - ingredient: parsley
-    text: parsley
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
   - ingredient: chicken-broth
-    text: chicken broth
+    preparation: to moisten
   - ingredient: egg
     quantity: 2
     unit: egg
@@ -43,10 +44,7 @@ ingredients:
     quantity: 3
     unit: teaspoon
 directions:
-  - Place butter in pan and cook chicken, veal, parsley, slat and pepper and enough chicken broth to moisten.
+  - Place butter in pan and cook chicken, veal, parsley, salt and pepper and enough chicken broth to moisten.
   - When cool put chicken and prosciutto through meat grinder, with bread.
-  - To meat mixture and eggs, parmigiano, and nutmeg.
+  - Add the eggs, Parmesan, and nutmeg to the meat mixture.
   - Blend together and refrigerate.
-notes: |-
-  (Nanny's recipe)
-  Filling:

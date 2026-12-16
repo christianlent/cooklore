@@ -2,7 +2,7 @@ id: db14abdf-9b61-4f7f-87e8-e029edbb4d7b
 title: Cheeseless Cheese Cake
 categories:
   - Desserts
-servings: 6
+servings: 4
 image: cheeseless-cheese-cake.jpg
 imageCredit:
   by: Pexels
@@ -10,13 +10,15 @@ imageCredit:
   source: https://pixabay.com/photos/cake-cheesecake-cinnamon-sticks-1869227/
   license: pixabay
 ingredients:
+  - ingredient: water
+    preparation: boiling
   - ingredient: pineapple-chunks
     quantity: 20
     unit: ounce
+    quantityNote: 1 can
     preparation: canned
     or:
       - ingredient: crushed-pineapple
-        preparation: crushed
   - ingredient: gelatin
     quantity: 2
     unit: package
@@ -25,7 +27,7 @@ ingredients:
     unit: cup
   - ingredient: sugar-substitute
     quantity: 4
-    unit: package
+    unit: packet
   - ingredient: vanilla
     quantity: 2
     unit: teaspoon
@@ -35,10 +37,12 @@ ingredients:
   - ingredient: butter-flavoring
     quantity: 0.5
     unit: teaspoon
+  - ingredient: cinnamon
+    preparation: for sprinkling
 directions:
-  - Dissolve gelatin in boiling water.Stir 1-2 minutes.
-  - Add milk, juice, and all other ingredients.
+  - Dissolve gelatin in boiling water. Stir 1-2 minutes.
+  - Add milk, pineapple with its juice, and all other ingredients.
   - Blend for 2 minutes.
   - Pour into pie pan and sprinkle cinnamon on top.
   - Refrigerate at least 1 hour.
-  - 1/4 pie equals 1 milk and 1 fruit
+notes: 1/4 pie equals 1 milk and 1 fruit exchange.

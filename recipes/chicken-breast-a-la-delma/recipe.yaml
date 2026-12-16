@@ -15,8 +15,7 @@ ingredients:
       min: 1.5
       max: 2
     unit: pound
-    preparation: cut up
-    text: 1 1/2 to 2 pounds chicken breasts cut up in squares or strips
+    preparation: cut up in squares or strips
   - ingredient: green-bell-pepper
     quantity: 1
     unit: pepper
@@ -48,11 +47,10 @@ ingredients:
       min: 2
       max: 3
     unit: tablespoon
-  - ingredient: tomatoes
+  - ingredient: crushed-tomatoes
     quantity: 28
     unit: ounce
     quantityNote: 1 can
-    preparation: crushed
   - ingredient: wine
     quantity: 0.5
     unit: cup
@@ -60,7 +58,6 @@ ingredients:
     quantity: 13
     unit: ounce
     quantityNote: 2 cans
-    text: 2 6 1/2 oz. can mushrooms
 directions:
   - Heat oil in pressure cooker, add onions, then peppers and chicken.
   - Mix and heat in cooker.

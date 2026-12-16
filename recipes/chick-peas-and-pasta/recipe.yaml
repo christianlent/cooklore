@@ -40,7 +40,8 @@ ingredients:
     or:
       - ingredient: small-pasta
         preparation: uncooked
-    text: 1 cup tubettini or other small pasta uncooked
+  - ingredient: parmesan-cheese
+    preparation: for sprinkling
 directions:
   - Chop together the garlic, parsley, and rosemary.
   - Saute in olive oil until garlic is lightly browned.

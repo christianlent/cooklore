@@ -18,15 +18,14 @@ ingredients:
     quantity: 3
     unit: ounce
     quantityNote: 1 package
+  - section: For rolling
   - ingredient: paprika
-    text: paprika
   - ingredient: nuts
     preparation: chopped
   - ingredient: parsley
     preparation: chopped
-    text: chopped parsley
 directions:
   - Soften cream cheese.
   - Mix cream cheese and blue cheese together.
-  - Chill Make balls and roll in paprika, chopped nuts or chopped parsley.
+  - Chill. Make balls and roll in paprika, chopped nuts or chopped parsley.
   - Stick sprig of holly in each cheese ball.

@@ -28,12 +28,10 @@ ingredients:
       min: 0.25
       max: 0.5
     unit: cup
-  - ingredient: tomatoes
+  - ingredient: crushed-tomatoes
     quantity: 84
     unit: ounce
     quantityNote: 3 cans
-    preparation: crushed
-    text: 3 28 oz. cans crushed tomatoes
   - ingredient: tomato-paste
     quantity: 19.5
     unit: ounce

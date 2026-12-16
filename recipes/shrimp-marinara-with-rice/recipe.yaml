@@ -22,11 +22,10 @@ ingredients:
     unit: teaspoon
     preparation: minced
     text: 1/4 teaspoon garlic minced, or 6 fresh garlic cloves, minced
-  - ingredient: tomatoes
+  - ingredient: crushed-tomatoes
     quantity: 28
     unit: ounce
     quantityNote: 1 can
-    preparation: crushed
   - ingredient: shrimp
     quantity: 2
     unit: pound

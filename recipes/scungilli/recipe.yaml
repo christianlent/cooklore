@@ -27,7 +27,6 @@ ingredients:
     quantity: 18
     unit: ounce
     quantityNote: 3 cans
-    text: 3 6 oz. cans tomato paste
   - ingredient: tomato-puree
     quantity: 28
     unit: ounce

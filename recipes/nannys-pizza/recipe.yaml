@@ -28,7 +28,6 @@ ingredients:
     quantity: 20
     unit: ounce
     quantityNote: 2 cans
-    text: 2 10 oz. cans pizza sauce
   - ingredient: mozzarella-cheese
     quantity: 2
     unit: pound

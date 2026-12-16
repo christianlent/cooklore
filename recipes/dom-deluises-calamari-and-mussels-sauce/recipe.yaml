@@ -35,12 +35,10 @@ ingredients:
   - ingredient: olive-oil
     quantity: 0.5
     unit: cup
-  - ingredient: tomatoes
+  - ingredient: crushed-tomatoes
     quantity: 112
     unit: ounce
     quantityNote: 4 cans
-    preparation: crushed
-    text: 4 28 oz. cans crushed tomatoes
   - ingredient: oregano
     quantity: 1
     unit: teaspoon

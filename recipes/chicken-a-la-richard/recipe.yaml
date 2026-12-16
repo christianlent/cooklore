@@ -10,11 +10,15 @@ imageCredit:
   source: https://pixabay.com/photos/pasta-pastry-hot-italy-food-2938710/
   license: pixabay
 ingredients:
+  - ingredient: butter
+    quantity: 2
+    unit: tablespoon
+    or:
+      - ingredient: margarine
   - ingredient: chicken-breast
     quantity: 1
     unit: pound
-    preparation: cut
-    text: 1 pound chicken breasts cut in strips or cubes
+    preparation: cut in strips or cubes
   - ingredient: onion
     quantity: 1
     unit: large onion
@@ -47,7 +51,7 @@ ingredients:
     quantityNote: 1 can
     preparation: stems and pieces
 directions:
-  - Brown chicken in skillet in 2 tbs. margarine or butter along with onion and garlic.
+  - Brown chicken in skillet in the butter or margarine along with onion and garlic.
   - When chicken is browned add rest of ingredients except mushrooms.
   - Stir over heat until ingredients are well blended.
   - Cover and cook 15 minutes, stirring once or twice.

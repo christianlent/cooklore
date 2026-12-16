@@ -14,7 +14,6 @@ ingredients:
     quantity: 32
     unit: ounce
     quantityNote: 2 cans
-    text: 2 16 oz. cans stewed tomatoes
   - ingredient: chicken-broth
     quantity: 10.75
     unit: ounce

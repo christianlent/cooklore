@@ -14,8 +14,7 @@ ingredients:
     quantity: 36
     unit: ounce
     quantityNote: 3 packages
-    preparation: frozen thawed drained
-    text: 3 12 oz. packages frozen sweet cherries thawed and drained
+    preparation: frozen, thawed and drained
   - ingredient: almond-liqueur
     quantity: 0.75
     unit: cup
