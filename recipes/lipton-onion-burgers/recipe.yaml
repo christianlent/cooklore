@@ -11,7 +11,7 @@ imageCredit:
 ingredients:
   - ingredient: onion-soup-mix
     quantity: 1
-    unit: envelope
+    unit: packet
   - ingredient: ground-chuck
     quantity: 2
     unit: pound
@@ -22,4 +22,4 @@ ingredients:
 directions:
   - In large bowl, combine all ingredients.
   - Shape into 8 patties.
-  - Grill or broil until well done (all chop meat should be well done).
+  - Grill or broil until well done (all ground meat should be well done).

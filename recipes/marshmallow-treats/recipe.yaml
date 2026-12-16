@@ -15,7 +15,7 @@ ingredients:
       min: 6
       max: 10
     unit: ounce
-    text: 6 to 10 ounces marshmallows (about 40) or 4 cups miniature marshmallows
+    preparation: (about 40)
   - ingredient: butter
     quantity: 0.25
     unit: cup
@@ -28,6 +28,7 @@ directions:
   - Melt butter in 3 quart saucepan.
   - Add marshmallows and cook over low heat, stirring constantly, until marshmallows are melted and mixture is syrupy.
   - Remove from heat.
-  - Add rice krispies and stir until well coated.
+  - Add the cereal and stir until well coated.
   - Press warm mixture evenly and firmly into buttered 13x9-inch pan.
   - Cut into squares when cool.
+notes: Instead of the large marshmallows, you can use 4 cups miniature marshmallows.

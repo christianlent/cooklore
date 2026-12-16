@@ -13,7 +13,7 @@ ingredients:
   - ingredient: instant-pudding
     quantity: 1
     unit: package
-    text: 1 package instant pudding and pie filling any flavor
+    preparation: any flavor
   - ingredient: milk
     quantity: 1.5
     unit: cup
@@ -21,10 +21,12 @@ ingredients:
   - ingredient: whipped-topping
     quantity: 1
     unit: cup
+  - ingredient: whipped-topping
+    preparation: for garnish (optional)
 directions:
   - Prepare pudding mix as directed on package, using 1 1/2 cups milk.
   - Spoon 1/4 cup of the pudding into each of 4 dessert glasses.
   - Fold whipped topping into remaining pudding.
   - Spoon over plain pudding in glasses.
   - Garnish each with additional whipped topping, if desired.
-  - Makes 2 cups.
+notes: Makes 2 cups.

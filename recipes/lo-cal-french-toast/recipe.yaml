@@ -12,8 +12,8 @@ imageCredit:
 ingredients:
   - ingredient: whole-wheat-bread
     quantity: 1
-    unit: bread
-    text: 1 loaf whole wheat bread 24 slices
+    unit: loaf
+    quantityNote: 24 slices
   - ingredient: egg
     quantity: 5
     unit: large egg
@@ -30,12 +30,12 @@ ingredients:
     quantity: 5
     unit: packet
 directions:
-  - Mix all ingredients will in blender.
+  - Mix all ingredients except the bread well in blender.
   - Pour half into deep dish.
   - Soak bread in mixture.
-  - Pam griddle.
+  - Spray griddle with cooking spray.
   - Cook slowly so that center of bread will not be runny.
   - Brown each side.
-  - Pam griddle for each new batch.
+  - Spray the griddle again for each new batch.
   - Freeze remainder with pieces of wax paper between each one.
   - Can be reheated in the toaster.

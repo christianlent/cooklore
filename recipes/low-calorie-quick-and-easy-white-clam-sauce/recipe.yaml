@@ -16,8 +16,7 @@ ingredients:
   - ingredient: garlic
     quantity: 0.5
     unit: teaspoon
-    preparation: minced
-    text: 1/2 teaspoon garlic minced, or 3 to 4 cloves fresh, minced (fresh preferred)
+    preparation: minced (or 3 to 4 fresh cloves, minced; fresh preferred)
   - ingredient: parsley
     quantity: 1
     unit: tablespoon

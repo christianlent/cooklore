@@ -16,13 +16,14 @@ ingredients:
     text: tomatoes
   - ingredient: lettuce
     text: lettuce
+  - ingredient: green-onion
   - ingredient: refried-beans
     quantity: 16
     unit: ounce
     quantityNote: 1 can
     preparation: warmed
   - ingredient: corn-tortilla
-    text: corn tortillas
+    preparation: for frying
   - ingredient: monterey-jack-cheese
     or:
       - ingredient: cheddar-cheese
@@ -37,4 +38,3 @@ directions:
   - Make another layer of beans, vegetables and cheese.
   - Place in oven until cheese melts.
   - Cut in "pizza" slices.
-notes: green onion

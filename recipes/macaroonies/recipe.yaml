@@ -38,8 +38,7 @@ ingredients:
     unit: teaspoon
     preparation: grated
     or:
-      - ingredient: orange
-    text: 1 teaspoon lemon rind grated (or orange)
+      - ingredient: orange-rind
   - ingredient: vanilla
     quantity: 1
     unit: teaspoon

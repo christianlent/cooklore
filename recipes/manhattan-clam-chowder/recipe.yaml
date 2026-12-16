@@ -12,15 +12,18 @@ ingredients:
   - ingredient: chowder-clam
     quantity: 24
     unit: clam
+    preparation: in the shell, juice saved
   - ingredient: salt-pork
     quantity: 1
     unit: pound
   - ingredient: potato
     quantity: 12
     unit: potato
+    preparation: diced
   - ingredient: carrot
     quantity: 12
     unit: carrot
+    preparation: diced
   - ingredient: onion
     quantity: 4
     unit: onion
@@ -31,12 +34,13 @@ ingredients:
     preparation: canned
   - ingredient: thyme
     unit: to taste
+    preparation: to taste
     or:
       - ingredient: oregano
-    text: thyme or oregano to taste
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
 directions:
   - Open clams and save juice.
   - Strain through a handkerchief to remove sand.

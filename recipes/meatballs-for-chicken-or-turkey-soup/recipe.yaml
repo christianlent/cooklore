@@ -25,9 +25,9 @@ ingredients:
     unit: egg
   - ingredient: nutmeg
     unit: to taste
-    text: nutmeg to taste
+    preparation: to taste
   - ingredient: salt
-    text: salt and pepper
+  - ingredient: pepper
 directions:
-  - Shape into small balls.
+  - Mix all ingredients and shape into small balls.
   - Cook in soup 15 to 20 minutes.

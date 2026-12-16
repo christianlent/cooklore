@@ -2,7 +2,7 @@ id: bf83c1b9-cab2-4f0a-99d4-12e62b808c73
 title: Mary Ann McKenna's Oatmeal Applesauce Bread
 categories:
   - Yeast Breads
-servings: 1
+servings: 12
 image: mary-ann-mckennas-oatmeal-applesauce-bread.jpg
 imageCredit:
   by: LLBartlett
@@ -34,9 +34,9 @@ ingredients:
   - ingredient: apple-cider
     quantity: 1
     unit: cup
+    preparation: minus 2 tablespoons
     or:
       - ingredient: apple-juice
-    text: 1 cup minus 2 tablespoons apple cider or apple juice
   - ingredient: butter
     quantity: 2
     unit: tablespoon
@@ -48,7 +48,6 @@ directions:
   - Have all ingredients at room temperature.
   - Place all the ingredients in the machine, program for White Bread, and press start.
 notes: |-
-  from "Bread Machine Baking" by Lora Brody
+  From "Bread Machine Baking" by Lora Brody.
 
-
-  I prefer to set bread machine on Manual, and roll out 2 loaves of bread.  Allow dough to rest 10 to 15 minutes before rolling out.  Put dough in oiled loaf pans.  Allow to rise to double bulk.  Bake in a 350° oven for 30 to 40 minutes.
+  I prefer to set the bread machine on Manual, and roll out 2 loaves of bread. Allow dough to rest 10 to 15 minutes before rolling out. Put dough in oiled loaf pans. Allow to rise to double in bulk. Bake in a 350° oven for 30 to 40 minutes.

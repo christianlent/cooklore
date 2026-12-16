@@ -23,9 +23,9 @@ ingredients:
   - ingredient: chicken-broth
     quantity: 0.125
     unit: cup
+    preparation: concentrated
     or:
       - ingredient: beef-bouillon
-    text: 1/8 cup concentrated chicken stock or bouillon
   - ingredient: worcestershire-sauce
     quantity: 1
     unit: tablespoon
@@ -39,18 +39,18 @@ ingredients:
     unit: onion
     preparation: sliced
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
 directions:
-  - Melt margarine in pan.
+  - Melt margarine or chicken fat in pan.
   - Add sliced onion and cook until transparent.
   - Add livers and rest of ingredients.
   - Cook 15 minutes.
-  - Cook.
   - Blend in blender.
   - Taste.
   - Add salt and pepper to taste.
   - Refrigerate or freeze.
   - Serve on crackers or spread on trimmed white bread.
   - Roll like jelly roll.
-  - Slice. Place on butter cookie sheet and brown in hot oven, 425° for 10 minutes.
+  - Slice. Place on a buttered cookie sheet and brown in a hot oven, 425°, for 10 minutes.
