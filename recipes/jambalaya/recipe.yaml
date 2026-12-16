@@ -41,8 +41,7 @@ ingredients:
   - ingredient: ham
     quantity: 1
     unit: cup
-    preparation: chopped
-    text: 1 cup ham chopped or ground
+    preparation: chopped or ground
 directions:
   - In a skillet fry bacon slices until crisp.
   - Remove bacon and saute garlic and onions in the bacon drippings.

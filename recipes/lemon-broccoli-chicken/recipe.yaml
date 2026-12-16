@@ -12,7 +12,7 @@ ingredients:
   - ingredient: chicken-breast
     quantity: 1
     unit: pound
-    text: 1 pound boneless chicken breasts (4 halves)
+    quantityNote: 4 halves
   - ingredient: cream-of-broccoli-soup
     quantity: 10.75
     unit: ounce
@@ -30,8 +30,9 @@ ingredients:
     quantity: 1
     unit: tablespoon
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
 directions:
   - In pan place 1 tablespoon of oil.
   - Sprinkle garlic and allow to turn golden.

@@ -13,8 +13,7 @@ ingredients:
   - ingredient: ham
     quantity: 0.5
     unit: pound
-    preparation: sliced cut
-    text: 1/2 pound sliced extra lean ham cut in 2" thick slices
+    preparation: extra lean, sliced and cut in 2" thick slices
   - ingredient: dill-pickle
     quantity: 0.5
     unit: large pickle
@@ -27,5 +26,5 @@ directions:
   - Slice pickle and place in processor along with mayonnaise. Chop until blended.
   - Store in covered container in refrigerator.
   - Can serve on bread squares or crackers as appetizers or in sandwiches.
-  - This is a hit as hors deurves served on pumpernickel rounds (available in most delis and supermarkets).
+  - This is a hit as hors d'oeuvres served on pumpernickel rounds (available in most delis and supermarkets).
   - Cover and store in refrigerator up to a week or more.

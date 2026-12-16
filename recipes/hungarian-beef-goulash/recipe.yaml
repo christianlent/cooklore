@@ -36,16 +36,30 @@ ingredients:
   - ingredient: garlic
     quantity: 0.5
     unit: teaspoon
+    preparation: minced
   - ingredient: bay-leaf
     quantity: 2
-    unit: leave
+    unit: leaf
   - ingredient: beef-bouillon
     quantity: 5
     unit: cube
+  - ingredient: bread-flour
+    quantity: 0.5
+    unit: pound
+  - ingredient: tomato-puree
+    quantity: 1
+    unit: can
+    preparation: large
+  - ingredient: salt
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
+  - ingredient: noodles
+    preparation: or spaetzle, for serving
 directions:
   - Saute meat (do not brown) and onion.
-  - Reduce liquid to half - add paprika, slat and pepper to taste.
-  - Add 1/2 pound bread flour.
+  - Reduce liquid to half; add paprika, salt and pepper to taste.
+  - Add the bread flour.
   - Cook 5 minutes blending well.
-  - Add sachet bag (caraway seeds, bay leaf, parsley) and 1 gallon brown stock or beef bouillon and 1 large can tomato puree (cook uncovered 1 1/2 hours or until tender) or in oven 350° for 1 1/2 hours.
-  - Serve with noodles or spatzle.
+  - Add a sachet bag (caraway seeds, bay leaf, parsley), the water and bouillon (or brown stock), and the tomato puree. Cook uncovered 1 1/2 hours or until tender, or in a 350° oven for 1 1/2 hours.
+  - Serve with noodles or spaetzle.

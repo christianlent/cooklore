@@ -13,12 +13,11 @@ ingredients:
   - ingredient: lentils
     quantity: 0.5
     unit: pound
-    text: 1/2 pound lentils ( 1 1/4 cups)
+    quantityNote: 1 1/4 cups
   - ingredient: carrot
     quantity: 2
     unit: thick
-    preparation: sliced
-    text: 2 carrots  sliced 1/4" thick
+    preparation: sliced 1/4" thick
   - ingredient: onion
     quantity: 1
     unit: onion
@@ -30,11 +29,7 @@ ingredients:
   - ingredient: parsley
     quantity: 0.25
     unit: cup
-    preparation: snipped
-    or:
-      - ingredient: dried-parsley
-        preparation: dried
-    text: 1/4 cup parsley snipped (or 1-2 tbs dried)
+    preparation: snipped (or 1 to 2 tablespoons dried)
   - ingredient: water
     quantity: 3
     unit: cup
@@ -45,8 +40,9 @@ ingredients:
   - ingredient: beef-bouillon
     quantity: 2
     unit: teaspoon
+    preparation: granules
 directions:
   - Combine first five ingredients in crock pot.
   - Stir in water, soup, and beef granules.
   - Cook on low for 10-12 hours or on high for 5 to 6 hours.
-notes: crock pot recipe
+notes: Crock pot recipe.

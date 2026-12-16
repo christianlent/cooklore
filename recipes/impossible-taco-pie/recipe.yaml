@@ -19,7 +19,7 @@ ingredients:
     preparation: chopped
   - ingredient: taco-seasoning-mix
     quantity: 1
-    unit: envelope
+    unit: packet
   - ingredient: green-chilies
     quantity: 4
     unit: ounce

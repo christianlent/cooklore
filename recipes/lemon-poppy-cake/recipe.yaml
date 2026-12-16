@@ -11,11 +11,11 @@ imageCredit:
 ingredients:
   - ingredient: white-cake-mix
     quantity: 1
-    unit: mix
+    unit: package
   - ingredient: lemon-instant-pudding
     quantity: 1
-    unit: mix
-    text: 1 lemon instant pudding mix (4 serving)
+    unit: package
+    quantityNote: 4-serving size
   - ingredient: egg
     quantity: 4
     unit: egg
@@ -28,19 +28,19 @@ ingredients:
   - ingredient: poppy-seeds
     quantity: 0.25
     unit: cup
+  - section: For the glaze
   - ingredient: lemon-juice
     quantity: 0.5
     unit: cup
-    preparation: fresh
-    text: 1/2 cup lemon juice fresh or bottled
+    preparation: fresh or bottled
   - ingredient: powdered-sugar
     quantity: 2
     unit: cup
 directions:
-  - Combine all ingredients and beat 5 minutes
+  - Combine all the cake ingredients and beat 5 minutes.
   - Pour into greased and floured bundt pan.
   - Bake at 350° for 40 minutes.
   - Test with toothpick.
   - Remove cake from oven and let stand for 10 minutes before turning cake out onto wire rack.
-  - "Glaze:"
+  - section: Glaze
   - Dissolve powdered sugar in lemon juice, pierce the cake with a fork and drizzle glaze over the top.

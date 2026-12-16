@@ -26,8 +26,7 @@ ingredients:
   - ingredient: cheddar-cheese
     quantity: 1
     unit: cup
-    preparation: shredded
-    text: 1 cup cheddar cheese shredded (about 4 oz.)
+    preparation: shredded (about 4 ounces)
   - ingredient: milk
     quantity: 1.5
     unit: cup
@@ -48,5 +47,4 @@ directions:
   - Bake until golden brown and knife inserted in center comes out clean, about 30 minutes.
   - Let stand 5 minutes before cutting.
   - Refrigerate any remaining pie.
-  - "Mote:"
-  - If using pie plate 9 x 1 1/4 inches, decrease milk to 1 cup, baking mix to 1/2 cup, and eggs to 2.
+notes: If using a 9 x 1 1/4 inch pie plate, decrease milk to 1 cup, baking mix to 1/2 cup, and eggs to 2.

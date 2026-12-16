@@ -15,7 +15,7 @@ ingredients:
     unit: tablespoon
   - ingredient: chicken-breast
     quantity: 4
-    unit: halve
+    unit: breast half
   - ingredient: cream-of-mushroom-soup
     quantity: 10.75
     unit: ounce
@@ -36,7 +36,10 @@ ingredients:
     unit: teaspoon
   - ingredient: noodles
     preparation: hot cooked
-    text: Hot cooked noodles
+  - ingredient: lemon
+    preparation: cut in wedges, for garnish
+  - ingredient: thyme
+    preparation: fresh, for garnish (optional)
 directions:
   - In skillet, in hot oil, cook chicken 10 minutes or until browned on both sides.
   - Remove; set aside.

@@ -2,7 +2,7 @@ id: 5d727e11-68f0-4a79-b801-e62e9d46c823
 title: Italian Zucchini Bake
 categories:
   - Vegetables
-servings: 1
+servings: 4
 image: italian-zucchini-bake.jpg
 imageCredit:
   by: Eleonorenfalke
@@ -13,6 +13,7 @@ ingredients:
   - ingredient: vegetable-oil
     quantity: 1
     unit: tablespoon
+    preparation: plus more for the dish
   - ingredient: zucchini
     quantity: 3
     unit: cup
@@ -46,8 +47,7 @@ ingredients:
     unit: ounce
     quantityNote: 1 can
   - ingredient: cheese
-    preparation: grated
-    text: grated cheese
+    preparation: grated, to taste
 directions:
   - Heat oven to 375°.
   - Coat an 8 inch square baking dish with vegetable oil.
@@ -58,4 +58,4 @@ directions:
   - Mix well.
   - Pour into baking dish and spread tomato sauce evenly over the top.
   - Sprinkle with grated cheese to taste.
-  - Cover and bake 30 minutes or until heated through..
+  - Cover and bake 30 minutes or until heated through.

@@ -14,16 +14,17 @@ ingredients:
     quantity: 16
     unit: ounce
     quantityNote: 1 package
-    text: 1 16 oz. package stuffing cubes herb flavored
+    preparation: herb-flavored
   - ingredient: pork-sausage
     quantity: 1
     unit: pound
-    text: 1 pound pork sausages roll package, sage or country flavor
+    preparation: roll package, sage or country flavor
   - ingredient: butter
     quantity: 1
     unit: cup
-    preparation: for stuffing - 1/4 cup for basting turkey
-    text: 1 cup butter (3/4 cup for stuffing - 1/4 cup for basting turkey)
+    preparation: (3/4 cup for stuffing, 1/4 cup for basting the turkey)
+    or:
+      - ingredient: margarine
   - ingredient: celery
     quantity: 2
     unit: cup
@@ -40,7 +41,7 @@ ingredients:
     quantity: 2
     unit: egg
     preparation: slightly beaten
-  - ingredient: chicken-bouillon
+  - ingredient: chicken-broth
     quantity: 2
     unit: cup
     or:
@@ -53,14 +54,17 @@ ingredients:
     quantityRange:
       min: 1
       max: 2
-    unit: and
-    preparation: peeled chopped optional
-    text: 1 to 2 apples  peeled and chopped (optional)
+    unit: apple
+    preparation: peeled and chopped (optional)
+  - ingredient: lemon-juice
+    quantity: 1
+    unit: tablespoon
+    preparation: for the turkey
 directions:
-  - Saute celery, onion and parsley in 3/4 cup butter or margarine.
+  - Saute celery, onion and parsley in 3/4 cup of the butter or margarine.
   - Cook sausage, drain, and add to celery mixture.
-  - Mix stuffing mix, stock and eggs.
+  - Mix stuffing cubes, broth and eggs with the celery mixture, pecans and apples.
   - Toss lightly until ingredients are completely moistened.
   - Spoon into neck and body cavity of an 18 to 24 pound turkey.
-  - Rub turkey with 1 tablespoon lemon juice and 1/4 cup of melted butter.
+  - Rub turkey with the lemon juice and the remaining 1/4 cup melted butter.
   - Stuffing can also be baked separately in a covered casserole for 30 minutes at 350°.

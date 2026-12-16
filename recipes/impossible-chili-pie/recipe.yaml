@@ -24,12 +24,12 @@ ingredients:
     preparation: canned drained cut up
   - ingredient: chili-seasoning-mix
     quantity: 1
-    unit: envelope
+    unit: packet
   - ingredient: ripe-olives
-    quantity: 1
-    unit: and
-    preparation: sliced drained
-    text: 1 2 ounce tin ripe olives sliced and drained
+    quantity: 2
+    unit: ounce
+    quantityNote: 1 tin
+    preparation: sliced and drained
   - ingredient: cheddar-cheese
     quantity: 1
     unit: cup
