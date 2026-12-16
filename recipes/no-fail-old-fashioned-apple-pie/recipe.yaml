@@ -10,6 +10,7 @@ imageCredit:
   source: https://www.flickr.com/photos/57873306@N00/51774107590
   license: cc0-1.0
 ingredients:
+  - section: For the pastry
   - ingredient: all-purpose-flour
     quantity: 2
     unit: cup
@@ -25,10 +26,15 @@ ingredients:
       min: 4
       max: 5
     unit: tablespoon
-    preparation: ice
+    preparation: ice-cold
+  - section: For the glaze
   - ingredient: egg-yolk
     quantity: 1
     unit: yolk
+  - ingredient: water
+    quantity: 1
+    unit: tablespoon
+  - section: For the filling
   - ingredient: sugar
     quantity: 1
     unit: cup
@@ -46,29 +52,28 @@ ingredients:
   - ingredient: tart-apple
     quantity: 3
     unit: pound
-    preparation: Greenings, Rome, or Cortland are best
+    preparation: (Greenings, Rome, or Cortland are best)
   - ingredient: butter
     quantity: 2
     unit: tablespoon
     or:
       - ingredient: margarine
 directions:
-  - "Make Flaky Pastry: Sift the flour with salt into a medium bowl."
-  - With a pastry blender or 2 knives, cut in shortening until mixture resembles course cornmeal.
-  - Quickly sprinkle ice water, 1 tablespoon at a time, over flour mixture, tossing it lightly with a fork after each addition and pushing dampened portion of the mixture to the side of the bowl.
-  - (Pastry should be just moist enough to hold together, not sticky).
+  - section: Flaky pastry
+  - Sift the flour with salt into a medium bowl.
+  - With a pastry blender or 2 knives, cut in shortening until mixture resembles coarse cornmeal.
+  - Quickly sprinkle ice water, 1 tablespoon at a time, over flour mixture, tossing it lightly with a fork after each addition and pushing dampened portion of the mixture to the side of the bowl. (Pastry should be just moist enough to hold together, not sticky.)
   - Shape into a ball; halve; flatten each half.
   - Place one half of pastry between two sheets of waxed paper.
   - On dampened counter top (this prevents paper from slipping), roll out pastry to an 11-inch circle, rolling from center out to the edge and alternating direction with each stroke.
   - Repeat with other half.
   - Refrigerate pastry circles, still between paper, for 30 minutes (or freeze for 10 minutes).
   - Preheat the oven to 425°.
-  - "Make apple filling:"
+  - section: Apple filling
   - In a large bowl, combine the sugar, cinnamon, flour and salt; mix well.
-  - Pare, quarter, core, and slice apples.
-  - (Apple slices should measure at least 7 cups).
+  - Pare, quarter, core, and slice apples. (Apple slices should measure at least 7 cups.)
   - Add apples to the sugar mixture and toss lightly.
-  - "For bottom crust of pie: Peel off top waxed paper form one pastry circle."
+  - Peel off top waxed paper from one pastry circle for the bottom crust.
   - Invert pastry into a 9-inch pie plate.
   - Peel off other paper.
   - Carefully fit pastry into pie plate, pressing toward center. Turn the apple mixture into pie plate, mounding it in the center.
@@ -83,5 +88,4 @@ directions:
   - Brush mixture over top crust with pastry brush.
   - Bake pie 45 to 50 minutes, or until the apples are tender and the crust is golden brown.
   - Cool the pie partially on wire rack.
-  - Serve was, with Cheddar cheese or ice cream, if desired.
-notes: "Pastry:"
+  - Serve warm, with Cheddar cheese or ice cream, if desired.

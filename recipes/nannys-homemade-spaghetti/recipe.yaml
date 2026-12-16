@@ -20,7 +20,11 @@ ingredients:
     quantity: 1
     unit: cup
   - ingredient: flour
-    text: flour  as much as it absorbs (approx. 3 lb. plus 1 lb. more while kneading)
+    quantityRange:
+      min: 3
+      max: 4
+    unit: pound
+    preparation: as much as it absorbs (about 3 pounds plus 1 more while kneading)
   - ingredient: salt
     quantity: 3
     unit: tablespoon
@@ -32,10 +36,10 @@ directions:
   - Cover with pot for about 1 hour.
   - Knead again until dough looks shiny and feels elastic.
   - Cut out on machine.
-  - "Cutting for fettucini:"
+  - section: Cutting for fettuccine
   - "Put small piece of floured dough through #1 twice; then through #3; flour piece of dough and put through #5."
-  - Then put through on first position for fettucini.
+  - Then put through on first position for fettuccine.
   - Separate and place on floured board.
   - Cover with dry cloth and allow to dry out, but not get too brittle.
   - Cook in boiling salted water.
-notes: Use 1 egg per person and 1 or 2 for the pot
+notes: Use 1 egg per person and 1 or 2 for the pot.

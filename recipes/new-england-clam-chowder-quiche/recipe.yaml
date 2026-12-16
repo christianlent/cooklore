@@ -2,7 +2,7 @@ id: 2dbc1c92-dbdf-445e-9459-7e1a14f4086c
 title: New England Clam Chowder Quiche
 categories:
   - Seafood
-servings: 1
+servings: 6
 image: new-england-clam-chowder-quiche.jpg
 imageCredit:
   by: Kim Siever
@@ -35,9 +35,8 @@ ingredients:
     unit: slice
   - ingredient: pie-crust
     quantity: 1
-    unit: shell
+    unit: crust
     preparation: unbaked
-    text: 1 unbaked pie shell
 directions:
   - Preheat oven to 400°.
   - Mix first 5 ingredients.
@@ -46,4 +45,4 @@ directions:
   - Bake at 400° for 15 minutes.
   - Reduce heat to 350° and bake for another 45-55 minutes or until center is firm and golden brown.
   - Serve with a salad and a side of rice for a great meal.
-  - Replace eggs with egg beaters for a lower fat, low cholesterol meal.
+notes: For a lower fat, low cholesterol meal, use Egg Beaters instead of the eggs.

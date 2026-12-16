@@ -24,10 +24,13 @@ ingredients:
   - ingredient: whipped-topping
     quantity: 4
     unit: ounce
+  - ingredient: whipped-topping
+    preparation: for serving
 directions:
   - Mix pudding mix with milk.
   - Fold in whipped topping, and turn mixture into pie crust.
   - Serve topped with more whipped topping.
 notes: |-
-  Dream Pie
+  Also called Dream Pie.
+
   This is one of the quickest recipes to make for last minute entertaining.

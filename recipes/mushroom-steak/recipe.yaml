@@ -20,7 +20,7 @@ ingredients:
   - ingredient: round-steak
     quantity: 1.5
     unit: pound
-    text: 1 1/2 pounds round steaks (about 3/4 in. thick)
+    preparation: (about 3/4 inch thick)
   - ingredient: shortening
     quantity: 2
     unit: tablespoon
@@ -30,7 +30,7 @@ ingredients:
     quantityNote: 1 can
   - ingredient: water
     quantity: 0.5
-    unit: water
+    unit: soup can
     text: 1/2 soup can water
   - ingredient: mushrooms
     quantity: 12
@@ -40,7 +40,7 @@ ingredients:
     text: 2 6 oz. cans mushrooms sliced and drained
 directions:
   - Combine flour and pepper.
-  - Pound into steak with meat hammer or edge of heavy saucer.
+  - Pound into steak with a meat hammer or the edge of a heavy saucer.
   - In large skillet, brown steak on both sides in shortening.
   - Add soup, mushrooms and water.
   - Cover and cook over low heat about 45 minutes or until tender.

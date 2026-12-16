@@ -23,18 +23,19 @@ ingredients:
   - ingredient: mushrooms
     quantity: 1
     unit: cup
-    preparation: fresh sliced
-    text: 1 cup fresh mushrooms sliced (or 2 small cans of sliced mushrooms)
+    preparation: fresh sliced (or 2 small cans of sliced mushrooms)
   - ingredient: parsley
     quantity: 1
     unit: tablespoon
   - ingredient: garlic-powder
-    unit: to taste
-    text: garlic powder salt and pepper to taste
+    preparation: to taste
+  - ingredient: salt
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
 directions:
-  - Preheat over to 350°.
-  - Spray casserole dish with Pam.
+  - Preheat oven to 350°.
+  - Spray casserole dish with cooking spray.
   - Combine all ingredients in a bowl. Mix well.
   - Pour into covered casserole dish.
   - Bake 1 hour or until moisture is absorbed.
-  - Makes 4 side dish servings.

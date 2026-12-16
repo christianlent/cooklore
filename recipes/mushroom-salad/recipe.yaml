@@ -2,7 +2,7 @@ id: ca49681b-c635-41ea-9de0-93ce1a3e14ae
 title: Mushroom Salad
 categories:
   - Salads and Dressings
-servings: 1
+servings: 4
 image: mushroom-salad.jpg
 imageCredit:
   by: rawpixel
@@ -13,7 +13,7 @@ ingredients:
     quantity: 13
     unit: ounce
     quantityNote: 2 cans
-    text: 2 6 1/2 oz. can button mushrooms
+    preparation: button, drained
   - ingredient: olive-oil
     quantity: 1
     unit: tablespoon
@@ -34,6 +34,6 @@ ingredients:
     quantity: 1
     unit: teaspoon
 directions:
-  - Toss above ingredients with drained mushrooms.
+  - Toss the mushrooms with the other ingredients.
   - Refrigerate.
   - Serve cold.

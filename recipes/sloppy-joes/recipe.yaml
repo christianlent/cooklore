@@ -9,10 +9,9 @@ imageCredit:
   source: https://www.rawpixel.com/image/11524333/photo-image-burger-public-domain-tomatoes
   license: cc0-1.0
 ingredients:
-  - ingredient: beef
+  - ingredient: ground-beef
     quantity: 1
     unit: pound
-    preparation: ground
   - ingredient: onion
     quantity: 0.5
     unit: cup

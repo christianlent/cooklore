@@ -10,24 +10,30 @@ imageCredit:
   source: https://pixabay.com/photos/spaghetti-seafood-dining-pasta-3955377/
   license: pixabay
 ingredients:
-  - ingredient: tomatoes-in-puree
-    or:
-      - ingredient: crushed-tomatoes
-        preparation: crushed
-    text: tomatoes in puree or crushed tomatoes (Progresso)
-  - ingredient: or-home-grown-tough-to-get-in-december
-    text: or home grown- tough to get in December
+  - ingredient: mussels
+    preparation: in shells
+  - ingredient: whole-tomatoes
+    quantity: 1
+    unit: can
+  - ingredient: crushed-tomatoes
+    quantity: 1
+    unit: can
+  - ingredient: water
+    quantity: 1
+    unit: can
   - ingredient: olive-oil
     text: olive oil
   - ingredient: garlic
-    text: garlic cloves
+    quantity: 4
+    unit: clove
+    preparation: large
   - ingredient: basil
     preparation: fresh
     text: fresh basil
   - ingredient: linguine
     text: linguine
   - ingredient: salt
-    text: salt  and pepper
+  - ingredient: pepper
 directions:
   - In a big pot, make the sauce, by first sauteing 4 large cloves garlic.
   - When delicately browned add 1 can whole tomatoes plus 1 can crushed tomatoes with 1 can of water.
@@ -39,4 +45,4 @@ directions:
   - Cover and cook until all mussels are opened completely.
   - Maybe 8-10 minutes.
   - Serve with or over linguine.
-notes: mussels in shells
+notes: For the tomatoes, use tomatoes in puree or crushed tomatoes (Progresso), or home grown (tough to get in December).

@@ -15,15 +15,18 @@ ingredients:
     unit: pound
   - ingredient: yeast
     quantity: 2
-    unit: package
-    preparation: warm
+    unit: packet
+    preparation: dissolved in warm water
   - ingredient: oil
     quantityRange:
       min: 2
       max: 3
     unit: tablespoon
+  - ingredient: water
+    preparation: warm, enough to make a soft dough
   - ingredient: salt
-    text: salt
+    preparation: to taste
+  - section: For the topping
   - ingredient: pizza-sauce
     quantity: 20
     unit: ounce
@@ -31,10 +34,11 @@ ingredients:
   - ingredient: mozzarella-cheese
     quantity: 2
     unit: pound
+  - ingredient: oregano
+  - ingredient: oil
   - ingredient: parmesan-cheese
-    text: oregano  oil, Parmesan cheese
   - ingredient: salt
-    text: salt and pepper
+  - ingredient: pepper
 directions:
   - Mix together adding enough water to make soft dough.
   - Knead.

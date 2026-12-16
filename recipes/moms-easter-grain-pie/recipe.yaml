@@ -27,19 +27,20 @@ ingredients:
     quantity: 2
     unit: teaspoon
   - ingredient: lemon-rind
-    preparation: grated only
-    text: grated rind of 1 lemon (yellow part only)
+    quantity: 1
+    unit: lemon
+    preparation: grated (yellow part only)
   - ingredient: orange-rind
-    preparation: grated only
-    text: grated rind of 1 orange (orange part only)
+    quantity: 1
+    unit: orange
+    preparation: grated (orange part only)
   - ingredient: ricotta-cheese
     quantity: 3
     unit: pound
   - ingredient: wheat-berries
     quantity: 1
     unit: cup
-    preparation: cooked
-    text: 1 cup cooked wheat grain (wheat grain may be found in health food stores)
+    preparation: cooked (wheat grain may be found in health food stores)
 directions:
   - First make the pie crust by blending together flour and shortening.
   - Add 1/2 cup sugar, 2 eggs, 1 teaspoon vanilla and orange and lemon rind.
@@ -52,5 +53,6 @@ directions:
   - Carefully pour into pie crust and bake at 400° for 10 minutes.
   - Reduce heat to 350° and bake 40 minutes more until light and golden brown.
 notes: |-
-  Pizza Grana
-  *This is the recipe from Dom DeLuise's book.  Does anyone have the Caliendo recipe for Pizza Grana?
+  Pizza Grana.
+
+  This is the recipe from Dom DeLuise's book. Does anyone have the Caliendo recipe for Pizza Grana?
