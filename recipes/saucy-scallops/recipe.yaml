@@ -34,6 +34,9 @@ ingredients:
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
+    preparation: drained
+  - ingredient: wondra-flour
+    preparation: to thicken, if needed
   - ingredient: bread-crumbs
     quantity: 0.25
     unit: cup

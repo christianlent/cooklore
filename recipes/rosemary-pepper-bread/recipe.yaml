@@ -31,8 +31,7 @@ ingredients:
   - ingredient: rosemary
     quantity: 2
     unit: tablespoon
-    preparation: fresh
-    text: 2 tablespoons fresh rosemary or 1 tablespoon dried rosemary
+    preparation: fresh (or 1 tablespoon dried)
   - ingredient: honey
     quantity: 2
     unit: tablespoon
@@ -45,12 +44,11 @@ ingredients:
   - ingredient: water
     quantity: 1
     unit: cup
-    text: 1 cup water plus 1 tablespoon
+    preparation: plus 1 tablespoon
 directions:
   - Have all ingredients at room temperature.
   - Place all ingredients in the machine, program for White Bread, and press start.
 notes: |-
-  from "Bread Machine Baking" by Lora Brody
+  From "Bread Machine Baking" by Lora Brody.
 
-
-  I prefer to make this on a large cookie sheet.  Roll out dough and place on cookie sheet.  Brush with extra-virgin olive oil mixed with 2 cloves of garlic (crushed), and more rosemary.  Sprinkle with coarse Kosher salt.  Allow to rise to double bulk.  Bake at 350° for 20 to 30 minutes.
+  I prefer to make this on a large cookie sheet. Roll out dough and place on cookie sheet. Brush with extra-virgin olive oil mixed with 2 cloves of garlic (crushed), and more rosemary. Sprinkle with coarse kosher salt. Allow to rise to double in bulk. Bake at 350° for 20 to 30 minutes.

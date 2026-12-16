@@ -16,12 +16,10 @@ ingredients:
     preparation: sliced slightly frozen
   - ingredient: onion
     quantity: 2
-    unit: large
-    text: 2 onions  large
+    unit: large onion
   - ingredient: green-bell-pepper
     quantity: 2
-    unit: large
-    text: 2 green bell peppers large
+    unit: large pepper
   - ingredient: olive-oil
     quantity: 3
     unit: tablespoon
@@ -33,4 +31,5 @@ ingredients:
 directions:
   - Slice onion into rings or slices and green peppers into thin slices.
   - Place green peppers and onions into fry-pan with the hot oil and cook for 10 minutes on medium flame.
-  - Add sausage, cook for about 30 minutes or until green peppers are soft. Can be served open face or in a sandwich roll.
+  - Add sausage, cook for about 30 minutes or until green peppers are soft.
+notes: Can be served open face or in a sandwich roll.

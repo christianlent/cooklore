@@ -14,9 +14,10 @@ ingredients:
     quantity: 32
     unit: ounce
     quantityNote: 2 cans
+    preparation: drained, not rinsed (pinto or kidney beans can also be used)
     or:
       - ingredient: kidney-beans
-    text: 2 16 oz. cans chili beans (pinto or kidney beans can also be used)
+      - ingredient: pinto-beans
   - ingredient: onion
     quantity: 1.5
     unit: cup
@@ -49,11 +50,13 @@ ingredients:
   - ingredient: tomato-juice
     quantity: 1
     unit: cup
+  - ingredient: rice
+    preparation: cooked, for serving (or fat-free soft tortillas)
+  - ingredient: salsa
+    preparation: for topping
 directions:
   - Drain beans in colander (do not rinse).
   - Place in a large pot with the rest of the ingredients. Bring to a boil on medium to high heat then cook on low for about 60 minutes.
   - Serve over rice or with fat free soft tortillas.
   - Top with salsa.
-notes: |-
-  optional - in place of tomato juice you can use tomato 
-  sauce mixed with a little water.
+notes: Instead of the tomato juice, you can use tomato sauce mixed with a little water.

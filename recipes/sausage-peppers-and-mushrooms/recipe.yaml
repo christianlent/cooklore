@@ -24,17 +24,17 @@ ingredients:
   - ingredient: garlic
     quantity: 1
     unit: clove
-    preparation: cut, halved
+    preparation: cut in half
   - ingredient: parsley
     quantity: 1
     unit: teaspoon
   - ingredient: salt
-    text: salt and pepper
+  - ingredient: pepper
   - ingredient: mushrooms
     quantity: 24
     unit: ounce
     quantityNote: 3 cans
-    text: 3 8 oz. cans mushrooms (or 1 lb. fresh, sliced)
+    preparation: (or 1 pound fresh, sliced)
 directions:
   - In skillet place sausage and about 1/2" of water.
   - Bring to a boil and cook over high heat until water evaporates.

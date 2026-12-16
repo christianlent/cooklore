@@ -24,19 +24,23 @@ ingredients:
   - ingredient: egg
     quantity: 2
     unit: egg
-    text: 2 eggs  or 1/2 cup egg substitute, slightly beaten
+    preparation: slightly beaten
   - ingredient: parsley
-    preparation: chopped
-    text: some chopped parsley
+    preparation: chopped (some)
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste ("a piacere")
+    preparation: to taste (a piacere)
+  - ingredient: pepper
+    preparation: to taste (a piacere)
   - ingredient: mozzarella-cheese
     quantity: 15
-    unit: cheese
+    unit: cube
     text: 15 cubes mozzarella cheese
+  - ingredient: bread-crumbs
+    preparation: for rolling
+  - ingredient: oil
+    preparation: for frying
 directions:
-  - Boil rice, strain, and while still hot add margarine, cheese, parsley, and salt and pepper.
+  - Boil rice, strain, and while still hot add butter or margarine, cheese, parsley, and salt and pepper.
   - Mix well.
   - Beat egg and add to rice mixture.
   - Let cool at least 2 hours or even over night (it holds together better).
@@ -44,3 +48,4 @@ directions:
   - Take a tablespoon of rice mixture in your hand and push piece of mozzarella in center.
   - Roll in breadcrumbs and keep packing breadcrumbs (in your hands) until ball is nice and round and hard and stays together.
   - Brown in hot oil and drain on paper towel.
+notes: Instead of the eggs, you can use 1/2 cup egg substitute.

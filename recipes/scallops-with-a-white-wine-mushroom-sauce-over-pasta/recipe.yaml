@@ -30,13 +30,11 @@ ingredients:
   - ingredient: parsley
     quantity: 2
     unit: tablespoon
-    preparation: fresh
-    text: 2 tablespoons parsley fresh or dried, minced
+    preparation: fresh or dried, minced
   - ingredient: basil
     quantity: 1
     unit: teaspoon
-    preparation: fresh
-    text: 1 teaspoon basil fresh or dried, minced
+    preparation: fresh or dried, minced
   - ingredient: white-wine
     quantity: 0.25
     unit: cup
@@ -51,16 +49,19 @@ ingredients:
     quantity: 13
     unit: ounce
     quantityNote: 2 cans
-    preparation: sliced drained
-    text: 2 6 1/2 oz. can mushrooms sliced and drained, or 1 lb. fresh mushrooms
+    preparation: sliced and drained (or 1 pound fresh mushrooms)
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
+  - ingredient: linguine
+    preparation: or other pasta, cooked, for serving
 directions:
   - Melt butter in large pan or pot.
   - Heat butter and oil and lightly brown garlic.
   - Add scallops, stir and cook 5 minutes or until scallops are tender.
   - Add wine, parsley, and basil, cook 1 more minute.
-  - Stir in condensed soup and milk.
+  - Stir in condensed soup, milk and mushrooms.
   - Stir constantly over low heat until bubbly and smooth.
-notes: If you prefer fresh mushrooms (which taste so much better) add them to browned garlic before adding the scallops.  Stir and cook until tender, then add scallops.  Proceed as above.
+  - Season with salt and pepper and serve over pasta.
+notes: If you prefer fresh mushrooms (which taste so much better), add them to the browned garlic before adding the scallops. Stir and cook until tender, then add scallops. Proceed as above.

@@ -1,5 +1,5 @@
 id: 2d875d6a-8723-4707-a240-a55b1f572411
-title: Roast  Beef
+title: Roast Beef
 categories:
   - Meats
 servings: 12
@@ -26,10 +26,10 @@ ingredients:
       max: 1
     unit: cup
   - ingredient: salt
-    text: salt
+    preparation: generously
 directions:
   - Pour wine over roast.
   - Salt generously, and add sliced onion on top.
-  - Place in a 500° over for 30-35 minutes.
+  - Place in a 500° oven for 30-35 minutes.
   - Lower to 300° and cook approximately 30 minutes per pound.
-notes: this recipe is made using a completely frozen roast beef
+notes: This recipe is made using a completely frozen roast.

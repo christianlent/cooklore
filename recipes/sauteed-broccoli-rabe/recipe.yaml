@@ -12,19 +12,19 @@ imageCredit:
 ingredients:
   - ingredient: broccoli-rabe
     quantity: 2
-    unit: bunch
-    text: 2 bunches broccoli rabe about 2 pounds
+    unit: pound
+    quantityNote: 2 bunches
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
   - ingredient: olive-oil
     quantity: 2
     unit: tablespoon
   - ingredient: garlic
     quantity: 2
     unit: clove
-    preparation: chopped
-    text: 2 cloves garlic chopped or crushed (or more to taste)
+    preparation: chopped or crushed (or more to taste)
   - ingredient: red-pepper-flakes
     quantity: 0.125
     unit: teaspoon

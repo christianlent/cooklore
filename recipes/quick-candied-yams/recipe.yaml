@@ -20,16 +20,22 @@ ingredients:
   - ingredient: sugar
     quantity: 1
     unit: cup
+    preparation: if preferred
     or:
       - ingredient: brown-sugar
         preparation: if preferred
   - ingredient: syrup
     quantity: 1
     unit: cup
-    text: 1 cup syrup from can
+    preparation: from the can
 directions:
   - Place yams in shallow baking dish.
   - Combine syrup from can, sugar, and butter in saucepan, stirring to a boil to thicken.
   - Pour over yams.
   - Bake in 350° oven for 20 to 30 minutes, basting frequently.
-  - "Variations: sprinkle lightly with ground cinnamon and/or nutmeg. Place a few slices from a whole orange on yams in dish and add 3 tablespoons orange juice to liquid before basting. Place a small sprinkling of crushed pineapple on yams in dish and add 3 tablespoons pineapple juice to liquid before basting."
+notes: |-
+  Variations: sprinkle lightly with ground cinnamon and/or nutmeg.
+
+  Place a few slices from a whole orange on the yams in the dish and add 3 tablespoons orange juice to the liquid before basting.
+
+  Place a small sprinkling of crushed pineapple on the yams in the dish and add 3 tablespoons pineapple juice to the liquid before basting.

@@ -29,11 +29,15 @@ ingredients:
   - ingredient: egg
     quantity: 2
     unit: large egg
+  - ingredient: salt
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
   - ingredient: mozzarella-cheese
     quantity: 1
     unit: pound
-    preparation: cut
-    text: 1 pound mozzarella cheese cut into 3/4" cubes
+    preparation: cut into 3/4" cubes
+  - section: For the coating
   - ingredient: egg
     quantity: 1
     unit: egg
@@ -41,7 +45,11 @@ ingredients:
     quantity: 2
     unit: tablespoon
   - ingredient: italian-bread-crumbs
-    text: Italian bread crumbs
+    preparation: for coating
+  - ingredient: salt
+    preparation: a pinch
+  - ingredient: oil
+    preparation: for deep frying
 directions:
   - Cook rice 15 minutes (or according to package directions).
   - To hot rice add melted butter, cheese and beaten egg.

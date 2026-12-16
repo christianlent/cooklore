@@ -15,9 +15,8 @@ ingredients:
     unit: tablespoon
   - ingredient: pork-chop
     quantity: 4
-    unit: thick
-    preparation: boneless
-    text: 4 pork chops boneless, 3/4" thick
+    unit: chop
+    preparation: boneless, 3/4" thick
   - ingredient: mushrooms
     quantity: 1.5
     unit: cup
@@ -36,8 +35,7 @@ ingredients:
   - ingredient: green-beans
     quantity: 0.5
     unit: pound
-    preparation: cut
-    text: 1/2 pound green beans cut in 2" pieces (or 9 oz. package frozen cut green beans)
+    preparation: cut in 2" pieces (or a 9-ounce package frozen cut green beans)
 directions:
   - In skillet, in 1 tablespoon hot margarine, cook chops 10 minutes or until browned on both sides.
   - Remove.

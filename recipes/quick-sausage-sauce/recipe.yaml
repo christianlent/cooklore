@@ -12,7 +12,7 @@ imageCredit:
 ingredients:
   - ingredient: italian-sausage
     quantity: 6
-    unit: sausage
+    unit: link
   - ingredient: olive-oil
     quantity: 2
     unit: tablespoon
@@ -27,13 +27,16 @@ ingredients:
     unit: cup
   - ingredient: spaghetti-sauce
     quantity: 1
-    unit: large marinara
-    text: 1 large jar of spaghetti sauce (not marinara)
+    unit: jar
+    preparation: large (not marinara)
   - ingredient: salt
-    unit: to taste
-    text: salt  pepper and red pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
+  - ingredient: red-pepper-flakes
+    preparation: to taste
 directions:
-  - Heat oil in pot and saute suasage.
+  - Heat oil in pot and saute sausage.
   - Add garlic and lightly brown.
   - Add wine and sauce.
   - Simmer 30 minutes.
