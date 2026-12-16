@@ -1,0 +1,58 @@
+id: 182e6302-8240-4a2b-b40c-ae8b33a52dcc
+title: Veal (Turkey or Deer) Marengo
+categories:
+  - Meats
+servings: 6
+image: veal-turkey-or-deer-marengo.jpg
+imageCredit:
+  - RitaE via Pixabay
+ingredients:
+  - ingredient: veal-bite-size-pieces
+    quantityRange:
+      min: 1
+      max: 1.5
+    unit: pound
+    preparation: cut
+  - ingredient: stewed-tomatoes-most-juice-removed
+    quantity: 28
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: onions-thick
+    quantity: 3
+    unit: large thick
+    preparation: sliced
+    text: 3 large onions sliced thick
+  - ingredient: garlic
+    quantity: 2
+    unit: clove
+    preparation: minced
+  - ingredient: white-wine
+    quantity: 0.5
+    unit: cup
+  - ingredient: mushroom-stems-and-pieces
+    quantity: 8
+    unit: ounce
+    quantityNote: 2 cans
+    preparation: drained
+    text: 2 4 oz. cans mushroom stems and pieces drained
+  - ingredient: oil
+    quantity: 1
+    unit: tablespoon
+  - ingredient: salt
+    quantity: 1
+    unit: teaspoon
+  - ingredient: pepper
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: oregano
+    quantity: 0.25
+    unit: teaspoon
+directions:
+  - Pam pressure cooker, heat and add oil.
+  - Brown veal.
+  - Add other ingredients (except mushrooms).
+  - Mix.
+  - Cook 15 minutes.
+  - Cool down.
+  - If sauce is too thin, add cornstarch mixed with some of the juice for the stewed tomatoes.
+  - Serve over rice.

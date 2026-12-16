@@ -1,0 +1,67 @@
+id: 233856b0-199d-477a-828f-5f8a16ae31d6
+title: Beef Mostaccioli Stew
+categories:
+  - Meats
+servings: 6
+image: beef-mostaccioli-stew.jpg
+imageCredit:
+  - rawpixel (CC0)
+ingredients:
+  - ingredient: stew-meat-inch-pieces
+    quantity: 1.5
+    unit: pound
+    preparation: cut
+    text: 1 1/2 pounds stew meat cut into 1 inch pieces
+  - ingredient: tomatoes
+    quantity: 16
+    unit: ounce
+    quantityNote: 1 can
+    preparation: cut up
+  - ingredient: onions
+    quantity: 1
+    unit: cup
+    preparation: sliced
+  - ingredient: carrots
+    quantity: 0.5
+    unit: cup
+    preparation: chopped
+  - ingredient: celery
+    quantity: 0.5
+    unit: cup
+    preparation: sliced
+  - ingredient: virgin-olive-oil
+    quantity: 1
+    unit: tablespoon
+    preparation: only needed if it's a lean cut of meat
+  - ingredient: water
+    quantity: 1.5
+    unit: cup
+  - ingredient: salt
+    quantity: 1.5
+    unit: teaspoon
+  - ingredient: paprika
+    quantity: 1
+    unit: teaspoon
+  - ingredient: chili-powder
+    quantity: 1
+    unit: teaspoon
+  - ingredient: pepper
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: mostaccioli
+    quantity: 1
+    unit: cup
+    preparation: uncooked
+    text: 1 cup mostaccioli uncooked
+  - ingredient: mozzarella-cheese
+    preparation: shredded
+    text: shredded mozzarella cheese
+directions:
+  - Place tomatoes, vegetables, oil and beef in the crock pot.
+  - Combine water, salt, paprika, chili powder, and pepper.
+  - Mix well and pour over meat.
+  - Cook on high 4 hours.
+  - Cook mostaccioli.
+  - Drain well and stir into stew.
+  - Pass mozzarella to sprinkle on top.
+notes: crock pot recipe

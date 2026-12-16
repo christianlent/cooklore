@@ -1,0 +1,32 @@
+id: 8997cc3b-3d6e-47de-818d-54c1ea01f2d2
+title: Potato Pancakes from Leftover Mashed Potatoes
+categories:
+  - Vegetables
+servings: 4
+image: potato-pancakes-from-leftover-mashed-potatoes.jpg
+imageCredit:
+  - matthiasboeckel via Pixabay
+ingredients:
+  - ingredient: potatoes
+    quantityRange:
+      min: 1
+      max: 2
+    unit: cup
+    preparation: mashed
+  - ingredient: onion
+    quantity: 0.5
+    unit: onion
+    preparation: chopped fine
+  - ingredient: egg
+    quantity: 1
+    unit: egg
+  - ingredient: bread-crumbs-dip-pancakes
+    quantity: 0.5
+    unit: cup
+directions:
+  - Heat frypan with cooking oil nice and hot.
+  - Mix all ingredients including bread crumbs.
+  - From into patties and dip both sides in bread crumbs.
+  - Fry until golden on each side.
+  - Lay on paper towels to soak up excess oil and serve hot with applesauce and sour cream on the side.
+  - As Mr. Food says "Ooooooh...it's so goooood!"

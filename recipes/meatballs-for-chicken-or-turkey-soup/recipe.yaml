@@ -1,0 +1,31 @@
+id: 0132c426-fb76-4bec-85f8-bf8d51bf0944
+title: Meatballs for Chicken or Turkey Soup
+categories:
+  - Meats
+servings: 4
+image: meatballs-for-chicken-or-turkey-soup.jpg
+imageCredit:
+  - StockSnap via Pixabay
+ingredients:
+  - ingredient: chuck
+    quantity: 1
+    unit: pound
+    preparation: ground
+  - ingredient: bread-crumbs
+    quantity: 1
+    unit: cup
+  - ingredient: parmesan-cheese
+    quantity: 1
+    unit: cup
+    preparation: grated
+  - ingredient: egg
+    quantity: 3
+    unit: egg
+  - ingredient: nutmeg
+    unit: to taste
+    text: nutmeg to taste
+  - ingredient: salt-and-pepper
+    text: salt and pepper
+directions:
+  - Shape into small balls.
+  - Cook in soup 15 to 20 minutes.

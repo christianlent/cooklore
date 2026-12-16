@@ -1,0 +1,32 @@
+id: 9ecb941d-f0c7-4314-ab81-7af467a79caf
+title: Meat Marinade
+categories:
+  - Sauces and Marinades
+servings: 1
+image: meat-marinade.jpg
+imageCredit:
+  - Bru-nO via Pixabay
+ingredients:
+  - ingredient: soy-sauce
+    quantity: 2
+    unit: tablespoon
+  - ingredient: lemon-juice
+    quantity: 2
+    unit: tablespoon
+    or:
+      - ingredient: dry-white-wine
+  - ingredient: barbecue-sauce
+    quantityRange:
+      min: 0.5
+      max: 0.75
+    unit: cup
+  - ingredient: onion
+    quantity: 1
+    unit: onion
+  - ingredient: garlic
+    quantity: 2
+    unit: clove
+directions:
+  - Place all ingredients in blender.
+  - Puree.
+  - Pour over meat and place in refrigerator for at least 3 hours.

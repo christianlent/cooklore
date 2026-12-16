@@ -1,0 +1,42 @@
+id: 8f3d520a-9458-46db-92c8-3d4559310bdd
+title: Dippin' Franks
+categories:
+  - Meats
+servings: 6
+image: dippin-franks.jpg
+imageCredit:
+  - focusonpc via Pixabay
+ingredients:
+  - ingredient: pancake-mix
+    quantity: 1.5
+    unit: cup
+  - ingredient: cornmeal
+    quantity: 0.5
+    unit: cup
+  - ingredient: egg
+    quantity: 1
+    unit: egg
+    preparation: beaten
+  - ingredient: milk
+    quantity: 1
+    unit: cup
+  - ingredient: hotdog
+    quantity: 12
+    unit: hotdog
+  - ingredient: ketchup
+    quantity: 1
+    unit: cup
+  - ingredient: prepared-mustard
+    quantity: 1
+    unit: tablespoon
+  - ingredient: garlic-salt
+    quantity: 1
+    unit: teaspoon
+directions:
+  - Combine pancake mix and corn meal.
+  - Stir in egg and milk.
+  - Dip hot dogs into batter.
+  - Fry in deep hot fat (375°).
+  - Turn to brown on all sides.
+  - Combine remaining ingredients and heat.
+  - Use as a dip for hot dogs.

@@ -1,0 +1,44 @@
+id: e548d549-98c5-4db7-8220-183100d80ddd
+title: Turkey Meatballs
+categories:
+  - Poultry
+servings: 4
+image: turkey-meatballs.jpg
+imageCredit:
+  - hansbenn via Pixabay
+ingredients:
+  - ingredient: turkey
+    quantity: 1
+    unit: pound
+    preparation: ground
+  - ingredient: onion
+    quantity: 1
+    unit: small onion
+    preparation: chopped fine
+  - ingredient: bread-crumbs
+    quantity: 0.25
+    unit: cup
+  - ingredient: water
+    quantity: 1.5
+    unit: tablespoon
+    preparation: cold
+  - ingredient: egg
+    quantity: 1
+    unit: egg
+    preparation: slightly beaten
+  - ingredient: salt-and-pepper
+    unit: to taste
+    text: salt and pepper to taste
+  - ingredient: cooking-oil
+    quantity: 2
+    unit: tablespoon
+  - ingredient: brown-gravy-mix
+    quantity: 1
+    unit: package
+directions:
+  - In bowl combine all ingredients except cooking oil; mix thoroughly.
+  - Shape mixture into 1 1/2 to 2" meatballs.
+  - In hot skillet with 2 tablespoons cooking oil, brown meatballs.
+  - In large sauce pan mix one package brown gravy mix according to package directions.
+  - Add meatballs and simmer for one hour.
+  - Serve with rice or cooked noodles.

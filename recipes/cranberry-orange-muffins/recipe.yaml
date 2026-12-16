@@ -1,0 +1,56 @@
+id: 5666a792-d60c-4005-bd22-f7f6279f6d53
+title: Cranberry-Orange Muffins
+categories:
+  - Quick Breads and Muffins
+servings: 1
+image: cranberry-orange-muffins.jpg
+imageCredit:
+  - Foodie Girl via StockSnap (CC0)
+ingredients:
+  - ingredient: flour
+    quantity: 2
+    unit: cup
+  - ingredient: sugar
+    quantity: 0.75
+    unit: cup
+  - ingredient: baking-powder
+    quantity: 2
+    unit: teaspoon
+  - ingredient: salt
+    quantity: 0.5
+    unit: teaspoon
+    preparation: optional
+  - ingredient: egg
+    quantity: 1
+    unit: egg
+    preparation: slightly beaten
+    text: 1 egg  slightly beaten (or 1/4 cup egg substitute)
+  - ingredient: orange-peel
+    quantity: 1
+    unit: teaspoon
+    preparation: grated
+  - ingredient: orange-juice
+    quantity: 0.6666666666666666
+    unit: cup
+  - ingredient: canola-oil
+    quantity: 0.25
+    unit: cup
+  - ingredient: cranberries
+    quantityRange:
+      min: 1
+      max: 1.5
+    unit: cup
+  - ingredient: walnuts
+    quantity: 0.25
+    unit: cup
+    preparation: chopped
+directions:
+  - Spray muffin tins with Pam.
+  - In large bowl combine flour, sugar, baking powder and salt.
+  - In small bowl, blend egg, orange peel, orange juice and oil.
+  - Stir into flour mixture until moistened.
+  - Stir in cranberries and nuts.
+  - Dough will be a bit stiff.
+  - Spoon into muffin tins and bake in a 400° oven for 18-22 minutes or until toothpick comes out clean.
+  - "For Apple Muffins: substitute skim milk for orange juice."
+  - Use apples (cubed) instead of cranberries and eliminate orange peel.

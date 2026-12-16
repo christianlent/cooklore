@@ -1,0 +1,53 @@
+id: e935dcd9-a124-44a1-904f-4fda98413f2f
+title: Chicken a la Richard
+categories:
+  - Poultry
+servings: 4
+image: chicken-a-la-richard.jpg
+imageCredit:
+  - Engin_Akyurt via Pixabay
+ingredients:
+  - ingredient: chicken-breasts-strips
+    quantity: 1
+    unit: pound
+    preparation: cut
+    or:
+      - ingredient: cubes
+    text: 1 pound chicken breasts cut in strips or cubes
+  - ingredient: onion
+    quantity: 1
+    unit: large onion
+    preparation: sliced thin
+  - ingredient: garlic
+    quantity: 1
+    unit: clove
+    preparation: minced
+  - ingredient: parsley
+    quantity: 1
+    unit: tablespoon
+  - ingredient: dill-seeds
+    quantity: 1
+    unit: teaspoon
+  - ingredient: cream-mushroom-soup
+    quantity: 10.75
+    unit: ounce
+    quantityNote: 1 can
+    or:
+      - ingredient: cream-chicken
+  - ingredient: wine
+    quantity: 0.3333333333333333
+    unit: cup
+  - ingredient: oregano
+    quantity: 1
+    unit: teaspoon
+  - ingredient: mushroom-stems-and-pieces
+    quantity: 6.5
+    unit: ounce
+    quantityNote: 1 can
+directions:
+  - Brown chicken in skillet in 2 tbs. margarine or butter along with onion and garlic.
+  - When chicken is browned add rest of ingredients except mushrooms.
+  - Stir over heat until ingredients are well blended.
+  - Cover and cook 15 minutes, stirring once or twice.
+  - If sauce is too thick, add mushroom juice gradually.
+  - Serve over noodles or rice.

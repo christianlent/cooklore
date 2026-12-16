@@ -1,0 +1,54 @@
+id: 010f1260-707d-4a3c-b265-e1d8ef7525ab
+title: Cole Slaw
+categories:
+  - Salads and Dressings
+servings: 1
+image: cole-slaw.jpg
+imageCredit:
+  - Wow_Pho via Pixabay
+ingredients:
+  - ingredient: cabbage-approx
+    quantity: 1
+    unit: head
+    preparation: shredded
+    text: 1 head cabbage approx. 12 cups, shredded
+  - ingredient: onion-large
+    quantity: 1
+    unit: large
+    preparation: grated
+  - ingredient: green-bell-peppers
+    quantity: 1.5
+    unit: cup
+    preparation: chopped
+  - ingredient: carrots-large
+    quantityRange:
+      min: 2
+      max: 3
+    unit: large
+    preparation: grated
+    text: 2 to 3 carrots  large, grated
+  - ingredient: tomato-small
+    quantity: 1
+    unit: small
+    preparation: diced optional
+  - ingredient: miracle-whip
+    quantityRange:
+      min: 1.5
+      max: 2
+    unit: cup
+  - ingredient: white-vinegar
+    quantity: 2
+    unit: tablespoon
+  - ingredient: lemon-juice
+    quantity: 2
+    unit: tablespoon
+  - ingredient: salt
+    quantity: 2
+    unit: teaspoon
+  - ingredient: white-pepper
+    quantity: 0.25
+    unit: teaspoon
+directions:
+  - Make dressing by mixing the Miracle Whip, vinegar, lemon juice, salt and pepper.
+  - Pour over vegetables and mix well.
+  - Chill in the refrigerator several hours, stirring occasionally (even better if made the day before).

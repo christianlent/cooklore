@@ -1,0 +1,46 @@
+id: fb0af97d-4541-4f04-924f-0053d1c2cbdd
+title: Lemon Poppy Cake
+categories:
+  - Desserts
+servings: 8
+image: lemon-poppy-cake.jpg
+imageCredit:
+  - rawpixel (CC0)
+ingredients:
+  - ingredient: white-cake-mix
+    quantity: 1
+    unit: mix
+  - ingredient: lemon-instant-pudding-mix
+    quantity: 1
+    unit: mix
+    text: 1 lemon instant pudding mix (4 serving)
+  - ingredient: egg
+    quantity: 4
+    unit: egg
+  - ingredient: oil
+    quantity: 0.75
+    unit: cup
+  - ingredient: water
+    quantity: 1
+    unit: cup
+  - ingredient: poppy-seeds
+    quantity: 0.25
+    unit: cup
+  - ingredient: lemon-juice
+    quantity: 0.5
+    unit: cup
+    preparation: fresh
+    or:
+      - ingredient: bottled
+    text: 1/2 cup lemon juice fresh or bottled
+  - ingredient: powdered-sugar
+    quantity: 2
+    unit: cup
+directions:
+  - Combine all ingredients and beat 5 minutes
+  - Pour into greased and floured bundt pan.
+  - Bake at 350° for 40 minutes.
+  - Test with toothpick.
+  - Remove cake from oven and let stand for 10 minutes before turning cake out onto wire rack.
+  - "Glaze:"
+  - Dissolve powdered sugar in lemon juice, pierce the cake with a fork and drizzle glaze over the top.

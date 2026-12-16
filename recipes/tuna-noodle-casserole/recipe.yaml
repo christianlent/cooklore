@@ -1,0 +1,48 @@
+id: 22396da0-28f5-48d2-ae7b-7771faff387e
+title: Tuna Noodle Casserole
+categories:
+  - Seafood
+servings: 6
+image: tuna-noodle-casserole.jpg
+imageCredit:
+  - RitaE via Pixabay
+ingredients:
+  - ingredient: cream-mushroom-soup-blended
+    quantity: 21.5
+    unit: ounce
+    quantityNote: 2 cans
+    text: 2 10 3/4 ounce can cream of mushroom soup blended with
+  - ingredient: milk
+    quantity: 1
+    unit: cup
+  - ingredient: tuna-fillet-and
+    quantity: 13
+    unit: ounce
+    quantityNote: 2 cans
+    preparation: flaked drained
+    text: 2 6 1/2 oz. can tuna fillet flaked and drained
+  - ingredient: onions
+    quantity: 0.5
+    unit: cup
+    preparation: chopped finely
+  - ingredient: cheddar-cheese
+    quantity: 1.5
+    unit: cup
+    preparation: shredded
+  - ingredient: noodles-al-dente
+    quantityRange:
+      min: 0.75
+      max: 1
+    unit: pound
+    preparation: cooked
+  - ingredient: nutmeg
+    quantity: 1
+    unit: pinch
+    preparation: optional
+    text: pinch of nutmeg (optional)
+directions:
+  - Mix all ingredients together (except for half of the cheese).
+  - Place in buttered (large) casserole.
+  - Sprinkle the rest of the cheese on top.
+  - Bake in a 400° oven for 30 minutes or until hot and bubbly.
+notes: double recipe

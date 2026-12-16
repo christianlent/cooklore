@@ -1,0 +1,69 @@
+id: 0479e803-63ee-42dd-a029-0ca5f284c369
+title: Veal Stew
+categories:
+  - Meats
+servings: 4
+image: veal-stew.jpg
+imageCredit:
+  - RitaE via Pixabay
+ingredients:
+  - ingredient: veal-bite-size-pieces
+    quantity: 1
+    unit: pound
+    preparation: cut
+  - ingredient: garlic
+    quantity: 1
+    unit: tablespoon
+    preparation: chopped
+  - ingredient: onion
+    quantity: 1
+    unit: onion
+    preparation: sliced
+  - ingredient: celery
+    quantityRange:
+      min: 3
+      max: 4
+    unit: stalk
+    preparation: sliced
+  - ingredient: carrot
+    quantity: 5
+    unit: carrot
+    preparation: sliced
+  - ingredient: potatoes-and
+    quantityRange:
+      min: 3
+      max: 4
+    unit: and
+    preparation: quartered sliced
+    text: 3 to 4 potatoes  quartered and sliced
+  - ingredient: dry-vermouth
+    quantity: 0.25
+    unit: cup
+  - ingredient: chicken-broth
+    quantity: 0.25
+    unit: cup
+  - ingredient: cream-mushroom-soup
+    quantity: 21.5
+    unit: ounce
+    quantityNote: 2 cans
+    text: 2 10 3/4 ounce can cream of mushroom soup
+  - ingredient: mushrooms
+    quantity: 12
+    unit: ounce
+    quantityNote: 2 cans
+    preparation: sliced
+    or:
+      - ingredient: mushrooms
+        preparation: fresh
+    text: 2 6 oz. cans mushrooms sliced (or fresh mushrooms)
+  - ingredient: salt-and-pepper
+    unit: to taste
+    text: salt and pepper to taste
+directions:
+  - Brown veal in about 2 tablespoons olive oil, add garlic and brown.
+  - Add vermouth and simmer a minute.
+  - Add broth and cream of mushroom soup.
+  - Stir until smooth.
+  - Add vegetables, and salt and pepper.
+  - Stir in thoroughly.
+  - Cook in pressure cooker 1o minutes.

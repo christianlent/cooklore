@@ -1,0 +1,44 @@
+id: ed4c4a31-2fbe-4541-9fb3-e1c6b10e8fef
+title: Anise Biscuits
+categories:
+  - Desserts
+servings: 1
+image: anise-biscuits.jpg
+imageCredit:
+  - LoboStudioHamburg via Pixabay
+ingredients:
+  - ingredient: egg
+    quantity: 6
+    unit: egg
+    text: 6 eggs  or 1 1/2 cups egg substitute
+  - ingredient: canola-oil
+    quantity: 1
+    unit: cup
+    or:
+      - ingredient: vegetable-oil
+  - ingredient: sugar
+    quantity: 1
+    unit: cup
+  - ingredient: anise-oil
+    quantity: 1
+    unit: small oil
+    text: 1 small bottle of anise oil
+  - ingredient: baking-powder
+    quantity: 4.5
+    unit: teaspoon
+  - ingredient: flour
+    quantity: 3.5
+    unit: cup
+  - ingredient: almonds
+    quantity: 1
+    unit: cup
+    preparation: sliced if desired
+directions:
+  - Beat eggs. Add sugar and beat some more.
+  - Add anise and oil and mix well.
+  - Sift flour and baking powder. Combine with egg mixture, add nuts and mix again.
+  - Place on cookie sheet in the form of 2 long logs or loaves.
+  - Bake a 375° for 15 to 20 minutes or until golden brown.
+  - Let cool and slice into 1/2" slices.
+  - Place on cookie sheets and brown under broiler.
+  - Watch carefully-don't burn them.

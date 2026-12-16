@@ -1,0 +1,45 @@
+id: 8fc3b35d-958b-463b-aab1-6597c4750505
+title: Mushroom Steak
+categories:
+  - Meats
+servings: 6
+image: mushroom-steak.jpg
+imageCredit:
+  - LUM3N via Pixabay
+ingredients:
+  - ingredient: flour
+    quantity: 0.25
+    unit: cup
+  - ingredient: pepper
+    quantity: 1
+    unit: dash
+    text: dash pepper
+  - ingredient: round-steaks-about-in-thick
+    quantity: 1.5
+    unit: pound
+    text: 1 1/2 pounds round steaks (about 3/4 in. thick)
+  - ingredient: shortening
+    quantity: 2
+    unit: tablespoon
+  - ingredient: cream-mushroom-soup
+    quantity: 10.75
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: soup-water
+    quantity: 0.5
+    unit: water
+    text: 1/2 soup can water
+  - ingredient: mushrooms-and
+    quantity: 12
+    unit: ounce
+    quantityNote: 2 cans
+    preparation: sliced drained
+    text: 2 6 oz. cans mushrooms sliced and drained
+directions:
+  - Combine flour and pepper.
+  - Pound into steak with meat hammer or edge of heavy saucer.
+  - In large skillet, brown steak on both sides in shortening.
+  - Add soup, mushrooms and water.
+  - Cover and cook over low heat about 45 minutes or until tender.
+  - Stir now and then.
+notes: This steak can be cooked in a pressure cooker for 15 minutes.

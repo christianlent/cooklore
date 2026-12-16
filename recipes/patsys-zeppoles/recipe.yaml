@@ -1,0 +1,30 @@
+id: 2c64898e-1241-4147-a159-63ec5c84e655
+title: Patsy's Zeppoles
+categories:
+  - Desserts
+servings: 10
+image: patsys-zeppoles.jpg
+imageCredit:
+  - andreinanacca via Pixabay
+ingredients:
+  - ingredient: flour
+    quantity: 2
+    unit: pound
+  - ingredient: sugar
+    quantity: 1
+    unit: tablespoon
+  - ingredient: yeast
+    quantity: 1
+    unit: ounce
+  - ingredient: salt
+    quantity: 1
+    unit: tablespoon
+  - ingredient: water-add-until-moist
+    text: water  add until moist
+directions:
+  - Mix ingredients together.
+  - Let dough rise for about one hour.
+  - Drop handfuls of dough in three quarts of hot oil.
+  - Cook until golden.
+  - Drain and sprinkle with confectioners' sugar.
+notes: from Feast of Mother Cabrini, Brentwood

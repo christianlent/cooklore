@@ -1,0 +1,29 @@
+id: d81ff520-0041-4a9d-8834-86b1e4526a66
+title: Coconut Macaroons II
+categories:
+  - Desserts
+servings: 1
+image: coconut-macaroons-ii.jpg
+imageCredit:
+  - NevenaZivanovic via Pixabay
+ingredients:
+  - ingredient: angel-food-cake-mix
+    quantity: 1
+    unit: package
+    text: 1 package angel food cake mix
+  - ingredient: egg
+    quantity: 1
+    unit: egg
+  - ingredient: butter
+    quantity: 2
+    unit: tablespoon
+  - ingredient: water
+    quantity: 0.25
+    unit: cup
+  - ingredient: coconut
+    quantity: 2
+    unit: cup
+    preparation: shredded
+directions:
+  - Mix all ingredients. Drop by teaspoonfuls and bake at 375° for 8-10 minutes.
+notes: (from an angel food cake mix)

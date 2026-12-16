@@ -1,0 +1,71 @@
+id: 08c628cc-2bb8-4cf1-b91a-71e799d07759
+title: Shrimp Creole
+categories:
+  - Seafood
+servings: 6
+image: shrimp-creole.jpg
+imageCredit:
+  - StockSnap via Pixabay
+ingredients:
+  - ingredient: onions
+    quantity: 1
+    unit: cup
+    preparation: chopped
+  - ingredient: celery
+    quantity: 1
+    unit: cup
+    preparation: chopped
+  - ingredient: garlic
+    quantity: 1
+    unit: clove
+    preparation: minced
+  - ingredient: tomatoes
+    quantity: 28
+    unit: ounce
+    quantityNote: 1 can
+    preparation: crushed
+  - ingredient: tomato-sauce
+    quantity: 16
+    unit: ounce
+    quantityNote: 2 cans
+    text: 2 8 oz. cans tomato sauce
+  - ingredient: salt
+    quantity: 3
+    unit: teaspoon
+  - ingredient: sugar
+    quantity: 1
+    unit: teaspoon
+  - ingredient: worcestershire-sauce
+    quantity: 2
+    unit: tablespoon
+  - ingredient: chili-sauce
+    quantity: 1
+    unit: teaspoon
+  - ingredient: shrimps
+    quantity: 1.5
+    unit: pound
+    preparation: frozen shelled
+  - ingredient: green-bell-peppers
+    quantity: 1
+    unit: cup
+    preparation: chopped
+  - ingredient: cornstarch
+    quantityRange:
+      min: 3
+      max: 4
+    unit: teaspoon
+    preparation: if needed
+  - ingredient: rice
+    quantity: 6
+    unit: cup
+    preparation: cooked
+directions:
+  - In skillet cook onion, celery, and garlic in shortening until tender but not brown.
+  - Add tomatoes, tomato sauce, and next 5 ingredients.
+  - Simmer uncovered 45 minutes.
+  - Mix cornstarch with 1 tablespoon cold water.
+  - Stir into sauce.
+  - Cook and stir until mixture thickens and bubbles.
+  - Add shrimp and green peppers.
+  - Cover, simmer 5 minutes.
+  - Serve with hot rice or Parsley Rice Ring.

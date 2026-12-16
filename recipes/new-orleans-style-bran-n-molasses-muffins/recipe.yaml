@@ -1,0 +1,56 @@
+id: e1835d5e-3915-49d8-b843-3830dbf3d6dc
+title: New Orleans Style Bran 'N Molasses Muffins
+categories:
+  - Quick Breads and Muffins
+servings: 6
+image: new-orleans-style-bran-n-molasses-muffins.jpg
+imageCredit:
+  - Pawel Kadysz via StockSnap (CC0)
+ingredients:
+  - ingredient: kelloggs-all-bran-cereal
+    quantity: 1
+    unit: cup
+    or:
+      - ingredient: bran-buds
+    text: 1 cup Kellogg's All-Bran cereal or Bran Buds
+  - ingredient: milk
+    quantity: 0.5
+    unit: cup
+  - ingredient: molasses
+    quantity: 0.5
+    unit: cup
+  - ingredient: egg
+    quantity: 1
+    unit: egg
+  - ingredient: shortening
+    quantity: 0.25
+    unit: cup
+    preparation: softened
+  - ingredient: seedless-raisins
+    quantity: 0.5
+    unit: cup
+    or:
+      - ingredient: dates
+        preparation: finely pitted
+    text: 1/2 cup seedless raisins or finely pitted dates
+  - ingredient: flour
+    quantity: 1
+    unit: cup
+    preparation: sifted
+  - ingredient: baking-powder
+    quantity: 2.5
+    unit: teaspoon
+  - ingredient: salt
+    quantity: 0.5
+    unit: teaspoon
+directions:
+  - Combine Kellogg's All-Bran Cereal, milk and molasses.
+  - Let stand until most of the liquid is taken up.
+  - Add egg and shortening.
+  - Beat well.
+  - Stir in raisins.
+  - Sift together flour, baking powder and salt.
+  - Add to All-Bran mixture, stirring only until combined.
+  - Fill greased muffin pans 2/3 full.
+  - Bake in moderately hot oven (400°) about 20 minutes.
+  - Serve hot.

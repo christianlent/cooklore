@@ -1,0 +1,45 @@
+id: 20c20327-3019-460e-9d21-758753b41180
+title: Ann Landers' Meat Loaf
+categories:
+  - Meats
+servings: 8
+image: ann-landers-meat-loaf.jpg
+imageCredit:
+  - rawpixel (CC0)
+ingredients:
+  - ingredient: round-burger
+    quantity: 2
+    unit: pound
+    preparation: ground
+  - ingredient: egg
+    quantity: 2
+    unit: egg
+  - ingredient: dry-bread-crumbs
+    quantity: 1.5
+    unit: cup
+  - ingredient: ketchup
+    quantity: 0.75
+    unit: cup
+  - ingredient: water
+    quantity: 0.5
+    unit: cup
+    preparation: warm
+  - ingredient: onion-soup-mix
+    quantity: 1
+    unit: package
+  - ingredient: bacon
+    quantity: 2
+    unit: bacon
+    preparation: optional
+    text: 2 bacon slices optional
+  - ingredient: tomato-sauce
+    quantity: 6.5
+    unit: ounce
+    quantityNote: 1 can
+directions:
+  - In a mixing bowl combine ground round, eggs, bread crumbs, ketchup, water and onion soup mix.
+  - Mix until well blended.
+  - Pack mixture into a 10 x 5 x 3 inch loaf pan.
+  - Cover with bacon strips.
+  - Pour tomato sauce over top.
+  - Bake in a 350° oven for 1 hour.

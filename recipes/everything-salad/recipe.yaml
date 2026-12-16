@@ -1,0 +1,93 @@
+id: f483ef4a-1a9d-4b2c-b7de-66cab86b7d9c
+title: Everything Salad
+categories:
+  - Salads and Dressings
+servings: 40
+image: everything-salad.jpg
+imageCredit:
+  - monicore via Pixabay
+ingredients:
+  - ingredient: cauliflower
+    quantity: 1
+    unit: pound
+    preparation: frozen
+  - ingredient: broccoli-florets
+    quantity: 1
+    unit: pound
+    preparation: frozen
+  - ingredient: zucchini-med-thick-skin-scrubbed-and-left-on
+    quantity: 2
+    unit: on
+    preparation: sliced
+    text: 2 zucchini  med, sliced thick, skin scrubbed and left on
+  - ingredient: celery-except-leave
+    quantity: 4
+    unit: leave
+    preparation: sliced
+    text: 4 celery stalks sliced, except leaves
+  - ingredient: carrots-and
+    quantityRange:
+      min: 2
+      max: 3
+    unit: and
+    preparation: peeled sliced
+    text: 2 to 3 carrots  peeled and sliced
+  - ingredient: mushrooms-whole
+    quantity: 16
+    unit: ounce
+    quantityNote: 1 can
+    preparation: drained
+  - ingredient: black-olives
+    quantity: 6
+    unit: ounce
+    quantityNote: 1 can
+    preparation: pitted drained
+    text: 1 6 oz. can pitted black olives drained
+  - ingredient: artichoke-hearts-and-marinated-oil-undrained
+    quantity: 12
+    unit: ounce
+    quantityNote: 1 jar
+    preparation: quartered
+  - ingredient: green-olives-stuffed
+    quantity: 6
+    unit: ounce
+    quantityNote: 1 jar
+    preparation: drained
+  - ingredient: provolone-cheese
+    quantityRange:
+      min: 0.75
+      max: 1
+    unit: pound
+    preparation: cubed
+    text: 3/4 to 1 pound provolone cheese 1/2" slices, cubed
+  - ingredient: pepperoni-approx-thick
+    quantity: 2
+    unit: stick
+    preparation: sliced
+    text: 2 sticks pepperoni approx. 1/2 to 3/4 pound, sliced 1/4 thick
+  - ingredient: white-vinegar-apple-cider
+    quantity: 0.25
+    unit: cup
+  - ingredient: wine-vinegar
+    quantity: 0.25
+    unit: cup
+    or:
+      - ingredient: substitute-giardiniari-liquid
+  - ingredient: olive-oil
+    quantity: 0.5
+    unit: cup
+  - ingredient: giardiniari-salad-save-liquid
+    quantity: 1
+    unit: jar
+    text: 1 jar Giardiniari salad save liquid
+  - ingredient: salt-pepper-and-garlic-powder
+    unit: to taste
+    text: salt  pepper, and garlic powder to taste
+directions:
+  - Place all of the above ingredients in a very large (36 cup food saver or larger) container that has a good fitting lid.
+  - Toss together until well mixed.
+  - Taste for seasoning.
+  - Add as needed.
+  - Refrigerate after covering, at least overnight.
+  - May be kept refrigerated for up to a week.
+notes: (Except Lettuce)

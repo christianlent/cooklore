@@ -1,0 +1,64 @@
+id: 5c979715-ce91-4143-ba5a-7a8ee639816a
+title: Scallops with a White Wine-Mushroom Sauce over Pasta
+categories:
+  - Seafood
+servings: 6
+image: scallops-with-a-white-wine-mushroom-sauce-over-pasta.jpg
+imageCredit:
+  - infosilproduction via Pixabay
+ingredients:
+  - ingredient: bay-scallops
+    quantity: 1
+    unit: pound
+  - ingredient: butter
+    quantity: 2
+    unit: tablespoon
+    or:
+      - ingredient: margarine
+  - ingredient: olive-oil
+    quantity: 2
+    unit: tablespoon
+  - ingredient: garlic
+    quantityRange:
+      min: 5
+      max: 8
+    unit: clove
+    preparation: minced
+  - ingredient: parsley
+    quantity: 2
+    unit: tablespoon
+    preparation: fresh
+    text: 2 tablespoons parsley fresh or dried, minced
+  - ingredient: basil
+    quantity: 1
+    unit: teaspoon
+    preparation: fresh
+    text: 1 teaspoon basil fresh or dried, minced
+  - ingredient: white-wine
+    quantity: 0.25
+    unit: cup
+  - ingredient: evaporated-milk
+    quantity: 0.5
+    unit: cup
+  - ingredient: cream-mushroom-soup
+    quantity: 21.5
+    unit: ounce
+    quantityNote: 2 cans
+    text: 2 10 3/4 ounce can cream of mushroom soup
+  - ingredient: mushrooms-and
+    quantity: 13
+    unit: ounce
+    quantityNote: 2 cans
+    preparation: sliced drained
+    text: 2 6 1/2 oz. can mushrooms sliced and drained, or 1 lb. fresh mushrooms
+  - ingredient: salt-and-pepper
+    unit: to taste
+    text: salt and pepper to taste
+directions:
+  - Melt butter in large pan or pot.
+  - Heat butter and oil and lightly brown garlic.
+  - Add scallops, stir and cook 5 minutes or until scallops are tender.
+  - Add wine, parsley, and basil, cook 1 more minute.
+  - Stir in condensed soup and milk.
+  - Stir constantly over low heat until bubbly and smooth.
+notes: If you prefer fresh mushrooms (which taste so much better) add them to browned garlic before adding the scallops.  Stir and cook until tender, then add scallops.  Proceed as above.

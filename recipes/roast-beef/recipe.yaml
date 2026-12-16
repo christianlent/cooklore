@@ -1,0 +1,32 @@
+id: 2d875d6a-8723-4707-a240-a55b1f572411
+title: Roast  Beef
+categories:
+  - Meats
+servings: 12
+image: roast-beef.jpg
+imageCredit:
+  - nicolagiordano via Pixabay
+ingredients:
+  - ingredient: roast-beef-completely
+    quantityRange:
+      min: 4
+      max: 5
+    unit: pound
+    preparation: frozen
+  - ingredient: onion
+    quantity: 1
+    unit: onion
+    preparation: sliced thin
+  - ingredient: burgundy-wine
+    quantityRange:
+      min: 0.5
+      max: 1
+    unit: cup
+  - ingredient: salt
+    text: salt
+directions:
+  - Pour wine over roast.
+  - Salt generously, and add sliced onion on top.
+  - Place in a 500° over for 30-35 minutes.
+  - Lower to 300° and cook approximately 30 minutes per pound.
+notes: this recipe is made using a completely frozen roast beef

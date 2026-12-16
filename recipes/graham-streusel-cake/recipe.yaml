@@ -1,0 +1,50 @@
+id: c94cc127-b6f2-4ae0-9f77-3aadf715721d
+title: Graham Streusel Cake
+categories:
+  - Desserts
+servings: 12
+image: graham-streusel-cake.jpg
+imageCredit:
+  - emkanicepic via Pixabay
+ingredients:
+  - ingredient: graham-cracker-crumbs
+    quantity: 2
+    unit: cup
+    text: 2 cups graham cracker crumbs (28 squares)
+  - ingredient: walnuts-pecans
+    quantity: 0.75
+    unit: cup
+    preparation: chopped
+    or:
+      - ingredient: almonds
+  - ingredient: brown-sugar
+    quantity: 0.75
+    unit: cup
+  - ingredient: cinnamon
+    quantity: 1.25
+    unit: teaspoon
+  - ingredient: butter
+    quantity: 0.75
+    unit: cup
+    or:
+      - ingredient: margarine
+  - ingredient: lemon-cake-mix
+    quantity: 1
+    unit: package
+  - ingredient: water
+    quantity: 1
+    unit: cup
+  - ingredient: egg
+    quantity: 3
+    unit: egg
+  - ingredient: oil
+    quantity: 0.3333333333333333
+    unit: cup
+directions:
+  - Follow directions for mixing cake.
+  - Pour 2/3 batter into a generously greased 13x9x2" pan.
+  - Sprinkle 1/2 crumb mixture on top.
+  - Pour remaining batter.
+  - Sprinkle the rest of crumbs.
+  - Bake 40-50 minutes in a 350° oven.
+notes: "Crumb mixture:"

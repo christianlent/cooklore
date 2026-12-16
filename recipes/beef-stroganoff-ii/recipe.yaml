@@ -1,0 +1,54 @@
+id: 8600a656-ce63-4622-a62c-cff2b6b3d4c1
+title: Beef Stroganoff II
+categories:
+  - Meats
+servings: 6
+image: beef-stroganoff-ii.jpg
+imageCredit:
+  - mateya via Pixabay
+ingredients:
+  - ingredient: round-steaks
+    quantity: 1.5
+    unit: pound
+    or:
+      - ingredient: leftover-beef
+  - ingredient: flour
+    quantity: 4
+    unit: tablespoon
+  - ingredient: salt
+    quantity: 1
+    unit: teaspoon
+  - ingredient: salt
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: shortening
+    quantity: 4
+    unit: tablespoon
+  - ingredient: onion
+    quantity: 1
+    unit: onion
+    preparation: thinly sliced
+  - ingredient: beef-stock
+    quantity: 0.25
+    unit: cup
+    or:
+      - ingredient: bouillon
+    text: 1/4 cup beef stock or bouillon
+  - ingredient: prepared-mustard
+    quantity: 1
+    unit: teaspoon
+  - ingredient: sour-cream
+    quantity: 0.75
+    unit: cup
+  - ingredient: mushrooms
+    quantity: 6.5
+    unit: ounce
+    quantityNote: 1 can
+directions:
+  - Cut meat into strips.
+  - Dust with flour mixed with salt and pepper.
+  - In skillet fry the meat and onion in 2 tablespoons of shortening about 3 minutes.
+  - Add remaining shortening and stir in remaining 1 tablespoon of flour.
+  - Gradually stir in beef stock and cook, stirring until sauce is smooth and thickened.
+  - Stir in mustard, sour cream and mushrooms.
+  - Cover and cook over low heat for 1 hour (or until meat is cooked thoroughly and tender).

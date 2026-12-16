@@ -1,0 +1,44 @@
+id: 41c0daee-e31d-46ab-aeb8-3ddf7e6c993b
+title: Sloppy Joes
+categories:
+  - Meats
+servings: 4
+image: sloppy-joes.jpg
+imageCredit:
+  - rawpixel (CC0)
+ingredients:
+  - ingredient: beef
+    quantity: 1
+    unit: pound
+    preparation: ground
+  - ingredient: onions
+    quantity: 0.5
+    unit: cup
+    preparation: chopped
+  - ingredient: green-bell-peppers
+    quantity: 0.25
+    unit: cup
+    preparation: chopped
+  - ingredient: catsup
+    quantity: 0.5
+    unit: cup
+  - ingredient: water
+    quantity: 0.25
+    unit: cup
+  - ingredient: prepared-mustard
+    quantity: 1
+    unit: teaspoon
+  - ingredient: salt
+    quantity: 1
+    unit: teaspoon
+  - ingredient: pepper
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: hamburger-bun
+    preparation: toasted
+    text: hamburger bun toasted
+directions:
+  - Cook ground beef, onion, and green pepper in skillet until lightly browned; pour off excess fat.
+  - Add catsup, water, mustard, salt and pepper.
+  - Simmer 10 minutes.
+  - Serve on buns.

@@ -1,0 +1,52 @@
+id: 8c379ab2-2af6-4c02-a980-61e45c3566b6
+title: Chocolate Pecan Pie
+categories:
+  - Desserts
+servings: 8
+image: chocolate-pecan-pie.jpg
+imageCredit:
+  - Einladung_zum_Essen via Pixabay
+ingredients:
+  - ingredient: germans-sweet-chocolate
+    quantity: 4
+    unit: ounce
+    text: 4 ounces German's sweet chocolate or 4 squares Baker's semi-sweet chocolate
+  - ingredient: margarine
+    quantity: 2
+    unit: tablespoon
+    or:
+      - ingredient: butter
+  - ingredient: sugar
+    quantity: 0.3333333333333333
+    unit: cup
+  - ingredient: corn-syrup-light
+    quantity: 1
+    unit: cup
+    or:
+      - ingredient: dark
+    text: 1 cup corn syrup light or dark
+  - ingredient: egg
+    quantity: 3
+    unit: egg
+    preparation: slightly beaten
+  - ingredient: vanilla
+    quantity: 1
+    unit: teaspoon
+  - ingredient: pecan-halves
+    quantity: 1.25
+    unit: cup
+  - ingredient: pastry-crust
+    quantity: 1
+    unit: crust
+    preparation: unbaked
+    text: 1 pastry crust unbaked (9")
+directions:
+  - Preheat oven to 350°.
+  - Break baking chocolate into small pieces.
+  - Microwave chocolate and margarine in microwavable bowl on HIGH 1 to 2 minutes or until margarine is melted, stirring halfway through heating time.
+  - Stir until chocolate is completely melted.
+  - Stir in sugar, corn syrup, eggs and vanilla until well blended.
+  - Stir in pecans.
+  - Pout into pastry shell.
+  - Bake 50 minutes or until filling is firm 2 inches from edge.
+  - Cool on wire rack.

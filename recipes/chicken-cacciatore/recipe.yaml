@@ -1,0 +1,58 @@
+id: 33597a4d-94a2-472b-9979-ef637928dff8
+title: Chicken Cacciatore
+categories:
+  - Poultry
+servings: 8
+image: chicken-cacciatore.jpg
+imageCredit:
+  - arinaja via Pixabay
+ingredients:
+  - ingredient: skinless-chicken-parts
+    quantityRange:
+      min: 3
+      max: 4
+    unit: pound
+    text: 3 to 4 pounds skinless chicken parts (or 2 pounds chicken breasts)
+  - ingredient: red-wine
+    quantity: 1
+    unit: cup
+  - ingredient: water
+    quantity: 1
+    unit: cup
+  - ingredient: virgin-olive-oil
+    quantityRange:
+      min: 2
+      max: 3
+    unit: tablespoon
+  - ingredient: garlic
+    quantity: 3
+    unit: clove
+  - ingredient: onion
+    quantity: 1
+    unit: onion
+    preparation: minced
+  - ingredient: cayenne-pepper-and
+    quantity: 1
+    unit: and
+    preparation: seeded minced
+  - ingredient: chicken-bouillon-cube
+    quantity: 2
+    unit: cube
+  - ingredient: tomato-paste
+    quantity: 12
+    unit: ounce
+    quantityNote: 2 cans
+    text: 2 6 oz. cans tomato paste
+  - ingredient: black-pepper
+    quantity: 0.25
+    unit: teaspoon
+directions:
+  - In a large skillet, saute garlic, onion, and pepper.
+  - Cook until tender but not brown.
+  - Add the remaining ingredients except the chicken.
+  - Stir until all is blended and then heat to a simmer.
+  - Place chicken in crock pot and pour sauce over chicken.
+  - Cook for 4 to 6 hours on high or 8 to 10 hours on low.
+notes: |-
+  crock pot recipe
+  This is a family favorite!  We freeze half for another meal.

@@ -1,0 +1,48 @@
+id: 5445c728-7275-41ec-9e21-5cebd01ba252
+title: Aunt Vera's Pizza Dough
+categories:
+  - Yeast Breads
+servings: 1
+image: aunt-veras-pizza-dough.jpg
+imageCredit:
+  - ClickerHappy via Pixabay
+ingredients:
+  - ingredient: water-not-hot
+    quantity: 0.75
+    unit: cup
+    preparation: warm
+  - ingredient: sugar
+    quantity: 0.5
+    unit: teaspoon
+  - ingredient: yeast
+    quantity: 1
+    unit: envelope
+  - ingredient: oil
+    quantity: 3
+    unit: tablespoon
+    preparation: if a crispier crust is desired
+    text: 3 tablespoons oil (5 tablespoons if a crispier crust is desired)
+  - ingredient: salt
+    quantity: 0.5
+    unit: teaspoon
+  - ingredient: flour
+    quantityRange:
+      min: 2
+      max: 2.5
+    unit: cup
+directions:
+  - Grease bowl.
+  - Set aside.
+  - In a medium bowl, stir together water and sugar.
+  - Sprinkle yeast over the surface.
+  - Mix and let stand 5 minutes until foamy.
+  - Stir in 2 cups of flour.
+  - Move to a floured board and knead in more flour (the remaining 1/2 cup), until dough is not sticky.
+  - Knead about 2 or 3 minutes.
+  - Place in oiled bowl.
+  - Cover and let rise until double in bulk.
+  - When risen, roll out on floured board to shape of round pizza (large one).
+  - Brush oil over surface with pastry brush (so it won't bubble up too much).
+  - Bake at 425° for 10 minutes until under side is lightly browned.
+  - Remove from oven and put tomato sauce and cheese etc.
+  - Put back in the oven and bake until cheese melts and under side is brown - about another 10 or 15 minutes.

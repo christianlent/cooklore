@@ -1,0 +1,72 @@
+id: 56fc4d4e-8a86-4a3a-8f94-6e5c4fe15829
+title: Delma's Continental Beef Stew
+categories:
+  - Meats
+servings: 6
+image: delmas-continental-beef-stew.jpg
+imageCredit:
+  - uniquedesign52 via Pixabay
+ingredients:
+  - ingredient: stew-meat-small-cubes
+    quantityRange:
+      min: 1
+      max: 1.5
+    unit: pound
+    preparation: cut
+    text: 1 to 1 1/2 pounds stew meat cut in small cubes
+  - ingredient: olive-oil
+    quantityRange:
+      min: 2
+      max: 3
+    unit: tablespoon
+  - ingredient: onion
+    quantity: 2
+    unit: onion
+    preparation: sliced
+  - ingredient: potatoes-large
+    quantityRange:
+      min: 4
+      max: 6
+    unit: large
+    text: 4 to 6 potatoes  large slices
+  - ingredient: celery-and-leaves
+    quantity: 1
+    unit: cup
+    preparation: chopped
+  - ingredient: parsley
+    quantityRange:
+      min: 2
+      max: 3
+    unit: tablespoon
+    preparation: fresh
+    text: 2 to 3 tablespoons parsley fresh or dried
+  - ingredient: carrots-mini
+    quantity: 0.5
+    unit: pound
+  - ingredient: burgundy-wine
+    quantity: 0.5
+    unit: cup
+  - ingredient: paprika
+    quantity: 1
+    unit: teaspoon
+  - ingredient: mushrooms-reserve-liquid
+    quantity: 4
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: salt-and-pepper
+    unit: to taste
+    text: salt and pepper to taste
+directions:
+  - Brown beef well in oil in pressure cooker or pot.
+  - Add to browned beef, onion, celery, carrots parsley, paprika, salt and pepper.
+  - Mix together.
+  - Add wine and liquid from mushrooms.
+  - Cover and cook 12 minutes.
+  - Cool cooker.
+  - Uncover, add mushrooms. Sprinkle Wondra flour on top, stir and heat for 1 minute.
+  - "Option: omit potatoes and serve over noodles."
+  - "Stove top method:"
+  - Add wine and liquid from mushrooms to make 1 cup of liquid.
+  - Add liquid to browned meat.
+  - Simmer 15 minutes.
+  - Add vegetables and remainder of ingredients and cook until meat and vegetables are tender.

@@ -1,0 +1,38 @@
+id: 2095ab2b-4371-494f-bfdc-df5d4f1b38f1
+title: Cookies 'n Cream Pie
+categories:
+  - Desserts
+servings: 6
+image: cookies-n-cream-pie.jpg
+imageCredit:
+  - vivienviv0 via Pixabay
+ingredients:
+  - ingredient: graham-cracker-pie-crust
+    quantity: 1
+    unit: crust
+  - ingredient: milk
+    quantity: 1.5
+    unit: cup
+    preparation: cold
+    or:
+      - ingredient: light-cream
+  - ingredient: vanilla-instant-pudding
+    quantity: 3
+    unit: ounce
+    quantityNote: 1 package
+  - ingredient: whipped-topping
+    quantity: 4
+    unit: ounce
+    preparation: thawed
+  - ingredient: oreo-cookies
+    quantity: 1
+    unit: cup
+    preparation: finely crushed
+directions:
+  - Pour cream or milk into a large bowl.
+  - Add pudding.
+  - Beat with wire whisk until blended, 1 minute. Let stand 5 minutes.
+  - Fold in whipped topping and crushed cookies.
+  - Spoon into crust.
+  - Refrigerate until firm, about 6 hours.
+  - Garnish with more whipped topping, whole or crushed cookies as desired.

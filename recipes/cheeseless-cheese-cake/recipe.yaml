@@ -1,0 +1,41 @@
+id: db14abdf-9b61-4f7f-87e8-e029edbb4d7b
+title: Cheeseless Cheese Cake
+categories:
+  - Desserts
+servings: 6
+image: cheeseless-cheese-cake.jpg
+imageCredit:
+  - Pexels via Pixabay
+ingredients:
+  - ingredient: dole-pineapple-chunks
+    quantity: 20
+    unit: ounce
+    preparation: canned
+    or:
+      - ingredient: pineapple-reserve-juice
+        preparation: crushed
+  - ingredient: gelatin
+    quantity: 2
+    unit: package
+  - ingredient: instant-lowfat-dry-milk
+    quantity: 1.5
+    unit: cup
+  - ingredient: sweetener
+    quantity: 4
+    unit: package
+  - ingredient: vanilla
+    quantity: 2
+    unit: teaspoon
+  - ingredient: lemon-juice
+    quantity: 0.5
+    unit: teaspoon
+  - ingredient: butter-flavoring
+    quantity: 0.5
+    unit: teaspoon
+directions:
+  - Dissolve gelatin in boiling water.Stir 1-2 minutes.
+  - Add milk, juice, and all other ingredients.
+  - Blend for 2 minutes.
+  - Pour into pie pan and sprinkle cinnamon on top.
+  - Refrigerate at least 1 hour.
+  - 1/4 pie equals 1 milk and 1 fruit

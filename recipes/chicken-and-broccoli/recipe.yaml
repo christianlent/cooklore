@@ -1,0 +1,31 @@
+id: da5c587a-6c99-4fba-8e0f-fdbfbe945446
+title: Chicken and Broccoli
+categories:
+  - Poultry
+servings: 2
+image: chicken-and-broccoli.jpg
+imageCredit:
+  - Patryk Dziejma via StockSnap (CC0)
+ingredients:
+  - ingredient: chicken-breasts-bite-sized-pieces
+    quantityRange:
+      min: 0.5
+      max: 0.75
+    unit: pound
+    preparation: cut up
+  - ingredient: broccoli-defrosted-place-microwave-min
+    quantity: 10
+    unit: ounce
+    quantityNote: 1 package
+    preparation: frozen chopped
+    text: 1 10 oz. package frozen chopped broccoli defrosted (place box in microwave 2 min.)
+  - ingredient: chicken-broth-adding-enough-water-make
+    quantity: 12
+    unit: ounce
+    quantityNote: 1 can
+    text: 1 12 oz. can chicken broth adding enough water to make 2 1/2 cups
+  - ingredient: lipton-golden-saute-chicken-and-broccoli-flavor-rice
+    quantity: 1
+    unit: package
+directions:
+  - or cheddar broccoli with rice 1,cup,thin spaghetti, cut up in 1" pieces 1,small,onion, sliced 4,cloves,garlic, minced

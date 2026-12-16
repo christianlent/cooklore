@@ -1,0 +1,57 @@
+id: c64e3862-594a-48bc-9839-f2b80f32ab1e
+title: Oatmeal Scotchies
+categories:
+  - Desserts
+servings: 12
+image: oatmeal-scotchies.jpg
+imageCredit:
+  - pixel1 via Pixabay
+ingredients:
+  - ingredient: all-purpose-flour
+    quantity: 1.25
+    unit: cup
+  - ingredient: baking-soda
+    quantity: 1
+    unit: teaspoon
+  - ingredient: salt
+    quantity: 0.5
+    unit: teaspoon
+  - ingredient: cinnamon
+    quantity: 0.5
+    unit: teaspoon
+  - ingredient: butter
+    quantity: 1
+    unit: cup
+    preparation: softened
+  - ingredient: sugar
+    quantity: 0.75
+    unit: cup
+  - ingredient: brown-sugar
+    quantity: 0.75
+    unit: cup
+    preparation: firmly packed
+  - ingredient: egg
+    quantity: 2
+    unit: egg
+  - ingredient: vanilla
+    quantity: 1
+    unit: teaspoon
+  - ingredient: quick-cooking-rolled-oats
+    quantity: 3
+    unit: cup
+    or:
+      - ingredient: old-fashioned-oats-may-be-used
+        preparation: uncooked
+  - ingredient: butterscotch-morsels
+    quantity: 12
+    unit: ounce
+    quantityNote: 1 package
+    text: 1 12 oz. package butterscotch morsels
+directions:
+  - Preheat oven to 375°.
+  - In a small bowl, combine flour, baking soda, salt, and cinnamon; set aside.
+  - In a large mixing bowl, beat butter, sugar, brown sugar, eggs, and vanilla extract until creamy.
+  - Gradually beat in flour mixture.
+  - Stir in oats and butterscotch morsels.
+  - Drop by tablespoonfuls onto ungreased cookie sheets.
+  - Bake 7-8 minutes for chewier cookies, 9-10 minutes for crispier cookies.

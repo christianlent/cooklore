@@ -1,0 +1,41 @@
+id: 23afeb20-54c8-4588-828d-6d7bb0aa1872
+title: Potato Pancakes
+categories:
+  - Vegetables
+servings: 1
+image: potato-pancakes.jpg
+imageCredit:
+  - Taken via Pixabay
+ingredients:
+  - ingredient: egg
+    quantity: 1
+    unit: egg
+  - ingredient: water
+    quantity: 1
+    unit: cup
+    preparation: cold
+  - ingredient: dehydrated-potato-flakes
+    quantity: 0.5
+    unit: cup
+    preparation: mashed
+  - ingredient: onion-flakes
+    quantity: 1
+    unit: tablespoon
+    preparation: dried
+  - ingredient: salt
+    quantity: 0.5
+    unit: teaspoon
+  - ingredient: pepper
+    unit: to taste
+    text: pepper to taste
+  - ingredient: pancake-mix
+    quantity: 0.25
+    unit: cup
+directions:
+  - In a small bowl, beat egg with fork until blended.
+  - Add water and mix well.
+  - Add potato flakes, dried onions, salt, pepper and pancake mix.
+  - Allow batter to thicken for 3 to 4 minutes. Stir.
+  - Cover the bottom of a large skillet with oil.
+  - Heat and drop tablespoons of batter into the skillet.
+  - Brown on both sides.

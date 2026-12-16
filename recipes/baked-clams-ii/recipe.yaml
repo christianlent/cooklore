@@ -1,0 +1,30 @@
+id: 126bb2c5-1bbf-4261-b431-2c4e802311f5
+title: Baked Clams II
+categories:
+  - Appetizers and Snacks
+servings: 1
+ingredients:
+  - ingredient: clam
+    quantityRange:
+      min: 20
+      max: 24
+    unit: clam
+  - ingredient: garlic
+    quantity: 3
+    unit: clove
+  - ingredient: bacon
+    quantity: 1
+    unit: package
+  - ingredient: bread-crumbs
+    text: bread crumbs
+  - ingredient: lemon-juice
+    text: lemon juice
+directions:
+  - Open clams.
+  - Put in blender (juice also - very important!).
+  - Fry bacon and chop.
+  - Mix clams, bacon, and bacon grease in big bowl.
+  - Add lemon juice and garlic (chopped very fine) and then add bread crumbs.
+  - Put clams in clam shells.
+  - Bake for about 15 minutes.
+  - Broil until brown.

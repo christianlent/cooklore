@@ -1,0 +1,58 @@
+id: 4f123f47-61e4-440e-808c-62aea2254016
+title: Broccoli di Rabe and Lentil Soup
+categories:
+  - Soups
+servings: 6
+image: broccoli-di-rabe-and-lentil-soup.jpg
+imageCredit:
+  - rawpixel (CC0)
+ingredients:
+  - ingredient: olive-oil
+    quantity: 2
+    unit: tablespoon
+  - ingredient: onion
+    quantity: 1
+    unit: onion
+    preparation: chopped
+  - ingredient: celery-leaves
+    quantity: 1
+    unit: cup
+    preparation: chopped
+  - ingredient: garlic
+    quantityRange:
+      min: 2
+      max: 3
+    unit: clove
+  - ingredient: carrots
+    quantity: 1
+    unit: cup
+    preparation: grated
+  - ingredient: lentils
+    quantity: 2
+    unit: cup
+  - ingredient: tomatoes
+    quantity: 28
+    unit: ounce
+    quantityNote: 1 can
+    preparation: canned crushed
+  - ingredient: water
+    quantity: 5
+    unit: cup
+  - ingredient: salt
+    quantity: 1
+    unit: tablespoon
+  - ingredient: broccoli-rabe
+    quantity: 1
+    unit: head
+  - ingredient: spaghetti-broken-pieces
+    quantity: 0.25
+    unit: pound
+    text: 1/4 pound spaghetti broken into 1" pieces
+directions:
+  - In hot oil, saute onions, celery, and garlic.
+  - Add to the pot carrots, lentils, tomatoes, water, and salt.
+  - Bring to a boil, reduce heat and simmer for 1 hour, stirring often.
+  - Add the broccoli rabe and simmer about 1 hour more or until lentils are tender.
+  - Add spaghetti and cook only until al dente (spaghetti will continue to cook in hot soup).
+  - Add chicken broth as needed when lentils thicken too much (I use at least 2 cans of chicken broth).
+  - Add salt and pepper to taste.

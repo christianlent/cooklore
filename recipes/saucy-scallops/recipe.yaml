@@ -1,0 +1,49 @@
+id: cd8f6e09-291a-4343-9242-3a940a0bad8f
+title: Saucy Scallops
+categories:
+  - Seafood
+servings: 4
+image: saucy-scallops.jpg
+imageCredit:
+  - RitaE via Pixabay
+ingredients:
+  - ingredient: scallops
+    quantity: 1
+    unit: pound
+  - ingredient: onion
+    quantity: 0.5
+    unit: onion
+    preparation: sliced
+  - ingredient: butter
+    quantity: 2
+    unit: tablespoon
+  - ingredient: cream-mushroom-soup
+    quantity: 10.75
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: white-wine
+    quantity: 0.25
+    unit: cup
+  - ingredient: parsley
+    quantity: 1
+    unit: tablespoon
+  - ingredient: mushrooms
+    quantity: 6.5
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: bread-crumbs-buttered
+    quantity: 0.25
+    unit: cup
+  - ingredient: parmesan-cheese
+    quantity: 2
+    unit: tablespoon
+    preparation: grated
+    or:
+      - ingredient: swiss-cheese
+directions:
+  - Cook onion and scallops in butter until tender.
+  - Stir in soup, wine, parsley and mushrooms.
+  - Heat until bubbly, stirring now and then.
+  - If too thin, add a little Wondra and cook until thickened slightly.
+  - Pour into oven proof dish, and top with crumbs and cheese.
+  - Broil until crumbs are browned.

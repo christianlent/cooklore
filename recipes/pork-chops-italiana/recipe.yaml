@@ -1,0 +1,49 @@
+id: 96ad2170-178a-45a8-a534-b6b05ff6f8d7
+title: Pork Chops Italiana
+categories:
+  - Meats
+servings: 4
+image: pork-chops-italiana.jpg
+imageCredit:
+  - dbreen via Pixabay
+ingredients:
+  - ingredient: flour
+    quantity: 3
+    unit: tablespoon
+  - ingredient: salt
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: pepper
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: pork-chops-large
+    quantity: 4
+    unit: large
+    text: 4 pork chops (large)
+  - ingredient: oil
+    quantity: 2
+    unit: tablespoon
+  - ingredient: mushrooms
+    quantity: 2
+    unit: cup
+    preparation: sliced
+  - ingredient: onions
+    quantity: 1
+    unit: cup
+    preparation: chopped
+  - ingredient: garlic
+    quantity: 1
+    unit: clove
+    preparation: minced
+  - ingredient: stewed-tomatoes-italian-flavored
+    quantity: 14
+    unit: ounce
+    quantityNote: 1 can
+directions:
+  - In a bag, combine salt, pepper, and flour.
+  - Shake chops in bag to coat.
+  - In a large skillet brown chops in oil and remove.
+  - Saute mushrooms, onions and garlic in drippings until tender.
+  - Stir in tomatoes.
+  - Return chops to skillet and spoon sauce over.
+  - Cover and simmer 20-30 minutes.

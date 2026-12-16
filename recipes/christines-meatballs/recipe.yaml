@@ -1,0 +1,60 @@
+id: d772d5c9-b7fc-4941-935f-ba4bce08cf5a
+title: Christine's Meatballs
+categories:
+  - Meats
+servings: 1
+image: christines-meatballs.jpg
+imageCredit:
+  - MAKY_OREL via Pixabay
+ingredients:
+  - ingredient: round
+    quantityRange:
+      min: 2.5
+      max: 3
+    unit: pound
+    preparation: ground
+    or:
+      - ingredient: your-preference-meat
+        preparation: ground
+    text: 2 1/2 to 3 pounds ground round (or your preference of ground meat)
+  - ingredient: italian-bread-crumbs
+    quantity: 2
+    unit: cup
+  - ingredient: egg
+    quantity: 4
+    unit: egg
+  - ingredient: milk
+    quantity: 1
+    unit: cup
+  - ingredient: parsley
+    quantity: 1
+    unit: cup
+    preparation: fresh
+    text: 1 cup fresh parsley or 2 tbs dried parsley
+  - ingredient: parmesan-cheese
+    quantity: 0.5
+    unit: cup
+    preparation: grated
+  - ingredient: olive-oil
+    quantity: 1
+    unit: tablespoon
+  - ingredient: garlic
+    quantity: 2
+    unit: clove
+    preparation: minced
+    text: 2 cloves garlic minced, or 1/2 tsp garlic powder
+  - ingredient: onion
+    quantity: 1
+    unit: onion
+    preparation: minced very fine
+  - ingredient: basil
+    quantity: 1
+    unit: teaspoon
+  - ingredient: oregano
+    quantity: 1
+    unit: teaspoon
+directions:
+  - Place all ingredients in a large bowl and mix thoroughly.
+  - Let stand 1/2 hour.
+  - Shape into medium size balls.
+  - Fry gently in olive oil until lightly browned or place on cookie sheet lined with foil and bake for 30 minutes at 350°.

@@ -1,0 +1,58 @@
+id: e0146f53-f306-46ef-b05c-66d5bf1158f0
+title: Zesty Salsa
+categories:
+  - Sauces and Marinades
+servings: 1
+image: zesty-salsa.jpg
+imageCredit:
+  - TesaPhotography via Pixabay
+ingredients:
+  - ingredient: tomatoes-puree-about
+    quantity: 10
+    unit: cup
+    preparation: peeled cored chopped
+    text: 10 cups tomatoes in puree peeled, cored, chopped (about 6 pounds)
+  - ingredient: green-bell-peppers-about
+    quantity: 7
+    unit: cup
+    preparation: seeded chopped
+    text: 7 cups green bell peppers seeded, chopped (about 2 1/2 pounds)
+  - ingredient: onions-about
+    quantity: 5
+    unit: cup
+    preparation: chopped
+    text: 5 cups onions chopped (about 1 1/2 pounds)
+  - ingredient: peppers-about
+    quantityRange:
+      min: 0.5
+      max: 0.75
+    unit: cup
+    preparation: hot seeded chopped
+    text: 1/2 to 3/4 cup hot peppers seeded, chopped (about 1/3 pound)
+  - ingredient: cider-vinegar
+    quantity: 1.25
+    unit: cup
+  - ingredient: garlic
+    quantity: 3
+    unit: clove
+    preparation: minced
+  - ingredient: cilantro
+    quantity: 2
+    unit: tablespoon
+    preparation: minced
+  - ingredient: salt
+    quantity: 3
+    unit: teaspoon
+  - ingredient: pepper-sauce
+    quantity: 1
+    unit: teaspoon
+    preparation: hot optional
+directions:
+  - Combine all ingredients in a large sauce pot.
+  - Bring mixture to a boil. Reduce heat and simmer 10 minutes.
+  - Pour hot into hot jars, leaving 1/4 inch head space.
+  - Adjust caps.
+  - Process 15 minutes in a boiling water bath.
+notes: |-
+  When cutting or seeding hot peppers, wear rubber gloves to prevent hands from burning.
+  We use this salsa as a sauce for pasta and rice, as the basis for crock pot chili, taco meat mixture, etc..  If you like a thicker salsa, drain and discard some of the tomato juice that collects as you chop the tomatoes, or, if you're not canning the salsa, you can add cornstarch to thicken.

@@ -1,0 +1,24 @@
+id: 517560e6-5204-4491-b98d-7e7111dcf1cc
+title: Lipton Onion Burgers
+categories:
+  - Meats
+servings: 8
+image: lipton-onion-burgers.jpg
+imageCredit:
+  - rawpixel (CC0)
+ingredients:
+  - ingredient: onion-soup-mix
+    quantity: 1
+    unit: envelope
+  - ingredient: chuck
+    quantity: 2
+    unit: pound
+    preparation: ground
+  - ingredient: water
+    quantity: 0.5
+    unit: cup
+    preparation: cold
+directions:
+  - In large bowl, combine all ingredients.
+  - Shape into 8 patties.
+  - Grill or broil until well done (all chop meat should be well done).

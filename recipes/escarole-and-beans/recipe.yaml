@@ -1,0 +1,43 @@
+id: 5d149ee6-1205-40e5-8d11-07ba08338449
+title: Escarole and Beans
+categories:
+  - Vegetables
+servings: 4
+image: escarole-and-beans.jpg
+imageCredit:
+  - U.S. Department of Agriculture via Flickr (public domain)
+ingredients:
+  - ingredient: olive-oil
+    quantity: 3
+    unit: tablespoon
+  - ingredient: garlic
+    quantity: 3
+    unit: clove
+    preparation: minced
+  - ingredient: cannelini-beans-and
+    quantity: 19
+    unit: ounce
+    quantityNote: 1 can
+    preparation: drained rinsed
+  - ingredient: escarole-small-bite-size-pieces
+    quantity: 1
+    unit: head
+    preparation: cut
+    text: 1 head escarole (small) cut into bite-size pieces
+  - ingredient: freshly-pepper
+    unit: to taste
+    preparation: ground
+    text: freshly ground pepper to taste
+  - ingredient: oregano
+    quantity: 0.5
+    unit: teaspoon
+  - ingredient: basil
+    quantity: 0.5
+    unit: teaspoon
+directions:
+  - Steam escarole for about 15 minutes, or until tender.
+  - Set aside, reserving water.
+  - Saute garlic in oil and add cooked beans and 1/4 to 1/2 cup of escarole cooking water.
+  - Add oregano, basil and black pepper.
+  - Simmer for 5 minutes.
+  - Add escarole and simmer 5 more minutes.

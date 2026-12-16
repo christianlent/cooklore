@@ -1,0 +1,64 @@
+id: 32cf7e42-1fa2-40ee-afe0-6a1bf3cdedf3
+title: Beef Stroganoff
+categories:
+  - Meats
+servings: 4
+image: beef-stroganoff.jpg
+imageCredit:
+  - fernandosadao via Pixabay
+ingredients:
+  - ingredient: onions
+    quantity: 0.5
+    unit: cup
+    preparation: finely chopped
+  - ingredient: garlic
+    quantity: 1
+    unit: clove
+    preparation: minced
+  - ingredient: butter
+    quantity: 0.25
+    unit: cup
+  - ingredient: flank-steaks-strips
+    quantity: 1
+    unit: pound
+    preparation: cut fine
+  - ingredient: flour
+    quantity: 2
+    unit: tablespoon
+  - ingredient: salt
+    quantity: 1
+    unit: teaspoon
+  - ingredient: pepper
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: mushrooms
+    quantity: 6.5
+    unit: ounce
+    quantityNote: 1 can
+    preparation: sliced
+    or:
+      - ingredient: you-use-mushrooms
+        preparation: fresh
+    text: 1 6 1/2 oz. can mushrooms sliced (or you can use fresh mushrooms)
+  - ingredient: cream-mushroom-soup
+    quantity: 5.375
+    unit: ounce
+    quantityNote: 0.5 cans
+    or:
+      - ingredient: cream-chicken-undiluted
+    text: 1/2 10 3/4 ounce can cream of mushroom soup or cream of chicken (undiluted)
+  - ingredient: sour-cream
+    quantity: 1.5
+    unit: cup
+  - ingredient: parsley
+    quantity: 2
+    unit: tablespoon
+    preparation: minced
+directions:
+  - Cook onion and garlic in butter until transparent.
+  - Add meat and cook and stir until it has lost its red color.
+  - Add flour, salt and pepper and mushrooms.
+  - Cook 5 minutes.
+  - Add soup, simmer 10 minutes.
+  - Add sour cream and top with parsley.
+  - Serve over noodles or rice.

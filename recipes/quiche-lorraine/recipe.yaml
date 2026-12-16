@@ -1,0 +1,47 @@
+id: 2b2bcb52-aa93-4b3e-b955-0441dd6dd338
+title: Quiche Lorraine
+categories:
+  - Breakfast Foods
+servings: 6
+image: quiche-lorraine.jpg
+imageCredit:
+  - Malasoca via Pixabay
+ingredients:
+  - ingredient: pie-crust
+    quantity: 1
+    unit: crust
+    preparation: unbaked
+    text: 1 pie crust (9" unbaked)
+  - ingredient: swiss-cheese
+    quantity: 2
+    unit: cup
+    preparation: shredded
+  - ingredient: onions
+    quantity: 0.5
+    unit: cup
+    preparation: chopped
+  - ingredient: egg
+    quantity: 3
+    unit: egg
+    preparation: slightly beaten
+  - ingredient: salt
+    quantity: 0.75
+    unit: teaspoon
+  - ingredient: worcestershire-sauce
+    quantity: 1
+    unit: teaspoon
+  - ingredient: pepper
+    quantity: 1
+    unit: dash
+    text: dash of pepper
+  - ingredient: light-cream
+    quantity: 1.5
+    unit: cup
+    or:
+      - ingredient: evaporated-milk
+directions:
+  - Pre-cook pie crust at 400° for 7 minutes. Spread cheese and onion in pie shell.
+  - Combine next five ingredients, turn into pie shell.
+  - Sprinkle with paprika.
+  - Bake 35-45 minutes or until a knife inserted near center comes out clean.
+  - Allow to stand 10 minutes.

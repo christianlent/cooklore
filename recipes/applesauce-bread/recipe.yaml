@@ -1,0 +1,48 @@
+id: 1d9e6f4b-123e-4124-8ac4-9fd9bfbf022d
+title: Applesauce Bread
+categories:
+  - Yeast Breads
+servings: 1
+image: applesauce-bread.jpg
+imageCredit:
+  - franloomis via Pixabay
+ingredients:
+  - ingredient: yeast
+    quantity: 2.5
+    unit: teaspoon
+  - ingredient: bread-flour
+    quantity: 2.25
+    unit: cup
+  - ingredient: whole-wheat-flour
+    quantity: 0.75
+    unit: cup
+  - ingredient: salt
+    quantity: 0.5
+    unit: teaspoon
+  - ingredient: sugar
+    quantity: 4
+    unit: tablespoon
+  - ingredient: cinnamon
+    quantity: 0.5
+    unit: teaspoon
+  - ingredient: nutmeg
+    quantity: 1
+    unit: pinch
+    text: pinch nutmeg
+  - ingredient: applesauce-warmed
+    quantity: 0.6666666666666666
+    unit: cup
+  - ingredient: butter
+    quantity: 1
+    unit: tablespoon
+  - ingredient: apple-juice-warmed
+    quantity: 0.5
+    unit: cup
+  - ingredient: apples
+    quantity: 0.5
+    unit: cup
+    preparation: grated
+directions:
+  - Put all ingredients in the order listed into the bread machine.
+  - Select White Bread and press start.
+notes: I prefer to set bread machine for Manual, and bake 2 loaves of bread in the oven.  Allow dough to rest for 10 to 15 minutes before rolling out.  Place in oiled loaf pans and bake at 350° for 30 to 40 minutes.

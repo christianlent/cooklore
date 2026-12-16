@@ -1,0 +1,24 @@
+name: Caliendo Cookbook
+description: The Online Caliendo Cookbook!
+language: en
+theme:
+  accentColor: "#5F4BB6"
+  tileImage: tile.png
+letterFromEditor: letter-from-the-editor
+essays:
+  - italians-family-food-happiness
+categories:
+  - Appetizers and Snacks
+  - Breakfast Foods
+  - Desserts
+  - Meats
+  - Pasta, Sauces, Rice, and Grains
+  - Potpourri
+  - Poultry
+  - Quick Breads and Muffins
+  - Salads and Dressings
+  - Sauces and Marinades
+  - Seafood
+  - Soups
+  - Vegetables
+  - Yeast Breads

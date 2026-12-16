@@ -1,0 +1,30 @@
+id: aac0dfde-342e-4067-9217-20c1e4a5e54c
+title: Cheese Balls
+categories:
+  - Appetizers and Snacks
+servings: 20
+image: cheese-balls.jpg
+imageCredit:
+  - Einladung_zum_Essen via Pixabay
+ingredients:
+  - ingredient: cream-cheese
+    quantity: 6
+    unit: ounce
+    quantityNote: 1 package
+  - ingredient: blue-cheese
+    quantity: 3
+    unit: ounce
+    quantityNote: 1 package
+  - ingredient: paprika
+    text: paprika
+  - ingredient: nuts
+    preparation: chopped
+    text: chopped nuts
+  - ingredient: parsley
+    preparation: chopped
+    text: chopped parsley
+directions:
+  - Soften cream cheese.
+  - Mix cream cheese and blue cheese together.
+  - Chill Make balls and roll in paprika, chopped nuts or chopped parsley.
+  - Stick sprig of holly in each cheese ball.

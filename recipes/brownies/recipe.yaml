@@ -1,0 +1,26 @@
+id: 74d15f69-52aa-44ce-ba23-cfe411b53d84
+title: Brownies
+categories:
+  - Desserts
+servings: 15
+image: brownies.jpg
+imageCredit:
+  - rawpixel (CC0)
+ingredients:
+  - ingredient: devils-food-cake-mix
+    quantity: 1
+    unit: package
+  - ingredient: egg
+    quantity: 1
+    unit: egg
+  - ingredient: water
+    quantity: 0.25
+    unit: cup
+  - ingredient: nuts
+    preparation: chopped optional
+    text: chopped nuts (optional)
+directions:
+  - Mix egg, water and cake mix (batter will be very thick).
+  - Press the batter into a greased 9x13x2-inch pan.
+  - Bake at 350° just 20 to 25 minutes for a chewy type brownie...slightly longer for the cake type.
+notes: (from a devil's food cake mix)

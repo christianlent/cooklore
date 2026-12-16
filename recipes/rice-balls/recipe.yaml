@@ -1,0 +1,43 @@
+id: 962d1159-4301-4507-b6b7-454035e9b905
+title: Rice Balls
+categories:
+  - Pasta, Sauces, Rice, and Grains
+servings: 1
+image: rice-balls.jpg
+imageCredit:
+  - tifanitopan via Pixabay
+ingredients:
+  - ingredient: rice
+    quantity: 1.5
+    unit: cup
+  - ingredient: parmesan-cheese
+    quantity: 0.25
+    unit: cup
+  - ingredient: butter
+    quantity: 0.5
+    unit: stick
+    or:
+      - ingredient: margarine
+  - ingredient: egg
+    quantity: 2
+    unit: egg
+    text: 2 eggs  or 1/2 cup egg substitute, slightly beaten
+  - ingredient: some-parsley
+    preparation: chopped
+    text: some chopped parsley
+  - ingredient: salt-and-pepper-a-piacere
+    unit: to taste
+    text: salt and pepper to taste ("a piacere")
+  - ingredient: cubes-mozzarella-cheese
+    quantity: 15
+    unit: cheese
+    text: 15 cubes mozzarella cheese
+directions:
+  - Boil rice, strain, and while still hot add margarine, cheese, parsley, and salt and pepper.
+  - Mix well.
+  - Beat egg and add to rice mixture.
+  - Let cool at least 2 hours or even over night (it holds together better).
+  - Cut mozzarella in small squares.
+  - Take a tablespoon of rice mixture in your hand and push piece of mozzarella in center.
+  - Roll in breadcrumbs and keep packing breadcrumbs (in your hands) until ball is nice and round and hard and stays together.
+  - Brown in hot oil and drain on paper towel.

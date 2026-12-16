@@ -1,0 +1,33 @@
+id: aca4f6eb-fade-4ce1-8959-9c41809671f4
+title: All 'Round Tomato Barbeque Sauce
+categories:
+  - Sauces and Marinades
+servings: 1
+image: all-round-tomato-barbeque-sauce.jpg
+imageCredit:
+  - Tjena via Pixabay
+ingredients:
+  - ingredient: tomato-soup
+    quantity: 10.75
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: sweet-pickle-relish
+    quantity: 0.25
+    unit: cup
+  - ingredient: onions
+    quantity: 0.25
+    unit: cup
+    preparation: chopped
+  - ingredient: brown-sugar
+    quantity: 1
+    unit: tablespoon
+  - ingredient: vinegar
+    quantity: 1
+    unit: tablespoon
+  - ingredient: worcestershire-sauce
+    quantity: 1
+    unit: tablespoon
+directions:
+  - Combine all ingredients.
+  - Cover; simmer until onion is cooked and flavors blend.
+notes: from  Campbell's "Cooking With Soup"

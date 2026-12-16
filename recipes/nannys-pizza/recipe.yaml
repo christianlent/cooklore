@@ -1,0 +1,40 @@
+id: 82b323a4-5586-4c3e-8acb-bdd0e308b508
+title: Nanny's Pizza
+categories:
+  - Yeast Breads
+servings: 1
+image: nannys-pizza.jpg
+imageCredit:
+  - sarahstierch via Flickr (CC0)
+ingredients:
+  - ingredient: flour
+    quantity: 2.5
+    unit: pound
+  - ingredient: yeast-dissolved-water
+    quantity: 2
+    unit: package
+    preparation: warm
+  - ingredient: oil
+    quantityRange:
+      min: 2
+      max: 3
+    unit: tablespoon
+  - ingredient: salt
+    text: salt
+  - ingredient: pizza-sauce
+    quantity: 20
+    unit: ounce
+    quantityNote: 2 cans
+    text: 2 10 oz. cans pizza sauce
+  - ingredient: mozzarella-cheese
+    quantity: 2
+    unit: pound
+  - ingredient: oregano-oil-parmesan-cheese
+    text: oregano  oil, Parmesan cheese
+  - ingredient: salt-and-pepper
+    text: salt and pepper
+directions:
+  - Mix together adding enough water to make soft dough.
+  - Knead.
+  - Put in warm place and let rise.
+  - Punch down and let rise again.

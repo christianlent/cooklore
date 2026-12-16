@@ -1,0 +1,47 @@
+id: adc80989-5d72-49a3-9bf3-d902d50e270b
+title: Pork Chops Creole
+categories:
+  - Meats
+servings: 6
+image: pork-chops-creole.jpg
+imageCredit:
+  - mp1746 via Pixabay
+ingredients:
+  - ingredient: pork-chop
+    quantity: 6
+    unit: chop
+  - ingredient: oil
+    quantity: 2
+    unit: tablespoon
+  - ingredient: onion
+    quantity: 1
+    unit: onion
+    preparation: sliced
+  - ingredient: stewed-tomatoes
+    quantity: 28
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: salt
+    quantity: 2
+    unit: teaspoon
+  - ingredient: worcestershire-sauce
+    quantity: 1
+    unit: teaspoon
+  - ingredient: long-grain-white-rice
+    quantity: 0.75
+    unit: cup
+    preparation: uncooked
+  - ingredient: parsley
+    preparation: chopped
+    text: chopped parsley
+directions:
+  - Brown chops in oil in skillet.
+  - Remove from pan.
+  - Add onion and cook until limp.
+  - Return chops to skillet.
+  - Top with stewed tomatoes, salt and worcestershire.
+  - Bring to a boil.
+  - Stir in rice.
+  - Cover and simmer until chops are tender and rice is cooked.
+  - Stir occasionally.
+  - Garnish with parsley.

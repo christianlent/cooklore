@@ -1,0 +1,69 @@
+id: c69cbaf5-b5d1-41be-b1d3-2d49bc75f0ae
+title: Chicken Breast A La Delma
+categories:
+  - Poultry
+servings: 4
+image: chicken-breast-a-la-delma.jpg
+imageCredit:
+  - Dennis S. Hurd via Flickr (CC0)
+ingredients:
+  - ingredient: chicken-breasts
+    quantityRange:
+      min: 1.5
+      max: 2
+    unit: pound
+    preparation: cut up
+    or:
+      - ingredient: strips
+    text: 1 1/2 to 2 pounds chicken breasts cut up in squares or strips
+  - ingredient: green-pepper
+    quantity: 1
+    unit: pepper
+    preparation: diced
+  - ingredient: onion
+    quantity: 2
+    unit: small onion
+    preparation: sliced thin
+  - ingredient: parsley
+    quantity: 2
+    unit: tablespoon
+  - ingredient: garlic-powder
+    quantity: 0.125
+    unit: teaspoon
+  - ingredient: pepper
+    quantity: 0.125
+    unit: teaspoon
+  - ingredient: salt
+    quantity: 2
+    unit: teaspoon
+  - ingredient: italian-seasoning
+    quantity: 1
+    unit: teaspoon
+  - ingredient: basil
+    quantity: 1
+    unit: teaspoon
+  - ingredient: oil
+    quantityRange:
+      min: 2
+      max: 3
+    unit: tablespoon
+  - ingredient: tomatoes
+    quantity: 28
+    unit: ounce
+    quantityNote: 1 can
+    preparation: crushed
+  - ingredient: wine
+    quantity: 0.5
+    unit: cup
+  - ingredient: mushrooms
+    quantity: 13
+    unit: ounce
+    quantityNote: 2 cans
+    text: 2 6 1/2 oz. can mushrooms
+directions:
+  - Heat oil in pressure cooker, add onions, then peppers and chicken.
+  - Mix and heat in cooker.
+  - Add remaining spices and tomatoes.
+  - Bring to cook position and cook 10 minutes.
+  - Allow cooker to return to down position.
+  - Serve over rice or noodles.

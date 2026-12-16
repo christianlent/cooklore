@@ -1,0 +1,27 @@
+id: fca81eb6-0e9e-4f1f-a3dc-6d71a32ab27c
+title: Luscious Layers
+categories:
+  - Desserts
+servings: 4
+image: luscious-layers.jpg
+imageCredit:
+  - Anrita1705 via Pixabay
+ingredients:
+  - ingredient: instant-pudding-and-pie-filling-any-flavor
+    quantity: 1
+    unit: package
+    text: 1 package instant pudding and pie filling any flavor
+  - ingredient: milk
+    quantity: 1.5
+    unit: cup
+    preparation: cold
+  - ingredient: whipped-topping
+    quantity: 1
+    unit: cup
+directions:
+  - Prepare pudding mix as directed on package, using 1 1/2 cups milk.
+  - Spoon 1/4 cup of the pudding into each of 4 dessert glasses.
+  - Fold whipped topping into remaining pudding.
+  - Spoon over plain pudding in glasses.
+  - Garnish each with additional whipped topping, if desired.
+  - Makes 2 cups.

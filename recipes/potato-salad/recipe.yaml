@@ -1,0 +1,47 @@
+id: 8d4ac5e8-0720-4df2-bd20-498ba03ff0ff
+title: Potato Salad
+categories:
+  - Salads and Dressings
+servings: 1
+image: potato-salad.jpg
+imageCredit:
+  - Sinawa via Pixabay
+ingredients:
+  - ingredient: potatoes
+    quantity: 5
+    unit: pound
+  - ingredient: water
+    quantity: 0.75
+    unit: cup
+    preparation: cold
+  - ingredient: wine-vinegar
+    quantityRange:
+      min: 2
+      max: 3
+    unit: tablespoon
+  - ingredient: salt-and-pepper
+    text: salt and pepper
+  - ingredient: onion
+    quantity: 1
+    unit: onion
+    preparation: grated
+  - ingredient: green-bell-pepper
+    quantity: 2
+    unit: pepper
+    preparation: chopped fine
+  - ingredient: sugar
+    quantity: 1
+    unit: teaspoon
+  - ingredient: mayonnaise
+    quantityRange:
+      min: 2
+      max: 3
+    unit: tablespoon
+directions:
+  - In saucepan, cover potatoes with salted water.
+  - When water boils cook 20 minutes in jackets.
+  - Peel and slice thin.
+  - Mix together the remaining ingredients.
+  - Mix with potato slices with hands, fingers spread apart.
+  - After potatoes have absorbed mixture, add about 2 to 3 tablespoons of mayonnaise (or more to taste)
+  - Garnish with green peppers, carrot curls and/or tomatoes.

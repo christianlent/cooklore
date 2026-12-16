@@ -1,0 +1,42 @@
+id: 8696c52f-5dac-4cbb-b0b2-89404146d0a3
+title: Macaroni Salad
+categories:
+  - Salads and Dressings
+servings: 8
+image: macaroni-salad.jpg
+imageCredit:
+  - Kim Siever via Flickr (CC0)
+ingredients:
+  - ingredient: elbow-macaroni
+    quantity: 1
+    unit: pound
+  - ingredient: mayonnaise
+    quantity: 1
+    unit: cup
+  - ingredient: lemon-juice
+    quantity: 1
+    unit: tablespoon
+  - ingredient: salt
+    quantity: 1
+    unit: teaspoon
+  - ingredient: pepper
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: green-bell-peppers
+    quantity: 1
+    unit: cup
+    preparation: chopped
+  - ingredient: celery
+    quantity: 1.5
+    unit: cup
+    preparation: diced
+  - ingredient: carrots
+    quantity: 1.5
+    unit: cup
+    preparation: shredded
+directions:
+  - Cook elbow macaroni as directed, rinse with cold water, drain and chill.
+  - Mix first four ingredients (not macaroni).
+  - Combine all ingredients with macaroni.
+  - Chill thoroughly.
+notes: "For 2 pounds of macaroni, the vegetables are equivalent to: 1 large stalk of celery (minus core), 1 1/2 pounds carrots, 3 large bell peppers (4 medium).  2 cups of mayonnaise is approx. 1/2 of a quart jar."

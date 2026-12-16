@@ -1,0 +1,54 @@
+id: 395abd27-4adc-4f18-b814-33d871e47d3d
+title: Pumpkin Muffins
+categories:
+  - Quick Breads and Muffins
+servings: 6
+image: pumpkin-muffins.jpg
+imageCredit:
+  - Freeimage_1605 via Pixabay
+ingredients:
+  - ingredient: flour
+    quantity: 1.5
+    unit: cup
+  - ingredient: baking-powder
+    quantity: 2
+    unit: teaspoon
+  - ingredient: salt
+    quantity: 0.75
+    unit: teaspoon
+  - ingredient: sugar
+    quantity: 0.5
+    unit: cup
+  - ingredient: cinnamon
+    quantity: 0.5
+    unit: teaspoon
+  - ingredient: nutmeg
+    quantity: 0.5
+    unit: teaspoon
+  - ingredient: butter
+    quantity: 0.25
+    unit: cup
+  - ingredient: raisins
+    quantity: 0.5
+    unit: cup
+  - ingredient: egg
+    quantity: 1
+    unit: egg
+    preparation: beaten
+  - ingredient: pumpkin-puree
+    quantity: 0.5
+    unit: puree
+    text: 1/2 pumpkin puree
+  - ingredient: milk
+    quantity: 0.5
+    unit: cup
+  - ingredient: sugar
+    text: sugar
+directions:
+  - Sift together flour, baking powder, salt, sugar, cinnamon, and nutmeg.
+  - Cut in butter and add raisins.
+  - Stir to coat raisins.
+  - In another mixing bowl combine beaten egg with pumpkin, and milk.
+  - Add pumpkin mixture to flour mixture and mix only to combine.
+  - Fill greased muffin pans 2/3 full and sprinkle with 1/4 teaspoon sugar over each muffin.
+  - Bake in a preheated 400° oven 20 to 22 minutes.

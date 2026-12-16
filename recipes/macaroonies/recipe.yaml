@@ -1,0 +1,51 @@
+id: 0dab59f1-6550-4a02-977f-028f12244638
+title: Macaroonies
+categories:
+  - Desserts
+servings: 12
+image: macaroonies.jpg
+imageCredit:
+  - rawpixel (CC0)
+ingredients:
+  - ingredient: egg
+    quantity: 2
+    unit: egg
+  - ingredient: salt
+    quantity: 0.125
+    unit: teaspoon
+  - ingredient: sugar
+    quantity: 0.75
+    unit: cup
+  - ingredient: flour
+    quantity: 0.5
+    unit: cup
+  - ingredient: butter
+    quantity: 1
+    unit: tablespoon
+    preparation: melted
+  - ingredient: coconut
+    quantity: 2
+    unit: cup
+    preparation: flaked
+  - ingredient: semisweet-chocolate-chips
+    quantity: 6
+    unit: ounce
+    quantityNote: 1 package
+  - ingredient: lemon-rind
+    quantity: 1
+    unit: teaspoon
+    preparation: grated
+    or:
+      - ingredient: orange
+    text: 1 teaspoon lemon rind grated (or orange)
+  - ingredient: vanilla
+    quantity: 1
+    unit: teaspoon
+directions:
+  - Beat eggs and salt until foamy.
+  - Gradually add sugar; continue beating until thick and ivory colored, 5 to 7 minutes.
+  - Fold in flour and butter.
+  - Stir in coconut, chocolate chips, lemon rind, and vanilla.
+  - Drop dough by rounded teaspoonfuls onto lightly greased and floured cookie sheets.
+  - Bake at 325° for 12 to 15 minutes until delicately browned.
+  - Cool 1 minute; remove from cookie sheet.

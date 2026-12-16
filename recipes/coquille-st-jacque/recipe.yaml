@@ -1,0 +1,52 @@
+id: fa436bee-4cef-433b-be92-229c59310aac
+title: Coquille St. Jacque
+categories:
+  - Seafood
+servings: 4
+image: coquille-st-jacque.jpg
+imageCredit:
+  - redonefaryat via Pixabay
+ingredients:
+  - ingredient: scallops-and-big-scallops
+    quantity: 1
+    unit: pound
+    preparation: washed drained cut
+  - ingredient: crab-meat
+    quantity: 6
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: mushrooms
+    quantity: 4
+    unit: ounce
+    quantityNote: 1 can
+    preparation: sliced
+    or:
+      - ingredient: button
+    text: 1 4 oz. can mushrooms sliced or button
+  - ingredient: cream-mushroom-soup-undiluted
+    quantity: 10.75
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: garlic
+    quantity: 1
+    unit: tablespoon
+    preparation: minced
+    text: 1 tablespoon garlic minced or crushed
+  - ingredient: white-wine
+    quantity: 0.5
+    unit: cup
+    or:
+      - ingredient: dry-vermouth
+  - ingredient: lemon-juice
+    quantity: 1
+    unit: tablespoon
+  - ingredient: salt-and-pepper
+    unit: to taste
+    text: salt and pepper to taste
+directions:
+  - About 2 hours before cooking (or longer), marinate scallops in white wine, lemon juice, garlic, salt and pepper and refrigerate.
+  - PAM a skillet well, when hot, add scallops, cream of mushroom soup with marinade.
+  - Stir well and cook a few minutes. Continue cooking until scallops are done.
+  - Add mushrooms and crab meat and cook until bubbly and heated thru.
+  - Serve immediately.
+  - May be served over a bed of rice or spaghetti.

@@ -1,0 +1,44 @@
+id: cde2b4b3-9895-46bb-905b-c73bddc4e5ee
+title: Delma's Spicy Meatballs
+categories:
+  - Meats
+servings: 1
+image: delmas-spicy-meatballs.jpg
+imageCredit:
+  - Kim Siever via Flickr (CC0)
+ingredients:
+  - ingredient: italian-bread-crumbs-moistened
+    quantity: 1
+    unit: cup
+  - ingredient: parsley
+    quantity: 1
+    unit: tablespoon
+  - ingredient: salt
+    quantity: 1
+    unit: teaspoon
+  - ingredient: pepper
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: garlic-powder-depending-on
+    quantityRange:
+      min: 0.25
+      max: 0.5
+    unit: teaspoon
+  - ingredient: egg-water
+    quantity: 1
+    unit: water
+    preparation: slightly beaten
+    text: 1 egg  slightly beaten with 1 tablespoon water
+  - ingredient: italian-seasoning
+    quantity: 1
+    unit: teaspoon
+  - ingredient: parmesan-cheese-romano-may-be-used-also
+    quantity: 0.3333333333333333
+    unit: cup
+    preparation: grated
+directions:
+  - Thoroughly mix above ingredients with hands until blended.
+  - Pam cookie sheet lined with aluminum foil.
+  - Place meatballs on sheet and bake at 400° for 20 minutes or until browned.
+  - Makes 12 - 3 oz. ball per pound of meat.
+notes: "For every pound of chop meat, add:"

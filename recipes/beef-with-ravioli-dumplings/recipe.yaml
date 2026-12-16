@@ -1,0 +1,65 @@
+id: 95cc92bf-6a89-466b-ad2b-26f325e01920
+title: Beef with Ravioli Dumplings
+categories:
+  - Meats
+servings: 1
+image: beef-with-ravioli-dumplings.jpg
+imageCredit:
+  - Hansuan_Fabregas via Pixabay
+ingredients:
+  - ingredient: flour
+    quantity: 3
+    unit: tablespoon
+  - ingredient: salt
+    quantity: 1
+    unit: teaspoon
+  - ingredient: pepper
+    quantity: 1
+    unit: dash
+    text: dash pepper
+  - ingredient: stew-meat
+    quantity: 1
+    unit: pound
+    preparation: cubed
+    text: 1 pound stew meat cubed
+  - ingredient: oil
+    quantity: 2
+    unit: tablespoon
+  - ingredient: onions
+    quantity: 0.25
+    unit: cup
+    preparation: chopped
+  - ingredient: garlic
+    quantity: 1
+    unit: clove
+    preparation: minced
+  - ingredient: oregano
+    quantity: 0.5
+    unit: teaspoon
+    preparation: crushed
+  - ingredient: peas
+    quantity: 10
+    unit: ounce
+    quantityNote: 1 package
+    preparation: frozen
+  - ingredient: beef
+    quantity: 15
+    unit: ounce
+    quantityNote: 1 can
+    or:
+      - ingredient: cheese-ravioli-sauce
+  - ingredient: parsley-snipped
+    quantity: 2
+    unit: tablespoon
+directions:
+  - Combine flour, salt and pepper. Coat beef cubes.
+  - Brown.
+  - Add onion, garlic, and oregano.
+  - Cook until onion is tender but not brown.
+  - Transfer to crock pot.
+  - Add 1 cup water.
+  - Cover.
+  - Cook on low for 8 to 10 hours.
+  - Rinse peas under hot water.
+  - Stir into beef mixture along with ravioli and parsley.
+  - Cook 30 minutes longer on high.

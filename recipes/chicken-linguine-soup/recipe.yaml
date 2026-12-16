@@ -1,0 +1,48 @@
+id: 67067da3-a2f5-4300-865c-27bb50748bb0
+title: Chicken-Linguine Soup
+categories:
+  - Soups
+servings: 4
+image: chicken-linguine-soup.jpg
+imageCredit:
+  - mygraphx via Pixabay
+ingredients:
+  - ingredient: chicken
+    quantity: 2.5
+    unit: cup
+    preparation: cooked chopped
+  - ingredient: carrots-bia
+    quantity: 2
+    unit: bia
+    preparation: thin cut
+  - ingredient: sherry
+    quantity: 2
+    unit: tablespoon
+  - ingredient: soy-sauce
+    quantity: 2
+    unit: tablespoon
+  - ingredient: ginger
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: pepper
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: chicken-broth
+    quantity: 6
+    unit: cup
+  - ingredient: linguine-broken-pieces
+    quantity: 2
+    unit: ounce
+    text: 2 ounces linguine broken into pieces
+  - ingredient: pea-pods
+    quantity: 6
+    unit: ounce
+    quantityNote: 1 package
+    preparation: frozen
+directions:
+  - Combine first seven ingredients.
+  - Cook on low 9 to 11 hours (or high 4 to 6 hours).
+  - Stir in linguine.
+  - Cover and cook on high for 1 hour more.
+  - Before serving, stir in thawed pea pods.
+notes: crock pot recipe

@@ -1,0 +1,46 @@
+id: fd1cb2cb-a8ff-49b9-b2b6-db319a19f67b
+title: Zucchini Bread
+categories:
+  - Quick Breads and Muffins
+servings: 16
+image: zucchini-bread.jpg
+imageCredit:
+  - whatkatiesbaking via Pixabay
+ingredients:
+  - ingredient: bisquick-baking-mix
+    quantity: 2
+    unit: cup
+  - ingredient: zucchini
+    quantity: 1.5
+    unit: cup
+    preparation: shredded
+  - ingredient: sugar
+    quantity: 0.75
+    unit: cup
+  - ingredient: vegetable-oil
+    quantity: 0.25
+    unit: cup
+  - ingredient: egg
+    quantity: 3
+    unit: egg
+  - ingredient: vanilla
+    quantity: 1
+    unit: teaspoon
+  - ingredient: cinnamon
+    quantity: 2
+    unit: teaspoon
+    preparation: ground
+  - ingredient: nutmeg
+    quantity: 1
+    unit: teaspoon
+    preparation: ground
+  - ingredient: walnuts
+    quantity: 0.5
+    unit: cup
+    preparation: chopped
+directions:
+  - Preheat oven to 350°. Grease bottom only of 9x5x3" loaf pan.
+  - Combine all ingredients and mix on low speed of an electric mixer for 30 seconds, then on medium speed for 1 minute.
+  - Bake until wooden pick inserted in center comes our clean, about 50 to 55 minutes.
+  - Cool completely before slicing.
+  - Makes 16 servings.

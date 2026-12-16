@@ -1,0 +1,30 @@
+id: 7b42ed4a-48eb-42cc-ad80-0218ff8d152f
+title: Marshmallow Treats
+categories:
+  - Desserts
+servings: 12
+image: marshmallow-treats.jpg
+imageCredit:
+  - WikimediaImages via Pixabay
+ingredients:
+  - ingredient: marshmallows-about
+    quantityRange:
+      min: 6
+      max: 10
+    unit: ounce
+    text: 6 to 10 ounces marshmallows (about 40) or 4 cups miniature marshmallows
+  - ingredient: butter
+    quantity: 0.25
+    unit: cup
+    or:
+      - ingredient: margarine
+  - ingredient: rice-krispies-cereal
+    quantity: 5
+    unit: cup
+directions:
+  - Melt butter in 3 quart saucepan.
+  - Add marshmallows and cook over low heat, stirring constantly, until marshmallows are melted and mixture is syrupy.
+  - Remove from heat.
+  - Add rice krispies and stir until well coated.
+  - Press warm mixture evenly and firmly into buttered 13x9-inch pan.
+  - Cut into squares when cool.

@@ -1,0 +1,33 @@
+id: f4b8a612-4c3b-4c92-8fc0-66149dfc642c
+title: Carrot Tsimmes
+categories:
+  - Vegetables
+servings: 8
+image: carrot-tsimmes.jpg
+imageCredit:
+  - rawpixel (CC0)
+ingredients:
+  - ingredient: carrots
+    quantity: 2
+    unit: pound
+  - ingredient: yams
+    quantityRange:
+      min: 2
+      max: 3
+    unit: pound
+    preparation: canned drained
+  - ingredient: honey-start
+    unit: to taste
+    text: honey  to taste, start with 1/4 cup
+  - ingredient: some-recipes-call
+    preparation: for a little lemon juice and butter
+    text: some recipes call for a little lemon juice and butter
+directions:
+  - Clean, cut and boil carrots in salted water until tender.
+  - Drain.
+  - Beat with mixer (will be lumpy).
+  - Add sweet potatoes and continue beating.
+  - Add honey to taste.
+  - Stir in raisins.
+  - Serve hot.
+  - Enjoy!

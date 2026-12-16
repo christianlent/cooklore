@@ -1,0 +1,46 @@
+id: 2dbc1c92-dbdf-445e-9459-7e1a14f4086c
+title: New England Clam Chowder Quiche
+categories:
+  - Seafood
+servings: 1
+image: new-england-clam-chowder-quiche.jpg
+imageCredit:
+  - Kim Siever via Flickr (CC0)
+ingredients:
+  - ingredient: new-england-clam-chowder
+    quantity: 10.75
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: onion
+    quantity: 0.5
+    unit: onion
+    preparation: chopped fine
+  - ingredient: sour-cream
+    quantity: 0.5
+    unit: cup
+  - ingredient: egg
+    quantity: 4
+    unit: egg
+    preparation: slightly beaten
+  - ingredient: oregano
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: american-cheese
+    quantityRange:
+      min: 4
+      max: 5
+    unit: slice
+  - ingredient: pie-shell
+    quantity: 1
+    unit: shell
+    preparation: unbaked
+    text: 1 unbaked pie shell
+directions:
+  - Preheat oven to 400°.
+  - Mix first 5 ingredients.
+  - Pour half of mixture into pie shell and layer the American cheese on top.
+  - Then pour in the remaining batter.
+  - Bake at 400° for 15 minutes.
+  - Reduce heat to 350° and bake for another 45-55 minutes or until center is firm and golden brown.
+  - Serve with a salad and a side of rice for a great meal.
+  - Replace eggs with egg beaters for a lower fat, low cholesterol meal.

@@ -1,0 +1,63 @@
+id: b6661f5a-c966-4c11-b32c-3d70b938bb3f
+title: Crock pot Beef
+categories:
+  - Meats
+servings: 8
+image: crock-pot-beef.jpg
+imageCredit:
+  - dipakpatel_in via Pixabay
+ingredients:
+  - ingredient: chuck-roast
+    quantityRange:
+      min: 3
+      max: 4
+    unit: pound
+    or:
+      - ingredient: stew-beef
+  - ingredient: onion-soup-mix
+    quantity: 2
+    unit: envelope
+  - ingredient: burgundy-wine
+    quantity: 2
+    unit: cup
+  - ingredient: broth
+    quantity: 2
+    unit: cup
+    text: 2 cups broth or 2 cups water plus two bouillon cubes
+  - ingredient: peppers-discard-seed
+    quantity: 2
+    unit: seed
+    preparation: dried hot crushed
+  - ingredient: garlic
+    quantity: 4
+    unit: clove
+  - ingredient: onion
+    quantity: 1
+    unit: onion
+    preparation: minced
+  - ingredient: virgin-olive-oil
+    quantity: 2
+    unit: tablespoon
+  - ingredient: cornstarch
+    quantity: 2
+    unit: tablespoon
+  - ingredient: water
+    quantity: 2
+    unit: tablespoon
+  - ingredient: gravy-master
+    quantity: 2
+    unit: teaspoon
+    text: 2 teaspoons Gravy Master
+directions:
+  - If you prefer, you can brown the roast or stew beef before adding to the crock pot.
+  - I don't find it necessary. Saute onion, garlic and hot pepper in olive oil.
+  - Add wine, broth, and onion soup mix. Bring to a boil.
+  - Put roast in crock pot, and pour mixture on top.
+  - Cook 4 to 6 hours on high, or 8 to 10 hours on low.
+  - Thicken sauce with cornstarch and add Gravy Master.
+  - Serve with noodles, rice, or potatoes.
+  - "Optional #1:"
+  - 1 lb. baby carrots 16 oz. bag frozen peas (add during the last 10 minutes of cooking)
+  - "Option #2:"
+  - Add 4 to 5 pounds potatoes, quartered (In addition to the carrots and peas)
+notes: This recipe is very versatile, and is different every time we make it.

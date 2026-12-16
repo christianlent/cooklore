@@ -1,0 +1,84 @@
+id: e9683c69-beb1-4512-baae-131b7bd4dbd1
+title: Beef Paprikish
+categories:
+  - Meats
+servings: 6
+image: beef-paprikish.jpg
+imageCredit:
+  - RitaE via Pixabay
+ingredients:
+  - ingredient: chuck-roast
+    quantity: 2
+    unit: pound
+    or:
+      - ingredient: steak-bite-size-pieces
+        preparation: cut
+    text: 2 pounds chuck roast or steak, cut into bite size pieces.
+  - ingredient: tomatoes
+    quantity: 28
+    unit: ounce
+    quantityNote: 1 can
+    preparation: crushed
+  - ingredient: oil
+    quantity: 1
+    unit: tablespoon
+  - ingredient: celery-and-leaves
+    quantity: 3
+    unit: stalk
+    preparation: sliced
+  - ingredient: onion
+    quantity: 2
+    unit: onion
+    preparation: sliced thin
+  - ingredient: water
+    quantity: 0.5
+    unit: cup
+  - ingredient: wine
+    quantity: 0.5
+    unit: cup
+  - ingredient: garlic
+    quantity: 1
+    unit: clove
+    text: 1 clove garlic or 1/2 teaspoon minced
+  - ingredient: parsley
+    quantity: 3
+    unit: tablespoon
+    preparation: dried
+    text: 3 tablespoons parsley dried or fresh
+  - ingredient: worcestershire-sauce
+    quantity: 2
+    unit: tablespoon
+  - ingredient: paprika
+    quantityRange:
+      min: 1
+      max: 2
+    unit: teaspoon
+  - ingredient: prepared-mustard
+    quantity: 1
+    unit: teaspoon
+  - ingredient: salt
+    quantity: 2
+    unit: teaspoon
+  - ingredient: pepper
+    quantity: 0.5
+    unit: teaspoon
+  - ingredient: plain-yogurt
+    quantity: 0.5
+    unit: cup
+    or:
+      - ingredient: low-fat-sour-cream
+  - ingredient: noodles-until-barely-limp
+    quantity: 0.5
+    unit: pound
+    preparation: cooked
+directions:
+  - Pam pressure cooker.
+  - Heat pot with oil.
+  - Brown meat.
+  - Add the rest of the ingredients except noodles and sour cream or yogurt.
+  - Cook for 12 minutes.
+  - Bring pressure down quickly.
+  - Bring fluid back to a boil, add noodles and cook until barely tender.
+  - Remove from heat and add sour cream or yogurt.
+  - Serve immediately.
+notes: (or veal)

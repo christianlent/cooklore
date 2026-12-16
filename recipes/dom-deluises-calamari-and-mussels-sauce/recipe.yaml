@@ -1,0 +1,72 @@
+id: 9c07d0e1-8911-4afc-bc9c-8fa46ae0eb37
+title: Dom DeLuise's Calamari and Mussels Sauce
+categories:
+  - Seafood
+servings: 20
+image: dom-deluises-calamari-and-mussels-sauce.jpg
+imageCredit:
+  - MatteoPhotoPro2020 via Pixabay
+ingredients:
+  - ingredient: mussels-shells
+    quantity: 3
+    unit: pound
+    text: 3 pounds mussels in shells
+  - ingredient: calamari-and-grippa-brand
+    quantity: 3
+    unit: pound
+    preparation: sliced cleaned
+    text: 3 pounds calamari sliced and cleaned (Grippa brand)
+  - ingredient: burgundy-wine
+    quantity: 1
+    unit: cup
+  - ingredient: onion
+    quantity: 1
+    unit: onion
+    preparation: chopped
+  - ingredient: garlic
+    quantityRange:
+      min: 8
+      max: 10
+    unit: clove
+    preparation: minced
+  - ingredient: olive-oil
+    quantity: 0.5
+    unit: cup
+  - ingredient: tomatoes
+    quantity: 112
+    unit: ounce
+    quantityNote: 4 cans
+    preparation: crushed
+    text: 4 28 oz. cans crushed tomatoes
+  - ingredient: oregano
+    quantity: 1
+    unit: teaspoon
+  - ingredient: basil
+    quantity: 3
+    unit: teaspoon
+  - ingredient: parsley
+    quantityRange:
+      min: 3
+      max: 4
+    unit: tablespoon
+  - ingredient: salt
+    quantity: 1
+    unit: teaspoon
+  - ingredient: black-pepper
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: red-pepper
+    unit: to taste
+    text: red pepper to taste
+  - ingredient: linguini
+    quantity: 2
+    unit: pound
+    text: 2 pounds linguini
+directions:
+  - Clean mussels and cut up calamari.
+  - Saute onion and garlic in olive oil.
+  - Add all ingredients except fish.
+  - Cook 20 to 30 minutes, or until cooked to taste.
+  - Add more hot pepper (if desired).
+  - Add calamari and mussels and cook 5 minutes more (or until calamari are tender).
+notes: This is my variation of Dom DeLuise's recipe

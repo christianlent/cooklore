@@ -1,0 +1,29 @@
+id: 49ab39ad-614b-4cfa-88b5-ba3a94718efb
+title: Swiss Steak
+categories:
+  - Meats
+servings: 6
+image: swiss-steak.jpg
+imageCredit:
+  - Hans via Pixabay
+ingredients:
+  - ingredient: flour
+    quantity: 0.25
+    unit: cup
+  - ingredient: round-steaks
+    quantity: 1.5
+    unit: pound
+  - ingredient: campbells-onion-soup
+    quantity: 10.75
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: sour-cream
+    quantity: 0.5
+    unit: cup
+    preparation: optional
+directions:
+  - Pound flour into the round steak.
+  - Brown both sides in shortening in a heavy skillet.
+  - Pour in 1 can Campbell's onion soup (add the sour cream if you like).
+  - Cover.
+  - Cook over low heat for about 1 hour or until meat is tender.

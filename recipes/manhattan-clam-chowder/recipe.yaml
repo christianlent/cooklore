@@ -1,0 +1,43 @@
+id: 0e1ef1dc-38ee-4370-a949-c4b34455ffe6
+title: Manhattan Clam Chowder
+categories:
+  - Soups
+servings: 8
+image: manhattan-clam-chowder.jpg
+imageCredit:
+  - rawpixel (CC0)
+ingredients:
+  - ingredient: chowder-clam
+    quantity: 24
+    unit: clam
+  - ingredient: salt-pork
+    quantity: 1
+    unit: pound
+  - ingredient: potato
+    quantity: 12
+    unit: potato
+  - ingredient: carrot
+    quantity: 12
+    unit: carrot
+  - ingredient: onion
+    quantity: 4
+    unit: onion
+  - ingredient: whole-tomatoes
+    quantity: 28
+    unit: ounce
+    quantityNote: 1 can
+    preparation: canned
+  - ingredient: thyme
+    unit: to taste
+    or:
+      - ingredient: oregano
+    text: thyme or oregano to taste
+  - ingredient: salt-and-pepper
+    unit: to taste
+    text: salt and pepper to taste
+directions:
+  - Open clams and save juice.
+  - Strain through a handkerchief to remove sand.
+  - Grind the clams.
+  - Cook everything except the ground clams in the clam juice, adding as much water as needed to cover.
+  - After vegetables have cooked, add clams and only heat through or the clams will be tough.

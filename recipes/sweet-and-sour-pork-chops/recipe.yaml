@@ -1,0 +1,50 @@
+id: 3c9d5b63-a19d-42a6-adad-4745ce3c21bf
+title: Sweet and Sour Pork Chops
+categories:
+  - Meats
+servings: 4
+image: sweet-and-sour-pork-chops.jpg
+imageCredit:
+  - cegoh via Pixabay
+ingredients:
+  - ingredient: pork-chops-about
+    quantity: 4
+    unit: about
+    text: 4 pork chops about 1 pound
+  - ingredient: condensed-beef-broth
+    quantity: 10.75
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: pineapple-chunks
+    quantity: 0.5
+    unit: cup
+    preparation: drained
+  - ingredient: green-bell-peppers
+    quantity: 0.25
+    unit: cup
+    preparation: chopped
+  - ingredient: ketchup
+    quantity: 0.25
+    unit: cup
+  - ingredient: wine-vinegar
+    quantity: 2
+    unit: tablespoon
+  - ingredient: brown-sugar
+    quantity: 1
+    unit: tablespoon
+  - ingredient: soy-sauce
+    quantity: 1
+    unit: tablespoon
+  - ingredient: dry-mustard
+    quantity: 0.5
+    unit: teaspoon
+directions:
+  - Brown chops on both sides; pour off drippings.
+  - Combine remaining ingredients.
+  - Pour over chops.
+  - Cook uncovered, 45 minutes or until tender.
+  - Spoon sauce over chops often.
+  - Remove chops.
+  - Cook sauce until thickened.
+  - Serve over chops.
+notes: from Campbell's "Cooking with Soup"

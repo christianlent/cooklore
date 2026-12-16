@@ -1,0 +1,37 @@
+id: e3ed99f4-99b7-4164-8618-5be39e3dd558
+title: Turkey or Chicken Salad
+categories:
+  - Salads and Dressings
+servings: 6
+image: turkey-or-chicken-salad.jpg
+imageCredit:
+  - rawpixel (CC0)
+ingredients:
+  - ingredient: turkey
+    quantity: 4
+    unit: cup
+    or:
+      - ingredient: chicken
+        preparation: cooked
+  - ingredient: celery
+    quantityRange:
+      min: 3
+      max: 4
+    unit: stalk
+    preparation: minced
+  - ingredient: onion
+    quantity: 1
+    unit: onion
+    preparation: minced
+  - ingredient: mayonnaise
+    quantity: 0.5
+    unit: cup
+  - ingredient: salt-and-white-pepper
+    unit: to taste
+    text: salt and white pepper to taste
+directions:
+  - Place chunks of turkey in food processor.
+  - Process until coarsely chopped.
+  - Add celery, onion, and salt and pepper.
+  - Add mayonnaise until right consistency.
+  - Test for salt..

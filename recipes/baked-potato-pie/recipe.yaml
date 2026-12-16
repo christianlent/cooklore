@@ -1,0 +1,45 @@
+id: 54845a06-4a7f-4c89-be96-c61aba58cc6b
+title: Baked Potato Pie
+categories:
+  - Vegetables
+servings: 6
+image: baked-potato-pie.jpg
+imageCredit:
+  - RitaE via Pixabay
+ingredients:
+  - ingredient: potato
+    quantity: 6
+    unit: potato
+  - ingredient: egg
+    quantity: 2
+    unit: egg
+  - ingredient: bread-crumbs
+    quantity: 0.5
+    unit: cup
+  - ingredient: milk
+    quantity: 2
+    unit: cup
+  - ingredient: butter
+    quantity: 2
+    unit: tablespoon
+  - ingredient: onion
+    quantity: 1
+    unit: onion
+    preparation: finely chopped
+  - ingredient: parsley
+    quantity: 1
+    unit: tablespoon
+    preparation: minced
+  - ingredient: salt
+    quantity: 1
+    unit: tablespoon
+  - ingredient: pepper
+    quantity: 0.25
+    unit: teaspoon
+directions:
+  - Boil potatoes and mash.
+  - Brown the onion in butter, add bread crumbs to browned onion.
+  - Mix this with eggs, parsley, salt and pepper, and add to the potatoes.
+  - Heat milk and add gradually in small amounts to the mixture while stirring.
+  - (Mixture will be thin).
+  - Put into a casserole and bake 30 minutes at 400°.

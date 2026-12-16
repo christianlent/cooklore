@@ -1,0 +1,37 @@
+id: ae12d35e-731f-431e-a8cd-df1c938f659e
+title: Wheat Muffins
+categories:
+  - Quick Breads and Muffins
+servings: 1
+image: wheat-muffins.jpg
+imageCredit:
+  - ponce_photography via Pixabay
+ingredients:
+  - ingredient: flour
+    quantity: 2
+    unit: cup
+  - ingredient: salt
+    quantity: 1
+    unit: teaspoon
+  - ingredient: baking-powder
+    quantity: 4
+    unit: teaspoon
+  - ingredient: sugar
+    quantity: 2
+    unit: tablespoon
+  - ingredient: shortening
+    quantity: 3
+    unit: tablespoon
+  - ingredient: milk
+    quantity: 1
+    unit: cup
+  - ingredient: egg
+    quantity: 1
+    unit: egg
+directions:
+  - Sift dry ingredients.
+  - Mix milk, beaten egg and shortening.
+  - Combine the 2 mixtures.
+  - Stir only until the flour mixture is moistened.
+  - Pour into lined cupcake pans.
+  - Bake 15 to 20 minutes in a 450° oven.

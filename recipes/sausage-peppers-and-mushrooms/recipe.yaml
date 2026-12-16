@@ -1,0 +1,40 @@
+id: a5da14d8-0411-4659-b422-d22b4b597fe8
+title: Sausage, Peppers and Mushrooms
+categories:
+  - Meats
+servings: 6
+image: sausage-peppers-and-mushrooms.jpg
+imageCredit:
+  - forwimuwi73 via Pixabay
+ingredients:
+  - ingredient: italian-sausage-sweet
+    quantity: 3
+    unit: pound
+  - ingredient: red-and-green-bell-peppers-mixed
+    quantity: 4
+    unit: pound
+    preparation: sliced
+  - ingredient: olive-oil
+    quantity: 0.25
+    unit: cup
+  - ingredient: garlic-half
+    quantity: 1
+    unit: clove
+    preparation: cut
+  - ingredient: parsley
+    quantity: 1
+    unit: teaspoon
+  - ingredient: salt-and-pepper
+    text: salt and pepper
+  - ingredient: mushrooms
+    quantity: 24
+    unit: ounce
+    quantityNote: 3 cans
+    text: 3 8 oz. cans mushrooms (or 1 lb. fresh, sliced)
+directions:
+  - In skillet place sausage and about 1/2" of water.
+  - Bring to a boil and cook over high heat until water evaporates.
+  - Lower heat and allow sausages to brown, turning frequently.
+  - Drain off fat and discard.
+  - Meanwhile, in second skillet, place sliced peppers in heated oil, along with garlic, parsley, salt and pepper and cook over medium heat until tender.
+  - Mix peppers with the sausage, and mushrooms and cook together for 5 to 10 minutes.

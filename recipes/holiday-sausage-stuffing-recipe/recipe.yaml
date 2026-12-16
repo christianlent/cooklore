@@ -1,0 +1,65 @@
+id: 52c8992e-144f-466f-8740-105b11b7b1b5
+title: Holiday Sausage Stuffing Recipe
+categories:
+  - Poultry
+servings: 6
+image: holiday-sausage-stuffing-recipe.jpg
+imageCredit:
+  - LesleyNegus via Pixabay
+ingredients:
+  - ingredient: stuffing-cubes-herb-flavored
+    quantity: 16
+    unit: ounce
+    quantityNote: 1 package
+    text: 1 16 oz. package stuffing cubes herb flavored
+  - ingredient: pork-sausages-roll-sage
+    quantity: 1
+    unit: pound
+    or:
+      - ingredient: country-flavor
+    text: 1 pound pork sausages roll package, sage or country flavor
+  - ingredient: butter
+    quantity: 1
+    unit: cup
+    preparation: for stuffing - 1/4 cup for basting turkey
+    text: 1 cup butter (3/4 cup for stuffing - 1/4 cup for basting turkey)
+  - ingredient: celery
+    quantity: 2
+    unit: cup
+    preparation: chopped
+  - ingredient: onions
+    quantity: 2
+    unit: cup
+    preparation: chopped
+  - ingredient: parsley
+    quantity: 2
+    unit: tablespoon
+    preparation: fresh minced
+  - ingredient: egg
+    quantity: 2
+    unit: egg
+    preparation: slightly beaten
+  - ingredient: chicken-bouillon
+    quantity: 2
+    unit: cup
+    or:
+      - ingredient: turkey-stock
+  - ingredient: pecans
+    quantity: 1
+    unit: cup
+    preparation: coarsely chopped
+  - ingredient: apples-and
+    quantityRange:
+      min: 1
+      max: 2
+    unit: and
+    preparation: peeled chopped optional
+    text: 1 to 2 apples  peeled and chopped (optional)
+directions:
+  - Saute celery, onion and parsley in 3/4 cup butter or margarine.
+  - Cook sausage, drain, and add to celery mixture.
+  - Mix stuffing mix, stock and eggs.
+  - Toss lightly until ingredients are completely moistened.
+  - Spoon into neck and body cavity of an 18 to 24 pound turkey.
+  - Rub turkey with 1 tablespoon lemon juice and 1/4 cup of melted butter.
+  - Stuffing can also be baked separately in a covered casserole for 30 minutes at 350°.

@@ -1,0 +1,41 @@
+id: fa4cf9e4-2e58-4397-afdb-0dd19c837dea
+title: Freda's Salmon Loaf
+categories:
+  - Seafood
+servings: 6
+image: fredas-salmon-loaf.jpg
+imageCredit:
+  - U.S. Department of Agriculture via Flickr (public domain)
+ingredients:
+  - ingredient: salmon
+    quantity: 16
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: cream-mushroom-soup
+    quantity: 10.75
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: egg
+    quantity: 2
+    unit: egg
+    preparation: slightly beaten
+  - ingredient: bread-crumbs
+    quantity: 1.5
+    unit: cup
+  - ingredient: onions
+    quantity: 0.5
+    unit: cup
+    preparation: chopped
+    or:
+      - ingredient: blender
+        preparation: pureed
+    text: 1/2 cup onions chopped (or pureed in blender)
+  - ingredient: lemon-juice
+    quantity: 1
+    unit: tablespoon
+directions:
+  - Drain salmon, reserving 1/4 cup liquid.
+  - Pick over salmon; removing skin and bones.
+  - Flake salmon and combine with reserved liquid and remaining ingredients.
+  - Pack mixture into a 9x5x3 inch loaf pan sprayed with Pam.
+  - Bake at 375° for 60 minutes.

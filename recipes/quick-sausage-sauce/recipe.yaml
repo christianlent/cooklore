@@ -1,0 +1,38 @@
+id: d5e71c7a-ec12-4feb-ab81-73f25a17ed7a
+title: Quick Sausage Sauce
+categories:
+  - Pasta, Sauces, Rice, and Grains
+servings: 1
+image: quick-sausage-sauce.jpg
+imageCredit:
+  - sarahstierch via Flickr (CC0)
+ingredients:
+  - ingredient: italian-sausage
+    quantity: 6
+    unit: sausage
+    text: 6 Italian sausage
+  - ingredient: olive-oil
+    quantity: 2
+    unit: tablespoon
+  - ingredient: garlic
+    quantityRange:
+      min: 3
+      max: 6
+    unit: clove
+    preparation: crushed
+  - ingredient: red-wine
+    quantity: 0.25
+    unit: cup
+  - ingredient: spaghetti-sauce-not-marinara
+    quantity: 1
+    unit: large marinara
+    text: 1 large jar of spaghetti sauce (not marinara)
+  - ingredient: salt-pepper-and-red-pepper
+    unit: to taste
+    text: salt  pepper and red pepper to taste
+directions:
+  - Heat oil in pot and saute suasage.
+  - Add garlic and lightly brown.
+  - Add wine and sauce.
+  - Simmer 30 minutes.
+  - Serve.

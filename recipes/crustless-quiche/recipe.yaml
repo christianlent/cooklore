@@ -1,0 +1,45 @@
+id: 025f9c75-1a53-4adf-902e-20eef8f9d6f6
+title: Crustless Quiche
+categories:
+  - Breakfast Foods
+servings: 6
+image: crustless-quiche.jpg
+imageCredit:
+  - Pexels via Pixabay
+ingredients:
+  - ingredient: bacon
+    quantity: 8
+    unit: slice
+    preparation: cooked
+  - ingredient: swiss-cheese
+    quantity: 6
+    unit: ounce
+  - ingredient: durkee-onion-rings
+    quantity: 3
+    unit: ounce
+    quantityNote: 1 package
+  - ingredient: flour
+    quantity: 1
+    unit: tablespoon
+  - ingredient: pepper
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: salt
+    quantity: 0.75
+    unit: teaspoon
+  - ingredient: evaporated-milk
+    quantity: 12
+    unit: ounce
+    quantityNote: 1 can
+    or:
+      - ingredient: evaporated-skim-milk
+  - ingredient: egg
+    quantity: 4
+    unit: large egg
+directions:
+  - Spray 10" pan with Pam.
+  - Sprinkle crumbled bacon first, then crumbled onion rings and shredded cheddar cheese.
+  - Place rest of ingredients in blender and blend just until combined thoroughly.
+  - Pour gently into pie pan.
+  - Bake in 375° oven for 30 to 35 minutes or until knife inserted in the center is clean.
+  - Let stand 5 minutes and serve or reheat in microwave.

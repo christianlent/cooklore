@@ -1,0 +1,45 @@
+id: bbbba239-4a55-455b-bbf4-2bb69f8ab8e5
+title: Zucchini Pie II
+categories:
+  - Vegetables
+servings: 6
+image: zucchini-pie-ii.jpg
+imageCredit:
+  - U.S. Department of Agriculture via Flickr (public domain)
+ingredients:
+  - ingredient: zucchini-and
+    quantity: 3
+    unit: cup
+    preparation: peeled chopped
+  - ingredient: onion
+    quantity: 1
+    unit: small onion
+    preparation: chopped
+  - ingredient: egg
+    quantity: 4
+    unit: egg
+  - ingredient: oil
+    quantity: 0.5
+    unit: cup
+  - ingredient: parmesan-cheese
+    quantity: 0.5
+    unit: cup
+  - ingredient: bisquick-baking-mix
+    quantity: 1
+    unit: cup
+  - ingredient: salt
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: pepper
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: marjoram
+    quantity: 0.5
+    unit: teaspoon
+  - ingredient: parsley-flakes
+    quantity: 1
+    unit: teaspoon
+directions:
+  - Mix all together until well coated.
+  - Spread into buttered 13x9 baking dish.
+  - Bake at 350° 20-30 minutes.

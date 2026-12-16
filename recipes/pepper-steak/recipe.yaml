@@ -1,0 +1,51 @@
+id: b4b93a1f-c071-4d78-98bc-c602ea823be5
+title: Pepper Steak
+categories:
+  - Meats
+servings: 6
+image: pepper-steak.jpg
+imageCredit:
+  - Sunday133 via Pixabay
+ingredients:
+  - ingredient: round-steaks-strips
+    quantityRange:
+      min: 1.5
+      max: 2
+    unit: pound
+    preparation: thinly sliced cut
+  - ingredient: vegetable-oil
+    quantity: 0.25
+    unit: cup
+  - ingredient: tomatoes
+    quantity: 28
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: water
+    quantity: 0.75
+    unit: cup
+  - ingredient: onion
+    quantity: 2
+    unit: small onion
+    preparation: sliced
+  - ingredient: garlic
+    quantity: 0.25
+    unit: teaspoon
+    preparation: minced
+  - ingredient: gravy-mix
+    quantity: 1
+    unit: packet
+  - ingredient: worcestershire-sauce
+    quantity: 1.5
+    unit: teaspoon
+  - ingredient: green-bell-peppers-large-strip
+    quantity: 2
+    unit: strip
+    preparation: sliced
+  - ingredient: flour-salt-and-pepper
+    text: flour  salt and pepper
+directions:
+  - Brown floured meat in vegetable oil in pressure cooker.
+  - In a large bowl, mix together tomatoes (cut up), water, onions, garlic brown gravy mix, Worchestershire sauce, peppers, and salt and pepper to taste.
+  - Add mixture to browned meat and cook at 15 lbs. pressure for 10 minutes.
+  - Allow pressure to lower.
+  - Serve over rice (2 cups uncooked)

@@ -1,0 +1,30 @@
+id: ee7dfe0a-22fd-4e1b-a174-e971c853f7da
+title: Shrimply Divine Dip
+categories:
+  - Appetizers and Snacks
+servings: 1
+image: shrimply-divine-dip.jpg
+imageCredit:
+  - Anestiev via Pixabay
+ingredients:
+  - ingredient: cream-cheese
+    quantity: 3
+    unit: ounce
+    quantityNote: 1 package
+    preparation: softened
+  - ingredient: sour-cream
+    quantity: 1
+    unit: cup
+  - ingredient: lemon-juice
+    quantity: 2
+    unit: teaspoon
+  - ingredient: italian-salad-dressing-mix
+    quantity: 1
+    unit: package
+  - ingredient: cube-shrimp
+    quantity: 0.5
+    unit: shrimp
+    preparation: finely chopped
+directions:
+  - Blend cream cheese with remainder of ingredients.
+  - Chill at least 1 hour before serving.

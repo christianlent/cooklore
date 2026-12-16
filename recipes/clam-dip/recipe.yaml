@@ -1,0 +1,39 @@
+id: 3c47d963-54f2-4319-965f-f340a567a587
+title: Clam Dip
+categories:
+  - Appetizers and Snacks
+servings: 1
+image: clam-dip.jpg
+imageCredit:
+  - bhumann34 via Pixabay
+ingredients:
+  - ingredient: clams
+    quantity: 6.5
+    unit: ounce
+    quantityNote: 1 can
+    preparation: canned chopped
+  - ingredient: sour-cream
+    quantity: 1
+    unit: cup
+  - ingredient: onion
+    quantity: 1
+    unit: tablespoon
+    preparation: minced
+  - ingredient: salt
+    quantity: 0.5
+    unit: teaspoon
+  - ingredient: pepper
+    quantity: 1
+    unit: dash
+    text: dash pepper
+  - ingredient: garlic-powder
+    quantity: 1
+    unit: dash
+    text: dash garlic powder
+  - ingredient: worcestershire-sauce
+    quantity: 1
+    unit: teaspoon
+directions:
+  - Drain clams and combine with sour cream and remaining ingredients.
+  - Chill for 1/2 hour.
+  - Serve with crackers, chips or vegetable dippers.

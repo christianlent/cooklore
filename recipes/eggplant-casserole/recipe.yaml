@@ -1,0 +1,74 @@
+id: 85533cd2-40b7-4934-956a-cc1f4a1f1fd9
+title: Eggplant Casserole
+categories:
+  - Vegetables
+servings: 1
+image: eggplant-casserole.jpg
+imageCredit:
+  - lukinIgor via Pixabay
+ingredients:
+  - ingredient: eggplant-about
+    quantity: 1
+    unit: about
+    text: 1 eggplant  about 2 pounds
+  - ingredient: oil
+    quantity: 0.25
+    unit: cup
+  - ingredient: onion
+    quantity: 1
+    unit: large onion
+    preparation: minced
+  - ingredient: garlic
+    quantity: 2
+    unit: clove
+    preparation: minced
+  - ingredient: tomatoes-ripe
+    quantity: 4
+    unit: large ripe
+    or:
+      - ingredient: 1-28-35-whole-tomato
+        preparation: chopped
+    text: 4 large tomatoes (ripe) or 1-28-35 oz. can whole tomatoes, chopped
+  - ingredient: parsley
+    quantity: 1
+    unit: tablespoon
+  - ingredient: basil
+    quantity: 1
+    unit: tablespoon
+    preparation: dried
+  - ingredient: bay-leaf
+    quantity: 1
+    unit: leaf
+  - ingredient: salt
+    quantity: 1.5
+    unit: teaspoon
+  - ingredient: pepper
+    quantity: 0.5
+    unit: teaspoon
+  - ingredient: mozzarella-cheese
+    quantity: 0.5
+    unit: pound
+    preparation: cubed
+  - ingredient: parmesan-cheese
+    quantity: 0.5
+    unit: cup
+  - ingredient: bread-crumbs
+    quantityRange:
+      min: 0.5
+      max: 0.75
+    unit: cup
+  - ingredient: butter
+    quantity: 2
+    unit: tablespoon
+    or:
+      - ingredient: margarine
+        preparation: melted
+directions:
+  - Cut off ends of eggplant, but do not peel.
+  - Cut into 1" cubes.
+  - In large skillet or pot, heat oil and cook eggplant, onion and garlic for about 10 minutes.
+  - Add tomatoes, basil, parsley, bay leaf, salt and pepper, and cook for 10 more minutes or until desired doneness and tenderness.
+  - Butter 1 1/2 qt. casserole.
+  - Place in it half of the vegetable mixture, then half of the mozzarella, crumbs and Parmesan cheese.
+  - Add the rest of the vegetables and repeat with the rest of the cheeses and bread crumbs.
+  - Pour melted butter over all and bake 20 minutes or until bubbly in hot oven (350-400°)

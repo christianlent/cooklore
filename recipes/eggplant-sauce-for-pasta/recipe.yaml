@@ -1,0 +1,72 @@
+id: 4b4cf9cc-856f-42e9-9de4-f38f7cd49832
+title: Eggplant Sauce for Pasta
+categories:
+  - Pasta, Sauces, Rice, and Grains
+servings: 1
+image: eggplant-sauce-for-pasta.jpg
+imageCredit:
+  - rawpixel (CC0)
+ingredients:
+  - ingredient: eggplant-cube
+    quantity: 1
+    unit: large cube
+    preparation: cut
+    text: 1 large eggplant cut into 1" cubes
+  - ingredient: onion
+    quantity: 2
+    unit: onion
+    preparation: sliced
+  - ingredient: garlic
+    quantity: 2
+    unit: clove
+    preparation: minced
+  - ingredient: olive-oil
+    quantity: 1
+    unit: tablespoon
+  - ingredient: dry-white-wine
+    quantity: 0.3333333333333333
+    unit: cup
+  - ingredient: whole-tomatoes
+    quantity: 28
+    unit: ounce
+    quantityNote: 1 can
+    preparation: canned
+  - ingredient: tomato-sauce
+    quantity: 15
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: mushrooms
+    quantity: 0.5
+    unit: cup
+    preparation: fresh sliced
+  - ingredient: parmesan-cheese
+    quantity: 0.25
+    unit: cup
+  - ingredient: basil
+    quantity: 2
+    unit: teaspoon
+    preparation: fresh
+    text: 2 teaspoons basil fresh or dried
+  - ingredient: parsley
+    quantity: 2
+    unit: teaspoon
+  - ingredient: oregano
+    quantity: 2
+    unit: teaspoon
+  - ingredient: sugar
+    quantityRange:
+      min: 1
+      max: 2
+    unit: teaspoon
+    preparation: optional
+  - ingredient: salt-and-pepper
+    unit: to taste
+    text: salt and pepper to taste
+directions:
+  - Using a non-stick pan combine eggplant, onion, and garlic in olive oil and wine.
+  - Cook until eggplant is tender - about 1o minutes.
+  - Stir both cans of tomatoes into the pan. Mix in mushrooms, cheese, basil, oregano, and parsley.
+  - Break up tomatoes.
+  - Heat to boiling.
+  - Reduce heat and simmer about 45 minutes.
+notes: I would not use the sugar - instead grate a carrot.

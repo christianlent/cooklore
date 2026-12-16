@@ -1,0 +1,39 @@
+id: 94ad63d7-16e1-4a70-94f3-a0bc6a40fa26
+title: Quick and Zesty Chicken Barbecue Bites
+categories:
+  - Poultry
+servings: 4
+image: quick-and-zesty-chicken-barbecue-bites.jpg
+imageCredit:
+  - luckyhand2010 via Pixabay
+ingredients:
+  - ingredient: boneless-chicken-breast
+    quantity: 2
+    unit: breast
+    or:
+      - ingredient: boneless-thighs-bite-size-piece
+        preparation: cut
+    text: 2 boneless chicken breasts or boneless thighs, cut in bite size pieces
+  - ingredient: garlic-powder
+    quantity: 1
+    unit: teaspoon
+    text: 1 teaspoon garlic powder or 2 teaspoons chopped garlic
+  - ingredient: salt-and-pepper
+    unit: to taste
+    text: salt and pepper to taste
+  - ingredient: cayenne-pepper
+    or:
+      - ingredient: red-pepper
+        preparation: optional
+    text: cayenne pepper or red pepper (optional)
+  - ingredient: your-favorite-barbecue-sauce
+    quantity: 0.5
+    unit: cup
+directions:
+  - Pam a pan generously, heat and add chicken pieces.
+  - Sprinkle with garlic, salt and pepper.
+  - Brown.
+  - Add barbecue sauce and let simmer on low stirring very often, approx. 15 minutes.
+  - Keep adding water so that chicken won't burn, a little at a time.
+  - In the last few minutes (if you like that very browned barbecue look and flavor), don't add the water and let pieces brown.
+notes: (cooked in pan)

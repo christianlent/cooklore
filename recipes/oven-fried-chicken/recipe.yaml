@@ -1,0 +1,41 @@
+id: 6cac11a3-f276-42bc-b5ed-67728d11df11
+title: Oven-fried Chicken
+categories:
+  - Poultry
+servings: 6
+image: oven-fried-chicken.jpg
+imageCredit:
+  - Kyriaki_Digital via Pixabay
+ingredients:
+  - ingredient: margarine
+    quantity: 1
+    unit: tablespoon
+    or:
+      - ingredient: butter
+      - ingredient: butter-spray
+  - ingredient: bisquick-baking-mix
+    quantity: 1
+    unit: cup
+    or:
+      - ingredient: pancake-mix
+  - ingredient: paprika
+    quantity: 1.5
+    unit: teaspoon
+  - ingredient: salt
+    quantity: 1.25
+    unit: teaspoon
+  - ingredient: pepper
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: broiler-fryer-chicken
+    quantity: 1
+    unit: chicken
+    preparation: cut up
+directions:
+  - Heat oven to 425°.
+  - Melt margarine in oblong pan 13x9x2".
+  - Mix baking mix, paprika, salt and pepper; coat chicken by placing coating mixture in plastic bag.
+  - Place chicken, skin sides down, in pan.
+  - Bake uncovered 35 minutes.
+  - Turn; bake until done, about 20-30 minutes.
+notes: for low-fat chicken remove skin before coating.

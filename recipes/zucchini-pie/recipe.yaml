@@ -1,0 +1,41 @@
+id: 364da0a2-1a25-4959-9a36-95c7a838e583
+title: Zucchini Pie
+categories:
+  - Vegetables
+servings: 6
+image: zucchini-pie.jpg
+imageCredit:
+  - Holgi via Pixabay
+ingredients:
+  - ingredient: zucchini
+    quantity: 3
+    unit: cup
+    preparation: cut up
+  - ingredient: parmesan-cheese
+    quantity: 0.5
+    unit: cup
+    preparation: grated
+  - ingredient: onions
+    quantity: 0.5
+    unit: cup
+    preparation: finely chopped
+  - ingredient: oregano
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: garlic
+    quantity: 1
+    unit: clove
+    preparation: minced
+  - ingredient: oil
+    quantity: 0.5
+    unit: cup
+  - ingredient: egg
+    quantity: 4
+    unit: egg
+    preparation: lightly beaten
+  - ingredient: bisquick-baking-mix
+    quantity: 1
+    unit: cup
+directions:
+  - Put all in a casserole dish sprayed with Pam.
+  - Bake in a 350° oven for 1 hour.

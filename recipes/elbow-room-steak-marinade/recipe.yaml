@@ -1,0 +1,41 @@
+id: 7a47ff0f-3553-4e39-86b8-9a599dadcdef
+title: Elbow Room Steak Marinade
+categories:
+  - Sauces and Marinades
+servings: 1
+image: elbow-room-steak-marinade.jpg
+imageCredit:
+  - ReinhardThrainer via Pixabay
+ingredients:
+  - ingredient: soy-sauce
+    quantity: 1
+    unit: cup
+  - ingredient: onions-large
+    quantity: 2
+    unit: large
+    text: 2 onions  large
+  - ingredient: garlic
+    quantityRange:
+      min: 2
+      max: 4
+    unit: clove
+  - ingredient: seasoned-salt
+    quantity: 1
+    unit: teaspoon
+    or:
+      - ingredient: beau-monde-seasoning
+      - ingredient: msg
+    text: 1 teaspoon seasoned salt or Beau Monde Seasoning or MSG
+  - ingredient: gravy-master
+    quantity: 2
+    unit: tablespoon
+    text: 2 tablespoons Gravy Master
+  - ingredient: wine
+    quantity: 0.3333333333333333
+    unit: cup
+directions:
+  - Combine all ingredients in blender until smooth.
+  - Use approx. 1 cup for each steak, 1/4 cup for each chop, or cubed beef for beef kabobs.
+  - Leftover may be stored in refrigerator for a month.
+  - Pour marinade over meat and allow to stand at room temperature 2 hours, or in refrigerator for up to 24 hours.
+  - If stored in the refrigerator, bring meat back to room temperature and broil or barbeque.

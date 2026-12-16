@@ -1,0 +1,30 @@
+id: ff19a2d1-b8b4-4bce-85ab-4bb9bbb85900
+title: Mousse Pie
+categories:
+  - Desserts
+servings: 6
+image: mousse-pie.jpg
+imageCredit:
+  - sarahstierch via Flickr (CC0)
+ingredients:
+  - ingredient: graham-cracker-pie-crust
+    quantity: 1
+    unit: crust
+  - ingredient: instant-pudding-any-flavor
+    quantity: 3
+    unit: ounce
+    quantityNote: 1 package
+  - ingredient: milk
+    quantity: 1.5
+    unit: cup
+    preparation: cold
+  - ingredient: whipped-topping
+    quantity: 4
+    unit: ounce
+directions:
+  - Mix pudding mix with milk.
+  - Fold in whipped topping, and turn mixture into pie crust.
+  - Serve topped with more whipped topping.
+notes: |-
+  Dream Pie
+  This is one of the quickest recipes to make for last minute entertaining.

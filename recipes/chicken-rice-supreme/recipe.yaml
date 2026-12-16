@@ -1,0 +1,41 @@
+id: a23fd2ce-bbb2-4199-ac7f-60fb07752b99
+title: Chicken-Rice Supreme
+categories:
+  - Poultry
+servings: 4
+image: chicken-rice-supreme.jpg
+imageCredit:
+  - RitaE via Pixabay
+ingredients:
+  - ingredient: rice
+    quantity: 1
+    unit: cup
+    preparation: uncooked
+  - ingredient: cream-mushroom-soup
+    quantity: 10.75
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: water
+    quantity: 10.75
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: onion-soup-mix
+    quantityRange:
+      min: 0.5
+      max: 1
+    unit: package
+  - ingredient: chicken-breast-halve
+    quantity: 4
+    unit: halve
+    or:
+      - ingredient: chicken-part
+    text: 4 chicken breast halves or chicken parts
+  - ingredient: slivered-almonds
+    quantity: 0.5
+    unit: cup
+    preparation: optional
+directions:
+  - Combine rice, soup, water, and onion mix in large casserole dish.
+  - Brown chicken and place on top.
+  - Cover and bake for 1 to 1 1/2 hours at 350°.
+  - Sprinkle with almonds.

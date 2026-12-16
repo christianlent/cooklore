@@ -1,0 +1,59 @@
+id: 35d21207-6cd1-4f98-9439-c43a6fdc8511
+title: Steak Pizziole
+categories:
+  - Meats
+servings: 1
+image: steak-pizziole.jpg
+imageCredit:
+  - RitaE via Pixabay
+ingredients:
+  - ingredient: round-steaks
+    quantityRange:
+      min: 2
+      max: 4
+    unit: pound
+  - ingredient: virgin-olive-oil
+    quantity: 2
+    unit: tablespoon
+  - ingredient: onion
+    quantity: 1
+    unit: large onion
+    preparation: minced
+  - ingredient: garlic
+    quantityRange:
+      min: 4
+      max: 6
+    unit: clove
+    preparation: minced
+  - ingredient: cayenne-peppers-and
+    quantityRange:
+      min: 1
+      max: 2
+    unit: and
+    preparation: seeded chopped
+    text: 1 to 2 cayenne peppers seeded and chopped
+  - ingredient: tomato-paste
+    quantity: 13
+    unit: ounce
+    quantityNote: 2 cans
+    text: 2 6 1/2 oz. can tomato paste
+  - ingredient: burgundy-wine
+    quantity: 2
+    unit: cup
+  - ingredient: water
+    quantity: 2
+    unit: cup
+  - ingredient: cubes-beef-bouillon
+    quantity: 2
+    unit: bouillon
+    text: 2 cubes beef bouillon
+  - ingredient: salt-and-pepper
+    unit: to taste
+    text: salt and pepper to taste
+directions:
+  - Saute onions, garlic and peppers in olive oil.
+  - Add tomato paste, wine, water, and bouillon cubes.
+  - Bring to a boil.
+  - Place round steak in crock pot (steak can be cut into smaller pieces if desired).
+  - Pour mixture over the top.
+  - Cook 8 to 10 hours on low, or 4 to 6 hours on high.

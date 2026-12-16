@@ -1,0 +1,45 @@
+id: 3cef3c86-08ea-424f-9728-97ff207784b0
+title: Low-Cal Scampi (shrimp or scallop)
+categories:
+  - Seafood
+servings: 3
+image: low-cal-scampi-shrimp-or-scallop.jpg
+imageCredit:
+  - RitaE via Pixabay
+ingredients:
+  - ingredient: scallops
+    quantity: 1
+    unit: pound
+    or:
+      - ingredient: shrimp
+  - ingredient: butter
+    quantity: 1
+    unit: tablespoon
+    or:
+      - ingredient: margarine
+  - ingredient: dry-white-wine
+    quantity: 2
+    unit: tablespoon
+    or:
+      - ingredient: dry-vermouth
+  - ingredient: garlic
+    quantityRange:
+      min: 2
+      max: 4
+    unit: clove
+    preparation: minced
+    text: 2 to 4 cloves garlic minced or 1/2 tsp. dried
+  - ingredient: salt-and-pepper
+    unit: to taste
+    text: salt and pepper to taste
+  - ingredient: paprika
+    text: paprika
+  - ingredient: parsley
+    quantity: 1
+    unit: tablespoon
+directions:
+  - Melt better (or margarine), add to drained scallops, along with the rest of the ingredients.
+  - Marinate at least one hour.
+  - Preheat broiler.
+  - Spread scallops in single layer in shallow broiling pan.
+  - Broil 3 to 4" from heat, turning frequently, until cooked (about three to six minute), or this can be stir-fried in large pan (my preference).

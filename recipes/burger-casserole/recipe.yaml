@@ -1,0 +1,41 @@
+id: 21f63c12-8136-4a2c-a333-fc40a6918c70
+title: Burger Casserole
+categories:
+  - Meats
+servings: 4
+image: burger-casserole.jpg
+imageCredit:
+  - m_krohn via Pixabay
+ingredients:
+  - ingredient: chuck
+    quantity: 1
+    unit: pound
+    preparation: ground
+  - ingredient: onions
+    quantity: 0.25
+    unit: cup
+    preparation: chopped
+  - ingredient: celery
+    quantity: 0.5
+    unit: cup
+    preparation: sliced
+  - ingredient: campbells-vegetable-soup
+    quantity: 10.75
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: salt
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: potatoes
+    quantity: 1
+    unit: cup
+    preparation: mashed
+directions:
+  - In skillet, brown beef and cook celery and onion until tender.
+  - Stir to separate meat.
+  - Pour off fat.
+  - Add soup and salt.
+  - Spoon into 1 quart casserole.
+  - Mound potatoes around edge of casserole.
+  - Bake at 425° for 15 minutes.
+notes: aka Girl Scout Stew

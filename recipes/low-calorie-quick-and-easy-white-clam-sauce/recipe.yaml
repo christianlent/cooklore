@@ -1,0 +1,44 @@
+id: 91fcca52-c4f0-4202-8399-91440bc9aea5
+title: Low Calorie, Quick and Easy White Clam Sauce
+categories:
+  - Seafood
+servings: 3
+image: low-calorie-quick-and-easy-white-clam-sauce.jpg
+imageCredit:
+  - Cnippato78 via Pixabay
+ingredients:
+  - ingredient: olive-oil
+    quantity: 2
+    unit: tablespoon
+  - ingredient: garlic
+    quantity: 0.5
+    unit: teaspoon
+    preparation: minced
+    text: 1/2 teaspoon garlic minced, or 3 to 4 cloves fresh, minced (fresh preferred)
+  - ingredient: parsley
+    quantity: 1
+    unit: tablespoon
+  - ingredient: clams
+    quantity: 6
+    unit: ounce
+    quantityNote: 1 can
+    preparation: minced
+    or:
+      - ingredient: baby-whole-and-juice
+  - ingredient: salt
+    quantity: 0.5
+    unit: teaspoon
+  - ingredient: pepper
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: spaghetti
+    quantity: 0.5
+    unit: pound
+    or:
+      - ingredient: linguine
+    text: 1/2 pound spaghetti or linguine
+directions:
+  - Heat oil, and brown garlic lightly.
+  - Add remainder of ingredients and spices.
+  - Only heat thru to boiling and simmer 1 minute (or clams will get tough).
+  - Stir into spaghetti or linguine.

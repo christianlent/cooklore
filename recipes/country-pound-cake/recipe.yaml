@@ -1,0 +1,41 @@
+id: 1e58fa04-74d9-4a9a-af1f-6793b9d980e8
+title: Country Pound Cake
+categories:
+  - Desserts
+servings: 8
+image: country-pound-cake.jpg
+imageCredit:
+  - congerdesign via Pixabay
+ingredients:
+  - ingredient: shortening
+    quantity: 0.5
+    unit: cup
+  - ingredient: sugar
+    quantity: 1
+    unit: cup
+  - ingredient: egg
+    quantity: 2
+    unit: egg
+  - ingredient: vanilla-extract
+    quantity: 1
+    unit: tablespoon
+    or:
+      - ingredient: you-use-anise-almond-lemon-etc
+    text: 1 tablespoon vanilla extract or you can use anise, almond, lemon, etc.
+  - ingredient: milk
+    quantity: 1
+    unit: cup
+  - ingredient: all-purpose-flour
+    quantity: 2
+    unit: cup
+    preparation: sifted
+  - ingredient: baking-powder
+    quantity: 4
+    unit: teaspoon
+directions:
+  - In a bowl, cream shortening and sugar; add eggs and beat with electric hand mixer until blended.
+  - Add flavoring, then alternate milk and flour. Beat at least 3 minutes, add baking powder and beat one more minutes.
+  - Pour into 9-inch tube pan that has been greased and floured.
+  - Bake in preheated 350° oven 35 minutes or until cake tests done.
+  - When cool, ice with icing made with 1 1/2 cups confectioners' sugar mixed with small amount of milk and about a teaspoon of flavoring, until it is the consistency of very heavy cream.
+  - Spread on top of cake.

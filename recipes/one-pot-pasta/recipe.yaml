@@ -1,0 +1,33 @@
+id: 94ab7874-c83e-4a09-bcaf-6b15e29ab95a
+title: One Pot Pasta
+categories:
+  - Pasta, Sauces, Rice, and Grains
+servings: 4
+image: one-pot-pasta.jpg
+imageCredit:
+  - Tim Sullivan via StockSnap (CC0)
+ingredients:
+  - ingredient: stewed-tomatoes
+    quantity: 32
+    unit: ounce
+    quantityNote: 2 cans
+    text: 2 16 oz. cans stewed tomatoes
+  - ingredient: chicken-broth
+    quantity: 10.75
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: oil
+    quantity: 2
+    unit: tablespoon
+  - ingredient: italian-seasoning
+    quantity: 1.25
+    unit: teaspoon
+  - ingredient: spiral-pasta
+    quantity: 12
+    unit: ounce
+    quantityNote: 1 package
+directions:
+  - Bring to a boil the stewed tomatoes, chicken broth, oil, and Italian seasoning.
+  - Add pasta.
+  - Cover and simmer 16 to 18 minutes.
+  - Stir twice.

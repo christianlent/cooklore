@@ -1,0 +1,45 @@
+id: f8e53176-6885-4c4a-b600-b0454838e41a
+title: Gyudon (Japanese Beef & Onion Bowl)
+categories:
+  - Pasta, Sauces, Rice, and Grains
+servings: 4
+image: gyudon.jpg
+imageCredit:
+  - takedahrs via Pixabay
+ingredients:
+  - ingredient: short-grain-rice
+    quantity: 3
+    unit: cup
+  - ingredient: sesame-oil
+    quantity: 2
+    unit: tablespoon
+  - ingredient: beef-shaved
+    quantity: 1
+    unit: pound
+    preparation: thinly
+  - ingredient: onion
+    quantity: 1
+    unit: large onion
+    preparation: sliced
+  - ingredient: water
+    quantity: 1
+    unit: cup
+  - ingredient: soy-sauce
+    quantity: 4
+    unit: tablespoon
+  - ingredient: mirin
+    quantity: 4
+    unit: tablespoon
+    text: 4 tbsp mirin
+  - ingredient: powdered-dashi
+    quantity: 2
+    unit: teaspoon
+    text: 2 tsp powdered dashi
+directions:
+  - Begin cooking the rice
+  - In a medium skillet, add the sesame oil and onion
+  - On high heat, cook onions until carmelized
+  - Add shaved beef to the skillet and cook until brown
+  - Add the remaining ingredients (water, soy sauce, mirin, dashi)
+  - Simmer until reduced (around 10 minutes)
+  - Serve gyudon in a bowl over rice

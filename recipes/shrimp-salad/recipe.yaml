@@ -1,0 +1,38 @@
+id: e996d81a-aad9-4d78-a8d0-763839490bd3
+title: Shrimp Salad
+categories:
+  - Salads and Dressings
+servings: 4
+image: shrimp-salad.jpg
+imageCredit:
+  - rawpixel (CC0)
+ingredients:
+  - ingredient: shrimp-tiny-and
+    quantity: 12
+    unit: ounce
+    quantityNote: 2 cans
+    preparation: drained rinsed
+    text: 2 6 oz. cans shrimp tiny, drained and rinsed
+  - ingredient: lemon-juice
+    quantity: 1
+    unit: tablespoon
+  - ingredient: celery
+    quantity: 1
+    unit: cup
+    preparation: minced
+  - ingredient: onion
+    quantity: 0.5
+    unit: onion
+    preparation: minced
+  - ingredient: bread-crumbs
+    quantity: 0.25
+    unit: cup
+    preparation: fine
+  - ingredient: mayonnaise
+    quantity: 0.3333333333333333
+    unit: cup
+  - ingredient: salt-and-pepper
+    unit: to taste
+    text: salt and pepper to taste
+directions:
+  - Toss together all ingredients and refrigerate until chilled.

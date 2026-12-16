@@ -1,0 +1,46 @@
+id: 3ff1eb87-7514-43ab-b570-6d279ec3c3d9
+title: Veal Chops A la Delma
+categories:
+  - Meats
+servings: 4
+image: veal-chops-a-la-delma.jpg
+imageCredit:
+  - unserekleinemaus via Pixabay
+ingredients:
+  - ingredient: veal-chop
+    quantity: 6
+    unit: chop
+  - ingredient: onion
+    quantity: 2
+    unit: onion
+  - ingredient: wine-any-kind
+    quantity: 0.5
+    unit: cup
+  - ingredient: mushrooms
+    quantity: 6
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: cream-mushroom-soup
+    quantity: 10.75
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: salt-and-pepper
+    unit: to taste
+    text: salt and pepper to taste
+  - ingredient: dill-seeds
+    quantity: 1
+    unit: teaspoon
+  - ingredient: small-whole-potatoes
+    quantityRange:
+      min: 1
+      max: 2
+    unit: pound
+    text: 1 to 2 pounds small whole potatoes or sliced
+directions:
+  - Brown veal chops in pressure cooker, in a little oil.
+  - In blender, puree onion with wine and half of liquid from mushrooms.
+  - To browned chops add onion puree, cream of mushroom soup, and dill seed.
+  - Add salt and pepper to taste.
+  - Mix together.
+  - Cook 8 minutes.
+  - Let indicator come down slowly.

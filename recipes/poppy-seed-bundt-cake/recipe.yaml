@@ -1,0 +1,51 @@
+id: f0b9cd30-f1a4-46d3-b13a-dc03f5dd2978
+title: Poppy Seed Bundt Cake
+categories:
+  - Desserts
+servings: 10
+image: poppy-seed-bundt-cake.jpg
+imageCredit:
+  - Anna-Marie via Pixabay
+ingredients:
+  - ingredient: poppy-seeds
+    quantity: 0.25
+    unit: cup
+  - ingredient: water
+    quantity: 0.6666666666666666
+    unit: cup
+  - ingredient: yellow-cake-mix-butter-recipe
+    quantity: 1
+    unit: package
+  - ingredient: butter
+    quantity: 0.3333333333333333
+    unit: cup
+    or:
+      - ingredient: margarine
+        preparation: softened
+  - ingredient: egg
+    quantity: 3
+    unit: egg
+  - ingredient: confectioners-sugar
+    quantity: 1
+    unit: cup
+  - ingredient: lemon-juice
+    quantity: 1
+    unit: tablespoon
+  - ingredient: water
+    quantityRange:
+      min: 1
+      max: 2
+    unit: teaspoon
+directions:
+  - Soak poppy seed in 2/3 cup water 30 minutes.
+  - Heat oven to 350°.
+  - Generously grease and flour 12-cup bundt cake pan.
+  - Blend cake mix (dry), butter, eggs, poppy seed and water until moistened.
+  - Beat 4 minutes on medium speed.
+  - Pour into pan.
+  - Bake 45 to 50 minutes or until cake springs back when touched lightly in center.
+  - Cool 10 minutes; remove from pan.
+  - Cool completely.
+  - Spread cake with lemon glaze, allowing some to drizzle down side.
+  - "Glaze:"
+  - Mix sugar and lemon juice, and stir in just enough water to reach proper glaze consistency.

@@ -1,0 +1,51 @@
+id: 0af813d9-031d-4a3d-a160-93d7bb4d2b6d
+title: Jambalaya
+categories:
+  - Meats
+servings: 4
+image: jambalaya.jpg
+imageCredit:
+  - cogdogblog via Flickr (CC0)
+ingredients:
+  - ingredient: bacon
+    quantity: 2
+    unit: slice
+  - ingredient: garlic
+    quantity: 1
+    unit: clove
+    preparation: minced
+  - ingredient: onion
+    quantity: 2
+    unit: onion
+    preparation: finely chopped
+  - ingredient: tomatoes
+    quantity: 2
+    unit: cup
+    preparation: canned
+  - ingredient: parsley
+    quantity: 1
+    unit: tablespoon
+  - ingredient: pepper
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: worcestershire-sauce
+    quantity: 2
+    unit: teaspoon
+  - ingredient: rice
+    quantity: 1
+    unit: cup
+    preparation: cooked
+  - ingredient: ham
+    quantity: 1
+    unit: cup
+    preparation: chopped
+    text: 1 cup ham chopped or ground
+directions:
+  - In a skillet fry bacon slices until crisp.
+  - Remove bacon and saute garlic and onions in the bacon drippings.
+  - When onions are golden, add tomatoes, parsley, pepper, and Worcestershire sauce.
+  - Simmer 15 minutes.
+  - Add cooked rice and ham.
+  - Mix well.
+  - Pour into a casserole and bake in a preheated 350° oven for 30 to 40 minutes.
+  - You may garnish with the browned bacon, crumbled.

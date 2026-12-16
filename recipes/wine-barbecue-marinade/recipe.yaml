@@ -1,0 +1,50 @@
+id: bb3d56eb-90f9-4f5a-a0ca-19a75804bcbc
+title: Wine Barbecue Marinade
+categories:
+  - Sauces and Marinades
+servings: 1
+image: wine-barbecue-marinade.jpg
+imageCredit:
+  - 4666192 via Pixabay
+ingredients:
+  - ingredient: dry-red-wine
+    quantity: 1
+    unit: cup
+  - ingredient: vinegar
+    quantity: 0.5
+    unit: cup
+  - ingredient: salad-oil
+    quantity: 1
+    unit: cup
+  - ingredient: onion
+    quantity: 2
+    unit: onion
+    preparation: quartered
+  - ingredient: garlic
+    quantity: 2
+    unit: clove
+  - ingredient: salt
+    quantity: 1.5
+    unit: tablespoon
+  - ingredient: pepper
+    quantity: 1
+    unit: teaspoon
+  - ingredient: cayenne-pepper
+    quantity: 1
+    unit: dash
+    text: dash cayenne pepper
+  - ingredient: thyme
+    quantity: 1
+    unit: dash
+    text: dash thyme
+  - ingredient: oregano
+    quantity: 1
+    unit: dash
+    text: dash oregano
+directions:
+  - Put all ingredients into blender.
+  - Cover and blend until smooth.
+  - Place meat in deep baking dish and pour wine marinade over.
+  - Cover well and allow to remain overnight, turning once to be sure both sides are well marinated.
+  - Broil or barbeque to desired degree of doneness, brushing with remaining sauce.
+notes: (for beef or pork)

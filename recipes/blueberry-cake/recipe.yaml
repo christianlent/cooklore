@@ -1,0 +1,45 @@
+id: ecba6635-556f-4a77-a427-cb8145199ca2
+title: Blueberry Cake
+categories:
+  - Desserts
+servings: 9
+image: blueberry-cake.jpg
+imageCredit:
+  - rawpixel (CC0)
+ingredients:
+  - ingredient: blueberries
+    quantity: 1
+    unit: pint
+  - ingredient: all-purpose-flour
+    quantity: 2
+    unit: cup
+    preparation: sifted
+  - ingredient: baking-powder
+    quantity: 2
+    unit: teaspoon
+  - ingredient: salt
+    quantity: 1
+    unit: dash
+    text: dash of salt
+  - ingredient: butter
+    quantity: 0.5
+    unit: cup
+  - ingredient: sugar
+    quantity: 1
+    unit: cup
+  - ingredient: egg
+    quantity: 3
+    unit: egg
+  - ingredient: vanilla
+    quantity: 1
+    unit: teaspoon
+directions:
+  - Sift together the flour, baking powder, and salt.
+  - Set aside.
+  - In a mixing bowl, cream together the butter and sugar, add eggs, one at a time, beating between additions.
+  - Add vanilla, mix well.
+  - Add sifted dry ingredients and mix well.
+  - Batter will be very thick.
+  - Fold in berries thoroughly.
+  - Pour into greased and floured 8-inch square cake pan.
+  - Bake in a preheated 350° oven about 30 minutes or until cake tests done.

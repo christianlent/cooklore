@@ -1,0 +1,36 @@
+id: 4dfe24d4-bf81-4eb7-b779-1f2201e71484
+title: Mexican Pizza
+categories:
+  - Potpourri
+servings: 1
+image: mexican-pizza.jpg
+imageCredit:
+  - U.S. Department of Agriculture via Flickr (public domain)
+ingredients:
+  - ingredient: jalapeno-peppers
+    text: jalapeno peppers
+  - ingredient: tomatoes
+    text: tomatoes
+  - ingredient: lettuce
+    text: lettuce
+  - ingredient: refried-beans-warmed
+    quantity: 16
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: corn-tortillas
+    text: corn tortillas
+  - ingredient: monterey-jack-cheese
+    or:
+      - ingredient: cheddar-cheese
+    text: Monterey Jack cheese or cheddar cheese
+directions:
+  - Dice vegetables and mix together.
+  - Deep fry tortillas and dry with paper towels.
+  - Spread beans on tortillas.
+  - Spread vegetable mixture over beans.
+  - Sprinkle cheese on top.
+  - Cover with tortilla.
+  - Make another layer of beans, vegetables and cheese.
+  - Place in oven until cheese melts.
+  - Cut in "pizza" slices.
+notes: green onion

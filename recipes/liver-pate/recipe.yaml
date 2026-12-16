@@ -1,0 +1,53 @@
+id: ba687322-4316-4201-836d-db6d0c9891eb
+title: Liver Pate
+categories:
+  - Appetizers and Snacks
+servings: 1
+image: liver-pate.jpg
+imageCredit:
+  - phuonghoangthuy via Pixabay
+ingredients:
+  - ingredient: chicken-liver
+    quantityRange:
+      min: 12
+      max: 15
+    unit: liver
+  - ingredient: margarine
+    quantity: 3
+    unit: tablespoon
+    or:
+      - ingredient: chicken-fat
+  - ingredient: concentrated-chicken-stock
+    quantity: 0.125
+    unit: cup
+    or:
+      - ingredient: bouillon
+    text: 1/8 cup concentrated chicken stock or bouillon
+  - ingredient: worcestershire-sauce
+    quantity: 1
+    unit: tablespoon
+  - ingredient: parsley
+    quantity: 1
+    unit: tablespoon
+  - ingredient: onion
+    quantityRange:
+      min: 2
+      max: 3
+    unit: onion
+    preparation: sliced
+  - ingredient: salt-and-pepper
+    unit: to taste
+    text: salt and pepper to taste
+directions:
+  - Melt margarine in pan.
+  - Add sliced onion and cook until transparent.
+  - Add livers and rest of ingredients.
+  - Cook 15 minutes.
+  - Cook.
+  - Blend in blender.
+  - Taste.
+  - Add salt and pepper to taste.
+  - Refrigerate or freeze.
+  - Serve on crackers or spread on trimmed white bread.
+  - Roll like jelly roll.
+  - Slice. Place on butter cookie sheet and brown in hot oven, 425° for 10 minutes.

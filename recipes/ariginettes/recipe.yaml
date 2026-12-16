@@ -1,0 +1,67 @@
+id: b99fbfaa-2079-426d-a704-1753ad1df042
+title: Ariginettes
+categories:
+  - Desserts
+servings: 1
+image: ariginettes.jpg
+imageCredit:
+  - LUM3N via Pixabay
+ingredients:
+  - ingredient: egg
+    quantity: 4
+    unit: egg
+  - ingredient: egg-yolk
+    quantity: 2
+    unit: yolk
+  - ingredient: crisco
+    quantity: 1
+    unit: cup
+    or:
+      - ingredient: spry
+    text: 1 cup crisco or spry
+  - ingredient: sugar
+    quantity: 1
+    unit: cup
+  - ingredient: orange-rind-and-juice
+    quantity: 1
+    unit: juice
+    or:
+      - ingredient: lemon
+      - ingredient: anisette
+    text: 1 orange rind and juice (or lemon or anisette)
+  - ingredient: milk
+    quantity: 1
+    unit: cup
+  - ingredient: flour
+    quantity: 5
+    unit: cup
+  - ingredient: baking-powder
+    quantity: 5
+    unit: teaspoon
+  - ingredient: salt
+    quantity: 0.5
+    unit: teaspoon
+  - ingredient: anisette
+    quantity: 2
+    unit: tablespoon
+    text: 2 tablespoons anisette
+  - ingredient: powdered-sugar
+    quantity: 2
+    unit: cup
+  - ingredient: water
+    quantity: 2
+    unit: tablespoon
+    preparation: hot
+  - ingredient: anise-extract
+    quantity: 1
+    unit: teaspoon
+    or:
+      - ingredient: lemon
+    text: 1 teaspoon anise extract or lemon
+directions:
+  - Beat together the eggs, crisco, and sugar until light and creamy. Add the orange rind and juice, milk, and the 2 tablespoons of anisette.
+  - Put aside.
+  - Sift together the flour, baking powder and salt.
+  - Combine the liquid and dry ingredients.
+  - Drop by teaspoons on ungreased baking sheet.
+  - Bake at 375° for about 10 minutes.

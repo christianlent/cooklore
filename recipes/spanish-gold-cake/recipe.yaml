@@ -1,0 +1,30 @@
+id: 3d78be57-227a-4556-a56f-9c702d748d1e
+title: Spanish Gold Cake
+categories:
+  - Desserts
+servings: 10
+image: spanish-gold-cake.jpg
+imageCredit:
+  - rawpixel (CC0)
+ingredients:
+  - ingredient: white
+    quantity: 1
+    unit: package
+    or:
+      - ingredient: yellow-cake-mix
+    text: 1 package white or yellow cake mix
+  - ingredient: egg
+    quantity: 4
+    unit: egg
+  - ingredient: orange-juice
+    quantity: 0.75
+    unit: cup
+  - ingredient: oil
+    quantity: 0.5
+    unit: cup
+  - ingredient: lemon-instant-pudding-mix
+    quantity: 1
+    unit: package
+directions:
+  - Mix according to package directions.
+  - Bake in 350° oven for 45-50 minutes.

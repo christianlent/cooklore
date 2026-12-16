@@ -1,0 +1,47 @@
+id: 73f2009a-1b9c-42d9-8169-a865677746fb
+title: Eggplant Antipasto
+categories:
+  - Appetizers and Snacks
+servings: 1
+image: eggplant-antipasto.jpg
+imageCredit:
+  - ReinhardThrainer via Pixabay
+ingredients:
+  - ingredient: eggplants-and
+    quantity: 3
+    unit: cup
+    preparation: peeled cubed
+    text: 3 cups eggplants peeled and cubed
+  - ingredient: green-bell-peppers-chipped
+    quantity: 0.3333333333333333
+    unit: cup
+  - ingredient: mushrooms
+    quantity: 0.75
+    unit: cup
+    preparation: sliced
+  - ingredient: garlic
+    quantity: 2
+    unit: clove
+    preparation: crushed
+  - ingredient: olive-oil
+    quantity: 0.3333333333333333
+    unit: cup
+  - ingredient: tomato-paste
+    quantity: 6.5
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: water
+    quantity: 0.25
+    unit: cup
+  - ingredient: red-wine-vinegar
+    quantity: 2
+    unit: tablespoon
+  - ingredient: pimiento-stuffed-green-olives
+    quantity: 0.5
+    unit: cup
+    preparation: sliced
+directions:
+  - Place first 6 ingredients in a skillet, saute 18 minutes.
+  - Add remaining ingredients and mix well.
+  - Cover and simmer until eggplant is tender.
+  - Serve on sliced long thin bread.

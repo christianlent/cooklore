@@ -1,0 +1,39 @@
+id: ed12d69e-0163-494b-817b-70bfec96e810
+title: Death by Chocolate
+categories:
+  - Desserts
+servings: 8
+image: death-by-chocolate.jpg
+imageCredit:
+  - manfredrichter via Pixabay
+ingredients:
+  - ingredient: egg
+    quantity: 4
+    unit: egg
+  - ingredient: sour-cream
+    quantity: 1
+    unit: cup
+  - ingredient: water
+    quantity: 0.5
+    unit: cup
+  - ingredient: oil
+    quantity: 0.5
+    unit: cup
+  - ingredient: chocolate-cake-mix
+    quantity: 1
+    unit: package
+  - ingredient: instant-chocolate-pudding-mix
+    quantity: 1
+    unit: package
+  - ingredient: semisweet-chocolate-chips
+    quantity: 12
+    unit: ounce
+    quantityNote: 1 package
+directions:
+  - Beat the eggs, sour cream, water and oil together in a large bowl until thoroughly mixed.
+  - Add the cake mix and instant pudding mix.
+  - Beat until smooth.
+  - Stir in chocolate chips.
+  - Pour into a buttered Bundt pan and bake at 350° for 1 hour.
+  - When cool, sift powdered sugar on top.
+notes: from "Eat This...It'll Make You Feel Better"by           Dom Deluise

@@ -1,0 +1,68 @@
+id: 7a36bc33-8901-497d-bb8b-d67070b16514
+title: Basic Marinara Sauce
+categories:
+  - Pasta, Sauces, Rice, and Grains
+servings: 8
+image: basic-marinara-sauce.jpg
+imageCredit:
+  - mrganso via Pixabay
+ingredients:
+  - ingredient: tomatoes
+    quantity: 56
+    unit: ounce
+    quantityNote: 2 cans
+    preparation: crushed
+    text: 2 28 oz. cans crushed tomatoes
+  - ingredient: tomato-paste
+    quantity: 6
+    unit: ounce
+    quantityNote: 1 can
+    preparation: for a thicker sauce
+  - ingredient: olive-oil
+    quantity: 0.3333333333333333
+    unit: cup
+  - ingredient: onion
+    quantity: 1
+    unit: small onion
+    preparation: sliced
+  - ingredient: garlic
+    quantity: 0.5
+    unit: teaspoon
+    preparation: minced
+  - ingredient: basil
+    quantity: 1
+    unit: teaspoon
+  - ingredient: parsley
+    quantity: 1
+    unit: tablespoon
+  - ingredient: italian-seasoning
+    quantity: 1
+    unit: teaspoon
+  - ingredient: oregano
+    quantity: 1
+    unit: teaspoon
+  - ingredient: red-pepper
+    quantity: 0.125
+    unit: teaspoon
+    preparation: crushed optional
+  - ingredient: black-pepper
+    quantity: 0.5
+    unit: teaspoon
+  - ingredient: salt
+    quantityRange:
+      min: 1
+      max: 1.5
+    unit: teaspoon
+  - ingredient: burgundy-wine
+    quantity: 6
+    unit: ounce
+directions:
+  - Heat oil in large pot.
+  - Add onion, and garlic until lightly browned.
+  - Then add basil, parsley, Italian seas., oregano, red and black pepper and salt.
+  - Then add tomatoes, paste and one paste can of hearty burgundy wine.
+  - Let come to a boil and simmer 45 minutes, stirring occasionally, scraping the bottom of the pot.
+  - "You may add to basic marinara sauce: tuna fish, clams, crabs, lobster tails, mussels, calamari."
+  - "Note: For crab sauce: cook basic sauce for 30 minutes."
+  - Place cleaned crabs in sauce and cook 15 minutes more (or until crabs are cooked).
+  - A unique flavor!

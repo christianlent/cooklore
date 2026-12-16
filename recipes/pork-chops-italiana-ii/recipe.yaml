@@ -1,0 +1,56 @@
+id: 3ad1839d-3200-49bc-9d07-51e6436b1c6f
+title: Pork Chops Italiana II
+categories:
+  - Meats
+servings: 2
+image: pork-chops-italiana-ii.jpg
+imageCredit:
+  - faye_yuyun via Pixabay
+ingredients:
+  - ingredient: pork-chops-thick
+    quantity: 2
+    unit: thick
+    text: 2 pork chops 1" thick
+  - ingredient: oil
+    quantity: 2
+    unit: tablespoon
+  - ingredient: mushrooms
+    quantity: 6
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: onion
+    quantity: 1
+    unit: large onion
+    preparation: sliced
+  - ingredient: garlic
+    quantityRange:
+      min: 2
+      max: 3
+    unit: clove
+  - ingredient: burgundy-wine
+    quantity: 0.5
+    unit: cup
+  - ingredient: italian-seasoning
+    quantity: 1
+    unit: teaspoon
+  - ingredient: stewed-tomatoes
+    quantity: 16
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: rice
+    quantity: 0.5
+    unit: cup
+  - ingredient: slat-and-pepper
+    text: slat and pepper
+directions:
+  - Pam pressure cooker.
+  - Heat cooker and add oil.
+  - Brown chops until well browned.
+  - Remove.
+  - Discard most of oil and fat (leave approx. 2 tablespoons).
+  - Add onion and garlic and cook a few minutes.
+  - Add rice and saute a few minutes more.
+  - Add rest of ingredients and stir until bubbly.
+  - Add chops and cook 25 minutes.
+  - Cool cooker at once.
+notes: This is the "Delmarized" version of Pork Chops Italiana, which was taken from a magazine.

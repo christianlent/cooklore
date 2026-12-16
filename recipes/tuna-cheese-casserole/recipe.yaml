@@ -1,0 +1,29 @@
+id: 490f4258-b7fb-4582-a9d6-6d6b4f1d3b69
+title: Tuna Cheese Casserole
+categories:
+  - Seafood
+servings: 1
+image: tuna-cheese-casserole.jpg
+imageCredit:
+  - SuanSteinberg1987 via Pixabay
+ingredients:
+  - ingredient: biscuits
+    quantity: 1
+    unit: can
+  - ingredient: tuna-fillet
+    quantity: 6.5
+    unit: ounce
+    quantityNote: 1 can
+    text: 1 6 1/2 oz. can tuna fillet
+  - ingredient: cheddar-cheese-soup
+    quantity: 10.75
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: worcestershire-sauce
+    quantity: 1
+    unit: teaspoon
+directions:
+  - Grease bottom of casserole dish and press biscuits in bottom.
+  - Mix other ingredients and pour over the top.
+  - "(you may also add vegetables: broccoli, cut beans, peas, etc.)"
+  - Bake for 20-25 minutes at 375-400°

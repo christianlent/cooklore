@@ -1,0 +1,31 @@
+id: 73dab16c-1895-48b4-ad3d-6391cdc78692
+title: Spinach Dip
+categories:
+  - Appetizers and Snacks
+servings: 1
+image: spinach-dip.jpg
+imageCredit:
+  - bhumann34 via Pixabay
+ingredients:
+  - ingredient: container-sour-cream-lite
+    quantity: 1
+    unit: lite
+    or:
+      - ingredient: regular
+    text: 1 15 oz. container sour cream lite or regular
+  - ingredient: spinach-and-squeezed-dry
+    quantity: 1
+    unit: package
+    preparation: frozen chopped thawed
+    text: 1 package frozen chopped spinach thawed and squeezed dry
+  - ingredient: onion
+    quantity: 1
+    unit: onion
+    preparation: grated
+  - ingredient: knorrs-veg-soup-mix
+    quantity: 1
+    unit: envelope
+    text: 1 envelope Knorr's veg. soup mix
+directions:
+  - Blend together thoroughly.
+  - Cover and refrigerate at least 1/2 hour before serving.

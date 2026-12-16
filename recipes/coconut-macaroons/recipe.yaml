@@ -1,0 +1,34 @@
+id: 813af8ef-98a3-4f82-9b36-3a26122c212a
+title: Coconut Macaroons
+categories:
+  - Desserts
+servings: 1
+image: coconut-macaroons.jpg
+imageCredit:
+  - Einladung_zum_Essen via Pixabay
+ingredients:
+  - ingredient: egg-white
+    quantity: 1
+    unit: white
+  - ingredient: vanilla
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: salt
+    quantity: 1
+    unit: dash
+    text: dash of salt
+  - ingredient: sugar
+    quantity: 0.3333333333333333
+    unit: cup
+  - ingredient: coconut
+    quantity: 0.5
+    unit: cup
+    preparation: shredded
+directions:
+  - Beat egg white with vanilla and salt until soft peaks form.
+  - Gradually add sugar.
+  - Beat until stiff.
+  - Fold in coconut.
+  - Drop by teaspoon on greased cookie sheet.
+  - Bake in 325° oven for 20 minutes.
+  - Remove to rack and cool.

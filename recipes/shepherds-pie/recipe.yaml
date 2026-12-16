@@ -1,0 +1,63 @@
+id: e01e1dc7-b15d-40f8-bdb7-41193763fdc3
+title: Shepherd's pie
+categories:
+  - Meats
+servings: 6
+image: shepherds-pie.jpg
+imageCredit:
+  - TehzeebNoah via Pixabay
+ingredients:
+  - ingredient: potatoes-instant
+    quantity: 4
+    unit: instant
+    preparation: mashed fine
+    text: 4 mashed potatoes (instant is fine)
+  - ingredient: onions
+    quantity: 0.5
+    unit: cup
+    preparation: finely chopped
+  - ingredient: margarine
+    quantity: 2
+    unit: tablespoon
+  - ingredient: flour
+    quantity: 2
+    unit: tablespoon
+  - ingredient: milk
+    quantity: 1
+    unit: cup
+  - ingredient: beef-broth
+    quantity: 0.75
+    unit: cup
+    or:
+      - ingredient: lamb
+    text: 3/4 cup beef broth (or lamb)
+  - ingredient: lamb-and-cubes
+    quantity: 2
+    unit: cup
+    preparation: cooked cut
+  - ingredient: parsley-snipped
+    quantity: 1
+    unit: tablespoon
+  - ingredient: dill-weed
+    quantity: 0.125
+    unit: teaspoon
+  - ingredient: kitchen-bouquet
+    quantity: 0.25
+    unit: teaspoon
+    text: 1/4 teaspoon Kitchen Bouquet
+  - ingredient: sharp-cheddar-cheese
+    quantity: 0.25
+    unit: cup
+    or:
+      - ingredient: american
+        preparation: shredded
+    text: 1/4 cup sharp cheddar cheese or American, shredded
+directions:
+  - Prepare the mashed potatoes according to package directions.
+  - In a skillet cook celery and onion in butter until tender but not brown.
+  - Blend in flour.
+  - Add milk and broth (all at once). Cook and stir until mixture thickens and bubbles.
+  - Stir in lamb, parsley 1/2 teaspoon salt and 1/8 teaspoon of pepper (or to taste), dill weed, and Kitchen bouquet.
+  - Pour meat mixture into 1 1/2 quart casserole and top evenly with potatoes.
+  - Sprinkle with cheese.
+  - Bake at 400° for 20 to 25 minutes or until brown.

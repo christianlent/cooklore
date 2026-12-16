@@ -1,0 +1,67 @@
+id: bc5d1e25-78c8-4e6e-b642-2d4c29c7d815
+title: Pot Roast
+categories:
+  - Meats
+servings: 8
+image: pot-roast.jpg
+imageCredit:
+  - pixel1 via Pixabay
+ingredients:
+  - ingredient: oil
+    quantity: 2
+    unit: tablespoon
+  - ingredient: beef-chuck-roast
+    quantityRange:
+      min: 3
+      max: 4
+    unit: pound
+    or:
+      - ingredient: round
+    text: 3 to 4 pounds beef chuck roast (or round)
+  - ingredient: onion-soup-mix
+    quantity: 1
+    unit: package
+  - ingredient: water
+    quantity: 1
+    unit: cup
+  - ingredient: bay-leave
+    quantity: 3
+    unit: leave
+  - ingredient: onion
+    quantityRange:
+      min: 2
+      max: 3
+    unit: onion
+    preparation: sliced
+  - ingredient: potatoes-quarted
+    quantity: 6
+    unit: quarted
+    text: 6 potatoes  quarted
+  - ingredient: carrots-piece
+    quantityRange:
+      min: 6
+      max: 8
+    unit: piece
+    preparation: cut
+    text: 6 to 8 carrots  cut in 2" pieces, or 1 lb. baby carrots
+directions:
+  - In large pressure cooker, heat oil, brown roast on all sides.
+  - Spoon off fat.
+  - Place potatoes, carrots, and onions around roast.
+  - Mix water and soup mix.
+  - Pour evenly over vegatables and roast.
+  - Add two bay leaves.
+  - Bring pressure up to 3, lower and cook 45 minutes.
+  - If you want to thicken, remove veg. and meat, and stir in 2 tbls. flour, simmering until thickened.
+  - Can be cooked in a slow cooker.
+  - "Stove top:"
+  - Brown meat.
+  - Add soup mix, water, bay leaves and onions.
+  - Cover and cook 45 minutes to an hour or until roast is fork tender.
+  - Then add vegatables and cook until tender (another 30 to 40 mintues).
+  - Thicken sauce.
+  - "Variation:"
+  - "For a creamier Gravy:"
+  - When adding dry onion soup mix and water, add 1 can of Cream of Mushroom soup (undiluted).
+  - If cooking on stove top add another 1/2 cup water.
+notes: in the pressure cooker

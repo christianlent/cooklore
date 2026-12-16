@@ -1,0 +1,47 @@
+id: 2e33f1e0-5edf-4d47-99a7-ffb0c64f2691
+title: Crab Quiche
+categories:
+  - Seafood
+servings: 6
+image: crab-quiche.jpg
+imageCredit:
+  - Hans via Pixabay
+ingredients:
+  - ingredient: crab
+    quantity: 6
+    unit: ounce
+    quantityNote: 1 can
+    preparation: drained
+  - ingredient: swiss-cheese
+    quantity: 1
+    unit: cup
+    preparation: shredded
+  - ingredient: egg
+    quantity: 4
+    unit: large egg
+  - ingredient: evaporated-lowfat-milk
+    quantity: 1
+    unit: cup
+  - ingredient: onion
+    quantity: 1
+    unit: onion
+  - ingredient: mushrooms-and
+    quantity: 4
+    unit: ounce
+    quantityNote: 1 can
+    preparation: sliced sauteed
+  - ingredient: pie-crust
+    quantity: 1
+    unit: crust
+    text: 1 pie crust (9")
+  - ingredient: salt
+    quantity: 1
+    unit: teaspoon
+  - ingredient: pepper
+    unit: to taste
+    text: pepper to taste
+directions:
+  - Sprinkle cheese in pie shell sprayed with Pam.
+  - In blender, mix eggs, milk, onion, salt and pepper. Puree.
+  - Sprinkle crab and mushrooms over pie, after you've poured the milk and egg mixture over cheese.
+  - Bake at 375° approx. 45-60 minutes or until firm and knife comes out clean.

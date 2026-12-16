@@ -1,0 +1,67 @@
+id: 417103c8-42f4-401d-b642-e059910c3a88
+title: Grandmother's Lamb Stew
+categories:
+  - Meats
+servings: 6
+image: grandmothers-lamb-stew.jpg
+imageCredit:
+  - ilgag via Pixabay
+ingredients:
+  - ingredient: lamb-boneless-cubes
+    quantity: 1
+    unit: pound
+    preparation: cut
+  - ingredient: garlic
+    quantity: 1
+    unit: garlic
+    preparation: minced
+    text: 1 garlic clove minced (or 1/2 teaspoon dried)
+  - ingredient: oregano
+    quantity: 2
+    unit: teaspoon
+  - ingredient: onion-soup-mix-mixed-water
+    quantity: 1
+    unit: packet
+    preparation: hot
+    text: 1 packet onion soup mix mixed with 1/2 cup hot water
+  - ingredient: celery-and-leaves
+    quantity: 1
+    unit: cup
+    text: 1 cup celery and leaves, slice
+  - ingredient: stewed-tomatoes
+    quantity: 16
+    unit: ounce
+    quantityNote: 1 can
+  - ingredient: salt
+    quantity: 1.5
+    unit: teaspoon
+  - ingredient: pepper
+    quantity: 0.25
+    unit: teaspoon
+  - ingredient: wine
+    quantity: 0.5
+    unit: cup
+  - ingredient: potatoes
+    quantity: 32
+    unit: ounce
+    quantityNote: 2 cans
+    preparation: sliced
+    or:
+      - ingredient: 4-5-lg-potatoes
+        preparation: fresh
+    text: 2 16 oz. cans potatoes sliced (or 4-5 lg. fresh potatoes)
+  - ingredient: green-beans-add-after-stew
+    quantity: 16
+    unit: ounce
+    quantityNote: 1 can
+    preparation: cooked
+    text: 1 16 oz. can green beans (add after stew is cooked)
+directions:
+  - Pam pressure cooker and add oil.
+  - Brown lamb and garlic.
+  - Add the rest of the ingredients and stir.
+  - Cook for 20 minutes.
+  - Bring pressure down and add beans.
+  - For deer - Cook 30 minutes.
+  - Let pressure come down slowly.
+notes: (deer meat may be used)

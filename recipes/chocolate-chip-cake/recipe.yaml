@@ -1,0 +1,35 @@
+id: 36e1ad06-2c3c-4689-9fb3-f96d24826eae
+title: Chocolate Chip Cake
+categories:
+  - Desserts
+servings: 15
+image: chocolate-chip-cake.jpg
+imageCredit:
+  - Foodie Girl via StockSnap (CC0)
+ingredients:
+  - ingredient: yellow-cake-mix
+    quantity: 1
+    unit: mix
+  - ingredient: chocolate-instant-pudding-mix
+    quantity: 1
+    unit: package
+  - ingredient: egg
+    quantity: 4
+    unit: egg
+  - ingredient: oil
+    quantity: 0.5
+    unit: cup
+  - ingredient: sour-cream
+    quantity: 0.5
+    unit: pint
+  - ingredient: semisweet-chocolate-chips
+    quantity: 6
+    unit: ounce
+directions:
+  - Blend first five ingredients together.
+  - Beat 4 minutes.
+  - Spread half in 9x13 pan.
+  - Sprinkle 1/2 of the chocolate ships.
+  - Add rest of batter and chips.
+  - Bake 350° for 45 to 50 minutes.
+  - When cool, dust with confectioners' sugar.

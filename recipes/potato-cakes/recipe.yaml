@@ -1,0 +1,34 @@
+id: 825940a1-cfbe-4e42-bde4-50bd6f3cdaeb
+title: Potato Cakes
+categories:
+  - Vegetables
+servings: 1
+image: potato-cakes.jpg
+imageCredit:
+  - Azeret76 via Pixabay
+ingredients:
+  - ingredient: potatoes-large
+    quantity: 3
+    unit: large
+    text: 3 potatoes  (large)
+  - ingredient: romano-cheese-handful
+    preparation: grated
+    text: Romano cheese grated - handful
+  - ingredient: egg
+    quantity: 6
+    unit: egg
+  - ingredient: cracker-meal
+    text: cracker meal
+  - ingredient: garlic
+    text: garlic
+  - ingredient: salt-and-pepper
+    text: salt and pepper
+  - ingredient: parsley
+    preparation: fresh
+    text: fresh parsley
+directions:
+  - Cube potatoes and boil until tender.
+  - Mash and add ingredients.
+  - Don't over add cracker meal.
+  - Mixture should not be too tight.
+  - Drop spoonful into hot olive oil (about 1/2") and fry until golden brown and cooked in the center.

@@ -1,0 +1,27 @@
+id: ad3d2426-faa0-4fcb-a855-56bb9025ed7a
+title: Oven Roasted Potatoes
+categories:
+  - Vegetables
+servings: 8
+image: oven-roasted-potatoes.jpg
+imageCredit:
+  - rawpixel (CC0)
+ingredients:
+  - ingredient: onion-soup-mix
+    quantity: 1
+    unit: envelope
+  - ingredient: potatoes-chunks
+    quantity: 2
+    unit: pound
+    preparation: cut
+  - ingredient: olive-oil
+    quantityRange:
+      min: 2
+      max: 3
+    unit: tablespoon
+directions:
+  - Preheat oven to 450°.
+  - In large plastic bag, add all ingredients.
+  - Close bag and shake until all are evenly coated.
+  - Empty into shallow baking dish.
+  - Bake stirring occasionally 40 minutes or until potatoes are tender and golden brown.
