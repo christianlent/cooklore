@@ -40,13 +40,12 @@ ingredients:
     preparation: beaten
   - ingredient: pumpkin-puree
     quantity: 0.5
-    unit: puree
-    text: 1/2 pumpkin puree
+    unit: cup
   - ingredient: milk
     quantity: 0.5
     unit: cup
   - ingredient: sugar
-    text: sugar
+    preparation: for sprinkling (1/4 teaspoon per muffin)
 directions:
   - Sift together flour, baking powder, salt, sugar, cinnamon, and nutmeg.
   - Cut in butter and add raisins.

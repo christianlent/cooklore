@@ -19,11 +19,10 @@ ingredients:
       max: 4
     unit: pound
     or:
-      - ingredient: ground-round
-    text: 3 to 4 pounds beef chuck roast (or round)
+      - ingredient: beef-round
   - ingredient: onion-soup-mix
     quantity: 1
-    unit: package
+    unit: packet
   - ingredient: water
     quantity: 1
     unit: cup
@@ -38,33 +37,35 @@ ingredients:
     preparation: sliced
   - ingredient: potato
     quantity: 6
-    unit: quarted
-    text: 6 potatoes  quarted
+    unit: potato
+    preparation: quartered
   - ingredient: carrot
     quantityRange:
       min: 6
       max: 8
-    unit: piece
-    preparation: cut
-    text: 6 to 8 carrots  cut in 2" pieces, or 1 lb. baby carrots
+    unit: carrot
+    preparation: cut in 2" pieces, or 1 pound baby carrots
+  - ingredient: flour
+    quantity: 2
+    unit: tablespoon
+    preparation: to thicken (optional)
 directions:
   - In large pressure cooker, heat oil, brown roast on all sides.
   - Spoon off fat.
   - Place potatoes, carrots, and onions around roast.
   - Mix water and soup mix.
-  - Pour evenly over vegatables and roast.
-  - Add two bay leaves.
+  - Pour evenly over vegetables and roast.
+  - Add the bay leaves.
   - Bring pressure up to 3, lower and cook 45 minutes.
-  - If you want to thicken, remove veg. and meat, and stir in 2 tbls. flour, simmering until thickened.
+  - If you want to thicken the sauce, remove vegetables and meat, and stir in the flour, simmering until thickened.
   - Can be cooked in a slow cooker.
-  - "Stove top:"
+  - section: Stove top
   - Brown meat.
   - Add soup mix, water, bay leaves and onions.
   - Cover and cook 45 minutes to an hour or until roast is fork tender.
-  - Then add vegatables and cook until tender (another 30 to 40 mintues).
+  - Then add vegetables and cook until tender (another 30 to 40 minutes).
   - Thicken sauce.
-  - "Variation:"
-  - "For a creamier Gravy:"
-  - When adding dry onion soup mix and water, add 1 can of Cream of Mushroom soup (undiluted).
-  - If cooking on stove top add another 1/2 cup water.
-notes: in the pressure cooker
+notes: |-
+  Made in the pressure cooker.
+
+  Variation: for a creamier gravy, add 1 can of cream of mushroom soup (undiluted) when adding the onion soup mix and water. If cooking on the stove top, add another 1/2 cup water.

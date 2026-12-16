@@ -13,8 +13,8 @@ ingredients:
   - ingredient: pie-crust
     quantity: 1
     unit: crust
+    quantityNote: 9-inch
     preparation: unbaked
-    text: 1 pie crust (9" unbaked)
   - ingredient: swiss-cheese
     quantity: 2
     unit: cup

@@ -15,7 +15,7 @@ ingredients:
     unit: tablespoon
   - ingredient: chicken-breast
     quantity: 4
-    unit: breast half
+    unit: piece
   - ingredient: cream-of-mushroom-soup
     quantity: 10.75
     unit: ounce

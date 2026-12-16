@@ -20,7 +20,6 @@ ingredients:
   - ingredient: instant-mashed-potatoes
     quantity: 0.5
     unit: cup
-    preparation: mashed
   - ingredient: onion-flakes
     quantity: 1
     unit: tablespoon
@@ -29,10 +28,12 @@ ingredients:
     unit: teaspoon
   - ingredient: pepper
     unit: to taste
-    text: pepper to taste
+    preparation: to taste
   - ingredient: pancake-mix
     quantity: 0.25
     unit: cup
+  - ingredient: oil
+    preparation: for frying
 directions:
   - In a small bowl, beat egg with fork until blended.
   - Add water and mix well.

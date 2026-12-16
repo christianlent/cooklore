@@ -21,8 +21,8 @@ ingredients:
     unit: teaspoon
   - ingredient: pork-chop
     quantity: 4
-    unit: large
-    text: 4 pork chops (large)
+    unit: chop
+    preparation: large
   - ingredient: oil
     quantity: 2
     unit: tablespoon

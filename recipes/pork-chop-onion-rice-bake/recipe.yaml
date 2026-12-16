@@ -12,8 +12,8 @@ imageCredit:
 ingredients:
   - ingredient: pork-chop
     quantity: 6
-    unit: thick
-    text: 6 pork chops 1 to 1 1/2 inches thick
+    unit: chop
+    preparation: 1 to 1 1/2 inches thick
   - ingredient: bacon-fat
     quantity: 2
     unit: tablespoon
@@ -23,20 +23,18 @@ ingredients:
     preparation: uncooked
   - ingredient: onion-soup-mix
     quantity: 1
-    unit: envelope
+    unit: packet
   - ingredient: mushrooms
     quantity: 4
     unit: ounce
     quantityNote: 1 can
-    preparation: sliced
+    preparation: sliced, liquid reserved
   - ingredient: pimientos
     quantity: 2
     unit: tablespoon
-    preparation: chopped
-    text: 2 tablespoons pimiento strips chopped
+    preparation: strips chopped
   - ingredient: water
     preparation: hot
-    text: hot water
 directions:
   - Brown chops in bacon fat.
   - Spread rice in bottom of 13 x 9 inch baking dish.

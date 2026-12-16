@@ -12,32 +12,34 @@ imageCredit:
 ingredients:
   - ingredient: chicken-breast
     quantity: 2
-    unit: breast
+    unit: piece
+    preparation: cut in bite-size pieces
     or:
       - ingredient: chicken-thigh
-        preparation: cut
-    text: 2 boneless chicken breasts or boneless thighs, cut in bite size pieces
   - ingredient: garlic-powder
     quantity: 1
     unit: teaspoon
-    text: 1 teaspoon garlic powder or 2 teaspoons chopped garlic
+    preparation: (or 2 teaspoons chopped garlic)
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
   - ingredient: cayenne-pepper
+    preparation: optional
     or:
       - ingredient: red-pepper-flakes
         preparation: optional
-    text: cayenne pepper or red pepper (optional)
   - ingredient: barbecue-sauce
     quantity: 0.5
     unit: cup
     preparation: your favorite
+  - ingredient: water
+    preparation: as needed
 directions:
-  - Pam a pan generously, heat and add chicken pieces.
+  - Spray a pan generously with cooking spray, heat and add chicken pieces.
   - Sprinkle with garlic, salt and pepper.
   - Brown.
   - Add barbecue sauce and let simmer on low stirring very often, approx. 15 minutes.
   - Keep adding water so that chicken won't burn, a little at a time.
   - In the last few minutes (if you like that very browned barbecue look and flavor), don't add the water and let pieces brown.
-notes: (cooked in pan)
+notes: Cooked in a pan.

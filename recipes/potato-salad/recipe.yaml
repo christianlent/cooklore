@@ -23,7 +23,7 @@ ingredients:
       max: 3
     unit: tablespoon
   - ingredient: salt
-    text: salt and pepper
+  - ingredient: pepper
   - ingredient: onion
     quantity: 1
     unit: onion
@@ -40,11 +40,12 @@ ingredients:
       min: 2
       max: 3
     unit: tablespoon
+    preparation: or more to taste
 directions:
   - In saucepan, cover potatoes with salted water.
   - When water boils cook 20 minutes in jackets.
   - Peel and slice thin.
   - Mix together the remaining ingredients.
   - Mix with potato slices with hands, fingers spread apart.
-  - After potatoes have absorbed mixture, add about 2 to 3 tablespoons of mayonnaise (or more to taste)
+  - After the potatoes have absorbed the mixture, add the mayonnaise.
   - Garnish with green peppers, carrot curls and/or tomatoes.

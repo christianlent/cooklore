@@ -10,6 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/food-culinary-art-healthy-faworki-3082778/
   license: pixabay
 ingredients:
+  - section: For the dough
   - ingredient: flour
     quantity: 4
     unit: cup
@@ -33,6 +34,7 @@ ingredients:
   - ingredient: yeast
     quantity: 1
     unit: package
+  - section: For the filling
   - ingredient: egg-white
     quantity: 3
     unit: white
@@ -48,22 +50,24 @@ ingredients:
   - ingredient: vanilla
     quantity: 1
     unit: teaspoon
+  - ingredient: confectioners-sugar
+    preparation: for rolling
 directions:
-  - Sift together the flour and slat in a large bowl. Cut in butter until particles are the size of small peas.
+  - Sift together the flour and salt in a large bowl. Cut in butter until particles are the size of small peas.
   - Blend together the egg yolks, sour cream, vanilla, and yeast.
   - Mix well.
   - Add to the flour mixture.
   - Stir to form dough.
   - Chill somewhat (about 1/2 to 1 hour).
   - Divide dough into 4 parts.
-  - Roll each part on board dusted with confectioner's sugar.
-  - Roll into 11" round circle about 1/8" thick.
+  - Roll each part on a board dusted with confectioners' sugar.
+  - Roll into an 11" circle about 1/8" thick.
   - Cut into wedges (8).
-  - Spread with filling (see below).
+  - Spread with filling.
   - Roll each wedge, starting from wide edge and roll to a point.
   - Place point side down in greased baking dish, curving ends a bit to form a crescent.
   - Bake at 350° for 25 to 30 minutes until lightly browned. Watch closely while baking that undersides do not burn.
-  - "Filling:"
+  - section: Filling
   - Beat egg whites until stiff straight peaks form when beaters are raised.
   - Add sugar and beat until stiff peaks form.
-  - Add ground pecans and vanilla. Fold in to blend well.
+  - Add ground nuts and vanilla. Fold in to blend well.

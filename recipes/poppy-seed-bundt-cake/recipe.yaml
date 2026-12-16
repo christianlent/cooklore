@@ -19,7 +19,7 @@ ingredients:
   - ingredient: yellow-cake-mix
     quantity: 1
     unit: package
-    preparation: butter recipe
+    preparation: (butter recipe)
   - ingredient: butter
     quantity: 0.3333333333333333
     unit: cup
@@ -29,6 +29,7 @@ ingredients:
   - ingredient: egg
     quantity: 3
     unit: egg
+  - section: For the lemon glaze
   - ingredient: confectioners-sugar
     quantity: 1
     unit: cup
@@ -51,5 +52,5 @@ directions:
   - Cool 10 minutes; remove from pan.
   - Cool completely.
   - Spread cake with lemon glaze, allowing some to drizzle down side.
-  - "Glaze:"
+  - section: Glaze
   - Mix sugar and lemon juice, and stir in just enough water to reach proper glaze consistency.

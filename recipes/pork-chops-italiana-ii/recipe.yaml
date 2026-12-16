@@ -12,8 +12,8 @@ imageCredit:
 ingredients:
   - ingredient: pork-chop
     quantity: 2
-    unit: thick
-    text: 2 pork chops 1" thick
+    unit: chop
+    preparation: 1" thick
   - ingredient: oil
     quantity: 2
     unit: tablespoon
@@ -44,7 +44,7 @@ ingredients:
     quantity: 0.5
     unit: cup
   - ingredient: salt
-    text: slat and pepper
+  - ingredient: pepper
 directions:
   - Pam pressure cooker.
   - Heat cooker and add oil.

@@ -15,7 +15,7 @@ ingredients:
       min: 1
       max: 2
     unit: cup
-    preparation: mashed
+    preparation: mashed, leftover
   - ingredient: onion
     quantity: 0.5
     unit: onion
@@ -26,10 +26,13 @@ ingredients:
   - ingredient: bread-crumbs
     quantity: 0.5
     unit: cup
+    preparation: plus more for coating
+  - ingredient: oil
+    preparation: for frying
 directions:
   - Heat frypan with cooking oil nice and hot.
   - Mix all ingredients including bread crumbs.
-  - From into patties and dip both sides in bread crumbs.
+  - Form into patties and dip both sides in bread crumbs.
   - Fry until golden on each side.
   - Lay on paper towels to soak up excess oil and serve hot with applesauce and sour cream on the side.
-  - As Mr. Food says "Ooooooh...it's so goooood!"
+notes: As Mr. Food says, "Ooooooh... it's so goooood!"

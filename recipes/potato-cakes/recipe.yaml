@@ -12,11 +12,9 @@ imageCredit:
 ingredients:
   - ingredient: potato
     quantity: 3
-    unit: large
-    text: 3 potatoes  (large)
+    unit: large potato
   - ingredient: romano-cheese
-    preparation: grated
-    text: Romano cheese grated - handful
+    preparation: grated, a handful
   - ingredient: egg
     quantity: 6
     unit: egg
@@ -25,10 +23,12 @@ ingredients:
   - ingredient: garlic
     text: garlic
   - ingredient: salt
-    text: salt and pepper
+  - ingredient: pepper
   - ingredient: parsley
     preparation: fresh
     text: fresh parsley
+  - ingredient: olive-oil
+    preparation: for frying (about 1/2" deep)
 directions:
   - Cube potatoes and boil until tender.
   - Mash and add ingredients.
