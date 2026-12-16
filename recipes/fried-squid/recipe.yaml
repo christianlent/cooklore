@@ -13,8 +13,7 @@ ingredients:
   - ingredient: squid
     quantity: 2
     unit: pound
-    preparation: cleaned
-    text: 2 pounds squid (small size, cleaned)
+    preparation: small, cleaned
   - ingredient: oil
     quantity: 0.5
     unit: cup
@@ -24,9 +23,9 @@ ingredients:
   - ingredient: flour
     quantity: 1
     unit: cup
-    preparation: seasoned
+    preparation: seasoned, for dredging
   - ingredient: lemon
-    text: lemon wedges
+    preparation: cut in wedges, for garnish
 directions:
   - Cut squid into 1/2-inch-wide rings.
   - Cut fins and tentacles in half.

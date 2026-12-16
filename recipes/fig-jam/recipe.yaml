@@ -11,10 +11,10 @@ imageCredit:
   license: pixabay
 ingredients:
   - ingredient: figs
-    quantity: 2
-    unit: quart
-    preparation: fresh chopped
-    text: 2 quarts fresh figs chopped (about 5 pounds)
+    quantity: 5
+    unit: pound
+    quantityNote: about 2 quarts chopped
+    preparation: fresh
   - ingredient: sugar
     quantity: 6
     unit: cup
@@ -25,10 +25,11 @@ ingredients:
     quantity: 0.25
     unit: cup
 directions:
-  - "To prepare chopped figs:"
+  - section: To prepare the chopped figs
   - Cover figs with boiling water.
   - Let stand 10 minutes.
   - Drain, stem and chop figs.
+  - section: To make the jam
   - Combine figs, sugar, and 3/4 cup water in a large sauce pot.
   - Bring slowly to a boil, stirring until sugar dissolves.
   - Cook rapidly until thick.

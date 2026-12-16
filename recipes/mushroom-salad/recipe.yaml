@@ -17,7 +17,7 @@ ingredients:
   - ingredient: olive-oil
     quantity: 1
     unit: tablespoon
-  - ingredient: apple-cider-vinegar
+  - ingredient: cider-vinegar
     quantity: 2
     unit: tablespoon
     or:

@@ -28,11 +28,7 @@ ingredients:
   - ingredient: onion
     quantity: 0.5
     unit: cup
-    preparation: chopped
-    or:
-      - ingredient: blender
-        preparation: pureed
-    text: 1/2 cup onions chopped (or pureed in blender)
+    preparation: chopped (or pureed in blender)
   - ingredient: lemon-juice
     quantity: 1
     unit: tablespoon

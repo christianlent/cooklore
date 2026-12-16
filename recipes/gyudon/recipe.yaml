@@ -19,7 +19,7 @@ ingredients:
   - ingredient: beef-round
     quantity: 1
     unit: pound
-    preparation: thinly
+    preparation: thinly shaved
   - ingredient: onion
     quantity: 1
     unit: large onion
@@ -38,10 +38,10 @@ ingredients:
     unit: teaspoon
     text: 2 tsp powdered dashi
 directions:
-  - Begin cooking the rice
-  - In a medium skillet, add the sesame oil and onion
-  - On high heat, cook onions until carmelized
-  - Add shaved beef to the skillet and cook until brown
-  - Add the remaining ingredients (water, soy sauce, mirin, dashi)
-  - Simmer until reduced (around 10 minutes)
-  - Serve gyudon in a bowl over rice
+  - Begin cooking the rice.
+  - In a medium skillet, add the sesame oil and onion.
+  - On high heat, cook onions until caramelized.
+  - Add shaved beef to the skillet and cook until brown.
+  - Add the remaining ingredients (water, soy sauce, mirin, dashi).
+  - Simmer until reduced (around 10 minutes).
+  - Serve gyudon in a bowl over rice.

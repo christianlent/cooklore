@@ -15,8 +15,7 @@ ingredients:
     unit: cup
   - ingredient: onion
     quantity: 2
-    unit: large
-    text: 2 onions  large
+    unit: large onion
   - ingredient: garlic
     quantityRange:
       min: 2
@@ -36,7 +35,7 @@ ingredients:
     unit: cup
 directions:
   - Combine all ingredients in blender until smooth.
-  - Use approx. 1 cup for each steak, 1/4 cup for each chop, or cubed beef for beef kabobs.
-  - Leftover may be stored in refrigerator for a month.
+  - Use about 1 cup for each steak, 1/4 cup for each chop, or for cubed beef for kabobs.
   - Pour marinade over meat and allow to stand at room temperature 2 hours, or in refrigerator for up to 24 hours.
   - If stored in the refrigerator, bring meat back to room temperature and broil or barbeque.
+  - Leftover marinade may be stored in the refrigerator for a month.

@@ -29,27 +29,28 @@ ingredients:
   - ingredient: vanilla
     quantity: 1
     unit: teaspoon
+  - section: For the crust
   - ingredient: zwieback
-    quantity: 0.5
-    unit: package
-    text: 1/2 package Zwieback (1 1/2 cups crumbs)
+    quantity: 1.5
+    unit: cup
+    quantityNote: 1/2 package
+    preparation: crumbs
   - ingredient: butter
     quantity: 1
     unit: tablespoon
   - ingredient: sugar
     quantity: 2
     unit: tablespoon
-  - ingredient: pineapple-juice
+  - ingredient: crushed-pineapple
     quantity: 16
     unit: ounce
     quantityNote: 1 can
-    preparation: canned crushed well drained
+    preparation: well drained
 directions:
   - Gradually cream sugar and cheese and blend well.
   - Add egg yolks one at a time and blend well.
   - Add sour cream, vanilla, lemon juice and blend well.
   - Beat egg whites until stiff and fold in.
-  - "Crust:"
-  - Mix and press first three ingredients in greased cheese cake pan and then spread pineapple on top.
-  - Bake:?
-notes: "*This recipe is incomplete, and there is also questions to whether or not this is Grandma's recipe.  Please let me know if you have any information."
+  - section: Crust
+  - Mix and press the zwieback crumbs, butter and sugar into a greased cheesecake pan, then spread the pineapple on top. Pour in the filling.
+notes: This recipe is incomplete (the baking directions are missing), and it's not certain that it's Grandma's recipe. Please let us know if you have any information.

@@ -1,5 +1,6 @@
 id: 62aea2d1-b329-4d43-b8a0-1a4b55d23ec1
 title: Gnocchi
+author: Nanny
 categories:
   - Pasta, Sauces, Rice, and Grains
 servings: 12
@@ -13,7 +14,6 @@ ingredients:
   - ingredient: instant-mashed-potatoes
     quantity: 12
     unit: cup
-    preparation: mashed
   - ingredient: flour
     quantity: 5
     unit: cup
@@ -23,8 +23,10 @@ ingredients:
   - ingredient: egg
     quantity: 2
     unit: egg
+  - ingredient: water
+    preparation: hot, enough to make a pliable dough
 directions:
-  - Add hot water, enough to make a pliable dough.
+  - Mix potato flakes, flour, salt and eggs; add hot water, enough to make a pliable dough.
   - Roll small portion at a time in flour to thickness of a pen.
   - Cut in 1/2 to 3/4" lengths.
   - When water boils (salted) add plateful of gnocchi (luncheon size plate) to water.
@@ -34,4 +36,3 @@ directions:
   - Top with sauce.
   - Continue until all gnocchi are cooked.
   - Do not attempt to cook all the gnocchi at the same time.
-notes: Nanny's recipe

@@ -18,9 +18,8 @@ ingredients:
     unit: clove
   - ingredient: eggplant
     quantity: 1
-    unit: large and
-    preparation: peeled diced
-    text: 1 large eggplant peeled and diced
+    unit: large eggplant
+    preparation: peeled and diced
   - ingredient: water
     quantity: 1
     unit: tablespoon
@@ -39,19 +38,18 @@ ingredients:
     quantity: 0.5
     unit: cup
   - ingredient: olive-oil
-    text: olive oil
+    preparation: for frying
   - ingredient: marinara-sauce
     preparation: if desired
     text: marinara sauce if desired
   - ingredient: mozzarella-cheese
-    preparation: grated if desired
-    text: grated mozzarella if desired
+    preparation: grated, if desired
 directions:
   - In a large saucepan, heat oil and gently saute garlic until golden brown.
-  - Add diced eggplant, the tablespoon of water, and cover.Reduce heat and gently steam until eggplant is very soft.
+  - Add diced eggplant and the tablespoon of water, and cover. Reduce heat and gently steam until eggplant is very soft.
   - In a mixing bowl combine eggplant, bread crumbs, parsley, eggs and cheese.
   - Mix well and let stand about 20 minutes.
   - Form into balls and fry on all sides in olive oil.
   - Or, place eggplant balls on greased pan, and bake in the oven for 30 minutes at 325°.
   - They can be covered with marinara sauce and sprinkled with grated mozzarella or drop them in spaghetti sauce and serve in place of meatballs.
-notes: From"Eat This...It'll Make You Feel Better" by Dom Deluise
+notes: From "Eat This... It'll Make You Feel Better" by Dom DeLuise.

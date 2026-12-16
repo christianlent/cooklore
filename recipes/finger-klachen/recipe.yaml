@@ -20,7 +20,9 @@ ingredients:
     quantity: 3
     unit: yolk
   - ingredient: all-purpose-flour
-    quantity: 2.5
+    quantityRange:
+      min: 2.5
+      max: 2.625
     unit: cup
     preparation: sifted
   - ingredient: salt
@@ -36,10 +38,10 @@ directions:
   - Have the butter and egg yolks at room temperature.
   - Combine butter and sugar.
   - Beat egg yolks and mix with butter mixture.
-  - Add 2 1/2 to 2 5/8 cups flour sifted with salt.
+  - Add the flour, sifted with the salt.
   - Roll dough into small balls.
   - Flatten with thumb in center.
   - Bake at 325° for about 20 minutes or until just starting to brown.
   - While hot, place a dab of red jelly in the center of each cookie.
   - Sprinkle with powdered sugar and top with 1 unblanched slivered almond.
-notes: very elegant and rich
+notes: Very elegant and rich.

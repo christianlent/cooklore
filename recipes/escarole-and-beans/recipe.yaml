@@ -25,12 +25,10 @@ ingredients:
   - ingredient: escarole
     quantity: 1
     unit: head
-    preparation: cut
-    text: 1 head escarole (small) cut into bite-size pieces
+    preparation: (small) cut into bite-size pieces
   - ingredient: black-pepper
     unit: to taste
-    preparation: ground, freshly ground
-    text: freshly ground pepper to taste
+    preparation: freshly ground, to taste
   - ingredient: oregano
     quantity: 0.5
     unit: teaspoon

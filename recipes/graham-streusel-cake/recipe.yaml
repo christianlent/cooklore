@@ -10,10 +10,11 @@ imageCredit:
   source: https://pixabay.com/photos/rhubarb-cake-cakes-cute-angry-5178357/
   license: pixabay
 ingredients:
+  - section: For the crumb mixture
   - ingredient: graham-cracker-crumbs
     quantity: 2
     unit: cup
-    text: 2 cups graham cracker crumbs (28 squares)
+    quantityNote: 28 squares
   - ingredient: walnuts
     quantity: 0.75
     unit: cup
@@ -32,6 +33,7 @@ ingredients:
     unit: cup
     or:
       - ingredient: margarine
+  - section: For the cake
   - ingredient: lemon-cake-mix
     quantity: 1
     unit: package
@@ -51,4 +53,3 @@ directions:
   - Pour remaining batter.
   - Sprinkle the rest of crumbs.
   - Bake 40-50 minutes in a 350° oven.
-notes: "Crumb mixture:"
