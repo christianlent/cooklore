@@ -38,11 +38,11 @@ ingredients:
       min: 2
       max: 3
     unit: tablespoon
-    preparation: (1 teaspoon for the beef, 1 for the dressing)
+    preparation: chopped (fresh or dried)
   - ingredient: paprika
     quantity: 2
     unit: teaspoon
-    preparation: 1 teaspoon for the beef, 1 for the dressing
+    preparation: (1 teaspoon for the beef, 1 for the dressing)
   - ingredient: mushrooms
     quantity: 4
     unit: ounce
