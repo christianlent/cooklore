@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: chicken-linguine-soup.jpg
 imageCredit:
-  - mygraphx via Pixabay
+  by: mygraphx
+  via: Pixabay
+  source: https://pixabay.com/photos/chicken-soup-soup-food-dinner-3061166/
+  license: pixabay
 ingredients:
   - ingredient: chicken
     quantity: 2.5

@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: oven-fried-chicken.jpg
 imageCredit:
-  - Kyriaki_Digital via Pixabay
+  by: Kyriaki_Digital
+  via: Pixabay
+  source: https://pixabay.com/photos/fried-chicken-chicken-1207252/
+  license: pixabay
 ingredients:
   - ingredient: margarine
     quantity: 1

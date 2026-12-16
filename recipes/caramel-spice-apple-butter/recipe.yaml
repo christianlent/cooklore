@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: caramel-spice-apple-butter.jpg
 imageCredit:
-  - congerdesign via Pixabay
+  by: congerdesign
+  via: Pixabay
+  source: https://pixabay.com/photos/jam-apple-jam-apples-windfall-4521020/
+  license: pixabay
 ingredients:
   - ingredient: rome-apple
     quantity: 4

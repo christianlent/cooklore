@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: rice-balls.jpg
 imageCredit:
-  - tifanitopan via Pixabay
+  by: tifanitopan
+  via: Pixabay
+  source: https://pixabay.com/photos/arancini-rice-italy-fried-meal-10233159/
+  license: pixabay
 ingredients:
   - ingredient: rice
     quantity: 1.5

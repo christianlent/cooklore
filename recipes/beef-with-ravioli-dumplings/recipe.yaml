@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: beef-with-ravioli-dumplings.jpg
 imageCredit:
-  - Hansuan_Fabregas via Pixabay
+  by: Hansuan_Fabregas
+  via: Pixabay
+  source: https://pixabay.com/photos/stew-beef-food-potatoes-carrots-7556613/
+  license: pixabay
 ingredients:
   - ingredient: flour
     quantity: 3

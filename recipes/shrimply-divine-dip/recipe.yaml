@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: shrimply-divine-dip.jpg
 imageCredit:
-  - Anestiev via Pixabay
+  by: Anestiev
+  via: Pixabay
+  source: https://pixabay.com/photos/starters-olive-paste-paste-cuisine-2157242/
+  license: pixabay
 ingredients:
   - ingredient: cream-cheese
     quantity: 3

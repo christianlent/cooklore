@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: beef-stroganoff-ii.jpg
 imageCredit:
-  - mateya via Pixabay
+  by: mateya
+  via: Pixabay
+  source: https://pixabay.com/photos/beef-stroganoff-food-meal-dinner-693307/
+  license: pixabay
 ingredients:
   - ingredient: round-steaks
     quantity: 1.5

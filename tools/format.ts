@@ -2,7 +2,8 @@
 /**
  * Rewrites every YAML file in canonical form (schema/content-yaml.ts):
  * schema field order, standard quoting and spacing, and each ingredient's
- * USDA description comment refreshed from its fdcId. Files that don't parse
+ * USDA description comment refreshed from its fdcId. Also regenerates
+ * IMAGE-CREDITS.md from the recipes' imageCredit (tools/credits.ts). Files that don't parse
  * or don't pass the schema are left alone and reported.
  *
  *   bun run format
@@ -23,6 +24,7 @@ import {
 	stringifyIngredient,
 	stringifyRecipe,
 } from "../schema/content-yaml";
+import { CREDITS_FILE, readCredits, renderCredits } from "./credits";
 import { CONTENT_ROOT, getUsdaFoods } from "./load";
 
 const foods = getUsdaFoods();
@@ -81,6 +83,13 @@ for (const slug of readdirSync(join(CONTENT_ROOT, "recipes"))) {
 	const dir = join(CONTENT_ROOT, "recipes", slug);
 	if (statSync(dir).isDirectory())
 		format(join(dir, "recipe.yaml"), RecipeSchema, stringifyRecipe);
+}
+
+const creditsPath = join(CONTENT_ROOT, CREDITS_FILE);
+const credits = renderCredits(readCredits(CONTENT_ROOT));
+if (readFileSync(creditsPath, "utf8") !== credits) {
+	writeFileSync(creditsPath, credits);
+	changed++;
 }
 
 console.log(

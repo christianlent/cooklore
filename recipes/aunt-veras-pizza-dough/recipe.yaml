@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: aunt-veras-pizza-dough.jpg
 imageCredit:
-  - ClickerHappy via Pixabay
+  by: ClickerHappy
+  via: Pixabay
+  source: https://pixabay.com/photos/new-year-background-dough-cook-943245/
+  license: pixabay
 ingredients:
   - ingredient: water-not-hot
     quantity: 0.75

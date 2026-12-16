@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: elbow-room-steak-marinade.jpg
 imageCredit:
-  - ReinhardThrainer via Pixabay
+  by: ReinhardThrainer
+  via: Pixabay
+  source: https://pixabay.com/photos/steak-tomahawk-steak-grilled-food-4342500/
+  license: pixabay
 ingredients:
   - ingredient: soy-sauce
     quantity: 1

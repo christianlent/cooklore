@@ -5,7 +5,10 @@ categories:
 servings: 16
 image: zucchini-bread.jpg
 imageCredit:
-  - whatkatiesbaking via Pixabay
+  by: whatkatiesbaking
+  via: Pixabay
+  source: https://pixabay.com/photos/coconut-sweets-sweet-confectionery-182857/
+  license: pixabay
 ingredients:
   - ingredient: bisquick-baking-mix
     quantity: 2

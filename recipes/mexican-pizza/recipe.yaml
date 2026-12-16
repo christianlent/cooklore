@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: mexican-pizza.jpg
 imageCredit:
-  - U.S. Department of Agriculture via Flickr (public domain)
+  by: U.S. Department of Agriculture
+  via: Flickr
+  source: https://www.flickr.com/photos/41284017@N08/51918012931
+  license: public-domain-us-government
 ingredients:
   - ingredient: jalapeno-peppers
     text: jalapeno peppers

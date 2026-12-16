@@ -5,7 +5,10 @@ categories:
 servings: 15
 image: chocolate-chip-cake.jpg
 imageCredit:
-  - Foodie Girl via StockSnap (CC0)
+  by: Foodie Girl
+  via: StockSnap
+  source: https://stocksnap.io/photo/homemade-cake-IPJ4RYWVJK
+  license: cc0-1.0
 ingredients:
   - ingredient: yellow-cake-mix
     quantity: 1

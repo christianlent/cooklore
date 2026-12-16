@@ -5,7 +5,10 @@ categories:
 servings: 2
 image: angel-hair-pasta-with-tuna-and-sun-dried-tomatoes.jpg
 imageCredit:
-  - DanielaElenaTentis via Pixabay
+  by: DanielaElenaTentis
+  via: Pixabay
+  source: https://pixabay.com/photos/food-linguini-pasta-tuna-olives-1485030/
+  license: pixabay
 ingredients:
   - ingredient: olive-oil
     quantityRange:

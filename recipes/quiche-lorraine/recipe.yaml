@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: quiche-lorraine.jpg
 imageCredit:
-  - Malasoca via Pixabay
+  by: Malasoca
+  via: Pixabay
+  source: https://pixabay.com/photos/food-quiche-lorraine-quiche-2934024/
+  license: pixabay
 ingredients:
   - ingredient: pie-crust
     quantity: 1

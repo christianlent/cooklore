@@ -5,7 +5,10 @@ categories:
 servings: 30
 image: virginia-ham.jpg
 imageCredit:
-  - ikcinicki via Pixabay
+  by: ikcinicki
+  via: Pixabay
+  source: https://pixabay.com/photos/ham-food-gammon-pork-meat-meal-2063533/
+  license: pixabay
 ingredients:
   - ingredient: ham-fully
     quantity: 5

@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: moms-easter-grain-pie.jpg
 imageCredit:
-  - sabinevanerp via Pixabay
+  by: sabinevanerp
+  via: Pixabay
+  source: https://pixabay.com/photos/apple-pie-pie-party-pastry-sweet-1754010/
+  license: pixabay
 ingredients:
   - ingredient: flour
     quantity: 2.5

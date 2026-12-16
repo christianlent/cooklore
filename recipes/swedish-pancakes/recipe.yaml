@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: swedish-pancakes.jpg
 imageCredit:
-  - RitaE via Pixabay
+  by: RitaE
+  via: Pixabay
+  source: https://pixabay.com/photos/pancakes-crepe-pancake-s%C3%BCsspeise-2020863/
+  license: pixabay
 ingredients:
   - ingredient: flour
     quantity: 1

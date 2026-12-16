@@ -5,7 +5,10 @@ categories:
 servings: 10
 image: patsys-zeppoles.jpg
 imageCredit:
-  - andreinanacca via Pixabay
+  by: andreinanacca
+  via: Pixabay
+  source: https://pixabay.com/photos/zeppola-saint-joseph-sweet-5945108/
+  license: pixabay
 ingredients:
   - ingredient: flour
     quantity: 2

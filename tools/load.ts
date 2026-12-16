@@ -26,6 +26,7 @@ import {
 	type RecipeSource,
 	SLUG_PATTERN,
 } from "../schema/content-schema";
+import { CREDITS_FILE, renderCredits } from "./credits";
 import {
 	parseYaml,
 	stringifyCookbook,
@@ -298,6 +299,18 @@ export function loadContent(root = CONTENT_ROOT): LoadedContent {
 				"no recipe uses this ingredient",
 			);
 	}
+
+	const creditsPath = join(root, CREDITS_FILE);
+	const credits = renderCredits(
+		recipes.flatMap(({ slug, recipe }) =>
+			recipe.imageCredit ? [[slug, recipe.imageCredit] as const] : [],
+		),
+	);
+	if (!existsSync(creditsPath) || readFileSync(creditsPath, "utf8") !== credits)
+		error(
+			creditsPath,
+			"out of date with the recipes' imageCredit: run `bun run format`",
+		);
 
 	if (!config) {
 		throw new ContentError(issues);

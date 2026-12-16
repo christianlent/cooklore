@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: polish-pastries.jpg
 imageCredit:
-  - marcinw via Pixabay
+  by: marcinw
+  via: Pixabay
+  source: https://pixabay.com/photos/food-culinary-art-healthy-faworki-3082778/
+  license: pixabay
 ingredients:
   - ingredient: flour
     quantity: 4

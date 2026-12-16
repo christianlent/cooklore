@@ -5,7 +5,10 @@ categories:
 servings: 12
 image: nannys-homemade-spaghetti.jpg
 imageCredit:
-  - Myriams-Fotos via Pixabay
+  by: Myriams-Fotos
+  via: Pixabay
+  source: https://pixabay.com/photos/noodles-spaghetti-pasta-knotted-4851996/
+  license: pixabay
 ingredients:
   - ingredient: egg
     quantity: 12

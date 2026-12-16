@@ -5,7 +5,10 @@ categories:
 servings: 10
 image: finger-klachen.jpg
 imageCredit:
-  - fotoblend via Pixabay
+  by: fotoblend
+  via: Pixabay
+  source: https://pixabay.com/photos/pastries-food-meal-sweets-dessert-9265026/
+  license: pixabay
 ingredients:
   - ingredient: butter
     quantity: 1

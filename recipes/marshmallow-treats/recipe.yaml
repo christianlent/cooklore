@@ -5,7 +5,10 @@ categories:
 servings: 12
 image: marshmallow-treats.jpg
 imageCredit:
-  - WikimediaImages via Pixabay
+  by: WikimediaImages
+  via: Pixabay
+  source: https://pixabay.com/photos/food-eat-diet-quaker-oats-2202393/
+  license: pixabay
 ingredients:
   - ingredient: marshmallows-about
     quantityRange:

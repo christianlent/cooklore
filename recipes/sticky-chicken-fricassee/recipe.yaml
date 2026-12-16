@@ -5,7 +5,10 @@ categories:
 servings: 3
 image: sticky-chicken-fricassee.jpg
 imageCredit:
-  - Levoqd via Pixabay
+  by: Levoqd
+  via: Pixabay
+  source: https://pixabay.com/photos/chicken-grilled-healthy-food-meat-583761/
+  license: pixabay
 ingredients:
   - ingredient: broiler-fryer-chicken
     quantity: 1

@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: all-round-tomato-barbeque-sauce.jpg
 imageCredit:
-  - Tjena via Pixabay
+  by: Tjena
+  via: Pixabay
+  source: https://pixabay.com/photos/tomato-sauce-tomato-puree-2729689/
+  license: pixabay
 ingredients:
   - ingredient: tomato-soup
     quantity: 10.75

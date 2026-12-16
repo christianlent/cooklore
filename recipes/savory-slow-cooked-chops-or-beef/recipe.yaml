@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: savory-slow-cooked-chops-or-beef.jpg
 imageCredit:
-  - catceeq via Pixabay
+  by: catceeq
+  via: Pixabay
+  source: https://pixabay.com/photos/dinner-pork-chop-4929395/
+  license: pixabay
 ingredients:
   - ingredient: pork-chop
     quantity: 4

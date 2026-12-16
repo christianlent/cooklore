@@ -5,7 +5,10 @@ categories:
 servings: 12
 image: graham-streusel-cake.jpg
 imageCredit:
-  - emkanicepic via Pixabay
+  by: emkanicepic
+  via: Pixabay
+  source: https://pixabay.com/photos/rhubarb-cake-cakes-cute-angry-5178357/
+  license: pixabay
 ingredients:
   - ingredient: graham-cracker-crumbs
     quantity: 2

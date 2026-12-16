@@ -5,7 +5,9 @@ categories:
 servings: 1
 image: onion-dill-bread.jpg
 imageCredit:
-  - rawpixel (CC0)
+  by: rawpixel
+  source: https://www.rawpixel.com/image/5970492/bread-loaf
+  license: cc0-1.0
 ingredients:
   - ingredient: yeast
     quantity: 1

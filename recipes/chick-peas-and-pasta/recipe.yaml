@@ -5,7 +5,10 @@ categories:
 servings: 2
 image: chick-peas-and-pasta.jpg
 imageCredit:
-  - catceeq via Pixabay
+  by: catceeq
+  via: Pixabay
+  source: https://pixabay.com/photos/soup-vegetable-soup-minestrone-soup-4774291/
+  license: pixabay
 ingredients:
   - ingredient: garlic
     quantity: 2

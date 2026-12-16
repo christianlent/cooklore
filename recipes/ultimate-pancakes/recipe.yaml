@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: ultimate-pancakes.jpg
 imageCredit:
-  - piviso via Pixabay
+  by: piviso
+  via: Pixabay
+  source: https://pixabay.com/photos/pancakes-maple-syrup-raspberries-2291908/
+  license: pixabay
 ingredients:
   - ingredient: bisquick-baking-mix-original
     quantity: 2

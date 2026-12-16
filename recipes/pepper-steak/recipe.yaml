@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: pepper-steak.jpg
 imageCredit:
-  - Sunday133 via Pixabay
+  by: Sunday133
+  via: Pixabay
+  source: https://pixabay.com/photos/black-pepper-steak-chinese-food-4991988/
+  license: pixabay
 ingredients:
   - ingredient: round-steaks-strips
     quantityRange:

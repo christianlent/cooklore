@@ -5,7 +5,10 @@ categories:
 servings: 3
 image: cappelletti-dough.jpg
 imageCredit:
-  - Mrdidg via Pixabay
+  by: Mrdidg
+  via: Pixabay
+  source: https://pixabay.com/photos/fresh-pasta-lasagna-flexible-food-5154271/
+  license: pixabay
 ingredients:
   - ingredient: egg
     quantity: 4

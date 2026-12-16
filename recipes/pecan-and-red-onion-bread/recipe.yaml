@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: pecan-and-red-onion-bread.jpg
 imageCredit:
-  - congerdesign via Pixabay
+  by: congerdesign
+  via: Pixabay
+  source: https://pixabay.com/photos/bread-loaf-white-bread-baked-food-4642686/
+  license: pixabay
 ingredients:
   - ingredient: yeast
     quantity: 1

@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: chinese-spareribs.jpg
 imageCredit:
-  - morcash9120 via Pixabay
+  by: morcash9120
+  via: Pixabay
+  source: https://pixabay.com/photos/pork-ribs-barbecue-food-meat-pork-561012/
+  license: pixabay
 ingredients:
   - ingredient: soy-sauce
     quantity: 0.5

@@ -5,7 +5,10 @@ categories:
 servings: 8
 image: chocolate-pecan-pie.jpg
 imageCredit:
-  - Einladung_zum_Essen via Pixabay
+  by: Einladung_zum_Essen
+  via: Pixabay
+  source: https://pixabay.com/photos/cake-pie-tart-nuts-pecan-dessert-5646287/
+  license: pixabay
 ingredients:
   - ingredient: germans-sweet-chocolate
     quantity: 4

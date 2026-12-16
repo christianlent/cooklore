@@ -5,7 +5,10 @@ categories:
 servings: 8
 image: brunch-egg-casserole.jpg
 imageCredit:
-  - TerriC via Pixabay
+  by: TerriC
+  via: Pixabay
+  source: https://pixabay.com/photos/quiche-eggs-brunch-breakfast-2067686/
+  license: pixabay
 ingredients:
   - ingredient: plain-croutons
     quantity: 2

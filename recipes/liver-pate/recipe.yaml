@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: liver-pate.jpg
 imageCredit:
-  - phuonghoangthuy via Pixabay
+  by: phuonghoangthuy
+  via: Pixabay
+  source: https://pixabay.com/photos/bread-pate-english-bread-4965911/
+  license: pixabay
 ingredients:
   - ingredient: chicken-liver
     quantityRange:

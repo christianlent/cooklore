@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: potato-cakes.jpg
 imageCredit:
-  - Azeret76 via Pixabay
+  by: Azeret76
+  via: Pixabay
+  source: https://pixabay.com/photos/potatoes-potato-pancakes-patties-2905084/
+  license: pixabay
 ingredients:
   - ingredient: potatoes-large
     quantity: 3

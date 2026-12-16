@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: bran-muffins.jpg
 imageCredit:
-  - shannonlee via Pixabay
+  by: shannonlee
+  via: Pixabay
+  source: https://pixabay.com/photos/oatmeal-muffins-cakes-healthy-287760/
+  license: pixabay
 ingredients:
   - ingredient: egg-white
     quantity: 2

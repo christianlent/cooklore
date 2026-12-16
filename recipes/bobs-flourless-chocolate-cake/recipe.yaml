@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: bobs-flourless-chocolate-cake.jpg
 imageCredit:
-  - Pexels via Pixabay
+  by: Pexels
+  via: Pixabay
+  source: https://pixabay.com/photos/cake-chocolate-chocolate-cake-1850011/
+  license: pixabay
 ingredients:
   - ingredient: strong-coffee
     quantity: 0.5

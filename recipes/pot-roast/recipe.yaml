@@ -5,7 +5,10 @@ categories:
 servings: 8
 image: pot-roast.jpg
 imageCredit:
-  - pixel1 via Pixabay
+  by: pixel1
+  via: Pixabay
+  source: https://pixabay.com/photos/sirloin-beef-pot-roast-potatoes-1011583/
+  license: pixabay
 ingredients:
   - ingredient: oil
     quantity: 2

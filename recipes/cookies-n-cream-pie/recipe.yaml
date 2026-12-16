@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: cookies-n-cream-pie.jpg
 imageCredit:
-  - vivienviv0 via Pixabay
+  by: vivienviv0
+  via: Pixabay
+  source: https://pixabay.com/photos/cake-chocolate-cheese-oreo-dessert-581755/
+  license: pixabay
 ingredients:
   - ingredient: graham-cracker-pie-crust
     quantity: 1

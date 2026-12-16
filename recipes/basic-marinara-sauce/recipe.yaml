@@ -5,7 +5,10 @@ categories:
 servings: 8
 image: basic-marinara-sauce.jpg
 imageCredit:
-  - mrganso via Pixabay
+  by: mrganso
+  via: Pixabay
+  source: https://pixabay.com/photos/noodles-tomato-sauce-cook-food-4777626/
+  license: pixabay
 ingredients:
   - ingredient: tomatoes
     quantity: 56

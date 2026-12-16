@@ -5,7 +5,10 @@ categories:
 servings: 12
 image: roast-beef.jpg
 imageCredit:
-  - nicolagiordano via Pixabay
+  by: nicolagiordano
+  via: Pixabay
+  source: https://pixabay.com/photos/meat-barbecue-roasted-aroma-beef-8192405/
+  license: pixabay
 ingredients:
   - ingredient: roast-beef-completely
     quantityRange:

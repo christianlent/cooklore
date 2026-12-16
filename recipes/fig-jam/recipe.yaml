@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: fig-jam.jpg
 imageCredit:
-  - Mrdidg via Pixabay
+  by: Mrdidg
+  via: Pixabay
+  source: https://pixabay.com/photos/figs-jam-sugar-glass-pots-fruit-5552248/
+  license: pixabay
 ingredients:
   - ingredient: figs-about
     quantity: 2

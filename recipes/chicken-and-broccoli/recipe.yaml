@@ -5,7 +5,10 @@ categories:
 servings: 2
 image: chicken-and-broccoli.jpg
 imageCredit:
-  - Patryk Dziejma via StockSnap (CC0)
+  by: Patryk Dziejma
+  via: StockSnap
+  source: https://stocksnap.io/photo/fryingpan-food-DFZV36VZW4
+  license: cc0-1.0
 ingredients:
   - ingredient: chicken-breasts-bite-sized-pieces
     quantityRange:

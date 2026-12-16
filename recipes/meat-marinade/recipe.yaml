@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: meat-marinade.jpg
 imageCredit:
-  - Bru-nO via Pixabay
+  by: Bru-nO
+  via: Pixabay
+  source: https://pixabay.com/photos/flesh-raw-tasty-food-grill-1675017/
+  license: pixabay
 ingredients:
   - ingredient: soy-sauce
     quantity: 2

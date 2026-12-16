@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: delmas-continental-beef-stew.jpg
 imageCredit:
-  - uniquedesign52 via Pixabay
+  by: uniquedesign52
+  via: Pixabay
+  source: https://pixabay.com/photos/gourmet-food-photo-taiwan-667595/
+  license: pixabay
 ingredients:
   - ingredient: stew-meat-small-cubes
     quantityRange:

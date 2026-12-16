@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: wine-barbecue-marinade.jpg
 imageCredit:
-  - 4666192 via Pixabay
+  by: "4666192"
+  via: Pixabay
+  source: https://pixabay.com/photos/bbq-barbeque-meal-food-flesh-2123432/
+  license: pixabay
 ingredients:
   - ingredient: dry-red-wine
     quantity: 1

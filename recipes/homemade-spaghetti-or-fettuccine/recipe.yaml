@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: homemade-spaghetti-or-fettuccine.jpg
 imageCredit:
-  - sofi5t via Pixabay
+  by: sofi5t
+  via: Pixabay
+  source: https://pixabay.com/photos/pasta-fresh-noodles-fresh-pasta-5671119/
+  license: pixabay
 ingredients:
   - ingredient: egg
     quantity: 7

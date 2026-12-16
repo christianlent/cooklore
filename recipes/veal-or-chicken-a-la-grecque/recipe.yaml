@@ -5,7 +5,10 @@ categories:
 servings: 3
 image: veal-or-chicken-a-la-grecque.jpg
 imageCredit:
-  - Tjena via Pixabay
+  by: Tjena
+  via: Pixabay
+  source: https://pixabay.com/photos/flat-food-gastronomy-tasty-meal-3836181/
+  license: pixabay
 ingredients:
   - ingredient: veal-cutlets-veal-stew-meat
     quantity: 1

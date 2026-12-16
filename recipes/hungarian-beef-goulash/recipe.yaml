@@ -5,7 +5,10 @@ categories:
 servings: 8
 image: hungarian-beef-goulash.jpg
 imageCredit:
-  - RitaE via Pixabay
+  by: RitaE
+  via: Pixabay
+  source: https://pixabay.com/photos/goulash-flesh-beef-bread-dumplings-2872112/
+  license: pixabay
 ingredients:
   - ingredient: beef-chuck
     quantity: 4

@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: busy-day-chili.jpg
 imageCredit:
-  - kalhh via Pixabay
+  by: kalhh
+  via: Pixabay
+  source: https://pixabay.com/photos/chili-con-carne-chili-cook-378952/
+  license: pixabay
 ingredients:
   - ingredient: chuck
     quantityRange:

@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: impossible-chili-pie.jpg
 imageCredit:
-  - Hans via Pixabay
+  by: Hans
+  via: Pixabay
+  source: https://pixabay.com/photos/gratinated-cheese-casserole-324247/
+  license: pixabay
 ingredients:
   - ingredient: lean-beef
     quantity: 1

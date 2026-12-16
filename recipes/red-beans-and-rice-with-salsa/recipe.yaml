@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: red-beans-and-rice-with-salsa.jpg
 imageCredit:
-  - U.S. Department of Agriculture via Flickr (public domain)
+  by: U.S. Department of Agriculture
+  via: Flickr
+  source: https://www.flickr.com/photos/41284017@N08/54093218603
+  license: public-domain-us-government
 ingredients:
   - ingredient: chili-beans-pinto
     quantity: 32

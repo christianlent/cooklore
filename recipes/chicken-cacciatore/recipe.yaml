@@ -5,7 +5,10 @@ categories:
 servings: 8
 image: chicken-cacciatore.jpg
 imageCredit:
-  - arinaja via Pixabay
+  by: arinaja
+  via: Pixabay
+  source: https://pixabay.com/photos/chicken-liver-liver-with-vegetables-2786322/
+  license: pixabay
 ingredients:
   - ingredient: skinless-chicken-parts
     quantityRange:

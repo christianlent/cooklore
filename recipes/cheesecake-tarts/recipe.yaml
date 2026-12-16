@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: cheesecake-tarts.jpg
 imageCredit:
-  - RitaE via Pixabay
+  by: RitaE
+  via: Pixabay
+  source: https://pixabay.com/photos/cheesecake-dessert-fruits-quark-5838905/
+  license: pixabay
 ingredients:
   - ingredient: cream-cheese-i-use-light-cream-cheese
     quantity: 16

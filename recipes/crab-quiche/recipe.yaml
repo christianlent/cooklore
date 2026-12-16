@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: crab-quiche.jpg
 imageCredit:
-  - Hans via Pixabay
+  by: Hans
+  via: Pixabay
+  source: https://pixabay.com/photos/salmon-cakes-pancake-meal-omelette-2851120/
+  license: pixabay
 ingredients:
   - ingredient: crab
     quantity: 6

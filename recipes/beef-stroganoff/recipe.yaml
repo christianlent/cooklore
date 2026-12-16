@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: beef-stroganoff.jpg
 imageCredit:
-  - fernandosadao via Pixabay
+  by: fernandosadao
+  via: Pixabay
+  source: https://pixabay.com/photos/food-to-cook-oriental-snack-1407839/
+  license: pixabay
 ingredients:
   - ingredient: onions
     quantity: 0.5

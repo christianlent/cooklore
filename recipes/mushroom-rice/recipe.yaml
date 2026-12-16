@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: mushroom-rice.jpg
 imageCredit:
-  - jefersonurias via Pixabay
+  by: jefersonurias
+  via: Pixabay
+  source: https://pixabay.com/photos/rice-risotto-vegetables-mushrooms-4457143/
+  license: pixabay
 ingredients:
   - ingredient: long-grain-enriched-white-rice
     quantity: 0.5

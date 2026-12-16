@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: quick-sausage-sauce.jpg
 imageCredit:
-  - sarahstierch via Flickr (CC0)
+  by: sarahstierch
+  via: Flickr
+  source: https://www.flickr.com/photos/7633518@N08/55009223605
+  license: cc0-1.0
 ingredients:
   - ingredient: italian-sausage
     quantity: 6

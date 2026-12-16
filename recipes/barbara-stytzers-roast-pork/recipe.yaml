@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: barbara-stytzers-roast-pork.jpg
 imageCredit:
-  - RitaE via Pixabay
+  by: RitaE
+  via: Pixabay
+  source: https://pixabay.com/photos/pig-roast-crust-roast-pork-rind-685280/
+  license: pixabay
 ingredients:
   - ingredient: pork-loin-rib-end-back-bone-removed
     quantity: 5

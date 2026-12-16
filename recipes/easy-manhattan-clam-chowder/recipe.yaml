@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: easy-manhattan-clam-chowder.jpg
 imageCredit:
-  - naimbic via Pixabay
+  by: naimbic
+  via: Pixabay
+  source: https://pixabay.com/photos/soup-food-bowl-vegetable-dinner-3262462/
+  license: pixabay
 ingredients:
   - ingredient: gortons-clams-clam-juice
     quantity: 1

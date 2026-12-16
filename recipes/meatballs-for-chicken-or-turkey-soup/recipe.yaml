@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: meatballs-for-chicken-or-turkey-soup.jpg
 imageCredit:
-  - StockSnap via Pixabay
+  by: StockSnap
+  via: Pixabay
+  source: https://pixabay.com/photos/soup-broth-food-plate-bowl-fork-698639/
+  license: pixabay
 ingredients:
   - ingredient: chuck
     quantity: 1

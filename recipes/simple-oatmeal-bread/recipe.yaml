@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: simple-oatmeal-bread.jpg
 imageCredit:
-  - stefanoflaviomiriam via Pixabay
+  by: stefanoflaviomiriam
+  via: Pixabay
+  source: https://pixabay.com/photos/bread-bakery-food-wheat-4821867/
+  license: pixabay
 ingredients:
   - ingredient: yeast
     quantity: 2.5

@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: herbed-grilled-tomatoes.jpg
 imageCredit:
-  - LC-click via Pixabay
+  by: LC-click
+  via: Pixabay
+  source: https://pixabay.com/photos/tomatoes-red-summer-mediterranean-4022488/
+  license: pixabay
 ingredients:
   - ingredient: tomatoes-crosswise
     quantity: 2

@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: one-step-cream-sauce.jpg
 imageCredit:
-  - CrafterChef via Pixabay
+  by: CrafterChef
+  via: Pixabay
+  source: https://pixabay.com/photos/alfredo-fettuccine-pasta-cheese-8305773/
+  license: pixabay
 ingredients:
   - ingredient: milk
     quantity: 1

@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: clam-dip.jpg
 imageCredit:
-  - bhumann34 via Pixabay
+  by: bhumann34
+  via: Pixabay
+  source: https://pixabay.com/photos/food-spinach-artichoke-1179397/
+  license: pixabay
 ingredients:
   - ingredient: clams
     quantity: 6.5

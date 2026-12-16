@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: chicken-rice-supreme.jpg
 imageCredit:
-  - RitaE via Pixabay
+  by: RitaE
+  via: Pixabay
+  source: https://pixabay.com/photos/mediterranean-chicken-dish-food-8178024/
+  license: pixabay
 ingredients:
   - ingredient: rice
     quantity: 1

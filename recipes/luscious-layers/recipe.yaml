@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: luscious-layers.jpg
 imageCredit:
-  - Anrita1705 via Pixabay
+  by: Anrita1705
+  via: Pixabay
+  source: https://pixabay.com/photos/chocolate-pudding-vanilla-pudding-5069214/
+  license: pixabay
 ingredients:
   - ingredient: instant-pudding-and-pie-filling-any-flavor
     quantity: 1

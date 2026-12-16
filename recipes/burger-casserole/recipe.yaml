@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: burger-casserole.jpg
 imageCredit:
-  - m_krohn via Pixabay
+  by: m_krohn
+  via: Pixabay
+  source: https://pixabay.com/photos/enjoy-the-meal-casserole-potatoes-6662098/
+  license: pixabay
 ingredients:
   - ingredient: chuck
     quantity: 1

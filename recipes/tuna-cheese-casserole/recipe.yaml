@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: tuna-cheese-casserole.jpg
 imageCredit:
-  - SuanSteinberg1987 via Pixabay
+  by: SuanSteinberg1987
+  via: Pixabay
+  source: https://pixabay.com/photos/fish-casserole-albacore-fish-3314639/
+  license: pixabay
 ingredients:
   - ingredient: biscuits
     quantity: 1

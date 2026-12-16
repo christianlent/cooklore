@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: wheat-muffins.jpg
 imageCredit:
-  - ponce_photography via Pixabay
+  by: ponce_photography
+  via: Pixabay
+  source: https://pixabay.com/photos/muffin-cupcakes-homemade-pastry-1390368/
+  license: pixabay
 ingredients:
   - ingredient: flour
     quantity: 2

@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: baked-clams.jpg
 imageCredit:
-  - garten-gg via Pixabay
+  by: garten-gg
+  via: Pixabay
+  source: https://pixabay.com/photos/background-meal-food-shellfish-4419108/
+  license: pixabay
 ingredients:
   - ingredient: butter
     quantity: 0.5

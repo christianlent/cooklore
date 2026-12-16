@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: christines-pizzelle.jpg
 imageCredit:
-  - dannybeth via Pixabay
+  by: dannybeth
+  via: Pixabay
+  source: https://pixabay.com/photos/cookies-pizelle-italian-cookies-7789793/
+  license: pixabay
 ingredients:
   - ingredient: egg
     quantity: 6

@@ -5,7 +5,9 @@ categories:
 servings: 15
 image: magic-bars.jpg
 imageCredit:
-  - rawpixel (CC0)
+  by: rawpixel
+  source: https://www.rawpixel.com/image/6039935/photo-image-public-domain-fruit-food
+  license: cc0-1.0
 ingredients:
   - ingredient: butter
     quantity: 0.5

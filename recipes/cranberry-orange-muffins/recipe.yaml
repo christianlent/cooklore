@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: cranberry-orange-muffins.jpg
 imageCredit:
-  - Foodie Girl via StockSnap (CC0)
+  by: Foodie Girl
+  via: StockSnap
+  source: https://stocksnap.io/photo/baked-muffin-PZ9GVDJHE6
+  license: cc0-1.0
 ingredients:
   - ingredient: flour
     quantity: 2

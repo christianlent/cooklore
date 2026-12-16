@@ -5,7 +5,10 @@ categories:
 servings: 8
 image: country-pound-cake.jpg
 imageCredit:
-  - congerdesign via Pixabay
+  by: congerdesign
+  via: Pixabay
+  source: https://pixabay.com/photos/cakes-sponge-cake-box-cake-5251207/
+  license: pixabay
 ingredients:
   - ingredient: shortening
     quantity: 0.5

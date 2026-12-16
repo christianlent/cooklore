@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: whole-wheat-banana-bread.jpg
 imageCredit:
-  - Neja_ via Pixabay
+  by: Neja_
+  via: Pixabay
+  source: https://pixabay.com/photos/banana-bread-bread-baking-paper-bag-5237109/
+  license: pixabay
 ingredients:
   - ingredient: whole-wheat-flour
     quantity: 2

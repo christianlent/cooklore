@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: vegetable-turkey-meatballs.jpg
 imageCredit:
-  - yuhanlikefilm via Pixabay
+  by: yuhanlikefilm
+  via: Pixabay
+  source: https://pixabay.com/photos/meatball-food-gourmet-salad-743755/
+  license: pixabay
 ingredients:
   - ingredient: turkey
     quantity: 1.5

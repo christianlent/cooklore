@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: veras-zeppole.jpg
 imageCredit:
-  - raggio5 via Pixabay
+  by: raggio5
+  via: Pixabay
+  source: https://pixabay.com/photos/coffee-breakfast-food-cup-dawn-3293499/
+  license: pixabay
 ingredients:
   - ingredient: flour
     quantity: 3

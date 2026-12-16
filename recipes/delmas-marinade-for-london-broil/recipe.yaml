@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: delmas-marinade-for-london-broil.jpg
 imageCredit:
-  - Roundhere44 via Pixabay
+  by: Roundhere44
+  via: Pixabay
+  source: https://pixabay.com/photos/flank-steak-steak-grilled-beef-4321560/
+  license: pixabay
 ingredients:
   - ingredient: soy-sauce
     quantity: 0.25

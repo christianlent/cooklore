@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: stuffed-artichokes.jpg
 imageCredit:
-  - ulleo via Pixabay
+  by: ulleo
+  via: Pixabay
+  source: https://pixabay.com/photos/artichoke-meal-vegetables-healthy-2226733/
+  license: pixabay
 ingredients:
   - ingredient: artichokes-medium-size
     quantity: 4

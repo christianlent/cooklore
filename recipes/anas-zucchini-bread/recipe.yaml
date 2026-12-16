@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: anas-zucchini-bread.jpg
 imageCredit:
-  - StockSnap via Pixabay
+  by: StockSnap
+  via: Pixabay
+  source: https://pixabay.com/photos/bowl-spoon-food-cloth-wood-bread-2582782/
+  license: pixabay
 ingredients:
   - ingredient: egg
     quantity: 2

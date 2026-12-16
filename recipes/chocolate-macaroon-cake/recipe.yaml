@@ -5,7 +5,10 @@ categories:
 servings: 10
 image: chocolate-macaroon-cake.jpg
 imageCredit:
-  - DawidC via Pixabay
+  by: DawidC
+  via: Pixabay
+  source: https://pixabay.com/photos/cake-chocolate-sliced-6186346/
+  license: pixabay
 ingredients:
   - ingredient: egg-white
     quantity: 1

@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: pork-chops-italiana.jpg
 imageCredit:
-  - dbreen via Pixabay
+  by: dbreen
+  via: Pixabay
+  source: https://pixabay.com/photos/pork-chop-grilled-kale-applesauce-1085659/
+  license: pixabay
 ingredients:
   - ingredient: flour
     quantity: 3

@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: mussels-marinara.jpg
 imageCredit:
-  - yosoo via Pixabay
+  by: yosoo
+  via: Pixabay
+  source: https://pixabay.com/photos/spaghetti-seafood-dining-pasta-3955377/
+  license: pixabay
 ingredients:
   - ingredient: tomatoes-puree
     or:

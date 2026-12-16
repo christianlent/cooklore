@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: any-berry-pie.jpg
 imageCredit:
-  - svetlanabar via Pixabay
+  by: svetlanabar
+  via: Pixabay
+  source: https://pixabay.com/photos/pie-dessert-sweet-fresh-homemade-5498157/
+  license: pixabay
 ingredients:
   - ingredient: berries
     quantity: 2

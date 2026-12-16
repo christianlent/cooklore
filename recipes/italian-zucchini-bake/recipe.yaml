@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: italian-zucchini-bake.jpg
 imageCredit:
-  - Eleonorenfalke via Pixabay
+  by: Eleonorenfalke
+  via: Pixabay
+  source: https://pixabay.com/photos/casserole-vegetable-casserole-gratin-2770351/
+  license: pixabay
 ingredients:
   - ingredient: vegetable-oil
     quantity: 1

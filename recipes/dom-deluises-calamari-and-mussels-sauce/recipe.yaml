@@ -5,7 +5,10 @@ categories:
 servings: 20
 image: dom-deluises-calamari-and-mussels-sauce.jpg
 imageCredit:
-  - MatteoPhotoPro2020 via Pixabay
+  by: MatteoPhotoPro2020
+  via: Pixabay
+  source: https://pixabay.com/photos/mussels-food-fishing-restaurant-5342679/
+  license: pixabay
 ingredients:
   - ingredient: mussels-shells
     quantity: 3

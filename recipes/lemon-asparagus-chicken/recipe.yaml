@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: lemon-asparagus-chicken.jpg
 imageCredit:
-  - tookapic via Pixabay
+  by: tookapic
+  via: Pixabay
+  source: https://pixabay.com/photos/food-chicken-asparagus-meal-meat-932348/
+  license: pixabay
 ingredients:
   - ingredient: oil
     quantity: 1

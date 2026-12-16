@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: orzo-with-broccoli.jpg
 imageCredit:
-  - congerdesign via Pixabay
+  by: congerdesign
+  via: Pixabay
+  source: https://pixabay.com/photos/noodles-rice-spoon-food-kitchen-3506347/
+  license: pixabay
 ingredients:
   - ingredient: orzo-macaroni
     quantity: 0.5

@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: savory-pork-and-vegetables.jpg
 imageCredit:
-  - picaidol via Pixabay
+  by: picaidol
+  via: Pixabay
+  source: https://pixabay.com/photos/food-pork-pork-chop-steak-grill-462875/
+  license: pixabay
 ingredients:
   - ingredient: margarine
     quantity: 2

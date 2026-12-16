@@ -5,7 +5,10 @@ categories:
 servings: 8
 image: seasoned-loin-of-pork.jpg
 imageCredit:
-  - owatzi via Pixabay
+  by: owatzi
+  via: Pixabay
+  source: https://pixabay.com/photos/grill-pork-mustard-food-kitchen-3924463/
+  license: pixabay
 ingredients:
   - ingredient: lemon-juice
     quantity: 0.5

@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: christines-sunday-sauce.jpg
 imageCredit:
-  - Sinawa via Pixabay
+  by: Sinawa
+  via: Pixabay
+  source: https://pixabay.com/photos/minced-meat-cook-meal-minced-meat-4556866/
+  license: pixabay
 ingredients:
   - ingredient: garlic
     quantity: 4

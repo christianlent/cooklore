@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: lentil-mushroom-soup.jpg
 imageCredit:
-  - mygraphx via Pixabay
+  by: mygraphx
+  via: Pixabay
+  source: https://pixabay.com/photos/lentil-soup-lenses-stew-food-3738547/
+  license: pixabay
 ingredients:
   - ingredient: lentils
     quantity: 0.5

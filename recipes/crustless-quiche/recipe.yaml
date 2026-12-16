@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: crustless-quiche.jpg
 imageCredit:
-  - Pexels via Pixabay
+  by: Pexels
+  via: Pixabay
+  source: https://pixabay.com/photos/food-meal-plate-vegetable-dish-1285305/
+  license: pixabay
 ingredients:
   - ingredient: bacon
     quantity: 8

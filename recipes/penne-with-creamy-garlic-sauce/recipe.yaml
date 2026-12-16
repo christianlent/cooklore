@@ -5,7 +5,10 @@ categories:
 servings: 8
 image: penne-with-creamy-garlic-sauce.jpg
 imageCredit:
-  - Engin_Akyurt via Pixabay
+  by: Engin_Akyurt
+  via: Pixabay
+  source: https://pixabay.com/photos/pasta-penne-meat-pastry-delicious-2805232/
+  license: pixabay
 ingredients:
   - ingredient: penne
     quantity: 1

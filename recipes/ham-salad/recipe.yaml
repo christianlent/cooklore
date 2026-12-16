@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: ham-salad.jpg
 imageCredit:
-  - phamkhanhquynhtrang via Pixabay
+  by: phamkhanhquynhtrang
+  via: Pixabay
+  source: https://pixabay.com/photos/russian-salad-olivier-salad-6754243/
+  license: pixabay
 ingredients:
   - ingredient: lean-ham-thick
     quantity: 0.5

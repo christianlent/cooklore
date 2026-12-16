@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: chicken-and-sausage-cassoulet.jpg
 imageCredit:
-  - Tjena via Pixabay
+  by: Tjena
+  via: Pixabay
+  source: https://pixabay.com/photos/restaurant-tjena-kitchen-bean-2729708/
+  license: pixabay
 ingredients:
   - ingredient: dry-navy-beans
     quantity: 1.25

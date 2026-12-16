@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: wheat-wheat-wheat-bread.jpg
 imageCredit:
-  - Autourdupain via Pixabay
+  by: Autourdupain
+  via: Pixabay
+  source: https://pixabay.com/photos/bread-loaf-nourishment-bakery-food-6492316/
+  license: pixabay
 ingredients:
   - ingredient: yeast
     quantity: 1

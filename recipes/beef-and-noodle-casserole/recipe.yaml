@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: beef-and-noodle-casserole.jpg
 imageCredit:
-  - U.S. Department of Agriculture via Flickr (public domain)
+  by: U.S. Department of Agriculture
+  via: Flickr
+  source: https://www.flickr.com/photos/41284017@N08/51668073866
+  license: public-domain-us-government
 ingredients:
   - ingredient: chuck
     quantity: 1

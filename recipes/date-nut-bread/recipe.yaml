@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: date-nut-bread.jpg
 imageCredit:
-  - tehzeebrokhri via Pixabay
+  by: tehzeebrokhri
+  via: Pixabay
+  source: https://pixabay.com/photos/bread-walnut-loaf-baking-slice-10366214/
+  license: pixabay
 ingredients:
   - ingredient: dates
     quantity: 1

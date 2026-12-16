@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: sour-cream-dressing.jpg
 imageCredit:
-  - congerdesign via Pixabay
+  by: congerdesign
+  via: Pixabay
+  source: https://pixabay.com/photos/salad-dressing-herbs-seasoning-meal-7295630/
+  license: pixabay
 ingredients:
   - ingredient: mayonnaise-not-salad-dressing
     quantity: 2

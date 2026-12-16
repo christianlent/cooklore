@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: seasoned-chicken-coating-mix.jpg
 imageCredit:
-  - WikimediaImages via Pixabay
+  by: WikimediaImages
+  via: Pixabay
+  source: https://pixabay.com/photos/food-eat-diet-fried-chicken-leg-2202358/
+  license: pixabay
 ingredients:
   - ingredient: dry-bread-crumbs
     quantity: 2

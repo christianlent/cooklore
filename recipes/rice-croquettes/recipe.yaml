@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: rice-croquettes.jpg
 imageCredit:
-  - 52600603 via Pixabay
+  by: "52600603"
+  via: Pixabay
+  source: https://pixabay.com/photos/arancini-fried-rice-breadcrumb-10478954/
+  license: pixabay
 ingredients:
   - ingredient: rice-carolina-brand
     quantity: 3

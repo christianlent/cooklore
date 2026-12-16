@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: scungilli.jpg
 imageCredit:
-  - MabelAmber via Pixabay
+  by: MabelAmber
+  via: Pixabay
+  source: https://pixabay.com/photos/seashell-whelk-sea-snail-animal-1523022/
+  license: pixabay
 ingredients:
   - ingredient: scungilli-and
     quantity: 3

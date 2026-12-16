@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: shrimp-marinara-with-rice.jpg
 imageCredit:
-  - araf60plus via Pixabay
+  by: araf60plus
+  via: Pixabay
+  source: https://pixabay.com/photos/fried-rice-shrimp-food-dish-meal-7576680/
+  license: pixabay
 ingredients:
   - ingredient: olive-oil
     quantity: 0.25

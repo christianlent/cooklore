@@ -5,7 +5,10 @@ categories:
 servings: 8
 image: moroccan-meatballs.jpg
 imageCredit:
-  - RitaE via Pixabay
+  by: RitaE
+  via: Pixabay
+  source: https://pixabay.com/photos/meatballs-flesh-minced-meat-dinner-4511773/
+  license: pixabay
 ingredients:
   - ingredient: parsley
     quantity: 2

@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: coconut-macaroons.jpg
 imageCredit:
-  - Einladung_zum_Essen via Pixabay
+  by: Einladung_zum_Essen
+  via: Pixabay
+  source: https://pixabay.com/photos/advent-cookies-coconut-chocolate-1871511/
+  license: pixabay
 ingredients:
   - ingredient: egg-white
     quantity: 1

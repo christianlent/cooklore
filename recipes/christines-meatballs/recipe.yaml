@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: christines-meatballs.jpg
 imageCredit:
-  - MAKY_OREL via Pixabay
+  by: MAKY_OREL
+  via: Pixabay
+  source: https://pixabay.com/photos/spaghetti-meat-balls-pasta-lunch-745468/
+  license: pixabay
 ingredients:
   - ingredient: round
     quantityRange:

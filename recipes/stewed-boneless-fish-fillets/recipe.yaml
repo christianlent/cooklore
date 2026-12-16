@@ -5,7 +5,10 @@ categories:
 servings: 2
 image: stewed-boneless-fish-fillets.jpg
 imageCredit:
-  - chumeodihia98 via Pixabay
+  by: chumeodihia98
+  via: Pixabay
+  source: https://pixabay.com/photos/vietnamese-food-fish-stock-4927534/
+  license: pixabay
 ingredients:
   - ingredient: fish-fillets
     quantity: 1

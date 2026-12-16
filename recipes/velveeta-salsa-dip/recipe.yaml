@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: velveeta-salsa-dip.jpg
 imageCredit:
-  - MarcosDaMata via Pixabay
+  by: MarcosDaMata
+  via: Pixabay
+  source: https://pixabay.com/photos/mexican-food-gastronomy-food-5078498/
+  license: pixabay
 ingredients:
   - ingredient: velveeta-cheese
     quantity: 1

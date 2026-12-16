@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: cheeseless-cheese-cake.jpg
 imageCredit:
-  - Pexels via Pixabay
+  by: Pexels
+  via: Pixabay
+  source: https://pixabay.com/photos/cake-cheesecake-cinnamon-sticks-1869227/
+  license: pixabay
 ingredients:
   - ingredient: dole-pineapple-chunks
     quantity: 20

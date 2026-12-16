@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: crabmeat-stuffed-flounder-fillet.jpg
 imageCredit:
-  - sarahstierch via Flickr (CC0)
+  by: sarahstierch
+  via: Flickr
+  source: https://www.flickr.com/photos/7633518@N08/55009223545
+  license: cc0-1.0
 ingredients:
   - ingredient: pieces-flounder-fillets-approx
     quantityRange:

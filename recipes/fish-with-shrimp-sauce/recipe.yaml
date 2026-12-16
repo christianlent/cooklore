@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: fish-with-shrimp-sauce.jpg
 imageCredit:
-  - RitaE via Pixabay
+  by: RitaE
+  via: Pixabay
+  source: https://pixabay.com/photos/fish-fish-plate-plaice-fillets-968829/
+  license: pixabay
 ingredients:
   - ingredient: fish-fillets
     quantity: 1

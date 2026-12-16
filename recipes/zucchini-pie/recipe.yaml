@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: zucchini-pie.jpg
 imageCredit:
-  - Holgi via Pixabay
+  by: Holgi
+  via: Pixabay
+  source: https://pixabay.com/photos/cake-pastry-tomatoes-greens-food-50934/
+  license: pixabay
 ingredients:
   - ingredient: zucchini
     quantity: 3

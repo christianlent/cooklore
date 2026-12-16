@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: stuffed-potatoes-frances.jpg
 imageCredit:
-  - allybally4b via Pixabay
+  by: allybally4b
+  via: Pixabay
+  source: https://pixabay.com/photos/potato-vegetable-roast-potato-4109794/
+  license: pixabay
 ingredients:
   - ingredient: baking-potato
     quantity: 4

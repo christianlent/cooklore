@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: pork-chop-onion-rice-bake.jpg
 imageCredit:
-  - DangKumo via Pixabay
+  by: DangKumo
+  via: Pixabay
+  source: https://pixabay.com/photos/food-dish-rice-meal-cuisine-meat-5830202/
+  license: pixabay
 ingredients:
   - ingredient: pork-chops-inches-thick
     quantity: 6

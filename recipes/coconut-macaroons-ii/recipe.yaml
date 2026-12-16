@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: coconut-macaroons-ii.jpg
 imageCredit:
-  - NevenaZivanovic via Pixabay
+  by: NevenaZivanovic
+  via: Pixabay
+  source: https://pixabay.com/photos/cookies-food-dessert-sweet-baking-5322644/
+  license: pixabay
 ingredients:
   - ingredient: angel-food-cake-mix
     quantity: 1

@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: mary-ann-mckennas-oatmeal-applesauce-bread.jpg
 imageCredit:
-  - LLBartlett via Pixabay
+  by: LLBartlett
+  via: Pixabay
+  source: https://pixabay.com/photos/banana-bread-sweet-baking-delicious-4021875/
+  license: pixabay
 ingredients:
   - ingredient: yeast
     quantity: 1

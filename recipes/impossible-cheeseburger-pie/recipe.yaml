@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: impossible-cheeseburger-pie.jpg
 imageCredit:
-  - tehzeebkazmii via Pixabay
+  by: tehzeebkazmii
+  via: Pixabay
+  source: https://pixabay.com/photos/meat-pie-pastry-crust-savory-beef-10366168/
+  license: pixabay
 ingredients:
   - ingredient: chuck
     quantity: 1

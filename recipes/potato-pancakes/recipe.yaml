@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: potato-pancakes.jpg
 imageCredit:
-  - Taken via Pixabay
+  by: Taken
+  via: Pixabay
+  source: https://pixabay.com/photos/potato-pancakes-latkes-fried-meal-544701/
+  license: pixabay
 ingredients:
   - ingredient: egg
     quantity: 1

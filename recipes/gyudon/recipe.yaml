@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: gyudon.jpg
 imageCredit:
-  - takedahrs via Pixabay
+  by: takedahrs
+  via: Pixabay
+  source: https://pixabay.com/photos/beef-food-meal-restaurant-4162800/
+  license: pixabay
 ingredients:
   - ingredient: short-grain-rice
     quantity: 3

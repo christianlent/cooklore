@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: alsatian-onion-pie.jpg
 imageCredit:
-  - mhollaen via Pixabay
+  by: mhollaen
+  via: Pixabay
+  source: https://pixabay.com/photos/onioncake-dutch-oven-quiche-fall-4481524/
+  license: pixabay
 ingredients:
   - ingredient: all-ready-pie-crust
     quantity: 1

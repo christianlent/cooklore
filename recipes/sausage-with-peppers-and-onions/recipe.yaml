@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: sausage-with-peppers-and-onions.jpg
 imageCredit:
-  - webandi via Pixabay
+  by: webandi
+  via: Pixabay
+  source: https://pixabay.com/photos/grill-flesh-grilling-grilled-1459888/
+  license: pixabay
 ingredients:
   - ingredient: sausages-while
     quantity: 1

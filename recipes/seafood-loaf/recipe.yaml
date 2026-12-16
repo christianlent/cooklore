@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: seafood-loaf.jpg
 imageCredit:
-  - cattalin via Pixabay
+  by: cattalin
+  via: Pixabay
+  source: https://pixabay.com/photos/new-years-eve-salmon-fish-seafood-518032/
+  license: pixabay
 ingredients:
   - ingredient: salmon
     quantity: 16

@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: veal-chops-a-la-delma.jpg
 imageCredit:
-  - unserekleinemaus via Pixabay
+  by: unserekleinemaus
+  via: Pixabay
+  source: https://pixabay.com/photos/veal-fillet-food-served-gastronomy-1148212/
+  license: pixabay
 ingredients:
   - ingredient: veal-chop
     quantity: 6

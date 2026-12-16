@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: stuffed-flounder.jpg
 imageCredit:
-  - eatde via Pixabay
+  by: eatde
+  via: Pixabay
+  source: https://pixabay.com/photos/fish-fillet-vegetables-redfish-8031138/
+  license: pixabay
 ingredients:
   - ingredient: crab-meat
     or:

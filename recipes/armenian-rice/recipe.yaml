@@ -5,7 +5,10 @@ categories:
 servings: 8
 image: armenian-rice.jpg
 imageCredit:
-  - U.S. Department of Agriculture via rawpixel (CC0)
+  by: U.S. Department of Agriculture
+  via: rawpixel
+  source: https://www.rawpixel.com/image/8735076/savory-rice-pilaf
+  license: cc0-1.0
 ingredients:
   - ingredient: butter
     quantity: 1

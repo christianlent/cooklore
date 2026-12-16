@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: one-pot-pasta.jpg
 imageCredit:
-  - Tim Sullivan via StockSnap (CC0)
+  by: Tim Sullivan
+  via: StockSnap
+  source: https://stocksnap.io/photo/pasta-dish-ESKJLVMYAG
+  license: cc0-1.0
 ingredients:
   - ingredient: stewed-tomatoes
     quantity: 32

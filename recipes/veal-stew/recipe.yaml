@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: veal-stew.jpg
 imageCredit:
-  - RitaE via Pixabay
+  by: RitaE
+  via: Pixabay
+  source: https://pixabay.com/photos/goulash-flesh-game-meat-971775/
+  license: pixabay
 ingredients:
   - ingredient: veal-bite-size-pieces
     quantity: 1

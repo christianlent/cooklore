@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: sausage-peppers-and-mushrooms.jpg
 imageCredit:
-  - forwimuwi73 via Pixabay
+  by: forwimuwi73
+  via: Pixabay
+  source: https://pixabay.com/photos/sausage-food-roasted-621849/
+  license: pixabay
 ingredients:
   - ingredient: italian-sausage-sweet
     quantity: 3

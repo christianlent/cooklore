@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: pumpkin-muffins.jpg
 imageCredit:
-  - Freeimage_1605 via Pixabay
+  by: Freeimage_1605
+  via: Pixabay
+  source: https://pixabay.com/photos/muffins-pumpkins-pastries-bake-5655225/
+  license: pixabay
 ingredients:
   - ingredient: flour
     quantity: 1.5

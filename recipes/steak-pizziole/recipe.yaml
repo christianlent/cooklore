@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: steak-pizziole.jpg
 imageCredit:
-  - RitaE via Pixabay
+  by: RitaE
+  via: Pixabay
+  source: https://pixabay.com/photos/fillet-beef-beef-steak-chanterelles-3693670/
+  license: pixabay
 ingredients:
   - ingredient: round-steaks
     quantityRange:

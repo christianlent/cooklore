@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: zesty-salsa.jpg
 imageCredit:
-  - TesaPhotography via Pixabay
+  by: TesaPhotography
+  via: Pixabay
+  source: https://pixabay.com/photos/salsa-nachos-mexican-appetizer-hot-840249/
+  license: pixabay
 ingredients:
   - ingredient: tomatoes-puree-about
     quantity: 10

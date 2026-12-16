@@ -5,7 +5,10 @@ categories:
 servings: 3
 image: chicken-croquettes-with-sauce.jpg
 imageCredit:
-  - Rierosa222 via Pixabay
+  by: Rierosa222
+  via: Pixabay
+  source: https://pixabay.com/photos/menu-food-dessert-cooking-cook-2508910/
+  license: pixabay
 ingredients:
   - ingredient: cream-chicken-soup
     quantity: 10.75

@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: veal-or-chicken-francais.jpg
 imageCredit:
-  - pastel100 via Pixabay
+  by: pastel100
+  via: Pixabay
+  source: https://pixabay.com/photos/food-restaurant-fried-chicken-plate-3338309/
+  license: pixabay
 ingredients:
   - ingredient: veal
     quantity: 1

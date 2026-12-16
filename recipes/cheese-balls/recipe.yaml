@@ -5,7 +5,10 @@ categories:
 servings: 20
 image: cheese-balls.jpg
 imageCredit:
-  - Einladung_zum_Essen via Pixabay
+  by: Einladung_zum_Essen
+  via: Pixabay
+  source: https://pixabay.com/photos/vegetables-polenta-paprika-cheese-1952718/
+  license: pixabay
 ingredients:
   - ingredient: cream-cheese
     quantity: 6

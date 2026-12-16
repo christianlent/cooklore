@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: alpine-asparagus-quiche.jpg
 imageCredit:
-  - RitaE via Pixabay
+  by: RitaE
+  via: Pixabay
+  source: https://pixabay.com/photos/quiche-vegetable-cakes-bacon-1403459/
+  license: pixabay
 ingredients:
   - ingredient: pie-crust
     quantity: 1

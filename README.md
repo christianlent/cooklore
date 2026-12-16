@@ -11,7 +11,7 @@ essays/<slug>.yaml             the letter from the editor and other essays: a he
 ingredients/<id>.yaml          the ingredient list: a name, and the USDA food that gives its nutrition
 recipes/<slug>/recipe.yaml     one recipe; the folder name is its web address (/recipes/<slug>)
 recipes/<slug>/<photo>         its photo
-IMAGE-CREDITS.md               where each photo came from, and its license
+IMAGE-CREDITS.md               every photo's credit (generated: bun run format)
 assets/                        site images (the background tile)
 reference/usda-foods.json      the USDA FoodData Central foods ingredients can point to
 schema/                        the rules (Zod), and the writer for the standard file layout
@@ -30,8 +30,11 @@ categories:
   - Desserts                                # from cookbook.yaml's list
 servings: 36
 image: anise-biscuits.jpg                   # a file in this folder
-imageCredit:
-  - LoboStudioHamburg via Pixabay           # who took the photo, and where it came from
+imageCredit:                                # required with image
+  by: LoboStudioHamburg                     # who took the photo
+  via: Pixabay                              # where it was published (optional)
+  source: https://pixabay.com/photos/biscotti-pastries-sweet-biscuits-66510/   # the page it came from
+  license: pixabay                          # own, cc0-1.0, public-domain-us-government or pixabay
 ingredients:
   - section: For the biscuits               # optional headings, in ingredients or directions
   - ingredient: canola-oil                  # an id from ingredients/
@@ -84,7 +87,15 @@ The check counts those `LEGACY` exceptions; they're being cleaned up.
 ## Photos
 
 A recipe's photo must be one you took yourself, in the public domain
-(CC0), or under the [Pixabay Content License](https://pixabay.com/service/license-summary/).
+(CC0, or a U.S. government work), or under the
+[Pixabay Content License](https://pixabay.com/service/license-summary/).
 Nothing under a license that needs attribution or share-alike (CC BY,
-CC BY-SA), and nothing copied from another site. Put the photographer in
-`imageCredit` and add a row to `IMAGE-CREDITS.md`.
+CC BY-SA), and nothing copied from another site.
+
+Every photo needs an `imageCredit`: who took it (`by`), the site it was
+published on (`via`), the page it came from (`source`, unless it's your
+own), and its `license`, one of the ids in `IMAGE_LICENSES`
+(`schema/content-schema.ts`): `own`, `cc0-1.0`,
+`public-domain-us-government` or `pixabay`. The site shows the credit
+under the photo. `IMAGE-CREDITS.md` is generated from these: run
+`bun run format` after adding a photo (`bun run check` fails until you do).

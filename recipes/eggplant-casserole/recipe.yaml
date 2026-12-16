@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: eggplant-casserole.jpg
 imageCredit:
-  - lukinIgor via Pixabay
+  by: lukinIgor
+  via: Pixabay
+  source: https://pixabay.com/photos/tartar-proper-nutrition-cook-at-home-4236840/
+  license: pixabay
 ingredients:
   - ingredient: eggplant-about
     quantity: 1

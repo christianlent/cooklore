@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: quick-candied-yams.jpg
 imageCredit:
-  - usbotschaftberlin via rawpixel (CC0)
+  by: usbotschaftberlin
+  via: rawpixel
+  source: https://www.rawpixel.com/image/8734503/candied-yams-thanksgiving-dessert
+  license: cc0-1.0
 ingredients:
   - ingredient: yams
     quantity: 40

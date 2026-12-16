@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: potato-pancakes-from-leftover-mashed-potatoes.jpg
 imageCredit:
-  - matthiasboeckel via Pixabay
+  by: matthiasboeckel
+  via: Pixabay
+  source: https://pixabay.com/photos/pancake-food-meal-dish-snack-6416439/
+  license: pixabay
 ingredients:
   - ingredient: potatoes
     quantityRange:

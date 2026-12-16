@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: potato-salad.jpg
 imageCredit:
-  - Sinawa via Pixabay
+  by: Sinawa
+  via: Pixabay
+  source: https://pixabay.com/photos/potato-salad-meal-food-tasty-4836552/
+  license: pixabay
 ingredients:
   - ingredient: potatoes
     quantity: 5

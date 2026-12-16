@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: turkey-meatballs.jpg
 imageCredit:
-  - hansbenn via Pixabay
+  by: hansbenn
+  via: Pixabay
+  source: https://pixabay.com/photos/meatballs-boulettes-meat-cake-food-1351068/
+  license: pixabay
 ingredients:
   - ingredient: turkey
     quantity: 1

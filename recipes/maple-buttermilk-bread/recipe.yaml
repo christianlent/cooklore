@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: maple-buttermilk-bread.jpg
 imageCredit:
-  - webentwicklerin via Pixabay
+  by: webentwicklerin
+  via: Pixabay
+  source: https://pixabay.com/photos/toast-white-bread-pastries-fresh-4935132/
+  license: pixabay
 ingredients:
   - ingredient: yeast
     quantity: 2.5

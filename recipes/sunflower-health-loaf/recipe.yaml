@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: sunflower-health-loaf.jpg
 imageCredit:
-  - Couleur via Pixabay
+  by: Couleur
+  via: Pixabay
+  source: https://pixabay.com/photos/bread-whole-wheat-bread-1510298/
+  license: pixabay
 ingredients:
   - ingredient: yeast
     quantity: 1

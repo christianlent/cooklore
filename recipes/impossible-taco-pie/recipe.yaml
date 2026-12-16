@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: impossible-taco-pie.jpg
 imageCredit:
-  - mactin via Pixabay
+  by: mactin
+  via: Pixabay
+  source: https://pixabay.com/photos/food-healthy-food-potatos-2930764/
+  license: pixabay
 ingredients:
   - ingredient: lean-beef
     quantity: 1

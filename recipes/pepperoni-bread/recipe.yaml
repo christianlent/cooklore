@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: pepperoni-bread.jpg
 imageCredit:
-  - Ragabz via Pixabay
+  by: Ragabz
+  via: Pixabay
+  source: https://pixabay.com/photos/cheese-baked-pizza-food-dinner-6156628/
+  license: pixabay
 ingredients:
   - ingredient: pepperoni
     quantity: 0.25

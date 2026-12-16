@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: sauteed-broccoli-rabe.jpg
 imageCredit:
-  - valtercirillo via Pixabay
+  by: valtercirillo
+  via: Pixabay
+  source: https://pixabay.com/photos/broccoli-turnip-greens-friarielli-4822674/
+  license: pixabay
 ingredients:
   - ingredient: broccoli-rabe-about
     quantity: 2

@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: anise-biscuits.jpg
 imageCredit:
-  - LoboStudioHamburg via Pixabay
+  by: LoboStudioHamburg
+  via: Pixabay
+  source: https://pixabay.com/photos/biscotti-pastries-sweet-biscuits-66510/
+  license: pixabay
 ingredients:
   - ingredient: egg
     quantity: 6

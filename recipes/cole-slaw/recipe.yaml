@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: cole-slaw.jpg
 imageCredit:
-  - Wow_Pho via Pixabay
+  by: Wow_Pho
+  via: Pixabay
+  source: https://pixabay.com/photos/appetizer-background-bowl-cabbage-1223859/
+  license: pixabay
 ingredients:
   - ingredient: cabbage-approx
     quantity: 1

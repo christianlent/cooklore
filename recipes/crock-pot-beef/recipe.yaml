@@ -5,7 +5,10 @@ categories:
 servings: 8
 image: crock-pot-beef.jpg
 imageCredit:
-  - dipakpatel_in via Pixabay
+  by: dipakpatel_in
+  via: Pixabay
+  source: https://pixabay.com/photos/food-thanksgiving-meat-red-meat-7556198/
+  license: pixabay
 ingredients:
   - ingredient: chuck-roast
     quantityRange:

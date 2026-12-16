@@ -5,7 +5,10 @@ categories:
 servings: 60
 image: original-pizzelle.jpg
 imageCredit:
-  - Foodie Girl via StockSnap (CC0)
+  by: Foodie Girl
+  via: StockSnap
+  source: https://stocksnap.io/photo/waffle-cookies-2NYCAXVIYK
+  license: cc0-1.0
 ingredients:
   - ingredient: egg
     quantity: 7

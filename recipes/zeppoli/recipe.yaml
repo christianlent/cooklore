@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: zeppoli.jpg
 imageCredit:
-  - MolnarSzabolcsErdely via Pixabay
+  by: MolnarSzabolcsErdely
+  via: Pixabay
+  source: https://pixabay.com/photos/pastry-donut-food-sweets-7048857/
+  license: pixabay
 ingredients:
   - ingredient: water
     text: water

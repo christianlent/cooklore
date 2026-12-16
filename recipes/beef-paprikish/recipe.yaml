@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: beef-paprikish.jpg
 imageCredit:
-  - RitaE via Pixabay
+  by: RitaE
+  via: Pixabay
+  source: https://pixabay.com/photos/goulash-beef-pig-flesh-meat-dish-4999166/
+  license: pixabay
 ingredients:
   - ingredient: chuck-roast
     quantity: 2

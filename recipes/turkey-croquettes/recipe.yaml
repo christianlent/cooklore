@@ -5,7 +5,10 @@ categories:
 servings: 10
 image: turkey-croquettes.jpg
 imageCredit:
-  - riquebeze via Pixabay
+  by: riquebeze
+  via: Pixabay
+  source: https://pixabay.com/photos/coxinha-salted-party-food-chicken-4161592/
+  license: pixabay
 ingredients:
   - ingredient: turkey-food-processor
     quantity: 4

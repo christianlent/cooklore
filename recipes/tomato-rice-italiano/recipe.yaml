@@ -5,7 +5,10 @@ categories:
 servings: 8
 image: tomato-rice-italiano.jpg
 imageCredit:
-  - RitaE via Pixabay
+  by: RitaE
+  via: Pixabay
+  source: https://pixabay.com/photos/rice-rice-dish-paprika-onion-food-3156084/
+  license: pixabay
 ingredients:
   - ingredient: rice-uncle-bens
     quantity: 2

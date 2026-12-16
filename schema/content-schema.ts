@@ -67,6 +67,63 @@ export const CookbookConfigSchema = z
 	.strict();
 
 /**
+ * The licenses a recipe photo may be used under, by the id `imageCredit`
+ * gives. The site shows each one's name, linked to its terms. Add one here
+ * only after checking it allows free use, including commercial use, with
+ * no conditions the site can't meet (CC BY-SA's share-alike, for one).
+ */
+export const IMAGE_LICENSES = {
+	/** Taken by a family member or friend, who gave it to the cookbook. */
+	own: {
+		name: "Shared with the cookbook by the photographer",
+		url: undefined,
+	},
+	/** A Creative Commons public domain dedication. */
+	"cc0-1.0": {
+		name: "CC0 1.0",
+		url: "https://creativecommons.org/publicdomain/zero/1.0/",
+	},
+	/** Work of the U.S. federal government (USDA photos, say): no copyright. */
+	"public-domain-us-government": {
+		name: "Public domain (U.S. government work)",
+		url: "https://www.usa.gov/government-copyright",
+	},
+	/** Free use, including commercial, attribution not required. */
+	pixabay: {
+		name: "Pixabay Content License",
+		url: "https://pixabay.com/service/license-summary/",
+	},
+} as const satisfies Record<string, { name: string; url: string | undefined }>;
+
+export type ImageLicense = keyof typeof IMAGE_LICENSES;
+
+/**
+ * Where a recipe's photo came from. Every photo has one, even where the
+ * license doesn't ask for credit. IMAGE-CREDITS.md lists them all; it's
+ * generated from these (`bun run format`).
+ */
+export const ImageCreditSchema = z
+	.object({
+		/** Who took the photo: a person, or the organization that published it ("U.S. Department of Agriculture"). */
+		by: NonEmpty,
+		/** The site it was published on, when that isn't `by` itself: "Pixabay", "Flickr". */
+		via: NonEmpty.optional(),
+		/** The page the photo came from. Required unless it's the photographer's own (license `own`). */
+		source: z.string().url().optional(),
+		/** One of IMAGE_LICENSES. */
+		license: z.enum(
+			Object.keys(IMAGE_LICENSES) as [ImageLicense, ...ImageLicense[]],
+		),
+	})
+	.strict()
+	.refine((credit) => credit.license === "own" || credit.source, {
+		message: "source is required: link the page the photo came from",
+		path: ["source"],
+	});
+
+export type ImageCredit = z.infer<typeof ImageCreditSchema>;
+
+/**
  * One food in Cooklore's ingredient list: ingredients/<id>.yaml,
  * where the file name is the ingredient's id. Recipes refer to ingredients
  * by that id, so a fix here (a better USDA match, say) reaches every recipe
@@ -206,10 +263,10 @@ export const RecipeSchema = z
 		 * counts, then trust 1 like any other number.
 		 */
 		servings: z.number().int().positive(),
-		/** The photo's file name, in this recipe's folder. */
+		/** The photo's file name, in this recipe's folder. Needs `imageCredit`. */
 		image: z.string().optional(),
-		/** Who took the photo. */
-		imageCredit: z.array(NonEmpty).optional(),
+		/** Where the photo came from and its license: see ImageCreditSchema. Required with `image`. */
+		imageCredit: ImageCreditSchema.optional(),
 		/**
 		 * LEGACY: may be empty. Four migrated recipes ("Perfect Roast Beef",
 		 * "Turkey in a Bag", ...) keep everything in `notes` as prose, and one
@@ -229,7 +286,15 @@ export const RecipeSchema = z
 		/** Ids of other recipes this one uses (a sauce, a dough). */
 		components: z.array(Uuid).optional(),
 	})
-	.strict();
+	.strict()
+	.refine((recipe) => !recipe.image || recipe.imageCredit, {
+		message: "a photo needs an imageCredit: who took it, where it came from, its license",
+		path: ["imageCredit"],
+	})
+	.refine((recipe) => recipe.image || !recipe.imageCredit, {
+		message: "imageCredit without an image",
+		path: ["imageCredit"],
+	});
 
 export type Essay = z.infer<typeof EssaySchema>;
 export type CookbookConfig = z.infer<typeof CookbookConfigSchema>;

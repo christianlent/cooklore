@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: quick-and-zesty-chicken-barbecue-bites.jpg
 imageCredit:
-  - luckyhand2010 via Pixabay
+  by: luckyhand2010
+  via: Pixabay
+  source: https://pixabay.com/photos/sandwich-food-movement-roll-snack-5193347/
+  license: pixabay
 ingredients:
   - ingredient: boneless-chicken-breast
     quantity: 2

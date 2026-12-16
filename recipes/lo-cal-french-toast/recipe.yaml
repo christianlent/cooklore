@@ -5,7 +5,10 @@ categories:
 servings: 12
 image: lo-cal-french-toast.jpg
 imageCredit:
-  - TerriC via Pixabay
+  by: TerriC
+  via: Pixabay
+  source: https://pixabay.com/photos/breakfast-french-toast-morning-3483644/
+  license: pixabay
 ingredients:
   - ingredient: loaf-whole-wheat-bread
     quantity: 1

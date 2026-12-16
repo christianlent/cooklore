@@ -5,7 +5,10 @@ categories:
 servings: 8
 image: death-by-chocolate.jpg
 imageCredit:
-  - manfredrichter via Pixabay
+  by: manfredrichter
+  via: Pixabay
+  source: https://pixabay.com/photos/chocolate-cake-chocolate-coating-3163115/
+  license: pixabay
 ingredients:
   - ingredient: egg
     quantity: 4

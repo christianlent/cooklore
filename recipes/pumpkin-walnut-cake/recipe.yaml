@@ -5,7 +5,10 @@ categories:
 servings: 10
 image: pumpkin-walnut-cake.jpg
 imageCredit:
-  - ExplorerBob via Pixabay
+  by: ExplorerBob
+  via: Pixabay
+  source: https://pixabay.com/photos/cake-sweet-cream-food-plate-3256566/
+  license: pixabay
 ingredients:
   - ingredient: flour
     quantity: 3

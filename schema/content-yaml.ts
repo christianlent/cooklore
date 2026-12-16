@@ -55,6 +55,7 @@ const KEY_ORDER = {
 		"text",
 	],
 	choice: ["ingredient", "preparation"],
+	credit: ["by", "via", "source", "license"],
 	range: ["min", "max"],
 } as const;
 
@@ -113,6 +114,8 @@ export function stringifyIngredient(
 
 export function stringifyRecipe(recipe: RecipeSource): string {
 	const value = ordered(recipe, KEY_ORDER.recipe, ["tags"]);
+	if (recipe.imageCredit)
+		value.imageCredit = ordered(recipe.imageCredit, KEY_ORDER.credit);
 	value.ingredients = recipe.ingredients.map((line) => {
 		if (isSection(line)) return { section: line.section };
 		const out = ordered(line, KEY_ORDER.line);

@@ -5,7 +5,10 @@ categories:
 servings: 15
 image: apple-butter-bars.jpg
 imageCredit:
-  - Lolame via Pixabay
+  by: Lolame
+  via: Pixabay
+  source: https://pixabay.com/photos/streusel-cake-apple-cake-to-bake-5171104/
+  license: pixabay
 ingredients:
   - ingredient: all-purpose-flour
     quantity: 1.5

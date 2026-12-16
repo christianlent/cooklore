@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: flos-baked-clams.jpg
 imageCredit:
-  - lpegasu via Pixabay
+  by: lpegasu
+  via: Pixabay
+  source: https://pixabay.com/photos/clam-soup-korean-bird-clam-soup-7593891/
+  license: pixabay
 ingredients:
   - ingredient: clams
     preparation: canned chopped for each dozen

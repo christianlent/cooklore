@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: chicken-breast-a-la-delma.jpg
 imageCredit:
-  - Dennis S. Hurd via Flickr (CC0)
+  by: Dennis S. Hurd
+  via: Flickr
+  source: https://www.flickr.com/photos/43296902@N00/147347678
+  license: cc0-1.0
 ingredients:
   - ingredient: chicken-breasts
     quantityRange:

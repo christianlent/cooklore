@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: aunt-fannys-baked-chicken.jpg
 imageCredit:
-  - RitaE via Pixabay
+  by: RitaE
+  via: Pixabay
+  source: https://pixabay.com/photos/dish-chicken-meal-grilling-6680498/
+  license: pixabay
 ingredients:
   - ingredient: salt
     quantity: 1.5

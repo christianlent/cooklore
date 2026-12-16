@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: sea-fredo-sauce.jpg
 imageCredit:
-  - DayronV via Pixabay
+  by: DayronV
+  via: Pixabay
+  source: https://pixabay.com/photos/fettuccine-shrimp-908178/
+  license: pixabay
 ingredients:
   - ingredient: olive-oil
     quantity: 0.25

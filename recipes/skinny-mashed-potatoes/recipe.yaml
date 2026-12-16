@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: skinny-mashed-potatoes.jpg
 imageCredit:
-  - 422737 via Pixabay
+  by: "422737"
+  via: Pixabay
+  source: https://pixabay.com/photos/mashed-potatoes-potatoes-meal-food-439984/
+  license: pixabay
 ingredients:
   - ingredient: potatoes-pieces-about
     quantity: 5

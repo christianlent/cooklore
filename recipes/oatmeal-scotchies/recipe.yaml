@@ -5,7 +5,10 @@ categories:
 servings: 12
 image: oatmeal-scotchies.jpg
 imageCredit:
-  - pixel1 via Pixabay
+  by: pixel1
+  via: Pixabay
+  source: https://pixabay.com/photos/gourmet-cookies-oatmeal-raisins-1041327/
+  license: pixabay
 ingredients:
   - ingredient: all-purpose-flour
     quantity: 1.25

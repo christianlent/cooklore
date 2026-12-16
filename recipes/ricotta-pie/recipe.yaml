@@ -5,7 +5,10 @@ categories:
 servings: 18
 image: ricotta-pie.jpg
 imageCredit:
-  - MaxG via Pixabay
+  by: MaxG
+  via: Pixabay
+  source: https://pixabay.com/photos/torta-pasqualina-easter-cake-5035833/
+  license: pixabay
 ingredients:
   - ingredient: ricotta-cheese
     quantity: 3

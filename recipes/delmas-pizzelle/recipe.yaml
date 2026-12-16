@@ -5,7 +5,10 @@ categories:
 servings: 30
 image: delmas-pizzelle.jpg
 imageCredit:
-  - katjasv via Pixabay
+  by: katjasv
+  via: Pixabay
+  source: https://pixabay.com/photos/coffee-coffee-pot-cup-coffee-shop-1587081/
+  license: pixabay
 ingredients:
   - ingredient: egg
     quantity: 6

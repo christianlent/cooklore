@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: chicken-scallop-or-shrimp-lo-mein.jpg
 imageCredit:
-  - Sunday133 via Pixabay
+  by: Sunday133
+  via: Pixabay
+  source: https://pixabay.com/photos/beef-shrimp-lo-mein-chinese-food-4985993/
+  license: pixabay
 ingredients:
   - ingredient: spaghetti-and
     quantity: 0.25

@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: continental-beef.jpg
 imageCredit:
-  - RitaE via Pixabay
+  by: RitaE
+  via: Pixabay
+  source: https://pixabay.com/photos/goulash-beef-beef-goulash-specialty-3502510/
+  license: pixabay
 ingredients:
   - ingredient: stew-meat-cubes
     quantityRange:

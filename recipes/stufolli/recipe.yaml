@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: stufolli.jpg
 imageCredit:
-  - nataliaaggiato via Pixabay
+  by: nataliaaggiato
+  via: Pixabay
+  source: https://pixabay.com/photos/sweet-struffoli-typical-dessert-647314/
+  license: pixabay
 ingredients:
   - ingredient: egg
     quantity: 6

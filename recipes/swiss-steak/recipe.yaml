@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: swiss-steak.jpg
 imageCredit:
-  - Hans via Pixabay
+  by: Hans
+  via: Pixabay
+  source: https://pixabay.com/photos/sirloin-grill-beef-gourmet-1522078/
+  license: pixabay
 ingredients:
   - ingredient: flour
     quantity: 0.25

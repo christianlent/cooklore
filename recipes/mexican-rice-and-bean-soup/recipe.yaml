@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: mexican-rice-and-bean-soup.jpg
 imageCredit:
-  - frobur46 via Pixabay
+  by: frobur46
+  via: Pixabay
+  source: https://pixabay.com/photos/meal-dish-plate-soup-food-5484816/
+  license: pixabay
 ingredients:
   - ingredient: onions
     quantity: 0.5

@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: banana-wheat-bread.jpg
 imageCredit:
-  - greleht via Pixabay
+  by: greleht
+  via: Pixabay
+  source: https://pixabay.com/photos/bread-banana-food-healthy-homemade-2459926/
+  license: pixabay
 ingredients:
   - ingredient: yeast
     quantity: 2.5

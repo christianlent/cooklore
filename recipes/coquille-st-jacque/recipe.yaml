@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: coquille-st-jacque.jpg
 imageCredit:
-  - redonefaryat via Pixabay
+  by: redonefaryat
+  via: Pixabay
+  source: https://pixabay.com/photos/food-dinner-restaurant-plate-meal-4807890/
+  license: pixabay
 ingredients:
   - ingredient: scallops-and-big-scallops
     quantity: 1

@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: anisette-logs.jpg
 imageCredit:
-  - 27707 via Pixabay
+  by: "27707"
+  via: Pixabay
+  source: https://pixabay.com/photos/coffee-coffee-cup-cup-cup-of-coffee-1179790/
+  license: pixabay
 ingredients:
   - ingredient: egg
     quantity: 4

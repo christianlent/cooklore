@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: cherry-almond-jam.jpg
 imageCredit:
-  - Nutrition, Food Safety & Health via Flickr (CC0)
+  by: Nutrition, Food Safety & Health
+  via: Flickr
+  source: https://www.flickr.com/photos/93936679@N05/51384250842
+  license: cc0-1.0
 ingredients:
   - ingredient: sweet-cherries-and
     quantity: 36

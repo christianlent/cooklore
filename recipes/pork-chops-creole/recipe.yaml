@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: pork-chops-creole.jpg
 imageCredit:
-  - mp1746 via Pixabay
+  by: mp1746
+  via: Pixabay
+  source: https://pixabay.com/photos/the-pork-chop-spinach-tomato-salad-1605695/
+  license: pixabay
 ingredients:
   - ingredient: pork-chop
     quantity: 6

@@ -5,7 +5,10 @@ categories:
 servings: 10
 image: poppy-seed-bundt-cake.jpg
 imageCredit:
-  - Anna-Marie via Pixabay
+  by: Anna-Marie
+  via: Pixabay
+  source: https://pixabay.com/photos/cakes-guglhupf-cute-food-dessert-185793/
+  license: pixabay
 ingredients:
   - ingredient: poppy-seeds
     quantity: 0.25

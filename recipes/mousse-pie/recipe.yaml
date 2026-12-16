@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: mousse-pie.jpg
 imageCredit:
-  - sarahstierch via Flickr (CC0)
+  by: sarahstierch
+  via: Flickr
+  source: https://www.flickr.com/photos/7633518@N08/54225087395
+  license: cc0-1.0
 ingredients:
   - ingredient: graham-cracker-pie-crust
     quantity: 1

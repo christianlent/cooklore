@@ -5,7 +5,10 @@ categories:
 servings: 8
 image: creamy-cheesecake.jpg
 imageCredit:
-  - jbooba via Pixabay
+  by: jbooba
+  via: Pixabay
+  source: https://pixabay.com/photos/new-york-cheese-cake-cheese-cake-7500156/
+  license: pixabay
 ingredients:
   - ingredient: butter
     quantity: 0.25

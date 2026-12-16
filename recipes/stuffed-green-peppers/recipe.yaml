@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: stuffed-green-peppers.jpg
 imageCredit:
-  - Alabama Extension via Flickr (CC0)
+  by: Alabama Extension
+  via: Flickr
+  source: https://www.flickr.com/photos/184594136@N08/52288070215
+  license: cc0-1.0
 ingredients:
   - ingredient: green-bell-pepper
     quantity: 6

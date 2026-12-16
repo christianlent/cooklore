@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: shepherds-pie.jpg
 imageCredit:
-  - TehzeebNoah via Pixabay
+  by: TehzeebNoah
+  via: Pixabay
+  source: https://pixabay.com/photos/shepherds-pie-mashed-potato-meat-10366225/
+  license: pixabay
 ingredients:
   - ingredient: potatoes-instant
     quantity: 4

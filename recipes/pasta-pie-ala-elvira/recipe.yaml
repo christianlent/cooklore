@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: pasta-pie-ala-elvira.jpg
 imageCredit:
-  - mycuppatea via Pixabay
+  by: mycuppatea
+  via: Pixabay
+  source: https://pixabay.com/photos/macaroni-and-cheese-food-cheese-10497825/
+  license: pixabay
 ingredients:
   - ingredient: angel-hair-pasta-and
     quantity: 0.5

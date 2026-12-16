@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: spinach-dip.jpg
 imageCredit:
-  - bhumann34 via Pixabay
+  by: bhumann34
+  via: Pixabay
+  source: https://pixabay.com/photos/food-dip-chips-chips-and-dip-1179399/
+  license: pixabay
 ingredients:
   - ingredient: container-sour-cream-lite
     quantity: 1

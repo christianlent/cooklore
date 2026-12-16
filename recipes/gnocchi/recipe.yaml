@@ -5,7 +5,10 @@ categories:
 servings: 12
 image: gnocchi.jpg
 imageCredit:
-  - tookapic via Pixabay
+  by: tookapic
+  via: Pixabay
+  source: https://pixabay.com/photos/dumplings-dough-food-traditional-933378/
+  license: pixabay
 ingredients:
   - ingredient: dehydrated-potato-flakes
     quantity: 12

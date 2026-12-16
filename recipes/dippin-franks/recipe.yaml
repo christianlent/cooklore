@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: dippin-franks.jpg
 imageCredit:
-  - focusonpc via Pixabay
+  by: focusonpc
+  via: Pixabay
+  source: https://pixabay.com/photos/food-hot-dog-stall-3167113/
+  license: pixabay
 ingredients:
   - ingredient: pancake-mix
     quantity: 1.5

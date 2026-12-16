@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: applesauce-bread.jpg
 imageCredit:
-  - franloomis via Pixabay
+  by: franloomis
+  via: Pixabay
+  source: https://pixabay.com/photos/pumpkin-bread-baking-bread-food-1821552/
+  license: pixabay
 ingredients:
   - ingredient: yeast
     quantity: 2.5

@@ -5,7 +5,10 @@ categories:
 servings: 1
 image: smooth-n-easy-pan-gravy.jpg
 imageCredit:
-  - pastel100 via Pixabay
+  by: pastel100
+  via: Pixabay
+  source: https://pixabay.com/photos/food-chicken-meal-meat-dinner-3370441/
+  license: pixabay
 ingredients:
   - ingredient: meat-drippings
     quantity: 2

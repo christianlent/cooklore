@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: grandmothers-lamb-stew.jpg
 imageCredit:
-  - ilgag via Pixabay
+  by: ilgag
+  via: Pixabay
+  source: https://pixabay.com/photos/lamb-stew-meat-food-dinner-meal-1342395/
+  license: pixabay
 ingredients:
   - ingredient: lamb-boneless-cubes
     quantity: 1

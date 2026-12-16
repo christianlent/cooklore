@@ -5,7 +5,10 @@ categories:
 servings: 40
 image: everything-salad.jpg
 imageCredit:
-  - monicore via Pixabay
+  by: monicore
+  via: Pixabay
+  source: https://pixabay.com/photos/pickles-winter-food-vegetable-1875205/
+  license: pixabay
 ingredients:
   - ingredient: cauliflower
     quantity: 1

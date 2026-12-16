@@ -5,7 +5,10 @@ categories:
 servings: 2
 image: pork-chops-italiana-ii.jpg
 imageCredit:
-  - faye_yuyun via Pixabay
+  by: faye_yuyun
+  via: Pixabay
+  source: https://pixabay.com/photos/thick-pig-roast-filet-izod-black-pepper-2336138/
+  license: pixabay
 ingredients:
   - ingredient: pork-chops-thick
     quantity: 2

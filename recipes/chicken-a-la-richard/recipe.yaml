@@ -5,7 +5,10 @@ categories:
 servings: 4
 image: chicken-a-la-richard.jpg
 imageCredit:
-  - Engin_Akyurt via Pixabay
+  by: Engin_Akyurt
+  via: Pixabay
+  source: https://pixabay.com/photos/pasta-pastry-hot-italy-food-2938710/
+  license: pixabay
 ingredients:
   - ingredient: chicken-breasts-strips
     quantity: 1

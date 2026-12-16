@@ -5,7 +5,10 @@ categories:
 servings: 6
 image: shrimp-creole.jpg
 imageCredit:
-  - StockSnap via Pixabay
+  by: StockSnap
+  via: Pixabay
+  source: https://pixabay.com/photos/food-noodles-pasta-bread-plate-2577772/
+  license: pixabay
 ingredients:
   - ingredient: onions
     quantity: 1

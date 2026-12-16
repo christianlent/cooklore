@@ -5,7 +5,10 @@ categories:
 servings: 15
 image: grandma-caliendos-cheesecake.jpg
 imageCredit:
-  - RitaE via Pixabay
+  by: RitaE
+  via: Pixabay
+  source: https://pixabay.com/photos/cakes-cheesecake-quark-cake-eggs-7158351/
+  license: pixabay
 ingredients:
   - ingredient: cream-cheese
     quantity: 1
