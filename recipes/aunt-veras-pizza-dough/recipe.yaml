@@ -19,12 +19,11 @@ ingredients:
     unit: teaspoon
   - ingredient: yeast
     quantity: 1
-    unit: envelope
+    unit: packet
   - ingredient: oil
     quantity: 3
     unit: tablespoon
-    preparation: if a crispier crust is desired
-    text: 3 tablespoons oil (5 tablespoons if a crispier crust is desired)
+    preparation: (5 tablespoons for a crispier crust)
   - ingredient: salt
     quantity: 0.5
     unit: teaspoon

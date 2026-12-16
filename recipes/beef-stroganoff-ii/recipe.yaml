@@ -21,7 +21,7 @@ ingredients:
   - ingredient: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: salt
+  - ingredient: pepper
     quantity: 0.25
     unit: teaspoon
   - ingredient: shortening
@@ -36,7 +36,6 @@ ingredients:
     unit: cup
     or:
       - ingredient: beef-bouillon
-    text: 1/4 cup beef stock or bouillon
   - ingredient: prepared-mustard
     quantity: 1
     unit: teaspoon

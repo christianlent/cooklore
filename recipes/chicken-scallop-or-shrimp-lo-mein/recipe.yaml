@@ -32,7 +32,7 @@ ingredients:
     quantity: 6
     unit: ounce
     quantityNote: 1 package
-    preparation: frozen
+    preparation: frozen, defrosted
   - ingredient: cooking-oil
     quantity: 2
     unit: tablespoon

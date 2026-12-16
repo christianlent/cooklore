@@ -25,6 +25,7 @@ ingredients:
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
+    preparation: stems and pieces
   - ingredient: dry-vermouth
     quantity: 0.25
     unit: cup

@@ -2,7 +2,7 @@ id: 0c2e3e02-6b20-4486-9743-b761ffe803e1
 title: Any Berry Pie
 categories:
   - Desserts
-servings: 6
+servings: 8
 image: any-berry-pie.jpg
 imageCredit:
   by: svetlanabar
@@ -10,10 +10,10 @@ imageCredit:
   source: https://pixabay.com/photos/pie-dessert-sweet-fresh-homemade-5498157/
   license: pixabay
 ingredients:
-  - ingredient: blueberries
+  - ingredient: berries
     quantity: 2
     unit: pint
-    text: 2 pints berries (1 quart)
+    quantityNote: 1 quart
   - ingredient: water
     quantity: 0.5
     unit: cup
@@ -28,8 +28,7 @@ ingredients:
     quantity: 3
     unit: tablespoon
   - ingredient: whipped-topping
-    preparation: frozen
-    text: frozen dessert topping
+    preparation: thawed
   - ingredient: graham-cracker-crust
     quantity: 1
     unit: crust

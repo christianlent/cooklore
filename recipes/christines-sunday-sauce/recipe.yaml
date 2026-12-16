@@ -17,13 +17,13 @@ ingredients:
   - ingredient: onion
     preparation: minced
     text: onion  minced
-  - ingredient: hot-pepper
+  - ingredient: fresh-cayenne-pepper
     quantityRange:
       min: 1
       max: 2
-    unit: glove
-    preparation: seeded chopped
-  - ingredient: olive-oil
+    unit: pepper
+    preparation: seeded, chopped (use rubber gloves)
+  - ingredient: virgin-olive-oil
     quantityRange:
       min: 0.25
       max: 0.5

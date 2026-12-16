@@ -16,6 +16,7 @@ ingredients:
   - ingredient: pork-sausage
     quantity: 0.5
     unit: pound
+    preparation: bulk
   - ingredient: whole-chicken
     quantityRange:
       min: 2

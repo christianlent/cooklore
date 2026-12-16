@@ -10,12 +10,10 @@ imageCredit:
   source: https://pixabay.com/photos/noodles-tomato-sauce-cook-food-4777626/
   license: pixabay
 ingredients:
-  - ingredient: tomatoes
+  - ingredient: crushed-tomatoes
     quantity: 56
     unit: ounce
     quantityNote: 2 cans
-    preparation: crushed
-    text: 2 28 oz. cans crushed tomatoes
   - ingredient: tomato-paste
     quantity: 6
     unit: ounce
@@ -61,11 +59,11 @@ ingredients:
     unit: ounce
 directions:
   - Heat oil in large pot.
-  - Add onion, and garlic until lightly browned.
-  - Then add basil, parsley, Italian seas., oregano, red and black pepper and salt.
+  - Add onion and garlic and cook until lightly browned.
+  - Then add basil, parsley, Italian seasoning, oregano, red and black pepper and salt.
   - Then add tomatoes, paste and one paste can of hearty burgundy wine.
   - Let come to a boil and simmer 45 minutes, stirring occasionally, scraping the bottom of the pot.
-  - "You may add to basic marinara sauce: tuna fish, clams, crabs, lobster tails, mussels, calamari."
-  - "Note: For crab sauce: cook basic sauce for 30 minutes."
-  - Place cleaned crabs in sauce and cook 15 minutes more (or until crabs are cooked).
-  - A unique flavor!
+notes: |-
+  You may add to basic marinara sauce: tuna fish, clams, crabs, lobster tails, mussels, calamari.
+
+  For crab sauce: cook basic sauce for 30 minutes. Place cleaned crabs in sauce and cook 15 minutes more (or until crabs are cooked). A unique flavor!

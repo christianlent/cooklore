@@ -28,13 +28,14 @@ ingredients:
   - ingredient: banana
     quantity: 1.5
     unit: cup
-    preparation: very mashed
+    preparation: very ripe, mashed
   - ingredient: vanilla
     quantity: 1
     unit: teaspoon
   - ingredient: bran
     quantity: 1
     unit: cup
+    preparation: unprocessed
   - ingredient: flour
     quantity: 0.75
     unit: cup
@@ -56,12 +57,10 @@ ingredients:
     preparation: chopped optional
 directions:
   - In a large bowl, mix butter, sugar, eggs, banana and vanilla.
-  - Add bran (unprocessed) and let stand 10 minutes.
+  - Add bran and let stand 10 minutes.
   - Mix flours, baking powder, and soda and salt together in a separate bowl and then blend with banana mixture.
   - Crush shelled walnuts in a plastic bag with rolling pin.
   - Add to mixture and blend with a spoon.
   - Bake in greased, floured 9x5x3" loaf pan at 350° for about 1 hour and 10 minutes.
   - When done, cool for 10 minutes, then remove from pan and cool on rack.
-  - "Variation:"
-  - With nuts, add 1 cup of dried coconut soaked in approx. 1/4 to 1/3 cup milk.
-  - Allow coconut to soak in milk and add to batter with nuts.
+notes: "Variation: with the nuts, add 1 cup of dried coconut soaked in about 1/4 to 1/3 cup milk. Let the coconut soak in the milk and add to the batter with the nuts."

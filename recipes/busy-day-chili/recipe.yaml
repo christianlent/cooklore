@@ -29,13 +29,13 @@ ingredients:
       max: 2
     unit: tablespoon
   - ingredient: onion-powder
-    text: onion powder
   - ingredient: garlic-powder
-    text: garlic powder
   - ingredient: salt
-    text: salt and pepper
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
 directions:
-  - Saute ground chuck, and drain (if time allows, you can add fresh shopped onion and garlic).
+  - Saute ground chuck, and drain (if time allows, you can add fresh chopped onion and garlic).
   - Mix all ingredients in crock pot.
   - If you have time to put crock pot on in the morning, it can cook all day on low.
   - This can also be made on the stove, and just cooked for 10 to 15 minutes.

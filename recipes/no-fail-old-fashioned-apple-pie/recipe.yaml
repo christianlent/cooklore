@@ -43,10 +43,10 @@ ingredients:
     quantity: 1
     unit: dash
     text: dash salt
-  - ingredient: apple
+  - ingredient: tart-apple
     quantity: 3
     unit: pound
-    text: 3 pounds tart apples Greenings, Rome, or Cortland are best
+    preparation: Greenings, Rome, or Cortland are best
   - ingredient: butter
     quantity: 2
     unit: tablespoon

@@ -28,6 +28,7 @@ ingredients:
   - ingredient: banana
     quantity: 2
     unit: cup
+    preparation: ripe
   - ingredient: honey
     quantity: 0.5
     unit: cup

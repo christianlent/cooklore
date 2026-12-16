@@ -19,6 +19,7 @@ ingredients:
     unit: cup
     preparation: chopped
     or:
+      - ingredient: pecans
       - ingredient: almonds
   - ingredient: brown-sugar
     quantity: 0.75

@@ -50,7 +50,7 @@ ingredients:
     quantity: 12
     unit: ounce
     quantityNote: 1 jar
-    preparation: quartered
+    preparation: quartered, oil undrained
   - ingredient: stuffed-green-olives
     quantity: 6
     unit: ounce

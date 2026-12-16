@@ -44,8 +44,8 @@ ingredients:
     unit: teaspoon
   - ingredient: jalapeno-pepper
     quantity: 1
-    unit: and
-    preparation: seeded chopped
+    unit: pepper
+    preparation: seeded, chopped
   - ingredient: tomato-juice
     quantity: 1
     unit: cup

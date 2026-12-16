@@ -18,7 +18,7 @@ ingredients:
   - ingredient: vermicelli
     quantity: 1
     unit: cup
-    text: 1 cup vermicelli broken into 1/2" pieces
+    preparation: broken into 1/2-inch pieces
   - ingredient: converted-rice
     quantity: 1.5
     unit: cup
@@ -27,11 +27,11 @@ ingredients:
     unit: cup
     preparation: hot
 directions:
-  - Pam a large skillet.
+  - Spray a large skillet with Pam.
   - Over low heat, melt margarine.
   - Add vermicelli and over moderate heat, stirring almost constantly, cook vermicelli until golden brown.
   - Add rice and stir together until a few kernels of rice are browned.
-  - Add hot stock.
-  - Cover tightly and simmer until stock is entirely absorbed and rice tender - approx. 30 to 40 minutes.
-  - If necessary, add a little more water or stock, but this should be done very carefully because rice should be dry and tender.
+  - Add hot broth.
+  - Cover tightly and simmer until broth is entirely absorbed and rice tender - approx. 30 to 40 minutes.
+  - If necessary, add a little more water or broth, but this should be done very carefully because rice should be dry and tender.
 notes: (home made Rice-a-Roni)

@@ -19,7 +19,7 @@ ingredients:
   - ingredient: celery
     quantity: 1
     unit: cup
-    preparation: chopped, leaves
+    preparation: chopped, with leaves
   - ingredient: garlic
     quantityRange:
       min: 2
@@ -32,11 +32,10 @@ ingredients:
   - ingredient: lentils
     quantity: 2
     unit: cup
-  - ingredient: tomatoes
+  - ingredient: crushed-tomatoes
     quantity: 28
     unit: ounce
     quantityNote: 1 can
-    preparation: canned crushed
   - ingredient: water
     quantity: 5
     unit: cup
@@ -49,7 +48,11 @@ ingredients:
   - ingredient: spaghetti
     quantity: 0.25
     unit: pound
-    text: 1/4 pound spaghetti broken into 1" pieces
+    preparation: broken into 1-inch pieces
+  - ingredient: chicken-broth
+    preparation: as needed
+  - ingredient: pepper
+    preparation: to taste
 directions:
   - In hot oil, saute onions, celery, and garlic.
   - Add to the pot carrots, lentils, tomatoes, water, and salt.
@@ -57,4 +60,4 @@ directions:
   - Add the broccoli rabe and simmer about 1 hour more or until lentils are tender.
   - Add spaghetti and cook only until al dente (spaghetti will continue to cook in hot soup).
   - Add chicken broth as needed when lentils thicken too much (I use at least 2 cans of chicken broth).
-  - Add salt and pepper to taste.
+  - Add pepper, and more salt, to taste.

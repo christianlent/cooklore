@@ -15,7 +15,7 @@ ingredients:
       min: 2
       max: 4
     unit: pound
-  - ingredient: olive-oil
+  - ingredient: virgin-olive-oil
     quantity: 2
     unit: tablespoon
   - ingredient: onion

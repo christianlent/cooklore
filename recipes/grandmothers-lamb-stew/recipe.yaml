@@ -13,7 +13,7 @@ ingredients:
   - ingredient: lamb
     quantity: 1
     unit: pound
-    preparation: cut
+    preparation: boneless, cut in cubes
   - ingredient: garlic
     quantity: 1
     unit: garlic

@@ -52,7 +52,7 @@ ingredients:
   - ingredient: milk
     quantity: 0.5
     unit: cup
-  - ingredient: walnuts
+  - ingredient: nuts
     quantity: 1
     unit: cup
     preparation: chopped

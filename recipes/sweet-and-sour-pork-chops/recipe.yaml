@@ -18,6 +18,7 @@ ingredients:
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
+    preparation: condensed
   - ingredient: pineapple-chunks
     quantity: 0.5
     unit: cup

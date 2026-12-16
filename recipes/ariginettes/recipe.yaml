@@ -19,17 +19,16 @@ ingredients:
   - ingredient: shortening
     quantity: 1
     unit: cup
-    text: 1 cup crisco or spry
   - ingredient: sugar
     quantity: 1
     unit: cup
   - ingredient: orange
     quantity: 1
-    unit: juice
+    unit: orange
+    preparation: rind and juice
     or:
       - ingredient: lemon
-      - ingredient: anisette
-    text: 1 orange rind and juice (or lemon or anisette)
+        preparation: rind and juice
   - ingredient: milk
     quantity: 1
     unit: cup
@@ -45,6 +44,7 @@ ingredients:
   - ingredient: anisette
     quantity: 2
     unit: tablespoon
+  - section: For the icing
   - ingredient: powdered-sugar
     quantity: 2
     unit: cup
@@ -56,12 +56,13 @@ ingredients:
     quantity: 1
     unit: teaspoon
     or:
-      - ingredient: lemon
-    text: 1 teaspoon anise extract or lemon
+      - ingredient: lemon-extract
 directions:
-  - Beat together the eggs, crisco, and sugar until light and creamy. Add the orange rind and juice, milk, and the 2 tablespoons of anisette.
+  - Beat together the eggs, egg yolks, shortening, and sugar until light and creamy. Add the orange rind and juice, milk, and the 2 tablespoons of anisette.
   - Put aside.
   - Sift together the flour, baking powder and salt.
   - Combine the liquid and dry ingredients.
   - Drop by teaspoons on ungreased baking sheet.
   - Bake at 375° for about 10 minutes.
+  - When cool, mix the powdered sugar, hot water and anise extract into an icing and spread it on the cookies.
+notes: You can use anisette instead of the orange rind and juice.

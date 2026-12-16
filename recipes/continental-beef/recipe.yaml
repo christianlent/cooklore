@@ -31,7 +31,7 @@ ingredients:
   - ingredient: celery
     quantity: 1
     unit: cup
-    preparation: chopped
+    preparation: chopped, with leaves
   - ingredient: parsley
     quantityRange:
       min: 2

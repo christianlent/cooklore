@@ -2,7 +2,7 @@ id: 9e76e85e-9aea-4ed6-a8fe-82bbbde912a5
 title: Ana's Zucchini Bread
 categories:
   - Quick Breads and Muffins
-servings: 1
+servings: 12
 image: anas-zucchini-bread.jpg
 imageCredit:
   by: StockSnap
@@ -15,7 +15,6 @@ ingredients:
     unit: egg
     or:
       - ingredient: egg-substitute
-    text: 2 eggs  or eggbeaters
   - ingredient: sugar
     quantity: 0.75
     unit: cup
@@ -41,7 +40,7 @@ ingredients:
   - ingredient: cinnamon
     quantity: 0.5
     unit: teaspoon
-  - ingredient: walnuts
+  - ingredient: nuts
     quantity: 0.5
     unit: cup
     preparation: chopped
@@ -54,6 +53,7 @@ directions:
   - Mix well. Add zucchini and nuts.
   - Blend well.
   - Bake one hour or more until done.
-  - Time depends upon how much and how moist the raw zucchini is.
-  - I double the recipe and make two loaves.
-  - Freezes well.
+notes: |-
+  Baking time depends on how much zucchini there is and how moist it is.
+
+  I double the recipe and make two loaves. Freezes well.

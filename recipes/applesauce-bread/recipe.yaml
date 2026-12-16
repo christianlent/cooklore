@@ -2,7 +2,7 @@ id: 1d9e6f4b-123e-4124-8ac4-9fd9bfbf022d
 title: Applesauce Bread
 categories:
   - Yeast Breads
-servings: 1
+servings: 12
 image: applesauce-bread.jpg
 imageCredit:
   by: franloomis
@@ -31,7 +31,6 @@ ingredients:
   - ingredient: nutmeg
     quantity: 1
     unit: pinch
-    text: pinch nutmeg
   - ingredient: applesauce
     quantity: 0.6666666666666666
     unit: cup

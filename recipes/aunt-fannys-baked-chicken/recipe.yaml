@@ -10,6 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/dish-chicken-meal-grilling-6680498/
   license: pixabay
 ingredients:
+  - section: For the marinade
   - ingredient: salt
     quantity: 1.5
     unit: teaspoon
@@ -37,9 +38,10 @@ ingredients:
     unit: cup
     or:
       - ingredient: rose-wine
-    text: 3/4 cup wine white or rose preferred
+  - ingredient: whole-chicken
+    preparation: cut up
 directions:
-  - Shake vigorously in jar.
+  - Shake the marinade ingredients vigorously in a jar.
   - Pour over chicken.
   - Cover and marinate a few hours or overnight in the refrigerator.
   - Bake in 350° (marinade included) until well browned (approx. 1 hour to 1 hour 15 minutes).

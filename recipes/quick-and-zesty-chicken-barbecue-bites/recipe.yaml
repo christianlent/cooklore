@@ -32,6 +32,7 @@ ingredients:
   - ingredient: barbecue-sauce
     quantity: 0.5
     unit: cup
+    preparation: your favorite
 directions:
   - Pam a pan generously, heat and add chicken pieces.
   - Sprinkle with garlic, salt and pepper.

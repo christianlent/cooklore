@@ -1,5 +1,5 @@
 id: cb0e2ea6-6790-4c7a-867e-c13ce0aa6527
-title: Cappelletti - dough
+title: Cappelletti Dough
 categories:
   - Pasta, Sauces, Rice, and Grains
 servings: 3
@@ -15,7 +15,7 @@ ingredients:
     unit: egg
   - ingredient: milk
     quantity: 0.5
-    unit: milk
+    unit: cup
   - ingredient: salt
     quantity: 1
     unit: teaspoon
@@ -23,7 +23,6 @@ ingredients:
     quantity: 3
     unit: teaspoon
   - ingredient: flour
-    text: flour
 directions:
   - Place all ingredients except flour in large bowl and beat with egg beater until foamy.
   - Add flour with egg beater until pasty.

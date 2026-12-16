@@ -1,5 +1,6 @@
 id: a43d46c1-b2c2-43f0-88d4-1eefd3b35f69
 title: Bob's Flourless Chocolate Cake
+author: Bob
 categories:
   - Desserts
 servings: 6
@@ -20,16 +21,20 @@ ingredients:
   - ingredient: unsalted-butter
     quantity: 1
     unit: cup
+    preparation: high quality (you'll taste the difference)
   - ingredient: sweet-baking-chocolate
     quantity: 8
     unit: ounce
-    text: 8 ounces sweet baking chocolate the best you can get (the richer the better)
+    preparation: the best you can get (the richer the better)
   - ingredient: hazelnuts
     quantity: 2
     unit: ounce
     or:
       - ingredient: walnuts
         preparation: optional
+  - ingredient: egg
+    quantity: 4
+    unit: egg
 directions:
   - Mix together the coffee, sugar, butter and chocolate in a heavy pan over medium heat.
   - Also mix in the nuts if you are using them.

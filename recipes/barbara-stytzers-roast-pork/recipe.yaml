@@ -1,5 +1,5 @@
 id: 2b7b60b2-1262-4417-aea5-745090be321a
-title: Barbara Stytzer's roast pork
+title: Barbara Stytzer's Roast Pork
 categories:
   - Meats
 servings: 6
@@ -13,10 +13,11 @@ ingredients:
   - ingredient: pork-loin
     quantity: 5
     unit: pound
-    text: 5 pounds pork loin rib end, back bone removed
+    preparation: rib end, back bone removed
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
   - ingredient: caraway-seeds
     quantity: 1
     unit: teaspoon
@@ -34,9 +35,8 @@ ingredients:
     unit: teaspoon
   - ingredient: celery
     quantity: 2
-    unit: celery
+    unit: stalk
     preparation: chopped
-    text: 2 celery stalks chopped
   - ingredient: carrot
     quantity: 1
     unit: carrot
@@ -45,7 +45,7 @@ ingredients:
     quantity: 1
     unit: onion
     preparation: chopped
-  - ingredient: white-wine
+  - ingredient: dry-white-wine
     quantity: 1
     unit: cup
   - ingredient: brown-gravy

@@ -13,13 +13,13 @@ ingredients:
   - ingredient: pie-crust
     quantity: 1
     unit: crust
+    quantityNote: 9-inch
     preparation: unbaked
-    text: 1 pie crust (9" unbaked)
   - ingredient: asparagus
     quantity: 10
     unit: ounce
     quantityNote: 1 package
-    text: 1 10 oz. package asparagus spears or tips
+    preparation: spears or tips
   - ingredient: milk
     quantity: 0.75
     unit: cup
@@ -39,7 +39,6 @@ ingredients:
   - ingredient: pepper
     quantity: 1
     unit: dash
-    text: dash of pepper
   - ingredient: egg
     quantity: 3
     unit: egg

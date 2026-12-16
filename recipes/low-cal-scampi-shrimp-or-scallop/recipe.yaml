@@ -20,7 +20,7 @@ ingredients:
     unit: tablespoon
     or:
       - ingredient: margarine
-  - ingredient: white-wine
+  - ingredient: dry-white-wine
     quantity: 2
     unit: tablespoon
     or:

@@ -13,22 +13,20 @@ ingredients:
   - ingredient: beef-chuck-roast
     quantity: 2
     unit: pound
+    preparation: cut into bite-size pieces
     or:
-      - ingredient: beef-chuck
-        preparation: cut
-    text: 2 pounds chuck roast or steak, cut into bite size pieces.
-  - ingredient: tomatoes
+      - ingredient: chuck-steak
+  - ingredient: crushed-tomatoes
     quantity: 28
     unit: ounce
     quantityNote: 1 can
-    preparation: crushed
   - ingredient: oil
     quantity: 1
     unit: tablespoon
   - ingredient: celery
     quantity: 3
     unit: stalk
-    preparation: sliced
+    preparation: sliced, with leaves
   - ingredient: onion
     quantity: 2
     unit: onion
@@ -42,12 +40,12 @@ ingredients:
   - ingredient: garlic
     quantity: 1
     unit: clove
-    text: 1 clove garlic or 1/2 teaspoon minced
-  - ingredient: parsley
+  - ingredient: dried-parsley
     quantity: 3
     unit: tablespoon
-    preparation: dried
-    text: 3 tablespoons parsley dried or fresh
+    or:
+      - ingredient: parsley
+        preparation: fresh
   - ingredient: worcestershire-sauce
     quantity: 2
     unit: tablespoon
@@ -73,9 +71,9 @@ ingredients:
   - ingredient: noodles
     quantity: 0.5
     unit: pound
-    preparation: cooked
+    preparation: cooked until barely limp
 directions:
-  - Pam pressure cooker.
+  - Spray the pressure cooker with Pam.
   - Heat pot with oil.
   - Brown meat.
   - Add the rest of the ingredients except noodles and sour cream or yogurt.
@@ -84,4 +82,7 @@ directions:
   - Bring fluid back to a boil, add noodles and cook until barely tender.
   - Remove from heat and add sour cream or yogurt.
   - Serve immediately.
-notes: (or veal)
+notes: |-
+  You can use veal instead of the beef.
+
+  Instead of the garlic clove, you can use 1/2 teaspoon minced garlic.

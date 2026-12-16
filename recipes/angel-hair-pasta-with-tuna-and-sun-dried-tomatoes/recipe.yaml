@@ -22,9 +22,8 @@ ingredients:
     quantityRange:
       min: 5
       max: 6
-    unit: oil
-    preparation: chopped
-    text: 5 to 6 sun-dried tomato halves in oil chopped
+    unit: piece
+    preparation: in oil, chopped
   - ingredient: parsley
     quantity: 2
     unit: tablespoon
@@ -39,23 +38,23 @@ ingredients:
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
-    preparation: packed flaked
+    preparation: packed in water, flaked
   - ingredient: capers
     quantityRange:
       min: 6
       max: 7
-    unit: caper
+    unit: piece
 directions:
-  - "Sauce:"
+  - section: Sauce
   - Saute garlic in olive oil on medium heat.
   - Add capers, sun-dried tomatoes, parsley, and flaked tuna.
-  - (If you want to loosen sauce, add more olive oil.
+  - (If you want to loosen the sauce, add more olive oil.)
   - Boil pasta until "al dente" (not too soft or overcooked).
   - As you drain, conserve some of the water.
   - This keeps pasta moister and adds to the sauce.
   - Place in bowl and add sauce.
   - Sprinkle each dish with Parmesan cheese.
-  - "To make sun-dried tomatoes in oil:"
+  - section: To make sun-dried tomatoes in oil
   - Buy package of sun-dried tomatoes.
   - Boil briefly in water according to directions on package.
   - Drain.
@@ -63,6 +62,5 @@ directions:
   - Add 2 garlic cloves, chopped, 3 tablespoons fresh parsley (or dried), and some pepper to taste (no salt), 3 tablespoons of fresh basil (optional).
   - Mix all together.
   - Place all in a large mason jar or container.
-  - Cover with oil.
+  - Cover with oil (just enough to cover the ingredients).
   - Place in refrigerator until needed.
-  - (put just enough oil to cover the ingredients).

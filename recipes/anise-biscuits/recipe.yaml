@@ -2,7 +2,7 @@ id: ed4c4a31-2fbe-4541-9fb3-e1c6b10e8fef
 title: Anise Biscuits
 categories:
   - Desserts
-servings: 1
+servings: 36
 image: anise-biscuits.jpg
 imageCredit:
   by: LoboStudioHamburg
@@ -13,7 +13,6 @@ ingredients:
   - ingredient: egg
     quantity: 6
     unit: egg
-    text: 6 eggs  or 1 1/2 cups egg substitute
   - ingredient: canola-oil
     quantity: 1
     unit: cup
@@ -24,8 +23,8 @@ ingredients:
     unit: cup
   - ingredient: anise-oil
     quantity: 1
-    unit: small oil
-    text: 1 small bottle of anise oil
+    unit: bottle
+    quantityNote: small
   - ingredient: baking-powder
     quantity: 4.5
     unit: teaspoon
@@ -45,3 +44,4 @@ directions:
   - Let cool and slice into 1/2" slices.
   - Place on cookie sheets and brown under broiler.
   - Watch carefully-don't burn them.
+notes: Instead of the 6 eggs, you can use 1 1/2 cups egg substitute.

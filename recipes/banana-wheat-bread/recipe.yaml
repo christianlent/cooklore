@@ -2,7 +2,7 @@ id: 94df0fd2-0340-4a1e-9748-06637c9875d8
 title: Banana Wheat Bread
 categories:
   - Yeast Breads
-servings: 1
+servings: 12
 image: banana-wheat-bread.jpg
 imageCredit:
   by: greleht
@@ -24,9 +24,8 @@ ingredients:
     unit: teaspoon
   - ingredient: banana
     quantity: 2
-    unit: medium pan
-    preparation: sliced
-    text: 2 medium ripe bananas sliced right into the pan
+    unit: medium banana
+    preparation: ripe, sliced right into the pan
   - ingredient: honey
     quantity: 0.25
     unit: cup

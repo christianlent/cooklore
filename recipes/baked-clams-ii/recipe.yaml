@@ -4,7 +4,7 @@ categories:
   - Appetizers and Snacks
 servings: 1
 ingredients:
-  - ingredient: clams
+  - ingredient: clam
     quantityRange:
       min: 20
       max: 24
@@ -16,9 +16,7 @@ ingredients:
     quantity: 1
     unit: package
   - ingredient: bread-crumbs
-    text: bread crumbs
   - ingredient: lemon-juice
-    text: lemon juice
 directions:
   - Open clams.
   - Put in blender (juice also - very important!).

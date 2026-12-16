@@ -19,7 +19,6 @@ ingredients:
   - ingredient: pepper
     quantity: 1
     unit: dash
-    text: dash pepper
   - ingredient: stew-meat
     quantity: 1
     unit: pound
@@ -44,12 +43,15 @@ ingredients:
     unit: ounce
     quantityNote: 1 package
     preparation: frozen
-  - ingredient: beef
+  - ingredient: beef-ravioli
     quantity: 15
     unit: ounce
     quantityNote: 1 can
     or:
-      - ingredient: cheese-ravioli-sauce
+      - ingredient: cheese-ravioli
+  - ingredient: water
+    quantity: 1
+    unit: cup
   - ingredient: parsley
     quantity: 2
     unit: tablespoon

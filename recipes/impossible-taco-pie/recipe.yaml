@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/food-healthy-food-potatos-2930764/
   license: pixabay
 ingredients:
-  - ingredient: ground-beef
+  - ingredient: lean-ground-beef
     quantity: 1
     unit: pound
   - ingredient: onion

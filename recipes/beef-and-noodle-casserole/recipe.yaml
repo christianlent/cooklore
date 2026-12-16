@@ -25,7 +25,7 @@ ingredients:
     quantity: 16
     unit: ounce
     quantityNote: 1 can
-    text: 1 16 oz. can mixed vegetables undrained (or 1 can Campbell's Vegetable soup)
+    preparation: undrained
   - ingredient: tomato-sauce
     quantity: 8
     unit: ounce
@@ -36,7 +36,11 @@ ingredients:
   - ingredient: noodles
     quantity: 0.5
     unit: pound
-    preparation: cooked very
+    preparation: cooked very al dente
+  - ingredient: salt
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
 directions:
   - Cook noodles and drain.
   - In skillet brown beef, onion and green pepper.
@@ -45,5 +49,7 @@ directions:
   - Cook a few minutes.
   - Mix together beef mixture, vegetables and noodle in casserole.
   - Bake in 425° oven until hot and bubbly (about 20 to 30 minutes).
-  - This recipe can be doubled.
-  - After mixing beef, vegetables and noodles, half can be frozen for another meal.
+notes: |-
+  Instead of the mixed vegetables, you can use 1 can of Campbell's Vegetable soup.
+
+  This recipe can be doubled. After mixing beef, vegetables and noodles, half can be frozen for another meal.

@@ -16,7 +16,8 @@ ingredients:
   - ingredient: cheddar-cheese
     quantity: 8
     unit: ounce
-    text: 8 ounces cheddar cheese (2 cups)
+    quantityNote: 2 cups
+    preparation: shredded
   - ingredient: egg
     quantity: 8
     unit: egg
@@ -39,7 +40,6 @@ ingredients:
   - ingredient: bacon
     quantity: 8
     unit: slice
-    text: 8 slices bacon or 1/2 lb. sausage or ham
 directions:
   - Grease a 9x13-inch dish.
   - Combine croutons and shredded cheese and place in bottom of casserole dish.
@@ -47,3 +47,4 @@ directions:
   - Pour over crouton mixture in casserole.
   - Cook bacon until crisp; drain and crumble (equivalent for sausage or ham).
   - Sprinkle over top of casserole and bake at 325° for 55 to 60 minutes.
+notes: Instead of the bacon, you can use 1/2 pound sausage or ham.

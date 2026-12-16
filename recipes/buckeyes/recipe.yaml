@@ -23,7 +23,6 @@ ingredients:
     quantity: 12
     unit: ounce
     quantityNote: 1 package
-    text: 1 12 oz. package semi-sweet morsels
   - ingredient: unsweetened-chocolate
     quantity: 2
     unit: ounce
@@ -34,6 +33,7 @@ directions:
   - Dip until almost covered.
   - Make it look like a buckeye. Place on a waxed paper covered cookie sheet.
   - Freeze 1 hour and then store in a plastic bag.
-  - "Variation:"
-  - Chocolate dip - 12 ounces of chocolate chips and 1/2 cake paraffin melted in double boiler.
-notes: The candy of the state of Ohio
+notes: |-
+  The candy of the state of Ohio.
+
+  Variation: for the chocolate dip, melt 12 ounces of chocolate chips and 1/2 cake paraffin in a double boiler.

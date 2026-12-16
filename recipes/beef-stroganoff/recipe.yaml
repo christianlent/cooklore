@@ -24,7 +24,7 @@ ingredients:
   - ingredient: flank-steak
     quantity: 1
     unit: pound
-    preparation: cut fine
+    preparation: cut in fine strips
   - ingredient: flour
     quantity: 2
     unit: tablespoon
@@ -39,14 +39,15 @@ ingredients:
     unit: ounce
     quantityNote: 1 can
     preparation: sliced
-    text: 1 6 1/2 oz. can mushrooms sliced (or you can use fresh mushrooms)
+    or:
+      - ingredient: fresh-mushrooms
   - ingredient: cream-of-mushroom-soup
     quantity: 5.375
     unit: ounce
-    quantityNote: 0.5 cans
+    quantityNote: 1/2 can
+    preparation: undiluted
     or:
       - ingredient: cream-of-chicken-soup
-    text: 1/2 10 3/4 ounce can cream of mushroom soup or cream of chicken (undiluted)
   - ingredient: sour-cream
     quantity: 1.5
     unit: cup

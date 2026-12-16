@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/food-restaurant-cafe-dining-dinner-3669932/
   license: pixabay
 ingredients:
-  - ingredient: scallops
+  - ingredient: bay-scallops
     quantity: 1
     unit: pound
   - ingredient: butter

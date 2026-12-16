@@ -27,12 +27,11 @@ ingredients:
     preparation: warm
   - ingredient: onion-soup-mix
     quantity: 1
-    unit: package
+    unit: packet
   - ingredient: bacon
     quantity: 2
-    unit: bacon
+    unit: slice
     preparation: optional
-    text: 2 bacon slices optional
   - ingredient: tomato-sauce
     quantity: 6.5
     unit: ounce

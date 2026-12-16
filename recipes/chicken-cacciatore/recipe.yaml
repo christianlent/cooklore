@@ -22,7 +22,7 @@ ingredients:
   - ingredient: water
     quantity: 1
     unit: cup
-  - ingredient: olive-oil
+  - ingredient: virgin-olive-oil
     quantityRange:
       min: 2
       max: 3
@@ -34,10 +34,10 @@ ingredients:
     quantity: 1
     unit: onion
     preparation: minced
-  - ingredient: hot-pepper
+  - ingredient: fresh-cayenne-pepper
     quantity: 1
-    unit: and
-    preparation: seeded minced
+    unit: pepper
+    preparation: seeded, minced
   - ingredient: chicken-bouillon
     quantity: 2
     unit: cube

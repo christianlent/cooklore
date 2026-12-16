@@ -13,7 +13,7 @@ ingredients:
   - ingredient: turkey
     quantity: 4
     unit: cup
-    preparation: cooked minced
+    preparation: cooked, minced in the food processor
   - ingredient: cream-of-mushroom-soup
     quantity: 1
     unit: cup

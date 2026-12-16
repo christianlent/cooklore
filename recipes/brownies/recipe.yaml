@@ -18,9 +18,8 @@ ingredients:
   - ingredient: water
     quantity: 0.25
     unit: cup
-  - ingredient: walnuts
+  - ingredient: nuts
     preparation: chopped optional
-    text: chopped nuts (optional)
 directions:
   - Mix egg, water and cake mix (batter will be very thick).
   - Press the batter into a greased 9x13x2-inch pan.

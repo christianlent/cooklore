@@ -25,7 +25,7 @@ ingredients:
   - ingredient: olive-oil
     quantity: 1
     unit: tablespoon
-  - ingredient: white-wine
+  - ingredient: dry-white-wine
     quantity: 0.3333333333333333
     unit: cup
   - ingredient: whole-tomatoes

@@ -12,7 +12,8 @@ imageCredit:
 ingredients:
   - ingredient: turkey-carcass
     quantity: 1
-    unit: on
+    unit: carcass
+    preparation: with some meat left on
   - ingredient: turkey-giblets
     text: turkey neck and giblets
   - ingredient: turkey

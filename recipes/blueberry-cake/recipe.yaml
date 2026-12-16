@@ -22,7 +22,6 @@ ingredients:
   - ingredient: salt
     quantity: 1
     unit: dash
-    text: dash of salt
   - ingredient: butter
     quantity: 0.5
     unit: cup

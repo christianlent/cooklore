@@ -13,15 +13,13 @@ ingredients:
   - ingredient: egg
     quantity: 4
     unit: egg
-    text: 4 eggs  or 1 cup egg substitute
   - ingredient: anise-oil
     quantity: 1
-    unit: small oil
-    text: 1 small bottle of anise oil
+    unit: bottle
+    quantityNote: small
   - ingredient: canola-oil
-    quantity: 0.5
+    quantity: 0.625
     unit: cup
-    text: 1/2 cup plus two tablespoons of canola oil
   - ingredient: baking-powder
     quantity: 4
     unit: teaspoon
@@ -36,13 +34,16 @@ ingredients:
   - ingredient: salt
     quantity: 1
     unit: pinch
-    text: pinch of salt
   - ingredient: walnuts
     quantity: 1
     unit: cup
     preparation: chopped
   - ingredient: raisins
     quantity: 1
+    unit: cup
+  - section: For the icing
+  - ingredient: confectioners-sugar
+    quantity: 1.5
     unit: cup
 directions:
   - In a large bowl, sift 3 1/2 cups flour with baking powder and salt.
@@ -54,7 +55,10 @@ directions:
   - Place on lightly sprayed cookie sheet and bake at 400° for 10 to 15 minutes or until golden brown.
   - If after 15 minutes undersides are brown and tops are still light, place in broiler part of oven and watching carefully, brown lightly on top.
   - Cool thoroughly.
-  - "Icing:"
-  - Mix 1 1/2 cups confectioner's sugar, the last few drops of anise oil, and a few drops of water at a time until you get a creamy consistency.
+  - section: Icing
+  - Mix the confectioners' sugar, the last few drops of anise oil, and a few drops of water at a time until you get a creamy consistency.
   - Using pastry brush, brush each log until icing is gone (Brush and let dry a bit, and then brush again).
-notes: revised from Aunt Fanny's recipe
+notes: |-
+  revised from Aunt Fanny's recipe
+
+  Instead of the 4 eggs, you can use 1 cup egg substitute.

@@ -15,11 +15,9 @@ ingredients:
     unit: white
     or:
       - ingredient: egg-substitute
-    text: 2 egg whites or egg substitute
   - ingredient: oil
     quantity: 0.25
     unit: cup
-    text: 1/4 cup oil or I use 1/2 cup applesauce instead)
   - ingredient: honey
     quantity: 0.25
     unit: cup
@@ -42,11 +40,13 @@ ingredients:
   - ingredient: nutmeg
     quantity: 1
     unit: pinch
-    text: pinch of nutmeg and cloves
+  - ingredient: cloves
+    quantity: 1
+    unit: pinch
   - ingredient: bran
     quantity: 2
     unit: cup
-    text: 2 cups bran (unprocessed)
+    preparation: unprocessed
   - ingredient: whole-wheat-flour
     quantity: 1.5
     unit: cup
@@ -55,15 +55,19 @@ ingredients:
     unit: cup
 directions:
   - Mix first 5 ingredients together in a bowl.
-  - Combine to dry ingredients and add to the ingredients in the bowl.
+  - Combine the dry ingredients and add to the ingredients in the bowl.
   - Stir in water.
   - Line muffin pan with muffin liners.
   - Fill each 2/3 full.
   - Bake at 350° for 10 to 15 minutes.
 notes: |-
-  Option: In place of yogurt, place 2 teaspoons of vinegar in a 2 cup measure.  Fill to 1 1/2 cups with milk.  Omit water from recipe.
-  Variation:  Add 1 cup mashed banana (omit water)
-                 Add 1 cup blueberries (fresh or frozen) 
-                 Add 1 cup applesauce, 1/4 tsp nutmeg, and 1/2 tsp cinnamon (omit water)
-                 Add 1/2 cup chocolate or carob chips
-                 Add 1/2 cups raisins
+  Instead of the oil, I use 1/2 cup applesauce.
+
+  Option: in place of yogurt, place 2 teaspoons of vinegar in a 2 cup measure. Fill to 1 1/2 cups with milk. Omit water from recipe.
+
+  Variations:
+  - Add 1 cup mashed banana (omit water)
+  - Add 1 cup blueberries (fresh or frozen)
+  - Add 1 cup applesauce, 1/4 tsp nutmeg, and 1/2 tsp cinnamon (omit water)
+  - Add 1/2 cup chocolate or carob chips
+  - Add 1/2 cup raisins

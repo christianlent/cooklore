@@ -39,12 +39,11 @@ ingredients:
     unit: ounce
     quantityNote: 2 cans
     preparation: minced
-    text: 2 6 1/2 oz. can clams minced
   - ingredient: clams
     quantity: 21.5
     unit: ounce
     quantityNote: 2 cans
-    text: 2 10 3/4 ounce can clams baby whole
+    preparation: whole baby
 directions:
   - Melt the margarine in large pot or pan.
   - Lightly brown the garlic in it.

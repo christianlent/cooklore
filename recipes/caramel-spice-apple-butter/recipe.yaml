@@ -10,10 +10,10 @@ imageCredit:
   source: https://pixabay.com/photos/jam-apple-jam-apples-windfall-4521020/
   license: pixabay
 ingredients:
-  - ingredient: apple
+  - ingredient: rome-apple
     quantity: 4
     unit: pound
-  - ingredient: apple
+  - ingredient: granny-smith-apple
     quantity: 4.5
     unit: pound
   - ingredient: water

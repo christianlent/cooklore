@@ -12,9 +12,8 @@ ingredients:
   - ingredient: stew-meat
     quantity: 1.5
     unit: pound
-    preparation: cut
-    text: 1 1/2 pounds stew meat cut into 1 inch pieces
-  - ingredient: tomatoes
+    preparation: cut into 1-inch pieces
+  - ingredient: whole-tomatoes
     quantity: 16
     unit: ounce
     quantityNote: 1 can
@@ -31,7 +30,7 @@ ingredients:
     quantity: 0.5
     unit: cup
     preparation: sliced
-  - ingredient: olive-oil
+  - ingredient: virgin-olive-oil
     quantity: 1
     unit: tablespoon
     preparation: only needed if it's a lean cut of meat
@@ -56,7 +55,6 @@ ingredients:
     preparation: uncooked
   - ingredient: mozzarella-cheese
     preparation: shredded
-    text: shredded mozzarella cheese
 directions:
   - Place tomatoes, vegetables, oil and beef in the crock pot.
   - Combine water, salt, paprika, chili powder, and pepper.

@@ -13,7 +13,7 @@ ingredients:
   - ingredient: split-peas
     quantity: 1
     unit: pound
-    preparation: split washed
+    preparation: washed and soaked
   - ingredient: water
     quantity: 10
     unit: cup
@@ -31,6 +31,7 @@ ingredients:
       min: 1.5
       max: 2
     unit: cup
+    preparation: with leaves
   - ingredient: chicken-bouillon
     quantity: 10
     unit: teaspoon

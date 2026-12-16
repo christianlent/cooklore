@@ -19,6 +19,7 @@ ingredients:
   - ingredient: wine
     quantity: 0.5
     unit: cup
+    preparation: any kind
   - ingredient: mushrooms
     quantity: 6
     unit: ounce

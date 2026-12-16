@@ -9,10 +9,10 @@ imageCredit:
   source: https://www.rawpixel.com/image/5923570/photo-image-public-domain-free-vegetables
   license: cc0-1.0
 ingredients:
-  - ingredient: potato
+  - ingredient: russet-potato
     quantity: 4
-    unit: wedge
-    preparation: cut
+    unit: potato
+    preparation: cut in wedges
   - ingredient: vegetable-oil
     quantity: 1
     unit: tablespoon

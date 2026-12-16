@@ -20,6 +20,7 @@ ingredients:
     quantity: 28
     unit: ounce
     quantityNote: 1 can
+    preparation: most of the juice removed
   - ingredient: onion
     quantity: 3
     unit: large thick

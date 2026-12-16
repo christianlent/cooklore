@@ -36,7 +36,7 @@ ingredients:
   - ingredient: water
     quantity: 0.25
     unit: cup
-  - ingredient: wine-vinegar
+  - ingredient: red-wine-vinegar
     quantity: 2
     unit: tablespoon
   - ingredient: stuffed-green-olives
