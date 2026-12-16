@@ -13,12 +13,12 @@ ingredients:
   - ingredient: biscuits
     quantity: 1
     unit: can
-  - ingredient: tuna-fillet
+  - ingredient: tuna
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
     text: 1 6 1/2 oz. can tuna fillet
-  - ingredient: cheddar-cheese-soup
+  - ingredient: cheese-soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can

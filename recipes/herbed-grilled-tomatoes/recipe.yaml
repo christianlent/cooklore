@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/tomatoes-red-summer-mediterranean-4022488/
   license: pixabay
 ingredients:
-  - ingredient: tomatoes-crosswise
+  - ingredient: tomato
     quantity: 2
     unit: crosswise
     preparation: halved
@@ -21,11 +21,11 @@ ingredients:
   - ingredient: bread-crumbs
     quantity: 4
     unit: tablespoon
-  - ingredient: basil-leave
+  - ingredient: fresh-basil
     quantity: 4
     unit: leave
     preparation: shredded
-  - ingredient: thyme-oregano
+  - ingredient: thyme
     quantity: 1
     unit: teaspoon
     text: 1 teaspoon thyme oregano, or rosemary (1/4 tsp if dried)
@@ -33,11 +33,11 @@ ingredients:
     quantity: 2
     unit: teaspoon
     preparation: grated
-  - ingredient: virgin-olive-oil
+  - ingredient: olive-oil
     quantity: 1
     unit: tablespoon
-  - ingredient: freshly-black-pepper
-    preparation: ground
+  - ingredient: black-pepper
+    preparation: ground, freshly ground
     text: Freshly ground black pepper
 directions:
   - Brush half of oil over sides and bottoms of tomatoes.

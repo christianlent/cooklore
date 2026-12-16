@@ -23,7 +23,7 @@ ingredients:
   - ingredient: milk
     quantity: 1
     unit: cup
-  - ingredient: hotdog
+  - ingredient: hotdog-roll
     quantity: 12
     unit: hotdog
   - ingredient: ketchup

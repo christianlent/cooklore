@@ -17,22 +17,22 @@ ingredients:
     quantity: 1
     unit: dash
     text: dash pepper
-  - ingredient: round-steaks-about-in-thick
+  - ingredient: round-steak
     quantity: 1.5
     unit: pound
     text: 1 1/2 pounds round steaks (about 3/4 in. thick)
   - ingredient: shortening
     quantity: 2
     unit: tablespoon
-  - ingredient: cream-mushroom-soup
+  - ingredient: cream-of-mushroom-soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
-  - ingredient: soup-water
+  - ingredient: water
     quantity: 0.5
     unit: water
     text: 1/2 soup can water
-  - ingredient: mushrooms-and
+  - ingredient: mushrooms
     quantity: 12
     unit: ounce
     quantityNote: 2 cans

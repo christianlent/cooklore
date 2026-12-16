@@ -10,16 +10,17 @@ imageCredit:
   source: https://pixabay.com/photos/cake-chocolate-chocolate-cake-1850011/
   license: pixabay
 ingredients:
-  - ingredient: strong-coffee
+  - ingredient: coffee
     quantity: 0.5
     unit: cup
+    preparation: strong
   - ingredient: sugar
     quantity: 1
     unit: cup
-  - ingredient: unsalted-butter-high-quality-youll-the-difference
+  - ingredient: unsalted-butter
     quantity: 1
     unit: cup
-  - ingredient: sweet-baking-chocolate-the-you-get-the-richer-the-better
+  - ingredient: sweet-baking-chocolate
     quantity: 8
     unit: ounce
     text: 8 ounces sweet baking chocolate the best you can get (the richer the better)
@@ -27,7 +28,7 @@ ingredients:
     quantity: 2
     unit: ounce
     or:
-      - ingredient: walnut-pieces
+      - ingredient: walnuts
         preparation: optional
 directions:
   - Mix together the coffee, sugar, butter and chocolate in a heavy pan over medium heat.

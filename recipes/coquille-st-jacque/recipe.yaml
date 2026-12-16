@@ -10,11 +10,11 @@ imageCredit:
   source: https://pixabay.com/photos/food-dinner-restaurant-plate-meal-4807890/
   license: pixabay
 ingredients:
-  - ingredient: scallops-and-big-scallops
+  - ingredient: scallops
     quantity: 1
     unit: pound
     preparation: washed drained cut
-  - ingredient: crab-meat
+  - ingredient: crab
     quantity: 6
     unit: ounce
     quantityNote: 1 can
@@ -23,13 +23,12 @@ ingredients:
     unit: ounce
     quantityNote: 1 can
     preparation: sliced
-    or:
-      - ingredient: button
     text: 1 4 oz. can mushrooms sliced or button
-  - ingredient: cream-mushroom-soup-undiluted
+  - ingredient: cream-of-mushroom-soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
+    preparation: undiluted
   - ingredient: garlic
     quantity: 1
     unit: tablespoon
@@ -43,7 +42,7 @@ ingredients:
   - ingredient: lemon-juice
     quantity: 1
     unit: tablespoon
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
 directions:

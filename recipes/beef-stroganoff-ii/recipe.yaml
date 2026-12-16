@@ -10,11 +10,11 @@ imageCredit:
   source: https://pixabay.com/photos/beef-stroganoff-food-meal-dinner-693307/
   license: pixabay
 ingredients:
-  - ingredient: round-steaks
+  - ingredient: round-steak
     quantity: 1.5
     unit: pound
     or:
-      - ingredient: leftover-beef
+      - ingredient: roast-beef
   - ingredient: flour
     quantity: 4
     unit: tablespoon
@@ -31,11 +31,11 @@ ingredients:
     quantity: 1
     unit: onion
     preparation: thinly sliced
-  - ingredient: beef-stock
+  - ingredient: beef-broth
     quantity: 0.25
     unit: cup
     or:
-      - ingredient: bouillon
+      - ingredient: beef-bouillon
     text: 1/4 cup beef stock or bouillon
   - ingredient: prepared-mustard
     quantity: 1

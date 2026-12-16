@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/tartar-proper-nutrition-cook-at-home-4236840/
   license: pixabay
 ingredients:
-  - ingredient: eggplant-about
+  - ingredient: eggplant
     quantity: 1
     unit: about
     text: 1 eggplant  about 2 pounds
@@ -25,11 +25,11 @@ ingredients:
     quantity: 2
     unit: clove
     preparation: minced
-  - ingredient: tomatoes-ripe
+  - ingredient: tomato
     quantity: 4
     unit: large ripe
     or:
-      - ingredient: 1-28-35-whole-tomato
+      - ingredient: whole-tomatoes
         preparation: chopped
     text: 4 large tomatoes (ripe) or 1-28-35 oz. can whole tomatoes, chopped
   - ingredient: parsley

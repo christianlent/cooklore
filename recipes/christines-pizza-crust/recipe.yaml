@@ -28,12 +28,12 @@ ingredients:
   - ingredient: bread-flour
     quantity: 3
     unit: cup
-  - ingredient: water-an
+  - ingredient: water
     quantity: 1.25
     unit: cup
     preparation: if the mixture looks dry
     text: 1 1/4 cups water plus an additional 1 to 2 tablespoons if the mixture looks dry
-  - ingredient: virgin-olive-oil
+  - ingredient: olive-oil
     quantity: 2
     unit: tablespoon
   - ingredient: garlic-powder
@@ -48,7 +48,7 @@ ingredients:
   - ingredient: mozzarella-cheese
     quantity: 1
     unit: pound
-  - ingredient: tomato-sauce-added-garlic-spices-and-olive-oil
+  - ingredient: tomato-sauce
     quantity: 12
     unit: ounce
     quantityNote: 1 can

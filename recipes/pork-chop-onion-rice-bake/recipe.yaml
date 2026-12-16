@@ -10,14 +10,14 @@ imageCredit:
   source: https://pixabay.com/photos/food-dish-rice-meal-cuisine-meat-5830202/
   license: pixabay
 ingredients:
-  - ingredient: pork-chops-inches-thick
+  - ingredient: pork-chop
     quantity: 6
     unit: thick
     text: 6 pork chops 1 to 1 1/2 inches thick
   - ingredient: bacon-fat
     quantity: 2
     unit: tablespoon
-  - ingredient: long-grain-white-rice
+  - ingredient: long-grain-rice
     quantity: 1
     unit: cup
     preparation: uncooked
@@ -29,7 +29,7 @@ ingredients:
     unit: ounce
     quantityNote: 1 can
     preparation: sliced
-  - ingredient: pimiento-strips
+  - ingredient: pimientos
     quantity: 2
     unit: tablespoon
     preparation: chopped

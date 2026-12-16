@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/coconut-sweets-sweet-confectionery-182857/
   license: pixabay
 ingredients:
-  - ingredient: bisquick-baking-mix
+  - ingredient: bisquick
     quantity: 2
     unit: cup
   - ingredient: zucchini

@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/chili-con-carne-chili-cook-378952/
   license: pixabay
 ingredients:
-  - ingredient: chuck
+  - ingredient: ground-chuck
     quantityRange:
       min: 1
       max: 2
@@ -33,7 +33,7 @@ ingredients:
     text: onion powder
   - ingredient: garlic-powder
     text: garlic powder
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     text: salt and pepper
 directions:
   - Saute ground chuck, and drain (if time allows, you can add fresh shopped onion and garlic).

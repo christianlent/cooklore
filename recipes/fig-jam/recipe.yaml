@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/figs-jam-sugar-glass-pots-fruit-5552248/
   license: pixabay
 ingredients:
-  - ingredient: figs-about
+  - ingredient: figs
     quantity: 2
     unit: quart
     preparation: fresh chopped

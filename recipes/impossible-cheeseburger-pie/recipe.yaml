@@ -10,11 +10,11 @@ imageCredit:
   source: https://pixabay.com/photos/meat-pie-pastry-crust-savory-beef-10366168/
   license: pixabay
 ingredients:
-  - ingredient: chuck
+  - ingredient: ground-chuck
     quantity: 1
     unit: pound
     preparation: ground
-  - ingredient: onions
+  - ingredient: onion
     quantity: 1.5
     unit: cup
     preparation: chopped
@@ -24,7 +24,7 @@ ingredients:
   - ingredient: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: cheddar-cheese-about
+  - ingredient: cheddar-cheese
     quantity: 1
     unit: cup
     preparation: shredded
@@ -32,7 +32,7 @@ ingredients:
   - ingredient: milk
     quantity: 1.5
     unit: cup
-  - ingredient: bisquick-baking-mix
+  - ingredient: bisquick
     quantity: 0.75
     unit: cup
   - ingredient: egg

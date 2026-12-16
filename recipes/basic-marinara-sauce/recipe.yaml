@@ -44,7 +44,7 @@ ingredients:
   - ingredient: oregano
     quantity: 1
     unit: teaspoon
-  - ingredient: red-pepper
+  - ingredient: red-pepper-flakes
     quantity: 0.125
     unit: teaspoon
     preparation: crushed optional

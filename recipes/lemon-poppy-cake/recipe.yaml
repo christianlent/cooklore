@@ -12,7 +12,7 @@ ingredients:
   - ingredient: white-cake-mix
     quantity: 1
     unit: mix
-  - ingredient: lemon-instant-pudding-mix
+  - ingredient: lemon-instant-pudding
     quantity: 1
     unit: mix
     text: 1 lemon instant pudding mix (4 serving)
@@ -32,8 +32,6 @@ ingredients:
     quantity: 0.5
     unit: cup
     preparation: fresh
-    or:
-      - ingredient: bottled
     text: 1/2 cup lemon juice fresh or bottled
   - ingredient: powdered-sugar
     quantity: 2

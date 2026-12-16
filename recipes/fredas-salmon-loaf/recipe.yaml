@@ -14,7 +14,7 @@ ingredients:
     quantity: 16
     unit: ounce
     quantityNote: 1 can
-  - ingredient: cream-mushroom-soup
+  - ingredient: cream-of-mushroom-soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
@@ -25,7 +25,7 @@ ingredients:
   - ingredient: bread-crumbs
     quantity: 1.5
     unit: cup
-  - ingredient: onions
+  - ingredient: onion
     quantity: 0.5
     unit: cup
     preparation: chopped

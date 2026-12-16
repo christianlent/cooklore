@@ -20,9 +20,9 @@ ingredients:
   - ingredient: oil
     quantity: 0.125
     unit: cup
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     text: salt and pepper
-  - ingredient: flour-per-egg
+  - ingredient: flour
     quantityRange:
       min: 0.6666666666666666
       max: 1

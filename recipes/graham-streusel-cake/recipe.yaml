@@ -14,7 +14,7 @@ ingredients:
     quantity: 2
     unit: cup
     text: 2 cups graham cracker crumbs (28 squares)
-  - ingredient: walnuts-pecans
+  - ingredient: walnuts
     quantity: 0.75
     unit: cup
     preparation: chopped

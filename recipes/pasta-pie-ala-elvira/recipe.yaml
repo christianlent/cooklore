@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/macaroni-and-cheese-food-cheese-10497825/
   license: pixabay
 ingredients:
-  - ingredient: angel-hair-pasta-and
+  - ingredient: angel-hair-pasta
     quantity: 0.5
     unit: pound
     preparation: cooked drained
@@ -26,7 +26,7 @@ ingredients:
       - ingredient: small-pieces
         preparation: cut
     text: 1/4 pound ham chopped or cut in small pieces
-  - ingredient: parsley-a-piacere-o-quanto-basta
+  - ingredient: parsley
     preparation: chopped
     text: chopped parsley (a piacere o quanto basta)
   - ingredient: mozzarella-cheese
@@ -45,7 +45,7 @@ ingredients:
       - ingredient: small-pieces
         preparation: cut
     text: 1/2 cup cheddar cheese chopped or cut into small pieces
-  - ingredient: parmesan-cheese-a-piacere
+  - ingredient: parmesan-cheese
     preparation: grated
     text: grated parmesan cheese a piacere
 directions:

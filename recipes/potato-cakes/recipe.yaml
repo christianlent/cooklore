@@ -10,11 +10,11 @@ imageCredit:
   source: https://pixabay.com/photos/potatoes-potato-pancakes-patties-2905084/
   license: pixabay
 ingredients:
-  - ingredient: potatoes-large
+  - ingredient: potato
     quantity: 3
     unit: large
     text: 3 potatoes  (large)
-  - ingredient: romano-cheese-handful
+  - ingredient: romano-cheese
     preparation: grated
     text: Romano cheese grated - handful
   - ingredient: egg
@@ -24,7 +24,7 @@ ingredients:
     text: cracker meal
   - ingredient: garlic
     text: garlic
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     text: salt and pepper
   - ingredient: parsley
     preparation: fresh

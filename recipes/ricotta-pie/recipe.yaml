@@ -16,7 +16,7 @@ ingredients:
   - ingredient: flour
     quantity: 0.3333333333333333
     unit: cup
-  - ingredient: oranges-and-lemon-rind-about-lg-each
+  - ingredient: orange-rind
     quantity: 0.75
     unit: cup
     preparation: chopped fine

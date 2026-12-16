@@ -10,12 +10,12 @@ imageCredit:
   source: https://pixabay.com/photos/vegetables-antipasti-meal-food-4753583/
   license: pixabay
 ingredients:
-  - ingredient: eggplants-and
+  - ingredient: eggplant
     quantity: 3
     unit: cup
     preparation: peeled cubed
     text: 3 cups eggplants peeled and cubed
-  - ingredient: green-bell-peppers-chipped
+  - ingredient: green-bell-pepper
     quantity: 0.3333333333333333
     unit: cup
   - ingredient: mushrooms
@@ -36,10 +36,10 @@ ingredients:
   - ingredient: water
     quantity: 0.25
     unit: cup
-  - ingredient: red-wine-vinegar
+  - ingredient: wine-vinegar
     quantity: 2
     unit: tablespoon
-  - ingredient: pimiento-stuffed-green-olives
+  - ingredient: stuffed-green-olives
     quantity: 0.5
     unit: cup
     preparation: sliced

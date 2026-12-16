@@ -18,7 +18,7 @@ ingredients:
     quantity: 1
     unit: small oil
     text: 1 small bottle of anise oil
-  - ingredient: two-canola-oil
+  - ingredient: canola-oil
     quantity: 0.5
     unit: cup
     text: 1/2 cup plus two tablespoons of canola oil

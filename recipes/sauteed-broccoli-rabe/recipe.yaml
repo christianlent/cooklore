@@ -10,11 +10,11 @@ imageCredit:
   source: https://pixabay.com/photos/broccoli-turnip-greens-friarielli-4822674/
   license: pixabay
 ingredients:
-  - ingredient: broccoli-rabe-about
+  - ingredient: broccoli-rabe
     quantity: 2
     unit: bunch
     text: 2 bunches broccoli rabe about 2 pounds
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
   - ingredient: olive-oil

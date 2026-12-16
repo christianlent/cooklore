@@ -12,7 +12,7 @@ ingredients:
   - ingredient: onion-soup-mix
     quantity: 1
     unit: envelope
-  - ingredient: chuck
+  - ingredient: ground-chuck
     quantity: 2
     unit: pound
     preparation: ground

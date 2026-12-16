@@ -10,11 +10,11 @@ imageCredit:
   source: https://pixabay.com/photos/pig-roast-crust-roast-pork-rind-685280/
   license: pixabay
 ingredients:
-  - ingredient: pork-loin-rib-end-back-bone-removed
+  - ingredient: pork-loin
     quantity: 5
     unit: pound
     text: 5 pounds pork loin rib end, back bone removed
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
   - ingredient: caraway-seeds
@@ -45,7 +45,7 @@ ingredients:
     quantity: 1
     unit: onion
     preparation: chopped
-  - ingredient: dry-white-wine
+  - ingredient: white-wine
     quantity: 1
     unit: cup
   - ingredient: brown-gravy

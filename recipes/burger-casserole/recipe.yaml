@@ -10,11 +10,11 @@ imageCredit:
   source: https://pixabay.com/photos/enjoy-the-meal-casserole-potatoes-6662098/
   license: pixabay
 ingredients:
-  - ingredient: chuck
+  - ingredient: ground-chuck
     quantity: 1
     unit: pound
     preparation: ground
-  - ingredient: onions
+  - ingredient: onion
     quantity: 0.25
     unit: cup
     preparation: chopped
@@ -22,14 +22,14 @@ ingredients:
     quantity: 0.5
     unit: cup
     preparation: sliced
-  - ingredient: campbells-vegetable-soup
+  - ingredient: vegetable-soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
   - ingredient: salt
     quantity: 0.25
     unit: teaspoon
-  - ingredient: potatoes
+  - ingredient: potato
     quantity: 1
     unit: cup
     preparation: mashed

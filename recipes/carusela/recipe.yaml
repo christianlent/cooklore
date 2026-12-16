@@ -9,13 +9,13 @@ imageCredit:
   source: https://www.rawpixel.com/image/5967139/grilled-cheese-sandwich
   license: cc0-1.0
 ingredients:
-  - ingredient: egg-4-eggs-per-loaf-french-bread
+  - ingredient: egg
     text: egg  -4 eggs per loaf of French bread
   - ingredient: milk
     text: milk
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     text: salt and pepper
-  - ingredient: mozzarella-cheese-small
+  - ingredient: mozzarella-cheese
     preparation: cut
     text: mozzarella cheese cut in small slices
 directions:

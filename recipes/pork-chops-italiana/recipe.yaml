@@ -19,7 +19,7 @@ ingredients:
   - ingredient: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: pork-chops-large
+  - ingredient: pork-chop
     quantity: 4
     unit: large
     text: 4 pork chops (large)
@@ -30,7 +30,7 @@ ingredients:
     quantity: 2
     unit: cup
     preparation: sliced
-  - ingredient: onions
+  - ingredient: onion
     quantity: 1
     unit: cup
     preparation: chopped
@@ -38,10 +38,11 @@ ingredients:
     quantity: 1
     unit: clove
     preparation: minced
-  - ingredient: stewed-tomatoes-italian-flavored
+  - ingredient: stewed-tomatoes
     quantity: 14
     unit: ounce
     quantityNote: 1 can
+    preparation: Italian-style
 directions:
   - In a bag, combine salt, pepper, and flour.
   - Shake chops in bag to coat.

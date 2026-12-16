@@ -10,16 +10,17 @@ imageCredit:
   source: https://pixabay.com/photos/noodles-rice-spoon-food-kitchen-3506347/
   license: pixabay
 ingredients:
-  - ingredient: orzo-macaroni
+  - ingredient: orzo
     quantity: 0.5
     unit: pound
   - ingredient: olive-oil
     quantity: 3
     unit: tablespoon
-  - ingredient: garlic-pressed
+  - ingredient: garlic
     quantity: 2
     unit: clove
-  - ingredient: broccoli-flowerettes
+    preparation: pressed
+  - ingredient: broccoli
     quantity: 3
     unit: cup
   - ingredient: chicken-broth

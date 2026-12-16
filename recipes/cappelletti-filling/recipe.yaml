@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/tortellini-noodles-pasta-italian-3137649/
   license: pixabay
 ingredients:
-  - ingredient: chicken-breasts
+  - ingredient: chicken-breast
     quantity: 1.5
     unit: pound
   - ingredient: veal
@@ -20,7 +20,7 @@ ingredients:
     quantity: 0.5
     unit: pound
     text: 1/2 pound prosciutto
-  - ingredient: loaf-italian-bread-stale-chicken-bouillon
+  - ingredient: chicken-bouillon
     quantity: 0.5
     unit: bouillon
     preparation: softened
@@ -29,7 +29,7 @@ ingredients:
     unit: pound
   - ingredient: parsley
     text: parsley
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
   - ingredient: chicken-broth

@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/cake-chocolate-cheese-oreo-dessert-581755/
   license: pixabay
 ingredients:
-  - ingredient: graham-cracker-pie-crust
+  - ingredient: graham-cracker-crust
     quantity: 1
     unit: crust
   - ingredient: milk
@@ -27,7 +27,7 @@ ingredients:
     quantity: 4
     unit: ounce
     preparation: thawed
-  - ingredient: oreo-cookies
+  - ingredient: chocolate-sandwich-cookies
     quantity: 1
     unit: cup
     preparation: finely crushed

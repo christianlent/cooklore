@@ -16,10 +16,10 @@ ingredients:
   - ingredient: margarine
     quantity: 2
     unit: tablespoon
-  - ingredient: light-cream-cheese
+  - ingredient: cream-cheese
     quantity: 3
     unit: ounce
-    preparation: softened
+    preparation: softened, light
   - ingredient: milk
     quantity: 1
     unit: cup

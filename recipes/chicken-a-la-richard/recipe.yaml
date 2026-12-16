@@ -10,12 +10,10 @@ imageCredit:
   source: https://pixabay.com/photos/pasta-pastry-hot-italy-food-2938710/
   license: pixabay
 ingredients:
-  - ingredient: chicken-breasts-strips
+  - ingredient: chicken-breast
     quantity: 1
     unit: pound
     preparation: cut
-    or:
-      - ingredient: cubes
     text: 1 pound chicken breasts cut in strips or cubes
   - ingredient: onion
     quantity: 1
@@ -31,19 +29,19 @@ ingredients:
   - ingredient: dill-seeds
     quantity: 1
     unit: teaspoon
-  - ingredient: cream-mushroom-soup
+  - ingredient: cream-of-mushroom-soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
     or:
-      - ingredient: cream-chicken
+      - ingredient: cream-of-chicken-soup
   - ingredient: wine
     quantity: 0.3333333333333333
     unit: cup
   - ingredient: oregano
     quantity: 1
     unit: teaspoon
-  - ingredient: mushroom-stems-and-pieces
+  - ingredient: mushrooms
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can

@@ -13,16 +13,16 @@ ingredients:
   - ingredient: dry-navy-beans
     quantity: 1.25
     unit: cup
-  - ingredient: bulk-pork-sausage
+  - ingredient: pork-sausage
     quantity: 0.5
     unit: pound
-  - ingredient: whole-chickens
+  - ingredient: whole-chicken
     quantityRange:
       min: 2
       max: 3
     unit: pound
     preparation: cut up
-  - ingredient: carrots
+  - ingredient: carrot
     quantity: 0.5
     unit: cup
     preparation: finely chopped
@@ -30,7 +30,7 @@ ingredients:
     quantity: 0.5
     unit: cup
     preparation: chopped
-  - ingredient: onions
+  - ingredient: onion
     quantity: 0.5
     unit: cup
     preparation: chopped
@@ -40,7 +40,7 @@ ingredients:
   - ingredient: worcestershire-sauce
     quantity: 1
     unit: tablespoon
-  - ingredient: bouillon-beef-flavored
+  - ingredient: beef-bouillon
     quantity: 2
     unit: teaspoon
   - ingredient: salt

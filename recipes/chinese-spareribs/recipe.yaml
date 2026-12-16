@@ -20,28 +20,29 @@ ingredients:
     quantity: 2
     unit: clove
     preparation: finely chopped
-  - ingredient: sherry-wine
+  - ingredient: sherry
     quantity: 3
     unit: tablespoon
     or:
-      - ingredient: vermouth
+      - ingredient: dry-vermouth
     text: 3 tablespoons sherry wine or vermouth
-  - ingredient: catsup
+  - ingredient: ketchup
     quantity: 4
     unit: tablespoon
-  - ingredient: red-food-coloring
+  - ingredient: food-coloring
     quantity: 4
     unit: teaspoon
-  - ingredient: peanut-butter-smooth
+  - ingredient: peanut-butter
     quantity: 2
     unit: tablespoon
+    preparation: smooth
   - ingredient: sugar
     quantity: 4
     unit: tablespoon
   - ingredient: five-spice-powder
     quantity: 0.5
     unit: teaspoon
-  - ingredient: rack-baby-sparerib
+  - ingredient: spareribs
     quantity: 1
     unit: sparerib
     text: 1 rack of baby spareribs

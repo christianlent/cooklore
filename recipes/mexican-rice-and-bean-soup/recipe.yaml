@@ -10,19 +10,19 @@ imageCredit:
   source: https://pixabay.com/photos/meal-dish-plate-soup-food-5484816/
   license: pixabay
 ingredients:
-  - ingredient: onions
+  - ingredient: onion
     quantity: 0.5
     unit: cup
     preparation: chopped
-  - ingredient: pepper-cayenne
+  - ingredient: hot-pepper
     quantity: 1
     unit: cayenne
     preparation: hot
     or:
-      - ingredient: jalapeno
+      - ingredient: jalapeno-pepper
         preparation: minced
     text: 1 hot pepper (cayenne or jalapeno) minced
-  - ingredient: green-bell-peppers
+  - ingredient: green-bell-pepper
     quantity: 0.3333333333333333
     unit: cup
     preparation: chopped

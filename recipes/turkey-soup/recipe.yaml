@@ -10,14 +10,14 @@ imageCredit:
   source: https://www.flickr.com/photos/37996646802@N01/52594691402
   license: cc0-1.0
 ingredients:
-  - ingredient: turkey-carcass-some-meat-left-on
+  - ingredient: turkey-carcass
     quantity: 1
     unit: on
-  - ingredient: turkey-neck-and-giblets
+  - ingredient: turkey-giblets
     text: turkey neck and giblets
-  - ingredient: left-pieces-turkey
+  - ingredient: turkey
     text: left over pieces of turkey
-  - ingredient: carrots
+  - ingredient: carrot
     quantity: 1
     unit: pound
     preparation: sliced thin
@@ -26,7 +26,7 @@ ingredients:
     quantity: 4
     unit: large onion
     preparation: sliced thin
-  - ingredient: celery-leaves-and
+  - ingredient: celery
     quantity: 1
     unit: head
     preparation: sliced thin
@@ -35,7 +35,7 @@ ingredients:
     quantity: 1
     unit: bunch
     preparation: minced fine
-  - ingredient: salt-but-put-some-salt-the-beginning-cooking
+  - ingredient: salt
     unit: to taste
     text: salt to taste (but put some salt in at the beginning of cooking)
 directions:

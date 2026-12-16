@@ -10,7 +10,7 @@ imageCredit:
   source: https://www.flickr.com/photos/198507664@N02/52988102417
   license: cc0-1.0
 ingredients:
-  - ingredient: squid-small-size
+  - ingredient: squid
     quantity: 2
     unit: pound
     preparation: cleaned
@@ -21,10 +21,11 @@ ingredients:
   - ingredient: garlic
     quantity: 1
     unit: clove
-  - ingredient: flour-seasoned
+  - ingredient: flour
     quantity: 1
     unit: cup
-  - ingredient: lemon-wedges
+    preparation: seasoned
+  - ingredient: lemon
     text: lemon wedges
 directions:
   - Cut squid into 1/2-inch-wide rings.

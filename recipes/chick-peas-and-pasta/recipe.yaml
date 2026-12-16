@@ -30,7 +30,7 @@ ingredients:
     quantity: 16
     unit: ounce
     quantityNote: 1 can
-  - ingredient: garbanzo-beans-chick-peas
+  - ingredient: chickpeas
     quantity: 15
     unit: ounce
     quantityNote: 1 can
@@ -38,7 +38,7 @@ ingredients:
     quantity: 1
     unit: cup
     or:
-      - ingredient: other-small-pasta
+      - ingredient: small-pasta
         preparation: uncooked
     text: 1 cup tubettini or other small pasta uncooked
 directions:

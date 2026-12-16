@@ -10,14 +10,14 @@ imageCredit:
   source: https://pixabay.com/photos/beef-shrimp-lo-mein-chinese-food-4985993/
   license: pixabay
 ingredients:
-  - ingredient: spaghetti-and
+  - ingredient: spaghetti
     quantity: 0.25
     unit: pound
     preparation: cooked drained
-  - ingredient: boneless-chicken-breasts-bite-size-pieces
+  - ingredient: chicken-breast
     quantity: 1
     unit: pound
-    preparation: cut
+    preparation: cut, cut in bite-size pieces
   - ingredient: scallops
     quantity: 1
     unit: pound
@@ -28,7 +28,7 @@ ingredients:
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
-  - ingredient: pea-pods-defrosted
+  - ingredient: pea-pods
     quantity: 6
     unit: ounce
     quantityNote: 1 package
@@ -50,7 +50,7 @@ ingredients:
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
-  - ingredient: bean-sprouts
+  - ingredient: mung-bean-sprouts
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can

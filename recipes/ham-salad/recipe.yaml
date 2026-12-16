@@ -10,12 +10,12 @@ imageCredit:
   source: https://pixabay.com/photos/russian-salad-olivier-salad-6754243/
   license: pixabay
 ingredients:
-  - ingredient: lean-ham-thick
+  - ingredient: ham
     quantity: 0.5
     unit: pound
     preparation: sliced cut
     text: 1/2 pound sliced extra lean ham cut in 2" thick slices
-  - ingredient: kosher-dill-pickle
+  - ingredient: dill-pickle
     quantity: 0.5
     unit: large pickle
   - ingredient: mayonnaise

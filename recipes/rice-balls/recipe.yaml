@@ -25,13 +25,13 @@ ingredients:
     quantity: 2
     unit: egg
     text: 2 eggs  or 1/2 cup egg substitute, slightly beaten
-  - ingredient: some-parsley
+  - ingredient: parsley
     preparation: chopped
     text: some chopped parsley
-  - ingredient: salt-and-pepper-a-piacere
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste ("a piacere")
-  - ingredient: cubes-mozzarella-cheese
+  - ingredient: mozzarella-cheese
     quantity: 15
     unit: cheese
     text: 15 cubes mozzarella cheese

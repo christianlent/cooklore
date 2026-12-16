@@ -10,14 +10,14 @@ imageCredit:
   source: https://www.flickr.com/photos/41284017@N08/54093218603
   license: public-domain-us-government
 ingredients:
-  - ingredient: chili-beans-pinto
+  - ingredient: chili-beans
     quantity: 32
     unit: ounce
     quantityNote: 2 cans
     or:
-      - ingredient: kidney-beans-also-be-used
+      - ingredient: kidney-beans
     text: 2 16 oz. cans chili beans (pinto or kidney beans can also be used)
-  - ingredient: onions
+  - ingredient: onion
     quantity: 1.5
     unit: cup
     preparation: chopped
@@ -42,7 +42,7 @@ ingredients:
   - ingredient: coriander
     quantity: 1
     unit: teaspoon
-  - ingredient: jalapeno-pepper-and
+  - ingredient: jalapeno-pepper
     quantity: 1
     unit: and
     preparation: seeded chopped

@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/mashed-potatoes-potatoes-meal-food-439984/
   license: pixabay
 ingredients:
-  - ingredient: potatoes-pieces-about
+  - ingredient: potato
     quantity: 5
     unit: large about
     preparation: cut
@@ -20,7 +20,7 @@ ingredients:
     unit: ounce
     quantityNote: 2 cans
     text: 2 14 oz. cans chicken broth
-  - ingredient: generous-pepper
+  - ingredient: pepper
     text: generous dash pepper
 directions:
   - In medium saucepan place potatoes and broth.

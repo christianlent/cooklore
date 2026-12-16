@@ -28,7 +28,7 @@ ingredients:
   - ingredient: oil
     quantity: 2
     unit: tablespoon
-  - ingredient: onions
+  - ingredient: onion
     quantity: 0.25
     unit: cup
     preparation: chopped
@@ -51,9 +51,10 @@ ingredients:
     quantityNote: 1 can
     or:
       - ingredient: cheese-ravioli-sauce
-  - ingredient: parsley-snipped
+  - ingredient: parsley
     quantity: 2
     unit: tablespoon
+    preparation: snipped
 directions:
   - Combine flour, salt and pepper. Coat beef cubes.
   - Brown.

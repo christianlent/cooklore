@@ -10,13 +10,13 @@ imageCredit:
   source: https://pixabay.com/photos/piccata-milanese-flesh-eggs-cheese-3917422/
   license: pixabay
 ingredients:
-  - ingredient: veal-scallops
+  - ingredient: veal-cutlets
     quantity: 1.5
     unit: pound
   - ingredient: water
     quantity: 1
     unit: cup
-  - ingredient: dry-white-wine
+  - ingredient: white-wine
     quantity: 1
     unit: cup
   - ingredient: garlic
@@ -30,7 +30,7 @@ ingredients:
   - ingredient: salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: few-grains-pepper
+  - ingredient: pepper
     text: few grains pepper
   - ingredient: mushrooms
     quantity: 0.5

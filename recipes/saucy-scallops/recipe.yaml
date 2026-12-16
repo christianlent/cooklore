@@ -20,7 +20,7 @@ ingredients:
   - ingredient: butter
     quantity: 2
     unit: tablespoon
-  - ingredient: cream-mushroom-soup
+  - ingredient: cream-of-mushroom-soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
@@ -34,9 +34,10 @@ ingredients:
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
-  - ingredient: bread-crumbs-buttered
+  - ingredient: bread-crumbs
     quantity: 0.25
     unit: cup
+    preparation: buttered
   - ingredient: parmesan-cheese
     quantity: 2
     unit: tablespoon

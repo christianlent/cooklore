@@ -19,7 +19,7 @@ ingredients:
   - ingredient: egg
     quantity: 1
     unit: egg
-  - ingredient: bisquick-baking-mix
+  - ingredient: bisquick
     quantity: 1
     unit: cup
 directions:

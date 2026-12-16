@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/food-restaurant-cafe-dining-dinner-3669932/
   license: pixabay
 ingredients:
-  - ingredient: bay-scallops
+  - ingredient: scallops
     quantity: 1
     unit: pound
   - ingredient: butter
@@ -43,18 +43,18 @@ ingredients:
   - ingredient: evaporated-milk
     quantity: 0.5
     unit: cup
-  - ingredient: cream-mushroom-soup
+  - ingredient: cream-of-mushroom-soup
     quantity: 21.5
     unit: ounce
     quantityNote: 2 cans
     text: 2 10 3/4 ounce can cream of mushroom soup
-  - ingredient: mushrooms-and
+  - ingredient: mushrooms
     quantity: 13
     unit: ounce
     quantityNote: 2 cans
     preparation: sliced drained
     text: 2 6 1/2 oz. can mushrooms sliced and drained, or 1 lb. fresh mushrooms
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
 directions:

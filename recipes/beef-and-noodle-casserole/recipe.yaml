@@ -10,7 +10,7 @@ imageCredit:
   source: https://www.flickr.com/photos/41284017@N08/51668073866
   license: public-domain-us-government
 ingredients:
-  - ingredient: chuck
+  - ingredient: ground-chuck
     quantity: 1
     unit: pound
     preparation: ground
@@ -18,11 +18,11 @@ ingredients:
     quantity: 1
     unit: onion
     preparation: sliced thinly
-  - ingredient: green-bell-peppers
+  - ingredient: green-bell-pepper
     quantity: 0.5
     unit: cup
     preparation: chopped
-  - ingredient: mixed-vegetables-undrained
+  - ingredient: mixed-vegetables
     quantity: 16
     unit: ounce
     quantityNote: 1 can
@@ -34,7 +34,7 @@ ingredients:
   - ingredient: oregano
     quantity: 1
     unit: teaspoon
-  - ingredient: noodles-al-dente
+  - ingredient: noodles
     quantity: 0.5
     unit: pound
     preparation: cooked very

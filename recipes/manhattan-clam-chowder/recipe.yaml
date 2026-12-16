@@ -9,7 +9,7 @@ imageCredit:
   source: https://www.rawpixel.com/image/5922180/photo-image-public-domain-free-vegetable
   license: cc0-1.0
 ingredients:
-  - ingredient: chowder-clam
+  - ingredient: clams
     quantity: 24
     unit: clam
   - ingredient: salt-pork
@@ -34,7 +34,7 @@ ingredients:
     or:
       - ingredient: oregano
     text: thyme or oregano to taste
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
 directions:

@@ -10,13 +10,14 @@ imageCredit:
   source: https://www.flickr.com/photos/75126686@N00/52890105409
   license: cc0-1.0
 ingredients:
-  - ingredient: water-salted
+  - ingredient: water
     quantity: 8
     unit: cup
+    preparation: salted
     or:
       - ingredient: broth
     text: 8 cups water salted, or broth
-  - ingredient: polenta-yellow-corn-meal
+  - ingredient: polenta
     quantity: 1
     unit: pound
 directions:

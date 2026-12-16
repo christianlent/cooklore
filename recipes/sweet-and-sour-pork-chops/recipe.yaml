@@ -10,11 +10,11 @@ imageCredit:
   source: https://pixabay.com/photos/sweet-and-sour-pork-%E5%92%95%E5%99%9C%E8%82%89-chinese-1264563/
   license: pixabay
 ingredients:
-  - ingredient: pork-chops-about
+  - ingredient: pork-chop
     quantity: 4
     unit: about
     text: 4 pork chops about 1 pound
-  - ingredient: condensed-beef-broth
+  - ingredient: beef-broth
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
@@ -22,7 +22,7 @@ ingredients:
     quantity: 0.5
     unit: cup
     preparation: drained
-  - ingredient: green-bell-peppers
+  - ingredient: green-bell-pepper
     quantity: 0.25
     unit: cup
     preparation: chopped

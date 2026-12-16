@@ -13,7 +13,7 @@ ingredients:
   - ingredient: yellow-cake-mix
     quantity: 1
     unit: mix
-  - ingredient: chocolate-instant-pudding-mix
+  - ingredient: chocolate-instant-pudding
     quantity: 1
     unit: package
   - ingredient: egg

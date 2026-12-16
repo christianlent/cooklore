@@ -26,16 +26,16 @@ ingredients:
   - ingredient: vanilla
     quantity: 2
     unit: teaspoon
-  - ingredient: rind-lemon-yellow-part
+  - ingredient: lemon-rind
     preparation: grated only
     text: grated rind of 1 lemon (yellow part only)
-  - ingredient: rind-orange-orange-part
+  - ingredient: orange-rind
     preparation: grated only
     text: grated rind of 1 orange (orange part only)
   - ingredient: ricotta-cheese
     quantity: 3
     unit: pound
-  - ingredient: wheat-grain-wheat-grain-may-be-found-health-food-stores
+  - ingredient: wheat-berries
     quantity: 1
     unit: cup
     preparation: cooked

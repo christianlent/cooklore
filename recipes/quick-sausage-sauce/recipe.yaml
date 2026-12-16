@@ -26,11 +26,11 @@ ingredients:
   - ingredient: red-wine
     quantity: 0.25
     unit: cup
-  - ingredient: spaghetti-sauce-not-marinara
+  - ingredient: spaghetti-sauce
     quantity: 1
     unit: large marinara
     text: 1 large jar of spaghetti sauce (not marinara)
-  - ingredient: salt-pepper-and-red-pepper
+  - ingredient: salt
     unit: to taste
     text: salt  pepper and red pepper to taste
 directions:

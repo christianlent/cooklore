@@ -16,7 +16,7 @@ ingredients:
   - ingredient: bread-flour
     quantity: 3
     unit: cup
-  - ingredient: powdered-cultured-buttermilk
+  - ingredient: buttermilk-powder
     quantity: 4
     unit: tablespoon
   - ingredient: salt

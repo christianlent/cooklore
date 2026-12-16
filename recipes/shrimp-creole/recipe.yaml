@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/food-noodles-pasta-bread-plate-2577772/
   license: pixabay
 ingredients:
-  - ingredient: onions
+  - ingredient: onion
     quantity: 1
     unit: cup
     preparation: chopped
@@ -44,11 +44,11 @@ ingredients:
   - ingredient: chili-sauce
     quantity: 1
     unit: teaspoon
-  - ingredient: shrimps
+  - ingredient: shrimp
     quantity: 1.5
     unit: pound
     preparation: frozen shelled
-  - ingredient: green-bell-peppers
+  - ingredient: green-bell-pepper
     quantity: 1
     unit: cup
     preparation: chopped

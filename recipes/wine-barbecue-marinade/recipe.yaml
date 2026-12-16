@@ -10,13 +10,13 @@ imageCredit:
   source: https://pixabay.com/photos/bbq-barbeque-meal-food-flesh-2123432/
   license: pixabay
 ingredients:
-  - ingredient: dry-red-wine
+  - ingredient: red-wine
     quantity: 1
     unit: cup
   - ingredient: vinegar
     quantity: 0.5
     unit: cup
-  - ingredient: salad-oil
+  - ingredient: vegetable-oil
     quantity: 1
     unit: cup
   - ingredient: onion

@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/breakfast-french-toast-morning-3483644/
   license: pixabay
 ingredients:
-  - ingredient: loaf-whole-wheat-bread
+  - ingredient: whole-wheat-bread
     quantity: 1
     unit: bread
     text: 1 loaf whole wheat bread 24 slices

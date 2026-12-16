@@ -10,11 +10,11 @@ imageCredit:
   source: https://pixabay.com/photos/ham-food-gammon-pork-meat-meal-2063533/
   license: pixabay
 ingredients:
-  - ingredient: ham-fully
+  - ingredient: ham
     quantity: 5
     unit: pound
     preparation: canned cooked
-  - ingredient: brown-sugar-brownulated-sugar
+  - ingredient: brown-sugar
     quantity: 1
     unit: cup
     text: 1 cup brown sugar (1 1/2 cups brownulated sugar)
@@ -29,9 +29,9 @@ ingredients:
   - ingredient: pineapple-juice
     quantity: 2
     unit: tablespoon
-  - ingredient: whole
+  - ingredient: cloves
     text: whole cloves
-  - ingredient: pineapple-rings
+  - ingredient: pineapple-slices
     preparation: sliced
     or:
       - ingredient: pineapple-chunks

@@ -18,7 +18,7 @@ ingredients:
   - ingredient: angel-hair-pasta
     quantity: 0.5
     unit: pound
-  - ingredient: sun-dried-tomato-halves-oil
+  - ingredient: sun-dried-tomatoes
     quantityRange:
       min: 5
       max: 6
@@ -35,12 +35,12 @@ ingredients:
       max: 2
     unit: clove
     preparation: chopped
-  - ingredient: tuna-fish-water
+  - ingredient: tuna
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
     preparation: packed flaked
-  - ingredient: caper
+  - ingredient: capers
     quantityRange:
       min: 6
       max: 7

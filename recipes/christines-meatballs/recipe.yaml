@@ -10,15 +10,12 @@ imageCredit:
   source: https://pixabay.com/photos/spaghetti-meat-balls-pasta-lunch-745468/
   license: pixabay
 ingredients:
-  - ingredient: round
+  - ingredient: ground-round
     quantityRange:
       min: 2.5
       max: 3
     unit: pound
     preparation: ground
-    or:
-      - ingredient: your-preference-meat
-        preparation: ground
     text: 2 1/2 to 3 pounds ground round (or your preference of ground meat)
   - ingredient: italian-bread-crumbs
     quantity: 2

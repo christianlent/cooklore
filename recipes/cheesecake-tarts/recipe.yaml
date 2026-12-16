@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/cheesecake-dessert-fruits-quark-5838905/
   license: pixabay
 ingredients:
-  - ingredient: cream-cheese-i-use-light-cream-cheese
+  - ingredient: cream-cheese
     quantity: 16
     unit: ounce
     quantityNote: 2 packages

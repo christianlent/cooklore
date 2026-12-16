@@ -10,20 +10,20 @@ imageCredit:
   source: https://pixabay.com/photos/cake-cheesecake-cinnamon-sticks-1869227/
   license: pixabay
 ingredients:
-  - ingredient: dole-pineapple-chunks
+  - ingredient: pineapple-chunks
     quantity: 20
     unit: ounce
     preparation: canned
     or:
-      - ingredient: pineapple-reserve-juice
+      - ingredient: crushed-pineapple
         preparation: crushed
   - ingredient: gelatin
     quantity: 2
     unit: package
-  - ingredient: instant-lowfat-dry-milk
+  - ingredient: instant-nonfat-dry-milk
     quantity: 1.5
     unit: cup
-  - ingredient: sweetener
+  - ingredient: sugar-substitute
     quantity: 4
     unit: package
   - ingredient: vanilla

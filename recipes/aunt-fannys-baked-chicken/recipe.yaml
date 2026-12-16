@@ -32,11 +32,11 @@ ingredients:
   - ingredient: lemon-juice
     quantity: 0.25
     unit: cup
-  - ingredient: wine-white
+  - ingredient: white-wine
     quantity: 0.75
     unit: cup
     or:
-      - ingredient: rose
+      - ingredient: rose-wine
     text: 3/4 cup wine white or rose preferred
 directions:
   - Shake vigorously in jar.

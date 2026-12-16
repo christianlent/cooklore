@@ -16,24 +16,24 @@ ingredients:
   - ingredient: onion
     quantity: 2
     unit: onion
-  - ingredient: wine-any-kind
+  - ingredient: wine
     quantity: 0.5
     unit: cup
   - ingredient: mushrooms
     quantity: 6
     unit: ounce
     quantityNote: 1 can
-  - ingredient: cream-mushroom-soup
+  - ingredient: cream-of-mushroom-soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
   - ingredient: dill-seeds
     quantity: 1
     unit: teaspoon
-  - ingredient: small-whole-potatoes
+  - ingredient: potato
     quantityRange:
       min: 1
       max: 2

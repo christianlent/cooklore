@@ -10,7 +10,7 @@ imageCredit:
   source: https://www.flickr.com/photos/41284017@N08/51667299222
   license: public-domain-us-government
 ingredients:
-  - ingredient: zucchini-and
+  - ingredient: zucchini
     quantity: 3
     unit: cup
     preparation: peeled chopped
@@ -27,7 +27,7 @@ ingredients:
   - ingredient: parmesan-cheese
     quantity: 0.5
     unit: cup
-  - ingredient: bisquick-baking-mix
+  - ingredient: bisquick
     quantity: 1
     unit: cup
   - ingredient: salt
@@ -39,7 +39,7 @@ ingredients:
   - ingredient: marjoram
     quantity: 0.5
     unit: teaspoon
-  - ingredient: parsley-flakes
+  - ingredient: dried-parsley
     quantity: 1
     unit: teaspoon
 directions:

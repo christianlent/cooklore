@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/chicken-liver-liver-with-vegetables-2786322/
   license: pixabay
 ingredients:
-  - ingredient: skinless-chicken-parts
+  - ingredient: chicken-parts
     quantityRange:
       min: 3
       max: 4
@@ -22,7 +22,7 @@ ingredients:
   - ingredient: water
     quantity: 1
     unit: cup
-  - ingredient: virgin-olive-oil
+  - ingredient: olive-oil
     quantityRange:
       min: 2
       max: 3
@@ -34,11 +34,11 @@ ingredients:
     quantity: 1
     unit: onion
     preparation: minced
-  - ingredient: cayenne-pepper-and
+  - ingredient: hot-pepper
     quantity: 1
     unit: and
     preparation: seeded minced
-  - ingredient: chicken-bouillon-cube
+  - ingredient: chicken-bouillon
     quantity: 2
     unit: cube
   - ingredient: tomato-paste

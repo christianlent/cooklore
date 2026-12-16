@@ -16,7 +16,7 @@ ingredients:
     or:
       - ingredient: butter
       - ingredient: butter-spray
-  - ingredient: bisquick-baking-mix
+  - ingredient: bisquick
     quantity: 1
     unit: cup
     or:
@@ -30,7 +30,7 @@ ingredients:
   - ingredient: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: broiler-fryer-chicken
+  - ingredient: whole-chicken
     quantity: 1
     unit: chicken
     preparation: cut up

@@ -13,7 +13,7 @@ ingredients:
   - ingredient: flour
     quantity: 2.25
     unit: cup
-  - ingredient: baking-powder-sift-above-together
+  - ingredient: baking-powder
     quantity: 2
     unit: teaspoon
   - ingredient: butter
@@ -21,7 +21,7 @@ ingredients:
     unit: stick
     or:
       - ingredient: margarine
-  - ingredient: yeast-rounded-dissolved-water
+  - ingredient: yeast
     quantity: 0.5
     unit: package
     preparation: warm

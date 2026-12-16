@@ -26,7 +26,7 @@ ingredients:
   - ingredient: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: red-jelly
+  - ingredient: jelly
     text: red jelly
   - ingredient: powdered-sugar
     text: powdered sugar

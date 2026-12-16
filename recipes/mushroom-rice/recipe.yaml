@@ -10,10 +10,10 @@ imageCredit:
   source: https://pixabay.com/photos/rice-risotto-vegetables-mushrooms-4457143/
   license: pixabay
 ingredients:
-  - ingredient: long-grain-enriched-white-rice
+  - ingredient: long-grain-rice
     quantity: 0.5
     unit: cup
-  - ingredient: cream-mushroom-soup
+  - ingredient: cream-of-mushroom-soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
@@ -28,7 +28,7 @@ ingredients:
   - ingredient: parsley
     quantity: 1
     unit: tablespoon
-  - ingredient: garlic-powder-salt-and-pepper
+  - ingredient: garlic-powder
     unit: to taste
     text: garlic powder salt and pepper to taste
 directions:

@@ -10,7 +10,7 @@ imageCredit:
   source: https://www.flickr.com/photos/57873306@N00/51798134155
   license: cc0-1.0
 ingredients:
-  - ingredient: new-england-clam-chowder
+  - ingredient: clam-chowder
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
@@ -33,7 +33,7 @@ ingredients:
       min: 4
       max: 5
     unit: slice
-  - ingredient: pie-shell
+  - ingredient: pie-crust
     quantity: 1
     unit: shell
     preparation: unbaked

@@ -9,7 +9,7 @@ imageCredit:
   source: https://www.rawpixel.com/image/5927759/photo-image-public-domain-plant-food
   license: cc0-1.0
 ingredients:
-  - ingredient: eggplant-cube
+  - ingredient: eggplant
     quantity: 1
     unit: large cube
     preparation: cut
@@ -25,7 +25,7 @@ ingredients:
   - ingredient: olive-oil
     quantity: 1
     unit: tablespoon
-  - ingredient: dry-white-wine
+  - ingredient: white-wine
     quantity: 0.3333333333333333
     unit: cup
   - ingredient: whole-tomatoes
@@ -61,7 +61,7 @@ ingredients:
       max: 2
     unit: teaspoon
     preparation: optional
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
 directions:

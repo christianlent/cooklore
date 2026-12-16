@@ -19,7 +19,7 @@ ingredients:
     quantity: 2
     unit: cup
     preparation: shredded
-  - ingredient: onions
+  - ingredient: onion
     quantity: 0.5
     unit: cup
     preparation: chopped

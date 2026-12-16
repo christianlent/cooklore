@@ -10,19 +10,19 @@ imageCredit:
   source: https://pixabay.com/photos/fish-fillet-vegetables-redfish-8031138/
   license: pixabay
 ingredients:
-  - ingredient: crab-meat
+  - ingredient: crab
     or:
       - ingredient: imitation-crab
         preparation: chopped
     text: crab meat or imitation crab, chopped
-  - ingredient: parmesan-cheese-not-as-much-as-clams
+  - ingredient: parmesan-cheese
     preparation: grated baked
     text: grated Parmesan cheese (not as much as in baked clams)
   - ingredient: cracker-meal
     text: cracker meal
-  - ingredient: olive-oil-moisten-mixture
+  - ingredient: olive-oil
     text: olive oil to moisten mixture
-  - ingredient: squeeze-lemon
+  - ingredient: lemon-juice
     preparation: fresh
     text: squeeze of fresh lemon
 directions:

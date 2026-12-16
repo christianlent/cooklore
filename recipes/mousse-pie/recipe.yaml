@@ -10,10 +10,10 @@ imageCredit:
   source: https://www.flickr.com/photos/7633518@N08/54225087395
   license: cc0-1.0
 ingredients:
-  - ingredient: graham-cracker-pie-crust
+  - ingredient: graham-cracker-crust
     quantity: 1
     unit: crust
-  - ingredient: instant-pudding-any-flavor
+  - ingredient: instant-pudding
     quantity: 3
     unit: ounce
     quantityNote: 1 package

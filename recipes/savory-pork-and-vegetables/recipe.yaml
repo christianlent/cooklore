@@ -13,9 +13,10 @@ ingredients:
   - ingredient: margarine
     quantity: 2
     unit: tablespoon
-  - ingredient: pork-chops-boneless-thick
+  - ingredient: pork-chop
     quantity: 4
     unit: thick
+    preparation: boneless
     text: 4 pork chops boneless, 3/4" thick
   - ingredient: mushrooms
     quantity: 1.5
@@ -25,14 +26,14 @@ ingredients:
     quantity: 0.5
     unit: teaspoon
     preparation: dried crushed
-  - ingredient: cream-mushroom-soup
+  - ingredient: cream-of-mushroom-soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
   - ingredient: water
     quantity: 2
     unit: tablespoon
-  - ingredient: green-beans-pieces
+  - ingredient: green-beans
     quantity: 0.5
     unit: pound
     preparation: cut

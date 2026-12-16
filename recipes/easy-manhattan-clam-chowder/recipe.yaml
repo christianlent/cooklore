@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/soup-food-bowl-vegetable-dinner-3262462/
   license: pixabay
 ingredients:
-  - ingredient: gortons-clams-clam-juice
+  - ingredient: clams
     quantity: 1
     unit: juice
     preparation: chopped
@@ -35,7 +35,7 @@ ingredients:
     or:
       - ingredient: oregano
     text: thyme or oregano to taste
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
 directions:

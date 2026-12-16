@@ -30,16 +30,16 @@ ingredients:
   - ingredient: water
     quantity: 4
     unit: cup
-  - ingredient: caraway
+  - ingredient: caraway-seeds
     quantity: 1
     unit: teaspoon
   - ingredient: garlic
     quantity: 0.5
     unit: teaspoon
-  - ingredient: bay-leave
+  - ingredient: bay-leaf
     quantity: 2
     unit: leave
-  - ingredient: bouillon-cube
+  - ingredient: beef-bouillon
     quantity: 5
     unit: cube
 directions:

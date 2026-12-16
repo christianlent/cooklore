@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/chicken-grilled-healthy-food-meat-583761/
   license: pixabay
 ingredients:
-  - ingredient: broiler-fryer-chicken
+  - ingredient: whole-chicken
     quantity: 1
     unit: chicken
     preparation: cut up
@@ -18,7 +18,7 @@ ingredients:
     quantity: 2
     unit: onion
     preparation: sliced
-  - ingredient: garlic-powder-oregano-salt-and-pepper
+  - ingredient: garlic-powder
     text: garlic powder oregano, salt and pepper
 directions:
   - Brown chicken well in small amounts of oil in deep heavy skillet (electric fry pan is perfect).

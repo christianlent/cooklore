@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/rice-rice-dish-paprika-onion-food-3156084/
   license: pixabay
 ingredients:
-  - ingredient: rice-uncle-bens
+  - ingredient: converted-rice
     quantity: 2
     unit: cup
   - ingredient: water
@@ -30,11 +30,11 @@ ingredients:
   - ingredient: garlic-powder
     quantity: 0.5
     unit: teaspoon
-  - ingredient: oil-vegetable
+  - ingredient: vegetable-oil
     quantity: 0.3333333333333333
     unit: cup
     or:
-      - ingredient: olive
+      - ingredient: olive-oil
     text: 1/3 cup oil vegetable or olive
   - ingredient: tomatoes
     quantity: 28

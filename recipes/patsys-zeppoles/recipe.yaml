@@ -22,7 +22,7 @@ ingredients:
   - ingredient: salt
     quantity: 1
     unit: tablespoon
-  - ingredient: water-add-until-moist
+  - ingredient: water
     text: water  add until moist
 directions:
   - Mix ingredients together.

@@ -42,10 +42,7 @@ ingredients:
   - ingredient: quick-cooking-rolled-oats
     quantity: 3
     unit: cup
-    or:
-      - ingredient: old-fashioned-oats-may-be-used
-        preparation: uncooked
-  - ingredient: butterscotch-morsels
+  - ingredient: butterscotch-chips
     quantity: 12
     unit: ounce
     quantityNote: 1 package

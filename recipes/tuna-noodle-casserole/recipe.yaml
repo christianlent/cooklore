@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/potato-casserole-potato-gratin-3586488/
   license: pixabay
 ingredients:
-  - ingredient: cream-mushroom-soup-blended
+  - ingredient: cream-of-mushroom-soup
     quantity: 21.5
     unit: ounce
     quantityNote: 2 cans
@@ -18,13 +18,13 @@ ingredients:
   - ingredient: milk
     quantity: 1
     unit: cup
-  - ingredient: tuna-fillet-and
+  - ingredient: tuna
     quantity: 13
     unit: ounce
     quantityNote: 2 cans
     preparation: flaked drained
     text: 2 6 1/2 oz. can tuna fillet flaked and drained
-  - ingredient: onions
+  - ingredient: onion
     quantity: 0.5
     unit: cup
     preparation: chopped finely
@@ -32,7 +32,7 @@ ingredients:
     quantity: 1.5
     unit: cup
     preparation: shredded
-  - ingredient: noodles-al-dente
+  - ingredient: noodles
     quantityRange:
       min: 0.75
       max: 1

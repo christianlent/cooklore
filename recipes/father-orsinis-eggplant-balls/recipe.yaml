@@ -16,7 +16,7 @@ ingredients:
   - ingredient: garlic
     quantity: 3
     unit: clove
-  - ingredient: eggplant-and
+  - ingredient: eggplant
     quantity: 1
     unit: large and
     preparation: peeled diced
@@ -43,7 +43,7 @@ ingredients:
   - ingredient: marinara-sauce
     preparation: if desired
     text: marinara sauce if desired
-  - ingredient: mozzarella
+  - ingredient: mozzarella-cheese
     preparation: grated if desired
     text: grated mozzarella if desired
 directions:

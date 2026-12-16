@@ -36,7 +36,7 @@ ingredients:
   - ingredient: milk
     quantity: 0.75
     unit: cup
-  - ingredient: anise-essence
+  - ingredient: anise-extract
     quantity: 2
     unit: tablespoon
     text: 2 tablespoons anise essence

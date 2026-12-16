@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/goulash-flesh-game-meat-971775/
   license: pixabay
 ingredients:
-  - ingredient: veal-bite-size-pieces
+  - ingredient: veal
     quantity: 1
     unit: pound
     preparation: cut
@@ -32,7 +32,7 @@ ingredients:
     quantity: 5
     unit: carrot
     preparation: sliced
-  - ingredient: potatoes-and
+  - ingredient: potato
     quantityRange:
       min: 3
       max: 4
@@ -45,7 +45,7 @@ ingredients:
   - ingredient: chicken-broth
     quantity: 0.25
     unit: cup
-  - ingredient: cream-mushroom-soup
+  - ingredient: cream-of-mushroom-soup
     quantity: 21.5
     unit: ounce
     quantityNote: 2 cans
@@ -55,11 +55,8 @@ ingredients:
     unit: ounce
     quantityNote: 2 cans
     preparation: sliced
-    or:
-      - ingredient: mushrooms
-        preparation: fresh
     text: 2 6 oz. cans mushrooms sliced (or fresh mushrooms)
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
 directions:

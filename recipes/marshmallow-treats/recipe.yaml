@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/food-eat-diet-quaker-oats-2202393/
   license: pixabay
 ingredients:
-  - ingredient: marshmallows-about
+  - ingredient: marshmallows
     quantityRange:
       min: 6
       max: 10
@@ -21,7 +21,7 @@ ingredients:
     unit: cup
     or:
       - ingredient: margarine
-  - ingredient: rice-krispies-cereal
+  - ingredient: crisp-rice-cereal
     quantity: 5
     unit: cup
 directions:

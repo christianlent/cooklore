@@ -20,11 +20,11 @@ ingredients:
     unit: tablespoon
     or:
       - ingredient: chicken-fat
-  - ingredient: concentrated-chicken-stock
+  - ingredient: chicken-broth
     quantity: 0.125
     unit: cup
     or:
-      - ingredient: bouillon
+      - ingredient: beef-bouillon
     text: 1/8 cup concentrated chicken stock or bouillon
   - ingredient: worcestershire-sauce
     quantity: 1
@@ -38,7 +38,7 @@ ingredients:
       max: 3
     unit: onion
     preparation: sliced
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
 directions:

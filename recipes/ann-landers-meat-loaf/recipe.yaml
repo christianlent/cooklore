@@ -9,14 +9,14 @@ imageCredit:
   source: https://www.rawpixel.com/image/3297268/free-photo-image-bread-blade-loaf
   license: cc0-1.0
 ingredients:
-  - ingredient: round-burger
+  - ingredient: ground-round
     quantity: 2
     unit: pound
     preparation: ground
   - ingredient: egg
     quantity: 2
     unit: egg
-  - ingredient: dry-bread-crumbs
+  - ingredient: bread-crumbs
     quantity: 1.5
     unit: cup
   - ingredient: ketchup

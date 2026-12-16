@@ -20,7 +20,7 @@ ingredients:
     quantityNote: 1 package
   - ingredient: paprika
     text: paprika
-  - ingredient: nuts
+  - ingredient: walnuts
     preparation: chopped
     text: chopped nuts
   - ingredient: parsley

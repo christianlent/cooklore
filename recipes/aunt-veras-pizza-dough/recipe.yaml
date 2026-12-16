@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/new-year-background-dough-cook-943245/
   license: pixabay
 ingredients:
-  - ingredient: water-not-hot
+  - ingredient: water
     quantity: 0.75
     unit: cup
     preparation: warm

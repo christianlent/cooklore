@@ -19,11 +19,11 @@ ingredients:
   - ingredient: egg
     quantity: 2
     unit: egg
-  - ingredient: vanilla-extract
+  - ingredient: vanilla
     quantity: 1
     unit: tablespoon
     or:
-      - ingredient: you-use-anise-almond-lemon-etc
+      - ingredient: anise-extract
     text: 1 tablespoon vanilla extract or you can use anise, almond, lemon, etc.
   - ingredient: milk
     quantity: 1

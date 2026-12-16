@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/menu-food-dessert-cooking-cook-2508910/
   license: pixabay
 ingredients:
-  - ingredient: cream-chicken-soup
+  - ingredient: cream-of-chicken-soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
@@ -18,7 +18,7 @@ ingredients:
     quantity: 1.5
     unit: cup
     preparation: cooked minced
-  - ingredient: dry-bread-crumbs
+  - ingredient: bread-crumbs
     quantity: 0.25
     unit: cup
     preparation: fine
@@ -26,7 +26,7 @@ ingredients:
     quantity: 2
     unit: tablespoon
     preparation: minced
-  - ingredient: onions
+  - ingredient: onion
     quantity: 1
     unit: tablespoon
     preparation: finely minced

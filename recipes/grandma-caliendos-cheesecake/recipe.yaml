@@ -19,9 +19,10 @@ ingredients:
   - ingredient: sugar
     quantity: 1
     unit: cup
-  - ingredient: eggs-separated
+  - ingredient: egg
     quantity: 5
     unit: separated
+    preparation: separated
     text: 5 eggs  separated
   - ingredient: lemon-juice
     quantity: 1
@@ -29,7 +30,7 @@ ingredients:
   - ingredient: vanilla
     quantity: 1
     unit: teaspoon
-  - ingredient: zwieback-crumbs
+  - ingredient: zwieback
     quantity: 0.5
     unit: package
     text: 1/2 package Zwieback (1 1/2 cups crumbs)

@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/food-to-cook-oriental-snack-1407839/
   license: pixabay
 ingredients:
-  - ingredient: onions
+  - ingredient: onion
     quantity: 0.5
     unit: cup
     preparation: finely chopped
@@ -21,7 +21,7 @@ ingredients:
   - ingredient: butter
     quantity: 0.25
     unit: cup
-  - ingredient: flank-steaks-strips
+  - ingredient: flank-steak
     quantity: 1
     unit: pound
     preparation: cut fine
@@ -39,16 +39,13 @@ ingredients:
     unit: ounce
     quantityNote: 1 can
     preparation: sliced
-    or:
-      - ingredient: you-use-mushrooms
-        preparation: fresh
     text: 1 6 1/2 oz. can mushrooms sliced (or you can use fresh mushrooms)
-  - ingredient: cream-mushroom-soup
+  - ingredient: cream-of-mushroom-soup
     quantity: 5.375
     unit: ounce
     quantityNote: 0.5 cans
     or:
-      - ingredient: cream-chicken-undiluted
+      - ingredient: cream-of-chicken-soup
     text: 1/2 10 3/4 ounce can cream of mushroom soup or cream of chicken (undiluted)
   - ingredient: sour-cream
     quantity: 1.5

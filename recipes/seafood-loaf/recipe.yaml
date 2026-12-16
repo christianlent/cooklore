@@ -14,20 +14,20 @@ ingredients:
     quantity: 16
     unit: ounce
     quantityNote: 1 can
-  - ingredient: cream-mushroom
+  - ingredient: cream-of-mushroom-soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
     or:
-      - ingredient: cream-celery-soup
-  - ingredient: dry-bread-crumbs
+      - ingredient: cream-of-celery-soup
+  - ingredient: bread-crumbs
     quantity: 1
     unit: cup
     preparation: fine
   - ingredient: egg
     quantity: 2
     unit: egg
-  - ingredient: onions
+  - ingredient: onion
     quantity: 0.5
     unit: cup
     preparation: chopped

@@ -10,17 +10,18 @@ imageCredit:
   source: https://pixabay.com/photos/coxinha-salted-party-food-chicken-4161592/
   license: pixabay
 ingredients:
-  - ingredient: turkey-food-processor
+  - ingredient: turkey
     quantity: 4
     unit: cup
     preparation: cooked minced
-  - ingredient: cream-mushroom-soup-undiluted
+  - ingredient: cream-of-mushroom-soup
     quantity: 1
     unit: cup
-  - ingredient: bread-crumbs-plain
+    preparation: undiluted
+  - ingredient: bread-crumbs
     quantity: 1
     unit: cup
-  - ingredient: onion-blender
+  - ingredient: onion
     quantity: 1
     unit: blender
     preparation: pureed
@@ -33,7 +34,7 @@ ingredients:
     quantity: 0.5
     unit: teaspoon
     preparation: ground
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
 directions:

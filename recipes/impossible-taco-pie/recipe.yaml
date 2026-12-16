@@ -10,11 +10,11 @@ imageCredit:
   source: https://pixabay.com/photos/food-healthy-food-potatos-2930764/
   license: pixabay
 ingredients:
-  - ingredient: lean-beef
+  - ingredient: ground-beef
     quantity: 1
     unit: pound
     preparation: ground
-  - ingredient: onions
+  - ingredient: onion
     quantity: 0.5
     unit: cup
     preparation: chopped
@@ -26,15 +26,16 @@ ingredients:
     unit: ounce
     quantityNote: 1 can
     preparation: drained
-  - ingredient: 2-lowfat-milk
+  - ingredient: reduced-fat-milk
     quantity: 1.25
     unit: cup
   - ingredient: egg
     quantity: 2
     unit: egg
-  - ingredient: bisquick-baking-mix-reduced-fat
+  - ingredient: bisquick
     quantity: 1
     unit: cup
+    preparation: reduced-fat
   - ingredient: tomato
     quantity: 1
     unit: tomato

@@ -20,7 +20,7 @@ ingredients:
     unit: tablespoon
     or:
       - ingredient: margarine
-  - ingredient: dry-white-wine
+  - ingredient: white-wine
     quantity: 2
     unit: tablespoon
     or:
@@ -32,7 +32,7 @@ ingredients:
     unit: clove
     preparation: minced
     text: 2 to 4 cloves garlic minced or 1/2 tsp. dried
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
   - ingredient: paprika

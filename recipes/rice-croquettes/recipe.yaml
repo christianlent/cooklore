@@ -10,12 +10,13 @@ imageCredit:
   source: https://pixabay.com/photos/arancini-fried-rice-breadcrumb-10478954/
   license: pixabay
 ingredients:
-  - ingredient: rice-carolina-brand
+  - ingredient: long-grain-rice
     quantity: 3
     unit: cup
-  - ingredient: boiling-salted-water
+  - ingredient: water
     quantity: 6
     unit: cup
+    preparation: boiling, salted
   - ingredient: butter
     quantity: 1
     unit: stick
@@ -28,7 +29,7 @@ ingredients:
   - ingredient: egg
     quantity: 2
     unit: large egg
-  - ingredient: mozzarella-cheese-cubes
+  - ingredient: mozzarella-cheese
     quantity: 1
     unit: pound
     preparation: cut

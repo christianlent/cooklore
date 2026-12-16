@@ -14,9 +14,9 @@ ingredients:
     quantity: 4
     unit: chop
     or:
-      - ingredient: chuck-steak
+      - ingredient: beef-chuck
     text: 4 pork chops or chuck steak
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     text: salt and pepper
   - ingredient: marsala
     quantity: 0.5
@@ -24,7 +24,7 @@ ingredients:
   - ingredient: water
     quantity: 0.5
     unit: cup
-  - ingredient: bouillon-cubes-beef
+  - ingredient: beef-bouillon
     quantity: 2
     unit: beef
     text: 2 bouillon  cubes, beef
@@ -39,7 +39,7 @@ ingredients:
     quantity: 1
     unit: clove
     preparation: halved
-  - ingredient: carrots-and-chunked
+  - ingredient: carrot
     quantity: 6
     unit: chunked
     preparation: peeled

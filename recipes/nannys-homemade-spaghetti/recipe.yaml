@@ -19,7 +19,7 @@ ingredients:
   - ingredient: milk
     quantity: 1
     unit: cup
-  - ingredient: flour-as-much-as-it-absorbs-approx-while-kneading
+  - ingredient: flour
     text: flour  as much as it absorbs (approx. 3 lb. plus 1 lb. more while kneading)
   - ingredient: salt
     quantity: 3

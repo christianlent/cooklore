@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/pancake-food-meal-dish-snack-6416439/
   license: pixabay
 ingredients:
-  - ingredient: potatoes
+  - ingredient: potato
     quantityRange:
       min: 1
       max: 2
@@ -23,7 +23,7 @@ ingredients:
   - ingredient: egg
     quantity: 1
     unit: egg
-  - ingredient: bread-crumbs-dip-pancakes
+  - ingredient: bread-crumbs
     quantity: 0.5
     unit: cup
 directions:

@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/pie-dessert-sweet-fresh-homemade-5498157/
   license: pixabay
 ingredients:
-  - ingredient: berries
+  - ingredient: blueberries
     quantity: 2
     unit: pint
     text: 2 pints berries (1 quart)
@@ -19,15 +19,15 @@ ingredients:
     unit: cup
     or:
       - ingredient: berry-juice
-  - ingredient: equal-sweetener
+  - ingredient: equal
     quantity: 20
     unit: packet
     or:
-      - ingredient: sweet-and-low
+      - ingredient: sugar-substitute
   - ingredient: cornstarch
     quantity: 3
     unit: tablespoon
-  - ingredient: dessert-topping
+  - ingredient: whipped-topping
     preparation: frozen
     text: frozen dessert topping
   - ingredient: graham-cracker-crust

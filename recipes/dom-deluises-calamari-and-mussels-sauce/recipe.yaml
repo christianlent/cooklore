@@ -10,11 +10,11 @@ imageCredit:
   source: https://pixabay.com/photos/mussels-food-fishing-restaurant-5342679/
   license: pixabay
 ingredients:
-  - ingredient: mussels-shells
+  - ingredient: mussels
     quantity: 3
     unit: pound
     text: 3 pounds mussels in shells
-  - ingredient: calamari-and-grippa-brand
+  - ingredient: squid
     quantity: 3
     unit: pound
     preparation: sliced cleaned
@@ -58,10 +58,10 @@ ingredients:
   - ingredient: black-pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: red-pepper
+  - ingredient: red-pepper-flakes
     unit: to taste
     text: red pepper to taste
-  - ingredient: linguini
+  - ingredient: linguine
     quantity: 2
     unit: pound
     text: 2 pounds linguini

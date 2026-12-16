@@ -10,27 +10,27 @@ imageCredit:
   source: https://pixabay.com/photos/appetizer-background-bowl-cabbage-1223859/
   license: pixabay
 ingredients:
-  - ingredient: cabbage-approx
+  - ingredient: cabbage
     quantity: 1
     unit: head
     preparation: shredded
     text: 1 head cabbage approx. 12 cups, shredded
-  - ingredient: onion-large
+  - ingredient: onion
     quantity: 1
     unit: large
     preparation: grated
-  - ingredient: green-bell-peppers
+  - ingredient: green-bell-pepper
     quantity: 1.5
     unit: cup
     preparation: chopped
-  - ingredient: carrots-large
+  - ingredient: carrot
     quantityRange:
       min: 2
       max: 3
     unit: large
     preparation: grated
     text: 2 to 3 carrots  large, grated
-  - ingredient: tomato-small
+  - ingredient: tomato
     quantity: 1
     unit: small
     preparation: diced optional
@@ -39,7 +39,7 @@ ingredients:
       min: 1.5
       max: 2
     unit: cup
-  - ingredient: white-vinegar
+  - ingredient: vinegar
     quantity: 2
     unit: tablespoon
   - ingredient: lemon-juice

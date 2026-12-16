@@ -23,7 +23,7 @@ ingredients:
     quantity: 0.5
     unit: cup
     preparation: crushed
-  - ingredient: cream-cheese-i-use-light
+  - ingredient: cream-cheese
     quantity: 24
     unit: ounce
     quantityNote: 3 packages

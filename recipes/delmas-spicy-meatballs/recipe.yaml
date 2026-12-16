@@ -10,9 +10,10 @@ imageCredit:
   source: https://www.flickr.com/photos/57873306@N00/51860816931
   license: cc0-1.0
 ingredients:
-  - ingredient: italian-bread-crumbs-moistened
+  - ingredient: italian-bread-crumbs
     quantity: 1
     unit: cup
+    preparation: moistened
   - ingredient: parsley
     quantity: 1
     unit: tablespoon
@@ -22,12 +23,12 @@ ingredients:
   - ingredient: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: garlic-powder-depending-on
+  - ingredient: garlic-powder
     quantityRange:
       min: 0.25
       max: 0.5
     unit: teaspoon
-  - ingredient: egg-water
+  - ingredient: egg
     quantity: 1
     unit: water
     preparation: slightly beaten
@@ -35,7 +36,7 @@ ingredients:
   - ingredient: italian-seasoning
     quantity: 1
     unit: teaspoon
-  - ingredient: parmesan-cheese-romano-may-be-used-also
+  - ingredient: parmesan-cheese
     quantity: 0.3333333333333333
     unit: cup
     preparation: grated

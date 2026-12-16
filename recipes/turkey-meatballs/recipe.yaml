@@ -29,7 +29,7 @@ ingredients:
     quantity: 1
     unit: egg
     preparation: slightly beaten
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
   - ingredient: cooking-oil

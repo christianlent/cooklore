@@ -10,13 +10,13 @@ imageCredit:
   source: https://pixabay.com/photos/food-dip-chips-chips-and-dip-1179399/
   license: pixabay
 ingredients:
-  - ingredient: container-sour-cream-lite
+  - ingredient: light-sour-cream
     quantity: 1
     unit: lite
     or:
-      - ingredient: regular
+      - ingredient: sour-cream
     text: 1 15 oz. container sour cream lite or regular
-  - ingredient: spinach-and-squeezed-dry
+  - ingredient: spinach
     quantity: 1
     unit: package
     preparation: frozen chopped thawed
@@ -25,7 +25,7 @@ ingredients:
     quantity: 1
     unit: onion
     preparation: grated
-  - ingredient: knorrs-veg-soup-mix
+  - ingredient: vegetable-soup-mix
     quantity: 1
     unit: envelope
     text: 1 envelope Knorr's veg. soup mix

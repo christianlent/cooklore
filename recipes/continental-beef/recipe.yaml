@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/goulash-beef-beef-goulash-specialty-3502510/
   license: pixabay
 ingredients:
-  - ingredient: stew-meat-cubes
+  - ingredient: stew-meat
     quantityRange:
       min: 1.5
       max: 2
@@ -22,13 +22,13 @@ ingredients:
       min: 2
       max: 3
     unit: tablespoon
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     text: salt and pepper
   - ingredient: onion
     quantity: 1
     unit: small onion
     preparation: chopped
-  - ingredient: celery-and-leaves
+  - ingredient: celery
     quantity: 1
     unit: cup
     preparation: chopped
@@ -47,10 +47,11 @@ ingredients:
     unit: ounce
     quantityNote: 1 can
     preparation: sliced
-  - ingredient: french-style-green-beans
+  - ingredient: green-beans
     quantity: 32
     unit: ounce
     quantityNote: 2 cans
+    preparation: French-style
     text: 2 16 oz. cans French style green beans
   - ingredient: italian-dressing
     text: Italian dressing

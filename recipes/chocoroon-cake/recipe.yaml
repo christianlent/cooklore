@@ -25,7 +25,7 @@ ingredients:
   - ingredient: chocolate-cake-mix
     quantity: 1
     unit: package
-  - ingredient: instant-chocolate-pudding-and-pie-filling
+  - ingredient: chocolate-instant-pudding
     quantity: 1
     unit: package
     text: 1 package instant chocolate pudding and pie filling

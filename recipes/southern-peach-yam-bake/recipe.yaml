@@ -30,12 +30,12 @@ ingredients:
     preparation: chopped
     or:
       - ingredient: pecans
-  - ingredient: royal-prince-yams-drained
+  - ingredient: yams
     quantity: 34
     unit: ounce
     quantityNote: 2 cans
     text: 2 17 oz. cans Royal Prince Yams drained*
-  - ingredient: peach
+  - ingredient: sliced-peaches
     quantity: 16
     unit: ounce
     quantityNote: 1 can

@@ -21,8 +21,8 @@ ingredients:
     unit: cup
     preparation: chopped
     or:
-      - ingredient: pecans-etc
-  - ingredient: chocolate-chips
+      - ingredient: pecans
+  - ingredient: semisweet-chocolate-chips
     quantity: 1
     unit: cup
   - ingredient: sweetened-coconut

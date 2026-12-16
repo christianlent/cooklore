@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/artichoke-meal-vegetables-healthy-2226733/
   license: pixabay
 ingredients:
-  - ingredient: artichokes-medium-size
+  - ingredient: artichoke
     quantity: 4
     unit: size
     text: 4 artichokes  medium size
@@ -21,7 +21,7 @@ ingredients:
     quantity: 1
     unit: clove
     preparation: chopped
-  - ingredient: anchovy-fillet
+  - ingredient: anchovy
     quantity: 2
     unit: fillet
     preparation: chopped optional
@@ -31,11 +31,11 @@ ingredients:
     unit: tablespoon
     preparation: fresh chopped
     or:
-      - ingredient: dry-parsley
+      - ingredient: dried-parsley
   - ingredient: parmesan-cheese
     quantity: 4
     unit: tablespoon
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
   - ingredient: olive-oil

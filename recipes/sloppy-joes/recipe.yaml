@@ -13,15 +13,15 @@ ingredients:
     quantity: 1
     unit: pound
     preparation: ground
-  - ingredient: onions
+  - ingredient: onion
     quantity: 0.5
     unit: cup
     preparation: chopped
-  - ingredient: green-bell-peppers
+  - ingredient: green-bell-pepper
     quantity: 0.25
     unit: cup
     preparation: chopped
-  - ingredient: catsup
+  - ingredient: ketchup
     quantity: 0.5
     unit: cup
   - ingredient: water

@@ -16,16 +16,16 @@ ingredients:
     quantity: 1
     unit: onion
     preparation: chopped
-  - ingredient: celery-leaves
+  - ingredient: celery
     quantity: 1
     unit: cup
-    preparation: chopped
+    preparation: chopped, leaves
   - ingredient: garlic
     quantityRange:
       min: 2
       max: 3
     unit: clove
-  - ingredient: carrots
+  - ingredient: carrot
     quantity: 1
     unit: cup
     preparation: grated
@@ -46,7 +46,7 @@ ingredients:
   - ingredient: broccoli-rabe
     quantity: 1
     unit: head
-  - ingredient: spaghetti-broken-pieces
+  - ingredient: spaghetti
     quantity: 0.25
     unit: pound
     text: 1/4 pound spaghetti broken into 1" pieces

@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/swirl-apple-strudel-apple-fruit-3700357/
   license: pixabay
 ingredients:
-  - ingredient: filo-dough-leaves
+  - ingredient: phyllo-dough
     quantity: 1
     unit: package
     text: 1 package filo dough (8 leaves)
@@ -22,7 +22,7 @@ ingredients:
     quantity: 8
     unit: ounce
     preparation: chopped
-  - ingredient: white-raisins-soaked-brandy
+  - ingredient: golden-raisins
     quantity: 1
     unit: cup
   - ingredient: butter

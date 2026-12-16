@@ -16,16 +16,14 @@ ingredients:
   - ingredient: egg-yolk
     quantity: 2
     unit: yolk
-  - ingredient: crisco
+  - ingredient: shortening
     quantity: 1
     unit: cup
-    or:
-      - ingredient: spry
     text: 1 cup crisco or spry
   - ingredient: sugar
     quantity: 1
     unit: cup
-  - ingredient: orange-rind-and-juice
+  - ingredient: orange
     quantity: 1
     unit: juice
     or:

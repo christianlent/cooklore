@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/onioncake-dutch-oven-quiche-fall-4481524/
   license: pixabay
 ingredients:
-  - ingredient: all-ready-pie-crust
+  - ingredient: pie-crust
     quantity: 1
     unit: crust
     text: 1 all-ready pie crust (9")
@@ -24,13 +24,13 @@ ingredients:
     quantity: 6
     unit: large onion
     preparation: thinly sliced
-  - ingredient: slat-and-pepper
+  - ingredient: salt
     unit: to taste
     text: slat and pepper to taste
   - ingredient: flour
     quantity: 1
     unit: tablespoon
-  - ingredient: heavy-cream-whole-eggs
+  - ingredient: heavy-cream
     quantity: 1
     unit: cup
     preparation: beaten

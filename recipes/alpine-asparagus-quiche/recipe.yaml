@@ -15,12 +15,10 @@ ingredients:
     unit: crust
     preparation: unbaked
     text: 1 pie crust (9" unbaked)
-  - ingredient: asparagus-spears
+  - ingredient: asparagus
     quantity: 10
     unit: ounce
     quantityNote: 1 package
-    or:
-      - ingredient: tips
     text: 1 10 oz. package asparagus spears or tips
   - ingredient: milk
     quantity: 0.75
@@ -28,7 +26,7 @@ ingredients:
   - ingredient: half-and-half
     quantity: 0.75
     unit: cup
-  - ingredient: onions
+  - ingredient: onion
     quantity: 0.5
     unit: cup
     preparation: finely chopped

@@ -30,7 +30,7 @@ ingredients:
   - ingredient: worcestershire-sauce
     quantity: 1
     unit: teaspoon
-  - ingredient: long-grain-white-rice
+  - ingredient: long-grain-rice
     quantity: 0.75
     unit: cup
     preparation: uncooked

@@ -31,7 +31,7 @@ ingredients:
   - ingredient: apple-pie-spice
     quantity: 2
     unit: teaspoon
-  - ingredient: minus-apple-cider
+  - ingredient: apple-cider
     quantity: 1
     unit: cup
     or:
@@ -40,7 +40,7 @@ ingredients:
   - ingredient: butter
     quantity: 2
     unit: tablespoon
-  - ingredient: apples-and
+  - ingredient: apple
     quantity: 1
     unit: cup
     preparation: peeled chopped

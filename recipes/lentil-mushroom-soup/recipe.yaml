@@ -14,7 +14,7 @@ ingredients:
     quantity: 0.5
     unit: pound
     text: 1/2 pound lentils ( 1 1/4 cups)
-  - ingredient: carrots-thick
+  - ingredient: carrot
     quantity: 2
     unit: thick
     preparation: sliced
@@ -27,21 +27,22 @@ ingredients:
     quantity: 1
     unit: cup
     preparation: chopped
-  - ingredient: parsley-snipped
+  - ingredient: parsley
     quantity: 0.25
     unit: cup
+    preparation: snipped
     or:
-      - ingredient: 1-2
+      - ingredient: dried-parsley
         preparation: dried
     text: 1/4 cup parsley snipped (or 1-2 tbs dried)
   - ingredient: water
     quantity: 3
     unit: cup
-  - ingredient: cream-mushroom-soup
+  - ingredient: cream-of-mushroom-soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
-  - ingredient: beef-bouillon-granules
+  - ingredient: beef-bouillon
     quantity: 2
     unit: teaspoon
 directions:

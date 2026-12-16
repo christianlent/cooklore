@@ -17,13 +17,13 @@ ingredients:
   - ingredient: onion
     preparation: minced
     text: onion  minced
-  - ingredient: cayenne-pepper-and-make-sure-use-rubber-glove
+  - ingredient: hot-pepper
     quantityRange:
       min: 1
       max: 2
     unit: glove
     preparation: seeded chopped
-  - ingredient: virgin-olive-oil
+  - ingredient: olive-oil
     quantityRange:
       min: 0.25
       max: 0.5
@@ -45,7 +45,7 @@ ingredients:
   - ingredient: sugar
     quantity: 1
     unit: teaspoon
-  - ingredient: basil-leave
+  - ingredient: fresh-basil
     quantityRange:
       min: 3
       max: 4
@@ -58,13 +58,13 @@ ingredients:
   - ingredient: burgundy-wine
     quantity: 1
     unit: cup
-  - ingredient: meatball
+  - ingredient: meatballs
     quantityRange:
       min: 10
       max: 15
     unit: meatball
     preparation: browned
-  - ingredient: sausage
+  - ingredient: italian-sausage
     quantity: 4
     unit: sausage
     preparation: browned

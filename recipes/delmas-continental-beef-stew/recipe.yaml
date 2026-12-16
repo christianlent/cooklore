@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/gourmet-food-photo-taiwan-667595/
   license: pixabay
 ingredients:
-  - ingredient: stew-meat-small-cubes
+  - ingredient: stew-meat
     quantityRange:
       min: 1
       max: 1.5
@@ -26,13 +26,13 @@ ingredients:
     quantity: 2
     unit: onion
     preparation: sliced
-  - ingredient: potatoes-large
+  - ingredient: potato
     quantityRange:
       min: 4
       max: 6
     unit: large
     text: 4 to 6 potatoes  large slices
-  - ingredient: celery-and-leaves
+  - ingredient: celery
     quantity: 1
     unit: cup
     preparation: chopped
@@ -43,7 +43,7 @@ ingredients:
     unit: tablespoon
     preparation: fresh
     text: 2 to 3 tablespoons parsley fresh or dried
-  - ingredient: carrots-mini
+  - ingredient: baby-carrots
     quantity: 0.5
     unit: pound
   - ingredient: burgundy-wine
@@ -52,11 +52,11 @@ ingredients:
   - ingredient: paprika
     quantity: 1
     unit: teaspoon
-  - ingredient: mushrooms-reserve-liquid
+  - ingredient: mushrooms
     quantity: 4
     unit: ounce
     quantityNote: 1 can
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
 directions:

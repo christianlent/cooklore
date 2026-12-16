@@ -9,7 +9,7 @@ imageCredit:
   source: https://www.rawpixel.com/image/5970388/shrimps-salad
   license: cc0-1.0
 ingredients:
-  - ingredient: shrimp-tiny-and
+  - ingredient: canned-shrimp
     quantity: 12
     unit: ounce
     quantityNote: 2 cans
@@ -33,7 +33,7 @@ ingredients:
   - ingredient: mayonnaise
     quantity: 0.3333333333333333
     unit: cup
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
 directions:

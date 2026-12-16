@@ -10,11 +10,11 @@ imageCredit:
   source: https://pixabay.com/photos/pancakes-maple-syrup-raspberries-2291908/
   license: pixabay
 ingredients:
-  - ingredient: bisquick-baking-mix-original
+  - ingredient: bisquick
     quantity: 2
     unit: cup
     or:
-      - ingredient: reduced-fat
+      - ingredient: reduced-fat-wheat-crackers
   - ingredient: milk
     quantity: 1
     unit: cup

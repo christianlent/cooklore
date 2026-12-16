@@ -13,7 +13,7 @@ ingredients:
   - ingredient: green-bell-pepper
     quantity: 6
     unit: pepper
-  - ingredient: chuck
+  - ingredient: ground-chuck
     quantity: 1
     unit: pound
     preparation: ground
@@ -37,7 +37,7 @@ ingredients:
   - ingredient: water
     quantity: 0.75
     unit: cup
-  - ingredient: long-grain-white-rice
+  - ingredient: long-grain-rice
     quantity: 1
     unit: cup
     preparation: uncooked

@@ -13,7 +13,7 @@ ingredients:
   - ingredient: yeast
     quantity: 1
     unit: tablespoon
-  - ingredient: unprocessed-bran-flakes
+  - ingredient: bran
     quantity: 0.5
     unit: cup
   - ingredient: salt
@@ -32,9 +32,10 @@ ingredients:
   - ingredient: wheat-germ
     quantity: 2
     unit: tablespoon
-  - ingredient: blackstrap-molasses
+  - ingredient: molasses
     quantity: 1
     unit: tablespoon
+    preparation: blackstrap
   - ingredient: honey
     quantity: 2
     unit: tablespoon

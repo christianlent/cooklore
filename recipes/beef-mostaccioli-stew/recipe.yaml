@@ -9,7 +9,7 @@ imageCredit:
   source: https://www.rawpixel.com/image/5908873/image-light-public-domain-green
   license: cc0-1.0
 ingredients:
-  - ingredient: stew-meat-inch-pieces
+  - ingredient: stew-meat
     quantity: 1.5
     unit: pound
     preparation: cut
@@ -19,11 +19,11 @@ ingredients:
     unit: ounce
     quantityNote: 1 can
     preparation: cut up
-  - ingredient: onions
+  - ingredient: onion
     quantity: 1
     unit: cup
     preparation: sliced
-  - ingredient: carrots
+  - ingredient: carrot
     quantity: 0.5
     unit: cup
     preparation: chopped
@@ -31,7 +31,7 @@ ingredients:
     quantity: 0.5
     unit: cup
     preparation: sliced
-  - ingredient: virgin-olive-oil
+  - ingredient: olive-oil
     quantity: 1
     unit: tablespoon
     preparation: only needed if it's a lean cut of meat

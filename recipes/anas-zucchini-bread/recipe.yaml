@@ -14,7 +14,7 @@ ingredients:
     quantity: 2
     unit: egg
     or:
-      - ingredient: eggbeater
+      - ingredient: egg-substitute
     text: 2 eggs  or eggbeaters
   - ingredient: sugar
     quantity: 0.75
@@ -25,7 +25,7 @@ ingredients:
   - ingredient: vanilla
     quantity: 1
     unit: teaspoon
-  - ingredient: zucchini-unreeled
+  - ingredient: zucchini
     quantity: 1
     unit: cup
     preparation: grated coarsely
@@ -41,7 +41,7 @@ ingredients:
   - ingredient: cinnamon
     quantity: 0.5
     unit: teaspoon
-  - ingredient: nuts
+  - ingredient: walnuts
     quantity: 0.5
     unit: cup
     preparation: chopped

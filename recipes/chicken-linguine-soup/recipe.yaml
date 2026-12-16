@@ -14,7 +14,7 @@ ingredients:
     quantity: 2.5
     unit: cup
     preparation: cooked chopped
-  - ingredient: carrots-bia
+  - ingredient: carrot
     quantity: 2
     unit: bia
     preparation: thin cut
@@ -33,7 +33,7 @@ ingredients:
   - ingredient: chicken-broth
     quantity: 6
     unit: cup
-  - ingredient: linguine-broken-pieces
+  - ingredient: linguine
     quantity: 2
     unit: ounce
     text: 2 ounces linguine broken into pieces

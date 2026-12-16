@@ -10,18 +10,18 @@ imageCredit:
   source: https://www.flickr.com/photos/7633518@N08/55009223545
   license: cc0-1.0
 ingredients:
-  - ingredient: pieces-flounder-fillets-approx
+  - ingredient: flounder
     quantityRange:
       min: 6
       max: 8
     unit: approx.
     text: 6 to 8 pieces flounder fillets (approx. 3/4 to 1 pound)
-  - ingredient: crab-meat-and
+  - ingredient: crab
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
     preparation: drained flaked
-  - ingredient: mushrooms-stems-and-pieces
+  - ingredient: mushrooms
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
@@ -29,7 +29,7 @@ ingredients:
     quantity: 0.25
     unit: cup
     or:
-      - ingredient: dry-white-wine
+      - ingredient: white-wine
   - ingredient: onion
     quantity: 0.5
     unit: onion
@@ -45,7 +45,7 @@ ingredients:
   - ingredient: garlic-powder
     quantity: 0.25
     unit: teaspoon
-  - ingredient: cream-mushroom-soup
+  - ingredient: cream-of-mushroom-soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can

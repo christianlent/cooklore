@@ -15,9 +15,9 @@ ingredients:
   - ingredient: garlic
     preparation: fresh
     text: garlic  fresh
-  - ingredient: linguine-fini
+  - ingredient: linguine
     text: linguine fini
-  - ingredient: broccoli-florets
+  - ingredient: broccoli
     preparation: cooked optional
     text: cooked broccoli florets are optional
 directions:

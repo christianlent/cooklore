@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/soup-broth-food-plate-bowl-fork-698639/
   license: pixabay
 ingredients:
-  - ingredient: chuck
+  - ingredient: ground-chuck
     quantity: 1
     unit: pound
     preparation: ground
@@ -27,7 +27,7 @@ ingredients:
   - ingredient: nutmeg
     unit: to taste
     text: nutmeg to taste
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     text: salt and pepper
 directions:
   - Shape into small balls.

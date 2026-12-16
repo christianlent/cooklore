@@ -10,15 +10,15 @@ imageCredit:
   source: https://pixabay.com/photos/gratinated-cheese-casserole-324247/
   license: pixabay
 ingredients:
-  - ingredient: lean-beef
+  - ingredient: ground-beef
     quantity: 1
     unit: pound
     preparation: ground
-  - ingredient: onions
+  - ingredient: onion
     quantity: 0.5
     unit: cup
     preparation: chopped
-  - ingredient: whole-tomatoes-and
+  - ingredient: whole-tomatoes
     quantity: 7.75
     unit: ounce
     quantityNote: 1 can
@@ -26,7 +26,7 @@ ingredients:
   - ingredient: chili-seasoning-mix
     quantity: 1
     unit: envelope
-  - ingredient: tin-ripe-olives-and
+  - ingredient: ripe-olives
     quantity: 1
     unit: and
     preparation: sliced drained
@@ -38,7 +38,7 @@ ingredients:
   - ingredient: milk
     quantity: 1.25
     unit: cup
-  - ingredient: bisquick-baking-mix
+  - ingredient: bisquick
     quantity: 0.75
     unit: cup
   - ingredient: egg

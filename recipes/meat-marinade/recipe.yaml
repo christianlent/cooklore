@@ -17,7 +17,7 @@ ingredients:
     quantity: 2
     unit: tablespoon
     or:
-      - ingredient: dry-white-wine
+      - ingredient: white-wine
   - ingredient: barbecue-sauce
     quantityRange:
       min: 0.5

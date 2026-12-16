@@ -13,10 +13,10 @@ ingredients:
   - ingredient: oil
     quantity: 1
     unit: tablespoon
-  - ingredient: boneless-chicken-breasts-halve
+  - ingredient: chicken-breast
     quantity: 4
     unit: halve
-  - ingredient: cream-mushroom-soup
+  - ingredient: cream-of-mushroom-soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can

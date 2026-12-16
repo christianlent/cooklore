@@ -10,12 +10,12 @@ imageCredit:
   source: https://pixabay.com/photos/fillet-beef-beef-steak-chanterelles-3693670/
   license: pixabay
 ingredients:
-  - ingredient: round-steaks
+  - ingredient: round-steak
     quantityRange:
       min: 2
       max: 4
     unit: pound
-  - ingredient: virgin-olive-oil
+  - ingredient: olive-oil
     quantity: 2
     unit: tablespoon
   - ingredient: onion
@@ -28,7 +28,7 @@ ingredients:
       max: 6
     unit: clove
     preparation: minced
-  - ingredient: cayenne-peppers-and
+  - ingredient: hot-pepper
     quantityRange:
       min: 1
       max: 2
@@ -46,11 +46,11 @@ ingredients:
   - ingredient: water
     quantity: 2
     unit: cup
-  - ingredient: cubes-beef-bouillon
+  - ingredient: beef-bouillon
     quantity: 2
     unit: bouillon
     text: 2 cubes beef bouillon
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
 directions:

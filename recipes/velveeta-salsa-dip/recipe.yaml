@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/mexican-food-gastronomy-food-5078498/
   license: pixabay
 ingredients:
-  - ingredient: velveeta-cheese
+  - ingredient: velveeta
     quantity: 1
     unit: pound
     preparation: cut up

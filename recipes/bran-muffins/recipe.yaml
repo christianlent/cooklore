@@ -26,23 +26,24 @@ ingredients:
   - ingredient: molasses
     quantity: 0.25
     unit: cup
-  - ingredient: yogurt
+  - ingredient: plain-yogurt
     quantity: 1.5
     unit: cup
   - ingredient: baking-soda
     quantity: 2
     unit: teaspoon
-  - ingredient: salt-scant
+  - ingredient: salt
     quantity: 0.5
     unit: teaspoon
+    preparation: scant
   - ingredient: cinnamon
     quantity: 1
     unit: teaspoon
-  - ingredient: nutmeg-and
+  - ingredient: nutmeg
     quantity: 1
     unit: pinch
     text: pinch of nutmeg and cloves
-  - ingredient: bran-unprocessed
+  - ingredient: bran
     quantity: 2
     unit: cup
     text: 2 cups bran (unprocessed)

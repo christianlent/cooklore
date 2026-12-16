@@ -10,15 +10,15 @@ imageCredit:
   source: https://pixabay.com/photos/grill-flesh-grilling-grilled-1459888/
   license: pixabay
 ingredients:
-  - ingredient: sausages-while
+  - ingredient: italian-sausage
     quantity: 1
     unit: pound
     preparation: sliced slightly frozen
-  - ingredient: onions-large
+  - ingredient: onion
     quantity: 2
     unit: large
     text: 2 onions  large
-  - ingredient: green-bell-peppers-large
+  - ingredient: green-bell-pepper
     quantity: 2
     unit: large
     text: 2 green bell peppers large

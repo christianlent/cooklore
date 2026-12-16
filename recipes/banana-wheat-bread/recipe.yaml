@@ -22,7 +22,7 @@ ingredients:
   - ingredient: salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: ripe-bananas-right-the-pan
+  - ingredient: banana
     quantity: 2
     unit: medium pan
     preparation: sliced

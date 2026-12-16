@@ -9,7 +9,7 @@ imageCredit:
   source: https://www.rawpixel.com/image/6074432/simply-roasted-carrots
   license: cc0-1.0
 ingredients:
-  - ingredient: carrots
+  - ingredient: carrot
     quantity: 2
     unit: pound
   - ingredient: yams
@@ -18,10 +18,10 @@ ingredients:
       max: 3
     unit: pound
     preparation: canned drained
-  - ingredient: honey-start
+  - ingredient: honey
     unit: to taste
     text: honey  to taste, start with 1/4 cup
-  - ingredient: some-recipes-call
+  - ingredient: lemon-juice
     preparation: for a little lemon juice and butter
     text: some recipes call for a little lemon juice and butter
 directions:

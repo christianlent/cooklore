@@ -9,7 +9,7 @@ imageCredit:
   source: https://www.rawpixel.com/image/11524468/photo-image-public-domain-plate-white
   license: cc0-1.0
 ingredients:
-  - ingredient: lean-beef
+  - ingredient: ground-beef
     quantity: 1
     unit: pound
     preparation: ground
@@ -19,7 +19,7 @@ ingredients:
   - ingredient: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: catsup
+  - ingredient: ketchup
     quantity: 0.25
     unit: cup
     or:
@@ -27,7 +27,7 @@ ingredients:
   - ingredient: worcestershire-sauce
     quantity: 1
     unit: tablespoon
-  - ingredient: onions-onion
+  - ingredient: onion
     quantity: 0.25
     unit: cup
     preparation: finely chopped

@@ -10,16 +10,14 @@ imageCredit:
   source: https://pixabay.com/photos/christmas-dinner-family-dinner-3846972/
   license: pixabay
 ingredients:
-  - ingredient: stuffing-cubes-herb-flavored
+  - ingredient: stuffing-cubes
     quantity: 16
     unit: ounce
     quantityNote: 1 package
     text: 1 16 oz. package stuffing cubes herb flavored
-  - ingredient: pork-sausages-roll-sage
+  - ingredient: pork-sausage
     quantity: 1
     unit: pound
-    or:
-      - ingredient: country-flavor
     text: 1 pound pork sausages roll package, sage or country flavor
   - ingredient: butter
     quantity: 1
@@ -30,7 +28,7 @@ ingredients:
     quantity: 2
     unit: cup
     preparation: chopped
-  - ingredient: onions
+  - ingredient: onion
     quantity: 2
     unit: cup
     preparation: chopped
@@ -46,12 +44,12 @@ ingredients:
     quantity: 2
     unit: cup
     or:
-      - ingredient: turkey-stock
+      - ingredient: turkey-broth
   - ingredient: pecans
     quantity: 1
     unit: cup
     preparation: coarsely chopped
-  - ingredient: apples-and
+  - ingredient: apple
     quantityRange:
       min: 1
       max: 2

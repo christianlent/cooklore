@@ -23,11 +23,11 @@ ingredients:
   - ingredient: flour
     quantity: 2
     unit: cup
-  - ingredient: container-ricotta
+  - ingredient: ricotta-cheese
     quantity: 1
     unit: ricotta
     text: 1 3 pound container ricotta
-  - ingredient: mozzarella-cheese-chunk
+  - ingredient: mozzarella-cheese
     quantity: 1
     unit: chunk
     preparation: cut up
@@ -36,7 +36,7 @@ ingredients:
     quantity: 0.5
     unit: cup
     or:
-      - ingredient: romano
+      - ingredient: romano-cheese
     text: 1/2 cup Parmesan cheese or Romano
   - ingredient: parsley
     quantity: 4
@@ -47,7 +47,7 @@ ingredients:
     quantity: 2
     unit: egg
     preparation: slightly beaten
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
 directions:

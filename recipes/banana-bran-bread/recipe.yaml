@@ -25,7 +25,7 @@ ingredients:
   - ingredient: egg
     quantity: 2
     unit: egg
-  - ingredient: bananas-ripe
+  - ingredient: banana
     quantity: 1.5
     unit: cup
     preparation: very mashed

@@ -19,7 +19,7 @@ ingredients:
     quantity: 1
     unit: teaspoon
     preparation: minced
-  - ingredient: seasoned-bread-crumbs-italian-flavored
+  - ingredient: italian-bread-crumbs
     quantity: 1.5
     unit: cup
   - ingredient: oregano
@@ -40,7 +40,7 @@ ingredients:
     quantityNote: 2 cans
     preparation: minced
     text: 2 6 1/2 oz. can clams minced
-  - ingredient: clams-baby-whole
+  - ingredient: clams
     quantity: 21.5
     unit: ounce
     quantityNote: 2 cans

@@ -28,7 +28,7 @@ ingredients:
   - ingredient: mayonnaise
     quantity: 0.5
     unit: cup
-  - ingredient: salt-and-white-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and white pepper to taste
 directions:

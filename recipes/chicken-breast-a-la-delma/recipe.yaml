@@ -10,16 +10,14 @@ imageCredit:
   source: https://www.flickr.com/photos/43296902@N00/147347678
   license: cc0-1.0
 ingredients:
-  - ingredient: chicken-breasts
+  - ingredient: chicken-breast
     quantityRange:
       min: 1.5
       max: 2
     unit: pound
     preparation: cut up
-    or:
-      - ingredient: strips
     text: 1 1/2 to 2 pounds chicken breasts cut up in squares or strips
-  - ingredient: green-pepper
+  - ingredient: green-bell-pepper
     quantity: 1
     unit: pepper
     preparation: diced

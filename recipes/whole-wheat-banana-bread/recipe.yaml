@@ -25,7 +25,7 @@ ingredients:
   - ingredient: egg
     quantity: 2
     unit: egg
-  - ingredient: ripe-bananas
+  - ingredient: banana
     quantity: 2
     unit: cup
   - ingredient: honey
@@ -37,7 +37,7 @@ ingredients:
   - ingredient: lemon-juice
     quantity: 1
     unit: tablespoon
-  - ingredient: vanilla-extract
+  - ingredient: vanilla
     quantity: 0.5
     unit: teaspoon
   - ingredient: walnuts

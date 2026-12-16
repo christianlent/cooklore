@@ -38,12 +38,13 @@ ingredients:
   - ingredient: canola-oil
     quantity: 2
     unit: tablespoon
-  - ingredient: cracked-wheat
+  - ingredient: bulgur
     quantity: 0.5
     unit: cup
-  - ingredient: boiling-water
+  - ingredient: water
     quantity: 0.5
     unit: cup
+    preparation: boiling
 directions:
   - Cover the 1/2 cup cracked wheat with the boiling water in a small bowl.
   - Stir and let cool.

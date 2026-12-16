@@ -10,7 +10,7 @@ imageCredit:
   source: https://stocksnap.io/photo/waffles-breakfast-P3NGIKBIFL
   license: cc0-1.0
 ingredients:
-  - ingredient: bisquick-baking-mix
+  - ingredient: bisquick
     quantity: 2
     unit: cup
   - ingredient: egg
@@ -22,7 +22,7 @@ ingredients:
   - ingredient: club-soda
     quantity: 1.3333333333333333
     unit: cup
-  - ingredient: sugar-substitute-2
+  - ingredient: sugar-substitute
     quantity: 3
     unit: packet
     preparation: optional if you like a sweeter waffle

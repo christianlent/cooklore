@@ -13,7 +13,7 @@ ingredients:
   - ingredient: soy-sauce
     quantity: 1
     unit: cup
-  - ingredient: onions-large
+  - ingredient: onion
     quantity: 2
     unit: large
     text: 2 onions  large

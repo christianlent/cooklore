@@ -20,11 +20,12 @@ ingredients:
   - ingredient: shortening
     quantity: 0.75
     unit: cup
-  - ingredient: ice-water
+  - ingredient: water
     quantityRange:
       min: 4
       max: 5
     unit: tablespoon
+    preparation: ice
   - ingredient: egg-yolk
     quantity: 1
     unit: yolk
@@ -42,11 +43,9 @@ ingredients:
     quantity: 1
     unit: dash
     text: dash salt
-  - ingredient: tart-apples-greenings-rome
+  - ingredient: apple
     quantity: 3
     unit: pound
-    or:
-      - ingredient: cortland
     text: 3 pounds tart apples Greenings, Rome, or Cortland are best
   - ingredient: butter
     quantity: 2

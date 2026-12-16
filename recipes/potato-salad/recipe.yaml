@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/potato-salad-meal-food-tasty-4836552/
   license: pixabay
 ingredients:
-  - ingredient: potatoes
+  - ingredient: potato
     quantity: 5
     unit: pound
   - ingredient: water
@@ -22,7 +22,7 @@ ingredients:
       min: 2
       max: 3
     unit: tablespoon
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     text: salt and pepper
   - ingredient: onion
     quantity: 1

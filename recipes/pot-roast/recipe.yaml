@@ -19,7 +19,7 @@ ingredients:
       max: 4
     unit: pound
     or:
-      - ingredient: round
+      - ingredient: ground-round
     text: 3 to 4 pounds beef chuck roast (or round)
   - ingredient: onion-soup-mix
     quantity: 1
@@ -27,7 +27,7 @@ ingredients:
   - ingredient: water
     quantity: 1
     unit: cup
-  - ingredient: bay-leave
+  - ingredient: bay-leaf
     quantity: 3
     unit: leave
   - ingredient: onion
@@ -36,11 +36,11 @@ ingredients:
       max: 3
     unit: onion
     preparation: sliced
-  - ingredient: potatoes-quarted
+  - ingredient: potato
     quantity: 6
     unit: quarted
     text: 6 potatoes  quarted
-  - ingredient: carrots-piece
+  - ingredient: carrot
     quantityRange:
       min: 6
       max: 8

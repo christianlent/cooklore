@@ -9,7 +9,7 @@ imageCredit:
   source: https://www.rawpixel.com/image/5927720/photo-image-white-background-public-domain-fruit
   license: cc0-1.0
 ingredients:
-  - ingredient: white
+  - ingredient: white-cake-mix
     quantity: 1
     unit: package
     or:
@@ -24,7 +24,7 @@ ingredients:
   - ingredient: oil
     quantity: 0.5
     unit: cup
-  - ingredient: lemon-instant-pudding-mix
+  - ingredient: lemon-instant-pudding
     quantity: 1
     unit: package
 directions:

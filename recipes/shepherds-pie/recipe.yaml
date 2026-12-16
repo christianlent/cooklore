@@ -10,12 +10,12 @@ imageCredit:
   source: https://pixabay.com/photos/shepherds-pie-mashed-potato-meat-10366225/
   license: pixabay
 ingredients:
-  - ingredient: potatoes-instant
+  - ingredient: instant-mashed-potatoes
     quantity: 4
     unit: instant
     preparation: mashed fine
     text: 4 mashed potatoes (instant is fine)
-  - ingredient: onions
+  - ingredient: onion
     quantity: 0.5
     unit: cup
     preparation: finely chopped
@@ -34,13 +34,14 @@ ingredients:
     or:
       - ingredient: lamb
     text: 3/4 cup beef broth (or lamb)
-  - ingredient: lamb-and-cubes
+  - ingredient: lamb
     quantity: 2
     unit: cup
     preparation: cooked cut
-  - ingredient: parsley-snipped
+  - ingredient: parsley
     quantity: 1
     unit: tablespoon
+    preparation: snipped
   - ingredient: dill-weed
     quantity: 0.125
     unit: teaspoon
@@ -48,11 +49,12 @@ ingredients:
     quantity: 0.25
     unit: teaspoon
     text: 1/4 teaspoon Kitchen Bouquet
-  - ingredient: sharp-cheddar-cheese
+  - ingredient: cheddar-cheese
     quantity: 0.25
     unit: cup
+    preparation: sharp
     or:
-      - ingredient: american
+      - ingredient: american-cheese
         preparation: shredded
     text: 1/4 cup sharp cheddar cheese or American, shredded
 directions:

@@ -15,7 +15,7 @@ ingredients:
     quantityNote: 1 package
     preparation: fresh
     text: 1 10 oz. package fresh spinach or 1 10 oz. pkg frozen chopped spinach
-  - ingredient: potatoes-medium-sized
+  - ingredient: potato
     quantity: 4
     unit: sized
     preparation: peeled
@@ -23,7 +23,7 @@ ingredients:
   - ingredient: olive-oil
     quantity: 1
     unit: tablespoon
-  - ingredient: onions
+  - ingredient: onion
     quantity: 1
     unit: cup
     preparation: diced
@@ -31,7 +31,7 @@ ingredients:
     quantity: 2
     unit: teaspoon
     preparation: minced
-  - ingredient: unseasoned-dry-bread-crumbs
+  - ingredient: bread-crumbs
     quantity: 1.5
     unit: cup
   - ingredient: parmesan-cheese

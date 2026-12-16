@@ -13,10 +13,10 @@ ingredients:
   - ingredient: flour
     quantity: 0.25
     unit: cup
-  - ingredient: round-steaks
+  - ingredient: round-steak
     quantity: 1.5
     unit: pound
-  - ingredient: campbells-onion-soup
+  - ingredient: onion-soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can

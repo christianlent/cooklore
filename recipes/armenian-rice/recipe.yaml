@@ -15,14 +15,14 @@ ingredients:
     unit: tablespoon
     or:
       - ingredient: margarine
-  - ingredient: vermicelli-broken-pieces
+  - ingredient: vermicelli
     quantity: 1
     unit: cup
     text: 1 cup vermicelli broken into 1/2" pieces
-  - ingredient: rice-uncle-bens-converted-rice
+  - ingredient: converted-rice
     quantity: 1.5
     unit: cup
-  - ingredient: chicken-stock-seasoned-and-fat-free-boiling
+  - ingredient: chicken-broth
     quantity: 3.5
     unit: cup
     preparation: hot

@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/cake-pie-tart-nuts-pecan-dessert-5646287/
   license: pixabay
 ingredients:
-  - ingredient: germans-sweet-chocolate
+  - ingredient: sweet-baking-chocolate
     quantity: 4
     unit: ounce
     text: 4 ounces German's sweet chocolate or 4 squares Baker's semi-sweet chocolate
@@ -22,11 +22,11 @@ ingredients:
   - ingredient: sugar
     quantity: 0.3333333333333333
     unit: cup
-  - ingredient: corn-syrup-light
+  - ingredient: light-corn-syrup
     quantity: 1
     unit: cup
     or:
-      - ingredient: dark
+      - ingredient: dark-corn-syrup
     text: 1 cup corn syrup light or dark
   - ingredient: egg
     quantity: 3
@@ -35,10 +35,11 @@ ingredients:
   - ingredient: vanilla
     quantity: 1
     unit: teaspoon
-  - ingredient: pecan-halves
+  - ingredient: pecans
     quantity: 1.25
     unit: cup
-  - ingredient: pastry-crust
+    preparation: halves
+  - ingredient: pie-crust
     quantity: 1
     unit: crust
     preparation: unbaked

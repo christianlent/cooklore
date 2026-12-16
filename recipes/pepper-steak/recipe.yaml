@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/black-pepper-steak-chinese-food-4991988/
   license: pixabay
 ingredients:
-  - ingredient: round-steaks-strips
+  - ingredient: round-steak
     quantityRange:
       min: 1.5
       max: 2
@@ -34,17 +34,17 @@ ingredients:
     quantity: 0.25
     unit: teaspoon
     preparation: minced
-  - ingredient: gravy-mix
+  - ingredient: onion-gravy-mix
     quantity: 1
     unit: packet
   - ingredient: worcestershire-sauce
     quantity: 1.5
     unit: teaspoon
-  - ingredient: green-bell-peppers-large-strip
+  - ingredient: green-bell-pepper
     quantity: 2
     unit: strip
     preparation: sliced
-  - ingredient: flour-salt-and-pepper
+  - ingredient: flour
     text: flour  salt and pepper
 directions:
   - Brown floured meat in vegetable oil in pressure cooker.

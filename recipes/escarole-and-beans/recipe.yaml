@@ -17,19 +17,19 @@ ingredients:
     quantity: 3
     unit: clove
     preparation: minced
-  - ingredient: cannelini-beans-and
+  - ingredient: cannellini-beans
     quantity: 19
     unit: ounce
     quantityNote: 1 can
     preparation: drained rinsed
-  - ingredient: escarole-small-bite-size-pieces
+  - ingredient: escarole
     quantity: 1
     unit: head
     preparation: cut
     text: 1 head escarole (small) cut into bite-size pieces
-  - ingredient: freshly-pepper
+  - ingredient: black-pepper
     unit: to taste
-    preparation: ground
+    preparation: ground, freshly ground
     text: freshly ground pepper to taste
   - ingredient: oregano
     quantity: 0.5

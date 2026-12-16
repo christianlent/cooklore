@@ -24,7 +24,7 @@ ingredients:
   - ingredient: italian-salad-dressing-mix
     quantity: 1
     unit: package
-  - ingredient: cube-shrimp
+  - ingredient: shrimp
     quantity: 0.5
     unit: shrimp
     preparation: finely chopped

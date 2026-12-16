@@ -10,17 +10,17 @@ imageCredit:
   source: https://www.flickr.com/photos/41284017@N08/51918012931
   license: public-domain-us-government
 ingredients:
-  - ingredient: jalapeno-peppers
+  - ingredient: jalapeno-pepper
     text: jalapeno peppers
   - ingredient: tomatoes
     text: tomatoes
   - ingredient: lettuce
     text: lettuce
-  - ingredient: refried-beans-warmed
+  - ingredient: refried-beans
     quantity: 16
     unit: ounce
     quantityNote: 1 can
-  - ingredient: corn-tortillas
+  - ingredient: corn-tortilla
     text: corn tortillas
   - ingredient: monterey-jack-cheese
     or:

@@ -10,11 +10,11 @@ imageCredit:
   source: https://pixabay.com/photos/goulash-beef-pig-flesh-meat-dish-4999166/
   license: pixabay
 ingredients:
-  - ingredient: chuck-roast
+  - ingredient: beef-chuck-roast
     quantity: 2
     unit: pound
     or:
-      - ingredient: steak-bite-size-pieces
+      - ingredient: beef-chuck
         preparation: cut
     text: 2 pounds chuck roast or steak, cut into bite size pieces.
   - ingredient: tomatoes
@@ -25,7 +25,7 @@ ingredients:
   - ingredient: oil
     quantity: 1
     unit: tablespoon
-  - ingredient: celery-and-leaves
+  - ingredient: celery
     quantity: 3
     unit: stalk
     preparation: sliced
@@ -69,8 +69,8 @@ ingredients:
     quantity: 0.5
     unit: cup
     or:
-      - ingredient: low-fat-sour-cream
-  - ingredient: noodles-until-barely-limp
+      - ingredient: light-sour-cream
+  - ingredient: noodles
     quantity: 0.5
     unit: pound
     preparation: cooked

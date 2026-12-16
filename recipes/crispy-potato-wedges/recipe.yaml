@@ -9,7 +9,7 @@ imageCredit:
   source: https://www.rawpixel.com/image/5923570/photo-image-public-domain-free-vegetables
   license: cc0-1.0
 ingredients:
-  - ingredient: russet-potatoes-wedge
+  - ingredient: potato
     quantity: 4
     unit: wedge
     preparation: cut
@@ -26,8 +26,8 @@ ingredients:
     quantity: 2
     unit: clove
     preparation: minced
-  - ingredient: reduced-sodium-ketchup
-    preparation: optional
+  - ingredient: ketchup
+    preparation: optional, reduced-sodium
     text: reduced-sodium ketchup (optional)
 directions:
   - "Place potatoes in a large bowl: add cold water to cover."

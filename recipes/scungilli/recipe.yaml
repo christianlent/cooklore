@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/seashell-whelk-sea-snail-animal-1523022/
   license: pixabay
 ingredients:
-  - ingredient: scungilli-and
+  - ingredient: scungilli
     quantity: 3
     unit: pound
     preparation: cooked cleaned
@@ -32,7 +32,7 @@ ingredients:
     quantity: 28
     unit: ounce
     quantityNote: 1 can
-  - ingredient: gallo-hearty-burgundy-wine
+  - ingredient: burgundy-wine
     quantity: 0.6666666666666666
     unit: cup
   - ingredient: salt
@@ -41,11 +41,11 @@ ingredients:
   - ingredient: black-pepper
     quantity: 1
     unit: teaspoon
-  - ingredient: cayenne
+  - ingredient: cayenne-pepper
     quantity: 0.5
     unit: teaspoon
     or:
-      - ingredient: red-pepper
+      - ingredient: red-pepper-flakes
         preparation: crushed
 directions:
   - Cut up scungilli into large slices. Wash in cold water.

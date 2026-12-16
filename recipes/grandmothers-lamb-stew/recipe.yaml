@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/lamb-stew-meat-food-dinner-meal-1342395/
   license: pixabay
 ingredients:
-  - ingredient: lamb-boneless-cubes
+  - ingredient: lamb
     quantity: 1
     unit: pound
     preparation: cut
@@ -22,12 +22,12 @@ ingredients:
   - ingredient: oregano
     quantity: 2
     unit: teaspoon
-  - ingredient: onion-soup-mix-mixed-water
+  - ingredient: onion-soup-mix
     quantity: 1
     unit: packet
     preparation: hot
     text: 1 packet onion soup mix mixed with 1/2 cup hot water
-  - ingredient: celery-and-leaves
+  - ingredient: celery
     quantity: 1
     unit: cup
     text: 1 cup celery and leaves, slice
@@ -44,16 +44,13 @@ ingredients:
   - ingredient: wine
     quantity: 0.5
     unit: cup
-  - ingredient: potatoes
+  - ingredient: potato
     quantity: 32
     unit: ounce
     quantityNote: 2 cans
     preparation: sliced
-    or:
-      - ingredient: 4-5-lg-potatoes
-        preparation: fresh
     text: 2 16 oz. cans potatoes sliced (or 4-5 lg. fresh potatoes)
-  - ingredient: green-beans-add-after-stew
+  - ingredient: green-beans
     quantity: 16
     unit: ounce
     quantityNote: 1 can

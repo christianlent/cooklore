@@ -32,16 +32,18 @@ ingredients:
     quantity: 1
     unit: pinch
     text: pinch nutmeg
-  - ingredient: applesauce-warmed
+  - ingredient: applesauce
     quantity: 0.6666666666666666
     unit: cup
+    preparation: warmed
   - ingredient: butter
     quantity: 1
     unit: tablespoon
-  - ingredient: apple-juice-warmed
+  - ingredient: apple-juice
     quantity: 0.5
     unit: cup
-  - ingredient: apples
+    preparation: warmed
+  - ingredient: apple
     quantity: 0.5
     unit: cup
     preparation: grated

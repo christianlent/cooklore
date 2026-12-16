@@ -18,7 +18,7 @@ ingredients:
   - ingredient: water
     quantity: 0.25
     unit: cup
-  - ingredient: nuts
+  - ingredient: walnuts
     preparation: chopped optional
     text: chopped nuts (optional)
 directions:

@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/food-eat-diet-fried-chicken-leg-2202358/
   license: pixabay
 ingredients:
-  - ingredient: dry-bread-crumbs
+  - ingredient: bread-crumbs
     quantity: 2
     unit: cup
     preparation: fine

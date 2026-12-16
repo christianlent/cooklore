@@ -10,13 +10,13 @@ imageCredit:
   source: https://pixabay.com/photos/salad-dressing-herbs-seasoning-meal-7295630/
   license: pixabay
 ingredients:
-  - ingredient: mayonnaise-not-salad-dressing
+  - ingredient: mayonnaise
     quantity: 2
     unit: cup
   - ingredient: buttermilk
     quantity: 2
     unit: cup
-  - ingredient: parsley-flakes
+  - ingredient: dried-parsley
     quantity: 1
     unit: teaspoon
   - ingredient: celery-salt

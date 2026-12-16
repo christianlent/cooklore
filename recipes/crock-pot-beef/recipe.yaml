@@ -10,13 +10,13 @@ imageCredit:
   source: https://pixabay.com/photos/food-thanksgiving-meat-red-meat-7556198/
   license: pixabay
 ingredients:
-  - ingredient: chuck-roast
+  - ingredient: beef-chuck-roast
     quantityRange:
       min: 3
       max: 4
     unit: pound
     or:
-      - ingredient: stew-beef
+      - ingredient: stew-meat
   - ingredient: onion-soup-mix
     quantity: 2
     unit: envelope
@@ -27,7 +27,7 @@ ingredients:
     quantity: 2
     unit: cup
     text: 2 cups broth or 2 cups water plus two bouillon cubes
-  - ingredient: peppers-discard-seed
+  - ingredient: red-pepper-flakes
     quantity: 2
     unit: seed
     preparation: dried hot crushed
@@ -38,7 +38,7 @@ ingredients:
     quantity: 1
     unit: onion
     preparation: minced
-  - ingredient: virgin-olive-oil
+  - ingredient: olive-oil
     quantity: 2
     unit: tablespoon
   - ingredient: cornstarch

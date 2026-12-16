@@ -17,14 +17,14 @@ ingredients:
     quantity: 1
     unit: medium onion
     preparation: finely diced
-  - ingredient: lump-crab-meat
+  - ingredient: crab
     quantity: 16
     unit: ounce
-  - ingredient: virgin-olive-oil
+  - ingredient: olive-oil
     quantity: 1
     unit: tablespoon
     preparation: for oven roasting
-  - ingredient: virgin-olive-oil
+  - ingredient: olive-oil
     quantity: 1
     unit: tablespoon
     preparation: for soup
@@ -42,10 +42,10 @@ ingredients:
   - ingredient: all-purpose-flour
     quantity: 3
     unit: tablespoon
-  - ingredient: chicken-stock
+  - ingredient: chicken-broth
     quantity: 2
     unit: cup
-  - ingredient: 2-milk
+  - ingredient: reduced-fat-milk
     quantity: 2
     unit: cup
   - ingredient: garlic

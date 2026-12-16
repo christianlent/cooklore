@@ -28,7 +28,7 @@ ingredients:
   - ingredient: romano-cheese
     preparation: grated
     text: Romano cheese grated
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     text: salt and pepper
 directions:
   - Open clams (I put them in hot water - they open easily), take from shell and chop lightly.

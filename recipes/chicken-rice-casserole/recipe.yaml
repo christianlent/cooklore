@@ -10,10 +10,10 @@ imageCredit:
   source: https://www.flickr.com/photos/41284017@N08/51667239857
   license: public-domain-us-government
 ingredients:
-  - ingredient: long-grain-enriched-white-rice
+  - ingredient: long-grain-rice
     quantity: 1
     unit: cup
-  - ingredient: onions
+  - ingredient: onion
     quantity: 0.5
     unit: cup
     preparation: chopped
@@ -26,10 +26,8 @@ ingredients:
   - ingredient: chicken-broth
     quantity: 2.5
     unit: cup
-    or:
-      - ingredient: soup
     text: 2 1/2 cups chicken broth or soup
-  - ingredient: green-bell-peppers
+  - ingredient: green-bell-pepper
     quantity: 0.5
     unit: cup
     preparation: chopped
@@ -47,10 +45,10 @@ ingredients:
     unit: ounce
     quantityNote: 1 can
     preparation: sliced drained
-  - ingredient: american-cheese-diagonally
+  - ingredient: american-cheese
     quantity: 2
     unit: slice
-    preparation: halved
+    preparation: halved, cut diagonally
 directions:
   - In medium skillet brown rice and onion in butter over medium heat, stirring occasionally.
   - Add broth, green pepper, and celery.

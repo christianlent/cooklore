@@ -17,7 +17,7 @@ ingredients:
   - ingredient: butter
     quantity: 0.5
     unit: cup
-  - ingredient: white-sugar
+  - ingredient: sugar
     quantity: 1
     unit: cup
     or:

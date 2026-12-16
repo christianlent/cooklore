@@ -31,7 +31,7 @@ ingredients:
   - ingredient: margarine
     quantity: 0.75
     unit: cup
-  - ingredient: cubes-sugar
+  - ingredient: sugar
     quantity: 2
     unit: sugar
     text: 2 cubes sugar
@@ -52,7 +52,7 @@ ingredients:
   - ingredient: milk
     quantity: 0.5
     unit: cup
-  - ingredient: nuts
+  - ingredient: walnuts
     quantity: 1
     unit: cup
     preparation: chopped

@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/thick-pig-roast-filet-izod-black-pepper-2336138/
   license: pixabay
 ingredients:
-  - ingredient: pork-chops-thick
+  - ingredient: pork-chop
     quantity: 2
     unit: thick
     text: 2 pork chops 1" thick
@@ -43,7 +43,7 @@ ingredients:
   - ingredient: rice
     quantity: 0.5
     unit: cup
-  - ingredient: slat-and-pepper
+  - ingredient: salt
     text: slat and pepper
 directions:
   - Pam pressure cooker.

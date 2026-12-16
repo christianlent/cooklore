@@ -16,12 +16,12 @@ ingredients:
     text: 2 8" round styrofoam bases (flat)
   - ingredient: cake-decorating-nail
     text: cake decorating nail
-  - ingredient: pepperoni-lengthwise
+  - ingredient: pepperoni
     quantity: 1
     unit: lengthwise
     preparation: sliced
     text: 1 pepperoni  sliced lengthwise
-  - ingredient: pepperoni-unsliced
+  - ingredient: pepperoni
     quantity: 1
     unit: unsliced
     text: 1 pepperoni  unsliced

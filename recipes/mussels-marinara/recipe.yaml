@@ -10,9 +10,9 @@ imageCredit:
   source: https://pixabay.com/photos/spaghetti-seafood-dining-pasta-3955377/
   license: pixabay
 ingredients:
-  - ingredient: tomatoes-puree
+  - ingredient: tomatoes-in-puree
     or:
-      - ingredient: tomatoes-progresso
+      - ingredient: crushed-tomatoes
         preparation: crushed
     text: tomatoes in puree or crushed tomatoes (Progresso)
   - ingredient: or-home-grown-tough-to-get-in-december
@@ -26,7 +26,7 @@ ingredients:
     text: fresh basil
   - ingredient: linguine
     text: linguine
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     text: salt  and pepper
 directions:
   - In a big pot, make the sauce, by first sauteing 4 large cloves garlic.

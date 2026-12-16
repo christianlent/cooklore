@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/chocolate-pudding-vanilla-pudding-5069214/
   license: pixabay
 ingredients:
-  - ingredient: instant-pudding-and-pie-filling-any-flavor
+  - ingredient: instant-pudding
     quantity: 1
     unit: package
     text: 1 package instant pudding and pie filling any flavor

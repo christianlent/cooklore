@@ -10,22 +10,22 @@ imageCredit:
   source: https://pixabay.com/photos/salsa-nachos-mexican-appetizer-hot-840249/
   license: pixabay
 ingredients:
-  - ingredient: tomatoes-puree-about
+  - ingredient: tomatoes-in-puree
     quantity: 10
     unit: cup
     preparation: peeled cored chopped
     text: 10 cups tomatoes in puree peeled, cored, chopped (about 6 pounds)
-  - ingredient: green-bell-peppers-about
+  - ingredient: green-bell-pepper
     quantity: 7
     unit: cup
     preparation: seeded chopped
     text: 7 cups green bell peppers seeded, chopped (about 2 1/2 pounds)
-  - ingredient: onions-about
+  - ingredient: onion
     quantity: 5
     unit: cup
     preparation: chopped
     text: 5 cups onions chopped (about 1 1/2 pounds)
-  - ingredient: peppers-about
+  - ingredient: hot-pepper
     quantityRange:
       min: 0.5
       max: 0.75

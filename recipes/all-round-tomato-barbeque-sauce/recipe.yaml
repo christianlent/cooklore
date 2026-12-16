@@ -17,7 +17,7 @@ ingredients:
   - ingredient: sweet-pickle-relish
     quantity: 0.25
     unit: cup
-  - ingredient: onions
+  - ingredient: onion
     quantity: 0.25
     unit: cup
     preparation: chopped

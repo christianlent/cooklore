@@ -32,7 +32,7 @@ ingredients:
   - ingredient: egg
     quantity: 3
     unit: large egg
-  - ingredient: carrots-about
+  - ingredient: carrot
     quantity: 4
     unit: cup
     preparation: shredded
@@ -60,7 +60,7 @@ ingredients:
   - ingredient: cornstarch
     quantity: 2
     unit: tablespoon
-  - ingredient: vanilla-extract
+  - ingredient: vanilla
     quantity: 1
     unit: teaspoon
   - ingredient: cream-cheese
@@ -76,13 +76,13 @@ ingredients:
   - ingredient: powdered-sugar
     quantity: 0.5
     unit: cup
-  - ingredient: vanilla-extract
+  - ingredient: vanilla
     quantity: 1
     unit: teaspoon
-  - ingredient: unsalted-macadamia-nuts
+  - ingredient: macadamia-nuts
     quantity: 1
     unit: cup
-    preparation: finely chopped toasted
+    preparation: finely chopped toasted, unsalted
     text: 1 cup finely chopped toasted, unsalted macadamia nuts or pecans (4 oz)
 directions:
   - Preheat oven to 350°.

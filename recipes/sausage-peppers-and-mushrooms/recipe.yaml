@@ -10,24 +10,25 @@ imageCredit:
   source: https://pixabay.com/photos/sausage-food-roasted-621849/
   license: pixabay
 ingredients:
-  - ingredient: italian-sausage-sweet
+  - ingredient: italian-sausage
     quantity: 3
     unit: pound
-  - ingredient: red-and-green-bell-peppers-mixed
+    preparation: sweet
+  - ingredient: bell-pepper
     quantity: 4
     unit: pound
     preparation: sliced
   - ingredient: olive-oil
     quantity: 0.25
     unit: cup
-  - ingredient: garlic-half
+  - ingredient: garlic
     quantity: 1
     unit: clove
-    preparation: cut
+    preparation: cut, halved
   - ingredient: parsley
     quantity: 1
     unit: teaspoon
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     text: salt and pepper
   - ingredient: mushrooms
     quantity: 24

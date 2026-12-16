@@ -10,11 +10,9 @@ imageCredit:
   source: https://stocksnap.io/photo/muffins-baking-G1CSDRLE3K
   license: cc0-1.0
 ingredients:
-  - ingredient: kelloggs-all-bran-cereal
+  - ingredient: all-bran
     quantity: 1
     unit: cup
-    or:
-      - ingredient: bran-buds
     text: 1 cup Kellogg's All-Bran cereal or Bran Buds
   - ingredient: milk
     quantity: 0.5
@@ -29,7 +27,7 @@ ingredients:
     quantity: 0.25
     unit: cup
     preparation: softened
-  - ingredient: seedless-raisins
+  - ingredient: raisins
     quantity: 0.5
     unit: cup
     or:

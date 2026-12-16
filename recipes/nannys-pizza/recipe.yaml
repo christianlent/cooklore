@@ -13,7 +13,7 @@ ingredients:
   - ingredient: flour
     quantity: 2.5
     unit: pound
-  - ingredient: yeast-dissolved-water
+  - ingredient: yeast
     quantity: 2
     unit: package
     preparation: warm
@@ -32,9 +32,9 @@ ingredients:
   - ingredient: mozzarella-cheese
     quantity: 2
     unit: pound
-  - ingredient: oregano-oil-parmesan-cheese
+  - ingredient: parmesan-cheese
     text: oregano  oil, Parmesan cheese
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     text: salt and pepper
 directions:
   - Mix together adding enough water to make soft dough.

@@ -28,7 +28,7 @@ ingredients:
   - ingredient: onion
     quantity: 1
     unit: onion
-  - ingredient: mushrooms-and
+  - ingredient: mushrooms
     quantity: 4
     unit: ounce
     quantityNote: 1 can

@@ -19,14 +19,14 @@ ingredients:
   - ingredient: worcestershire-sauce
     quantity: 4.5
     unit: teaspoon
-  - ingredient: lawrys-seasoned-salt
+  - ingredient: seasoned-salt
     quantity: 1.25
     unit: teaspoon
-  - ingredient: your-favorite-chex-cereal
+  - ingredient: chex-cereal
     quantity: 8
     unit: cup
     text: 8 cups of your favorite Chex cereal
-  - ingredient: corn-wheat-and-or-rice
+  - ingredient: chex-cereal
     text: (Corn  Wheat and/or Rice)
   - ingredient: salted-peanuts
     quantity: 1

@@ -42,7 +42,7 @@ ingredients:
     quantity: 2
     unit: teaspoon
     preparation: dried
-  - ingredient: slat-and-pepper
+  - ingredient: salt
     unit: to taste
     text: slat and pepper to taste
   - ingredient: parmesan-cheese

@@ -17,13 +17,13 @@ ingredients:
   - ingredient: wondra-flour
     quantity: 2
     unit: tablespoon
-  - ingredient: milk-meat-broth
+  - ingredient: milk
     quantity: 1
     unit: cup
     or:
       - ingredient: water
         preparation: cold
-  - ingredient: salt-and-pepper
+  - ingredient: salt
     unit: to taste
     text: salt and pepper to taste
 directions:
