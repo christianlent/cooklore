@@ -26,9 +26,7 @@ ingredients:
   - ingredient: water
     preparation: added until moist
   - ingredient: oil
-    quantity: 3
-    unit: quart
-    preparation: for frying
+    preparation: for frying (3 quarts)
   - ingredient: confectioners-sugar
     preparation: for sprinkling
 directions:
