@@ -17,6 +17,8 @@ ingredients:
       - ingredient: chicken-cutlets
   - ingredient: flour
     text: flour
+  - ingredient: oil
+    preparation: for frying (1 tablespoon per batch)
   - ingredient: onion
     quantity: 1
     unit: large onion
@@ -24,7 +26,7 @@ ingredients:
     quantity: 13
     unit: ounce
     quantityNote: 2 cans
-    text: 2 6 1/2 oz. can mushrooms or 1/2 pound fresh
+    preparation: drained very well (or 1/2 pound fresh)
   - ingredient: sherry
     quantity: 0.5
     unit: cup
@@ -34,18 +36,20 @@ ingredients:
   - ingredient: chicken-bouillon
     quantity: 0.75
     unit: teaspoon
+    preparation: (chicken base)
   - ingredient: butter
     quantity: 1
     unit: tablespoon
     or:
       - ingredient: margarine
   - ingredient: black-pepper
-    unit: to taste
-    text: black pepper and oregano to taste
+    preparation: to taste
+  - ingredient: oregano
+    preparation: to taste
 directions:
   - Pound cutlets thin.
   - Dredge in flour.
-  - Spray large frying pan generously with Pam, add 1 tablespoon oil each time you fry a layer of meat.
+  - Spray a large frying pan generously with cooking spray, and add 1 tablespoon oil each time you fry a layer of meat.
   - Make sure oil is very hot and brown very quickly on both sides then put aside.
   - Slice onion very thin and cook in pan until transparent.
   - Add mushrooms (drained very well) and cook only 2 minutes.

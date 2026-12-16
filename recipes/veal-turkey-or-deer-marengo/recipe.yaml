@@ -15,7 +15,7 @@ ingredients:
       min: 1
       max: 1.5
     unit: pound
-    preparation: cut
+    preparation: cut up
   - ingredient: stewed-tomatoes
     quantity: 28
     unit: ounce
@@ -23,9 +23,8 @@ ingredients:
     preparation: most of the juice removed
   - ingredient: onion
     quantity: 3
-    unit: large thick
-    preparation: sliced
-    text: 3 large onions sliced thick
+    unit: large onion
+    preparation: sliced thick
   - ingredient: garlic
     quantity: 2
     unit: clove
@@ -37,8 +36,7 @@ ingredients:
     quantity: 8
     unit: ounce
     quantityNote: 2 cans
-    preparation: drained
-    text: 2 4 oz. cans mushroom stems and pieces drained
+    preparation: stems and pieces, drained
   - ingredient: oil
     quantity: 1
     unit: tablespoon
@@ -51,12 +49,16 @@ ingredients:
   - ingredient: oregano
     quantity: 0.25
     unit: teaspoon
+  - ingredient: cornstarch
+    preparation: to thicken, if needed
+  - ingredient: rice
+    preparation: cooked, for serving
 directions:
-  - Pam pressure cooker, heat and add oil.
+  - Spray the pressure cooker with cooking spray, heat and add oil.
   - Brown veal.
   - Add other ingredients (except mushrooms).
   - Mix.
   - Cook 15 minutes.
   - Cool down.
-  - If sauce is too thin, add cornstarch mixed with some of the juice for the stewed tomatoes.
+  - If the sauce is too thin, add cornstarch mixed with some of the juice from the stewed tomatoes.
   - Serve over rice.

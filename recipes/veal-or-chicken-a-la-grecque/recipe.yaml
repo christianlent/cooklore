@@ -13,11 +13,46 @@ ingredients:
   - ingredient: veal
     quantity: 1
     unit: pound
+    preparation: cut into medallion-size pieces
     or:
       - ingredient: chicken
-directions:
-  - cut into medallion size pieces
-  - ",flour,for dredging meat 2,tablespoons,oil 2,tablespoons,butter or margarine 3,cloves,garlic, crushed 10,ounces,mushrooms, quartered 1,10,oz. can artichoke hearts, quartered and drained, (or frozen)"
-  - 1,cup,tomatoes, diced (optional)
-  - 2,tablespoons,lemon juice 1/4,cup,white wine, or blush
-  - ",parsley,,chopped, fresh or dried 1,cup,chicken broth"
+  - ingredient: flour
+    preparation: for dredging the meat
+  - ingredient: oil
+    quantity: 2
+    unit: tablespoon
+  - ingredient: butter
+    quantity: 2
+    unit: tablespoon
+    or:
+      - ingredient: margarine
+  - ingredient: garlic
+    quantity: 3
+    unit: clove
+    preparation: crushed
+  - ingredient: mushrooms
+    quantity: 10
+    unit: ounce
+    preparation: quartered
+  - ingredient: artichoke-hearts
+    quantity: 10
+    unit: ounce
+    quantityNote: 1 can
+    preparation: quartered and drained (or frozen)
+  - ingredient: tomatoes
+    quantity: 1
+    unit: cup
+    preparation: diced (optional)
+  - ingredient: lemon-juice
+    quantity: 2
+    unit: tablespoon
+  - ingredient: white-wine
+    quantity: 0.25
+    unit: cup
+    preparation: or blush
+  - ingredient: parsley
+    preparation: chopped, fresh or dried
+  - ingredient: chicken-broth
+    quantity: 1
+    unit: cup
+directions: []

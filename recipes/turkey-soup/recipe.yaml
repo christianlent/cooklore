@@ -15,14 +15,12 @@ ingredients:
     unit: carcass
     preparation: with some meat left on
   - ingredient: turkey-giblets
-    text: turkey neck and giblets
   - ingredient: turkey
-    text: left over pieces of turkey
+    preparation: leftover pieces
   - ingredient: carrot
     quantity: 1
     unit: pound
-    preparation: sliced thin
-    text: 1 pound carrots sliced thin or grated
+    preparation: sliced thin or grated
   - ingredient: onion
     quantity: 4
     unit: large onion
@@ -30,15 +28,14 @@ ingredients:
   - ingredient: celery
     quantity: 1
     unit: head
-    preparation: sliced thin
-    text: 1 head celery leaves and stalks, sliced thin
+    preparation: leaves and stalks, sliced thin
   - ingredient: parsley
     quantity: 1
     unit: bunch
     preparation: minced fine
   - ingredient: salt
     unit: to taste
-    text: salt to taste (but put some salt in at the beginning of cooking)
+    preparation: to taste (but put some salt in at the beginning of cooking)
 directions:
-  - Place turkey carcass, neck, giblets and stock
+  - Place turkey carcass, neck, giblets and stock in a large pot.
 notes: It makes an extra good soup if you have stock as well.  Stock is what is left in the roasting pan, cooled, and fat removed after congealing.  It's also good to add any chicken stock you've saved from other cooking.

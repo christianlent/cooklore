@@ -10,10 +10,9 @@ imageCredit:
   source: https://pixabay.com/photos/meatball-food-gourmet-salad-743755/
   license: pixabay
 ingredients:
-  - ingredient: turkey
+  - ingredient: ground-turkey
     quantity: 1.5
     unit: pound
-    preparation: ground
   - ingredient: zucchini
     quantity: 2
     unit: cup

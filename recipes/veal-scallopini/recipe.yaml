@@ -31,7 +31,7 @@ ingredients:
     quantity: 0.5
     unit: teaspoon
   - ingredient: pepper
-    text: few grains pepper
+    preparation: a few grains
   - ingredient: mushrooms
     quantity: 0.5
     unit: pound
@@ -41,7 +41,7 @@ ingredients:
     unit: tablespoon
     preparation: finely chopped
   - ingredient: vegetable-oil
-    text: vegetable oil
+    preparation: for brushing the pan
 directions:
   - Place a large skillet over moderate heat.
   - Brush pan lightly with oil.

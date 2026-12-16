@@ -29,11 +29,12 @@ ingredients:
     quantity: 0.5
     unit: cup
   - ingredient: salt
-    unit: to taste
-    text: salt and white pepper to taste
+    preparation: to taste
+  - ingredient: white-pepper
+    preparation: to taste
 directions:
   - Place chunks of turkey in food processor.
   - Process until coarsely chopped.
   - Add celery, onion, and salt and pepper.
   - Add mayonnaise until right consistency.
-  - Test for salt..
+  - Taste for salt.

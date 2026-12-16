@@ -19,8 +19,7 @@ ingredients:
   - ingredient: parsley
     quantity: 1
     unit: tablespoon
-    preparation: dried
-    text: 1 tablespoon parsley dried or fresh, minced
+    preparation: dried or fresh, minced
   - ingredient: salt
     quantity: 2
     unit: teaspoon
@@ -46,5 +45,7 @@ directions:
   - Add garlic, oil and tomatoes to pan.
   - Stir until it comes to a boil again.
   - Transfer to a preheated 400° oven for approx. 30-45 minutes or until rice is dry and tender.
-  - Serves 8 as a side dish or 4 to 6 as a main meal.
-notes: For a meal-in-a-dish you may add leftover meat, chop meat, tuna, chicken or turkey, chopped ham, shrimp, etc. before placing in the oven.
+notes: |-
+  Serves 8 as a side dish or 4 to 6 as a main meal.
+
+  For a meal-in-a-dish you may add leftover meat, ground meat, tuna, chicken or turkey, chopped ham, shrimp, etc. before placing in the oven.

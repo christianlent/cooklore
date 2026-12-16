@@ -10,6 +10,8 @@ imageCredit:
   source: https://pixabay.com/photos/veal-fillet-food-served-gastronomy-1148212/
   license: pixabay
 ingredients:
+  - ingredient: oil
+    preparation: a little
   - ingredient: veal-chop
     quantity: 6
     unit: chop
@@ -24,13 +26,15 @@ ingredients:
     quantity: 6
     unit: ounce
     quantityNote: 1 can
+    preparation: liquid reserved
   - ingredient: cream-of-mushroom-soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
   - ingredient: dill-seeds
     quantity: 1
     unit: teaspoon
@@ -39,7 +43,7 @@ ingredients:
       min: 1
       max: 2
     unit: pound
-    text: 1 to 2 pounds small whole potatoes or sliced
+    preparation: small whole (or sliced)
 directions:
   - Brown veal chops in pressure cooker, in a little oil.
   - In blender, puree onion with wine and half of liquid from mushrooms.

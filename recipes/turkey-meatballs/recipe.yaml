@@ -10,10 +10,9 @@ imageCredit:
   source: https://pixabay.com/photos/meatballs-boulettes-meat-cake-food-1351068/
   license: pixabay
 ingredients:
-  - ingredient: turkey
+  - ingredient: ground-turkey
     quantity: 1
     unit: pound
-    preparation: ground
   - ingredient: onion
     quantity: 1
     unit: small onion
@@ -30,14 +29,15 @@ ingredients:
     unit: egg
     preparation: slightly beaten
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
   - ingredient: cooking-oil
     quantity: 2
     unit: tablespoon
   - ingredient: brown-gravy-mix
     quantity: 1
-    unit: package
+    unit: packet
 directions:
   - In bowl combine all ingredients except cooking oil; mix thoroughly.
   - Shape mixture into 1 1/2 to 2" meatballs.

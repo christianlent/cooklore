@@ -10,10 +10,11 @@ imageCredit:
   source: https://stocksnap.io/photo/carrot-cake-A48UPBB6XM
   license: cc0-1.0
 ingredients:
+  - section: For the cake
   - ingredient: flour
     quantity: 1.75
     unit: cup
-    text: 1 3/4 cups plus 4 tablespoons flour
+    preparation: plus 4 tablespoons
   - ingredient: baking-soda
     quantity: 2
     unit: teaspoon
@@ -35,21 +36,23 @@ ingredients:
   - ingredient: carrot
     quantity: 4
     unit: cup
-    preparation: shredded
-    text: 4 cups carrots shredded (about 1 pound)
+    preparation: shredded (about 1 pound)
   - ingredient: macadamia-nuts
     quantity: 1
     unit: cup
-    text: 1 cup macadamia nuts or pecans, unsalted, chopped (about 4 oz.)
+    preparation: unsalted, chopped (about 4 ounces)
+    or:
+      - ingredient: pecans
   - ingredient: raisins
     quantity: 0.5
     unit: cup
     or:
       - ingredient: currants
+  - section: For the pineapple filling
   - ingredient: pineapple
     quantity: 2
     unit: cup
-    preparation: diced fresh
+    preparation: fresh, diced
   - ingredient: sugar
     quantity: 0.5
     unit: cup
@@ -62,6 +65,7 @@ ingredients:
   - ingredient: vanilla
     quantity: 1
     unit: teaspoon
+  - section: For the cream cheese icing
   - ingredient: cream-cheese
     quantity: 16
     unit: ounce
@@ -77,21 +81,23 @@ ingredients:
   - ingredient: vanilla
     quantity: 1
     unit: teaspoon
+  - section: For the topping
   - ingredient: macadamia-nuts
     quantity: 1
     unit: cup
-    preparation: finely chopped toasted, unsalted
-    text: 1 cup finely chopped toasted, unsalted macadamia nuts or pecans (4 oz)
+    preparation: finely chopped, toasted, unsalted (about 4 ounces)
+    or:
+      - ingredient: pecans
 directions:
   - Preheat oven to 350°.
   - Grease one 10x3 inch round cake pan.
   - Line bottom with circle of parchment or waxed paper.
   - Grease paper and lightly flour pan.
-  - Sift together 1 3/4 cups plus 2 tablespoons flour, baking soda, cinnamon,. and salt.
+  - Sift together 1 3/4 cups plus 2 tablespoons flour, baking soda, cinnamon, and salt.
   - In large mixing bowl, combine oil, sugar, and eggs.
   - With electric mixer, beat at medium speed until light in color, about 3-4 minutes.
   - At low speed, gradually add flour mixture, beating until smooth.
-  - Combine carrots, nuts, raisins and remaining 2 tablespoons of flour.
+  - Combine carrots, nuts, raisins and the remaining 2 tablespoons of flour.
   - Gently fold into batter.
   - Pour batter into prepared cake pan.
   - Bake for 20 minutes, then reduce heat to 325° and bake for 50 to 55 minutes longer, or until toothpick inserted near center comes out clean and surface springs back when gently pressed with finger.
@@ -107,12 +113,11 @@ directions:
   - Place top layer of cake, top side up, on icing.
   - Spread remaining icing evenly over sides and top of cake.
   - Press chopped toasted nuts onto sides of cake (if cake is on cardboard circle, press nuts onto cake over wax paper).
-  - "Pineapple Filling:"
+  - section: Pineapple filling
   - In medium saucepan, combine pineapple and sugar.
   - Cook over low heat, stirring occasionally, until pineapple is tender, about 15-20 minutes.
   - Combine pineapple juice and cornstarch, and stir into cooked pineapple; boil for 1 minute, stirring constantly.
-  - Remove from heat; stir in vanilla.
-  - (can be made a day ahead and chilled, covered in the refrigerator).
-  - "Cream Cheese Icing:"
+  - Remove from heat; stir in vanilla. (This can be made a day ahead and chilled, covered, in the refrigerator.)
+  - section: Cream cheese icing
   - In medium bowl, with electric mixer, beat together cream cheese and butter.
   - Add sugar and vanilla; beat until smooth.

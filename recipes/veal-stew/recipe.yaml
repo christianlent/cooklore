@@ -10,10 +10,13 @@ imageCredit:
   source: https://pixabay.com/photos/goulash-flesh-game-meat-971775/
   license: pixabay
 ingredients:
+  - ingredient: olive-oil
+    quantity: 2
+    unit: tablespoon
   - ingredient: veal
     quantity: 1
     unit: pound
-    preparation: cut
+    preparation: cut up
   - ingredient: garlic
     quantity: 1
     unit: tablespoon
@@ -36,9 +39,8 @@ ingredients:
     quantityRange:
       min: 3
       max: 4
-    unit: and
-    preparation: quartered sliced
-    text: 3 to 4 potatoes  quartered and sliced
+    unit: potato
+    preparation: quartered and sliced
   - ingredient: dry-vermouth
     quantity: 0.25
     unit: cup
@@ -53,11 +55,11 @@ ingredients:
     quantity: 12
     unit: ounce
     quantityNote: 2 cans
-    preparation: sliced
-    text: 2 6 oz. cans mushrooms sliced (or fresh mushrooms)
+    preparation: sliced (or fresh mushrooms)
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
 directions:
   - Brown veal in about 2 tablespoons olive oil, add garlic and brown.
   - Add vermouth and simmer a minute.
@@ -65,4 +67,4 @@ directions:
   - Stir until smooth.
   - Add vegetables, and salt and pepper.
   - Stir in thoroughly.
-  - Cook in pressure cooker 1o minutes.
+  - Cook in pressure cooker 10 minutes.

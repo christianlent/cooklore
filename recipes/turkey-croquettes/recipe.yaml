@@ -17,15 +17,14 @@ ingredients:
   - ingredient: cream-of-mushroom-soup
     quantity: 1
     unit: cup
-    preparation: undiluted
+    preparation: undiluted, plus more for the sauce
   - ingredient: bread-crumbs
     quantity: 1
     unit: cup
   - ingredient: onion
     quantity: 1
-    unit: blender
-    preparation: pureed
-    text: 1 onion  pureed in blender with 1 or 2 tbl. turkey or chicken stock
+    unit: onion
+    preparation: pureed in blender with 1 or 2 tablespoons turkey or chicken stock
   - ingredient: parsley
     quantity: 4
     unit: tablespoon
@@ -35,16 +34,23 @@ ingredients:
     unit: teaspoon
     preparation: ground
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
+  - ingredient: bread-crumbs
+    preparation: for rolling
+  - ingredient: shortening
+    preparation: for frying
+  - ingredient: milk
+    quantity: 2
+    unit: tablespoon
+    preparation: for the sauce
 directions:
   - Combine all ingredients above in large bowl.
   - Taste for salt.
   - Form into croquettes; roll in bread crumbs.
   - Chill or place in freezer 15 minutes.
-  - Fry in shortening until bowned.
+  - Fry in shortening until browned.
   - Blend remaining soup with 2 tablespoons milk, until the consistency of sauce (or you can use left over gravy instead).
   - Heat and serve over hot croquettes.
-  - Makes approx. 6-9 large croquettes.
-  - These freeze well.
-  - Defrost before frying.
+notes: Makes about 6-9 large croquettes. These freeze well; defrost before frying.

@@ -9,12 +9,25 @@ imageCredit:
   via: Flickr
   source: https://www.flickr.com/photos/37996646802@N01/54886425718
   license: cc0-1.0
-ingredients: []
-directions: []
-notes: |-
-  My mom will use any one (or all) of the variations, depending on what finicky eaters are going to be eating.
-  Prepare stuffing according to package directions.
-  *Before adding water you can add sauteed chopped celery and onions, then add to water and mix in bread cubes. 
-  *Add 1 can drained, and quartered artichoke hearts
-  *Add 2 small cans drained, sliced mushrooms
-  If you stuff turkey with the stuffing, when turkey is cooked, check with meat thermometer to make sure it has been cooked to 185�.  If it hasn't,  place in a casserole dish  and put back in the oven or microwave to cook.  Cook in oven for 15 minutes, or in the microwave for 7-10 minutes.
+ingredients:
+  - ingredient: stuffing-cubes
+    quantity: 1
+    unit: package
+  - section: Variations
+  - ingredient: celery
+    preparation: chopped, sauteed
+  - ingredient: onion
+    preparation: chopped, sauteed
+  - ingredient: artichoke-hearts
+    quantity: 1
+    unit: can
+    preparation: drained and quartered
+  - ingredient: mushrooms
+    quantity: 2
+    unit: small can
+    preparation: drained, sliced
+directions:
+  - Prepare stuffing according to package directions.
+  - "Variations: before adding the water you can add sauteed chopped celery and onions, then add them to the water and mix in the bread cubes. Or add the artichoke hearts, or the mushrooms."
+  - If you stuff the turkey, when the turkey is cooked check the stuffing with a meat thermometer to make sure it has been cooked to 185°. If it hasn't, place it in a casserole dish and put it back in the oven for 15 minutes, or in the microwave for 7-10 minutes.
+notes: My mom will use any one (or all) of the variations, depending on what finicky eaters are going to be eating.
