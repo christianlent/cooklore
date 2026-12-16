@@ -41,7 +41,6 @@ ingredients:
     preparation: for frying
   - ingredient: marinara-sauce
     preparation: if desired
-    text: marinara sauce if desired
   - ingredient: mozzarella-cheese
     preparation: grated, if desired
 directions:

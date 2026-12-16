@@ -11,11 +11,8 @@ imageCredit:
   license: public-domain-us-government
 ingredients:
   - ingredient: jalapeno-pepper
-    text: jalapeno peppers
   - ingredient: tomatoes
-    text: tomatoes
   - ingredient: lettuce
-    text: lettuce
   - ingredient: green-onion
   - ingredient: refried-beans
     quantity: 16
@@ -27,7 +24,6 @@ ingredients:
   - ingredient: monterey-jack-cheese
     or:
       - ingredient: cheddar-cheese
-    text: Monterey Jack cheese or cheddar cheese
 directions:
   - Dice vegetables and mix together.
   - Deep fry tortillas and dry with paper towels.

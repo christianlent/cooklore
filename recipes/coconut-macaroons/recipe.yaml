@@ -19,7 +19,6 @@ ingredients:
   - ingredient: salt
     quantity: 1
     unit: dash
-    text: dash of salt
   - ingredient: sugar
     quantity: 0.3333333333333333
     unit: cup

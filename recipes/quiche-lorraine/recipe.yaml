@@ -36,7 +36,6 @@ ingredients:
   - ingredient: pepper
     quantity: 1
     unit: dash
-    text: dash of pepper
   - ingredient: light-cream
     quantity: 1.5
     unit: cup

@@ -27,8 +27,7 @@ ingredients:
     unit: clove
     preparation: minced
   - ingredient: ketchup
-    preparation: optional, reduced-sodium
-    text: reduced-sodium ketchup (optional)
+    preparation: reduced-sodium (optional)
 directions:
   - "Place potatoes in a large bowl: add cold water to cover."
   - Let stand for 15 minutes.

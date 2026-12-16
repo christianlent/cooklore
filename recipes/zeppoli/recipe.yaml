@@ -12,14 +12,11 @@ imageCredit:
 ingredients:
   - ingredient: flour
   - ingredient: water
-    text: water
   - ingredient: baking-powder
     preparation: about 1 heaping tablespoon per cup of flour
   - ingredient: salt
-    text: salt
   - ingredient: vegetable-oil
     preparation: for deep frying
-    text: vegetable oil for deep frying
   - ingredient: powdered-sugar
     preparation: for sprinkling
 directions:

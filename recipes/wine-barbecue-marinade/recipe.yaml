@@ -35,15 +35,12 @@ ingredients:
   - ingredient: cayenne-pepper
     quantity: 1
     unit: dash
-    text: dash cayenne pepper
   - ingredient: thyme
     quantity: 1
     unit: dash
-    text: dash thyme
   - ingredient: oregano
     quantity: 1
     unit: dash
-    text: dash oregano
 directions:
   - Put all ingredients into blender.
   - Cover and blend until smooth.

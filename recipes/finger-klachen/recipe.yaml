@@ -29,11 +29,10 @@ ingredients:
     quantity: 1
     unit: teaspoon
   - ingredient: jelly
-    text: red jelly
+    preparation: red
   - ingredient: powdered-sugar
-    text: powdered sugar
   - ingredient: slivered-almonds
-    text: slivered almonds
+    preparation: unblanched (1 per cookie)
 directions:
   - Have the butter and egg yolks at room temperature.
   - Combine butter and sugar.

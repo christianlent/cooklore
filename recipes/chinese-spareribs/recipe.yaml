@@ -25,7 +25,6 @@ ingredients:
     unit: tablespoon
     or:
       - ingredient: dry-vermouth
-    text: 3 tablespoons sherry wine or vermouth
   - ingredient: ketchup
     quantity: 4
     unit: tablespoon

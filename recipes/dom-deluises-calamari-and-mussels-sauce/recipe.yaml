@@ -13,12 +13,11 @@ ingredients:
   - ingredient: mussels
     quantity: 3
     unit: pound
-    text: 3 pounds mussels in shells
+    preparation: in shells
   - ingredient: squid
     quantity: 3
     unit: pound
-    preparation: sliced cleaned
-    text: 3 pounds calamari sliced and cleaned (Grippa brand)
+    preparation: sliced and cleaned (Grippa brand)
   - ingredient: burgundy-wine
     quantity: 1
     unit: cup
@@ -58,11 +57,10 @@ ingredients:
     unit: teaspoon
   - ingredient: red-pepper-flakes
     unit: to taste
-    text: red pepper to taste
+    preparation: to taste
   - ingredient: linguine
     quantity: 2
     unit: pound
-    text: 2 pounds linguini
 directions:
   - Clean mussels and cut up calamari.
   - Saute onion and garlic in olive oil.

@@ -16,7 +16,7 @@ ingredients:
     or:
       - ingredient: chicken-cutlets
   - ingredient: flour
-    text: flour
+    preparation: for dredging
   - ingredient: oil
     preparation: for frying (1 tablespoon per batch)
   - ingredient: onion

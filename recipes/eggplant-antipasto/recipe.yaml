@@ -13,8 +13,7 @@ ingredients:
   - ingredient: eggplant
     quantity: 3
     unit: cup
-    preparation: peeled cubed
-    text: 3 cups eggplants peeled and cubed
+    preparation: peeled and cubed
   - ingredient: green-bell-pepper
     quantity: 0.3333333333333333
     unit: cup

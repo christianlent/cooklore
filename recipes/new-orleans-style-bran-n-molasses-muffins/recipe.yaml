@@ -30,10 +30,9 @@ ingredients:
   - ingredient: raisins
     quantity: 0.5
     unit: cup
-    preparation: seedless raisins, or pitted dates finely chopped
+    preparation: seedless (or finely chopped pitted dates)
     or:
       - ingredient: dates
-    text: 1/2 cup seedless raisins or finely chopped pitted dates
   - ingredient: flour
     quantity: 1
     unit: cup

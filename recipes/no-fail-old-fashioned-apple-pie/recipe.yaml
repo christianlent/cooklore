@@ -48,7 +48,6 @@ ingredients:
   - ingredient: salt
     quantity: 1
     unit: dash
-    text: dash salt
   - ingredient: tart-apple
     quantity: 3
     unit: pound

@@ -22,16 +22,13 @@ ingredients:
     quantity: 1
     unit: can
   - ingredient: olive-oil
-    text: olive oil
   - ingredient: garlic
     quantity: 4
     unit: clove
     preparation: large
   - ingredient: basil
     preparation: fresh
-    text: fresh basil
   - ingredient: linguine
-    text: linguine
   - ingredient: salt
   - ingredient: pepper
 directions:

@@ -41,8 +41,7 @@ ingredients:
     quantity: 6
     unit: ounce
     quantityNote: 1 can
-    preparation: pitted drained
-    text: 1 6 oz. can pitted black olives drained
+    preparation: pitted, drained
   - ingredient: marinated-artichoke-hearts
     quantity: 12
     unit: ounce

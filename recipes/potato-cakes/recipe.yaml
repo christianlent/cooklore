@@ -19,14 +19,11 @@ ingredients:
     quantity: 6
     unit: egg
   - ingredient: cracker-meal
-    text: cracker meal
   - ingredient: garlic
-    text: garlic
   - ingredient: salt
   - ingredient: pepper
   - ingredient: parsley
     preparation: fresh
-    text: fresh parsley
   - ingredient: olive-oil
     preparation: for frying (about 1/2" deep)
 directions:

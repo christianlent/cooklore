@@ -14,7 +14,6 @@ ingredients:
     unit: package
     or:
       - ingredient: yellow-cake-mix
-    text: 1 package white or yellow cake mix
   - ingredient: egg
     quantity: 4
     unit: egg

@@ -22,8 +22,7 @@ ingredients:
     quantity: 13
     unit: ounce
     quantityNote: 2 cans
-    preparation: flaked drained
-    text: 2 6 1/2 oz. can tuna fillet flaked and drained
+    preparation: flaked and drained
   - ingredient: onion
     quantity: 0.5
     unit: cup

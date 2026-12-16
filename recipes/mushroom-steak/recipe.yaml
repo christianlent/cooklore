@@ -16,7 +16,6 @@ ingredients:
   - ingredient: pepper
     quantity: 1
     unit: dash
-    text: dash pepper
   - ingredient: round-steak
     quantity: 1.5
     unit: pound
@@ -36,8 +35,7 @@ ingredients:
     quantity: 12
     unit: ounce
     quantityNote: 2 cans
-    preparation: sliced drained
-    text: 2 6 oz. cans mushrooms sliced and drained
+    preparation: sliced and drained
 directions:
   - Combine flour and pepper.
   - Pound into steak with a meat hammer or the edge of a heavy saucer.

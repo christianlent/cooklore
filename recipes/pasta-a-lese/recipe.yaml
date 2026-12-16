@@ -13,7 +13,6 @@ ingredients:
   - ingredient: anchovy
     preparation: canned, flat, in olive oil
   - ingredient: olive-oil
-    text: olive oil
   - ingredient: garlic
     preparation: fresh
   - ingredient: linguine

@@ -36,7 +36,6 @@ ingredients:
   - ingredient: pepper
     preparation: to taste
   - ingredient: paprika
-    text: paprika
   - ingredient: parsley
     quantity: 1
     unit: tablespoon

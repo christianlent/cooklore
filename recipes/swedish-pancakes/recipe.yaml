@@ -28,7 +28,6 @@ ingredients:
   - ingredient: salt
     quantity: 1
     unit: pinch
-    text: pinch of salt
   - ingredient: jam
     preparation: for serving
   - ingredient: maple-syrup
