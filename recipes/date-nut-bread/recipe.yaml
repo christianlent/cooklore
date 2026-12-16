@@ -2,7 +2,7 @@ id: 1d3770c9-8239-4e87-afa5-ed51b0c7cadd
 title: Date Nut Bread
 categories:
   - Quick Breads and Muffins
-servings: 1
+servings: 12
 image: date-nut-bread.jpg
 imageCredit:
   by: tehzeebrokhri
@@ -10,6 +10,10 @@ imageCredit:
   source: https://pixabay.com/photos/bread-walnut-loaf-baking-slice-10366214/
   license: pixabay
 ingredients:
+  - ingredient: water
+    quantity: 0.75
+    unit: cup
+    preparation: boiling
   - ingredient: dates
     quantity: 1
     unit: cup
@@ -28,7 +32,7 @@ ingredients:
     quantity: 1
     unit: teaspoon
   - ingredient: flour
-    quantity: 11.75
+    quantity: 1.75
     unit: cup
   - ingredient: salt
     quantity: 0.5

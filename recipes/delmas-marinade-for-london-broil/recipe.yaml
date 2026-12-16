@@ -30,7 +30,6 @@ ingredients:
   - ingredient: pepper-sauce
     quantity: 5
     unit: dash
-    preparation: hot
   - ingredient: hidden-valley-vegetable-herb-salad-mix
     quantity: 1
     unit: packet

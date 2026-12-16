@@ -10,17 +10,20 @@ imageCredit:
   source: https://pixabay.com/photos/roasted-chicken-thighs-potatoes-1005314/
   license: pixabay
 ingredients:
+  - ingredient: chicken-parts
+    preparation: your favorite
   - ingredient: butter
     quantity: 1
     unit: stick
     preparation: melted
+    or:
+      - ingredient: margarine
   - ingredient: bread-crumbs
     text: bread crumbs
 directions:
-  - Dip chicken in margarine then in bread crumbs.
+  - Dip chicken in melted butter or margarine, then in bread crumbs.
   - Place on cookie sheet sprayed with cooking spray.
   - Bake at 300° for approximately 30 to 45 minutes, turning once.
   - Check for doneness by poking a thick piece of chicken meat to see if pink inside.
   - If pink, continue to cook.
   - Serve hot or cold.
-notes: your favorite chicken parts

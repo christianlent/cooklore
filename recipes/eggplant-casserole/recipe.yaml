@@ -11,9 +11,9 @@ imageCredit:
   license: pixabay
 ingredients:
   - ingredient: eggplant
-    quantity: 1
-    unit: about
-    text: 1 eggplant  about 2 pounds
+    quantity: 2
+    unit: pound
+    quantityNote: 1 eggplant
   - ingredient: oil
     quantity: 0.25
     unit: cup
@@ -27,11 +27,8 @@ ingredients:
     preparation: minced
   - ingredient: tomato
     quantity: 4
-    unit: large ripe
-    or:
-      - ingredient: whole-tomatoes
-        preparation: chopped
-    text: 4 large tomatoes (ripe) or 1-28-35 oz. can whole tomatoes, chopped
+    unit: large tomato
+    preparation: ripe, chopped
   - ingredient: parsley
     quantity: 1
     unit: tablespoon
@@ -75,3 +72,4 @@ directions:
   - Place in it half of the vegetable mixture, then half of the mozzarella, crumbs and Parmesan cheese.
   - Add the rest of the vegetables and repeat with the rest of the cheeses and bread crumbs.
   - Pour melted butter over all and bake 20 minutes or until bubbly in hot oven (350-400°)
+notes: Instead of the fresh tomatoes, you can use a 28- to 35-ounce can of whole tomatoes, chopped.

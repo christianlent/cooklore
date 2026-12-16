@@ -15,8 +15,7 @@ ingredients:
       min: 1
       max: 1.5
     unit: pound
-    preparation: cut
-    text: 1 to 1 1/2 pounds stew meat cut in small cubes
+    preparation: cut in small cubes
   - ingredient: olive-oil
     quantityRange:
       min: 2
@@ -30,8 +29,8 @@ ingredients:
     quantityRange:
       min: 4
       max: 6
-    unit: large
-    text: 4 to 6 potatoes  large slices
+    unit: large potato
+    preparation: sliced
   - ingredient: celery
     quantity: 1
     unit: cup
@@ -41,8 +40,7 @@ ingredients:
       min: 2
       max: 3
     unit: tablespoon
-    preparation: fresh
-    text: 2 to 3 tablespoons parsley fresh or dried
+    preparation: fresh or dried
   - ingredient: baby-carrots
     quantity: 0.5
     unit: pound
@@ -58,19 +56,23 @@ ingredients:
     quantityNote: 1 can
     preparation: liquid reserved
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
+  - ingredient: wondra-flour
+    preparation: for sprinkling
 directions:
+  - section: Pressure cooker method
   - Brown beef well in oil in pressure cooker or pot.
-  - Add to browned beef, onion, celery, carrots parsley, paprika, salt and pepper.
+  - Add the onion, celery, potatoes, carrots, parsley, paprika, salt and pepper to the browned beef.
   - Mix together.
   - Add wine and liquid from mushrooms.
   - Cover and cook 12 minutes.
   - Cool cooker.
   - Uncover, add mushrooms. Sprinkle Wondra flour on top, stir and heat for 1 minute.
-  - "Option: omit potatoes and serve over noodles."
-  - "Stove top method:"
+  - section: Stove top method
   - Add wine and liquid from mushrooms to make 1 cup of liquid.
   - Add liquid to browned meat.
   - Simmer 15 minutes.
   - Add vegetables and remainder of ingredients and cook until meat and vegetables are tender.
+notes: You can leave out the potatoes and serve over noodles.

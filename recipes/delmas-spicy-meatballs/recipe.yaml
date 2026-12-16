@@ -10,6 +10,9 @@ imageCredit:
   source: https://www.flickr.com/photos/57873306@N00/51860816931
   license: cc0-1.0
 ingredients:
+  - ingredient: ground-beef
+    quantity: 1
+    unit: pound
   - ingredient: italian-bread-crumbs
     quantity: 1
     unit: cup
@@ -30,9 +33,8 @@ ingredients:
     unit: teaspoon
   - ingredient: egg
     quantity: 1
-    unit: water
-    preparation: slightly beaten
-    text: 1 egg  slightly beaten with 1 tablespoon water
+    unit: egg
+    preparation: slightly beaten with 1 tablespoon water
   - ingredient: italian-seasoning
     quantity: 1
     unit: teaspoon
@@ -41,8 +43,8 @@ ingredients:
     unit: cup
     preparation: grated
 directions:
-  - Thoroughly mix above ingredients with hands until blended.
-  - Pam cookie sheet lined with aluminum foil.
+  - Thoroughly mix all ingredients with hands until blended. Shape into balls.
+  - Line a cookie sheet with aluminum foil and spray with cooking spray.
   - Place meatballs on sheet and bake at 400° for 20 minutes or until browned.
-  - Makes 12 - 3 oz. ball per pound of meat.
-notes: "For every pound of chop meat, add:"
+  - Makes 12 3-ounce balls per pound of meat.
+notes: The amounts are for each pound of ground meat ("chop meat"); multiply them for more.

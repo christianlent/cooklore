@@ -10,35 +10,30 @@ imageCredit:
   source: https://www.flickr.com/photos/57873306@N00/53861504713
   license: cc0-1.0
 ingredients:
-  - ingredient: bread-crumbs
-    text: bread crumbs
-  - ingredient: romano-cheese
-    text: Romano cheese handful
-  - ingredient: garlic-powder
-    text: garlic powder
-  - ingredient: salt
-    text: salt
-  - ingredient: parsley
-    preparation: fresh
-    text: fresh parsley
-  - ingredient: tomato-puree
-    text: tomato puree
-  - ingredient: garlic
-    text: garlic
-  - ingredient: basil
-    preparation: fresh
-    text: fresh basil
-  - ingredient: mozzarella-cheese
-    text: mozzarella cheese
+  - ingredient: eggplant
+    preparation: peeled and sliced
   - ingredient: egg
-    text: egg
   - ingredient: milk
-    text: milk
+  - ingredient: bread-crumbs
+  - ingredient: garlic-powder
+  - ingredient: salt
+  - ingredient: romano-cheese
+    preparation: grated, a handful
+  - ingredient: parsley
+    preparation: fresh, chopped (optional)
   - ingredient: olive-oil
     preparation: for frying
-    text: olive oil for frying
-  - ingredient: tomato-sauce
-    text: tomato sauce
+  - ingredient: mozzarella-cheese
+  - section: For the tomato sauce
+  - ingredient: garlic
+    preparation: cloves
+  - ingredient: olive-oil
+  - ingredient: tomato-puree
+    preparation: (Progresso)
+  - ingredient: water
+  - ingredient: salt
+  - ingredient: basil
+    preparation: fresh
 directions:
   - Peel and slice eggplant.
   - Dip into egg that has been scrambled with milk.
@@ -48,9 +43,8 @@ directions:
   - Layer with sauce, eggplant, mozzarella, sauce, eggplant mozzarella, etc.. Don't put mozzarella on top (last layer).
   - Sprinkle left over bread crumbs mixture over top.
   - Bake at 350° for 45 minutes.
-  - "Tomato Sauce:"
+  - section: Tomato sauce
   - Saute garlic cloves in olive oil until brown.
-  - Add puree (Progresso) and 1 can of water for each can used.
+  - Add puree and 1 can of water for each can used.
   - Add salt and fresh basil.
   - Bring to a boil, then half cover and simmer for at least 3 hours.
-notes: eggplant

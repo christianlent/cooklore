@@ -23,9 +23,9 @@ ingredients:
   - ingredient: milk
     quantity: 1
     unit: cup
-  - ingredient: hotdog-roll
+  - ingredient: hot-dog
     quantity: 12
-    unit: hotdog
+    unit: frankfurter
   - ingredient: ketchup
     quantity: 1
     unit: cup

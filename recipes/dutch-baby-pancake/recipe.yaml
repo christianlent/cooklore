@@ -1,5 +1,6 @@
 id: 12327680-640e-47f1-8e88-59118fc9fa6d
 title: Dutch Baby Pancake
+contributor: Lucille Celestino
 categories:
   - Breakfast Foods
 servings: 4
@@ -29,13 +30,21 @@ ingredients:
   - ingredient: salt
     quantity: 0.5
     unit: teaspoon
+  - ingredient: butter
+    quantity: 0.25
+    unit: cup
+    or:
+      - ingredient: margarine
+  - section: To serve
+  - ingredient: powdered-sugar
+  - ingredient: lemon-juice
 directions:
   - Blend all ingredients in bowl or blender, beating well.
-  - Put 1/4 cup butter or margarine in a pie plate or cake pan and place in the oven until melted.
+  - Put the butter or margarine in a pie plate or cake pan and place in the oven until melted.
   - Pour batter over, covering the butter and bake until it rises and turns golden brown - about 20 to 30 minutes at 350°.
-  - "To serve:"
-  - Cut into 4 portions and sprinkle with powdered sugar and lemon juice.
-  - (also good with fresh fruit/whipped cream/syrup/more butter etc.)
+  - section: To serve
+  - Cut into 4 portions and sprinkle with powdered sugar and lemon juice (also good with fresh fruit, whipped cream, syrup, more butter, etc.).
 notes: |-
-  This recipe comes from Peggy's mom, Lucille Celestino
-  This recipe cannot be doubled to save more.  Use completely separate recipe in another pan.
+  This recipe comes from Peggy's mom, Lucille Celestino.
+
+  This recipe can't be doubled. To make more, make a separate batch in another pan.

@@ -32,6 +32,8 @@ ingredients:
     quantity: 12
     unit: ounce
     quantityNote: 1 package
+  - ingredient: powdered-sugar
+    preparation: for dusting
 directions:
   - Beat the eggs, sour cream, water and oil together in a large bowl until thoroughly mixed.
   - Add the cake mix and instant pudding mix.
@@ -39,4 +41,4 @@ directions:
   - Stir in chocolate chips.
   - Pour into a buttered Bundt pan and bake at 350° for 1 hour.
   - When cool, sift powdered sugar on top.
-notes: from "Eat This...It'll Make You Feel Better"by           Dom Deluise
+notes: From "Eat This... It'll Make You Feel Better" by Dom DeLuise.
