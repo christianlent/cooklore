@@ -13,7 +13,6 @@ ingredients:
   - ingredient: italian-sausage
     quantity: 6
     unit: sausage
-    text: 6 Italian sausage
   - ingredient: olive-oil
     quantity: 2
     unit: tablespoon

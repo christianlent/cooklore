@@ -33,7 +33,6 @@ ingredients:
   - ingredient: mirin
     quantity: 4
     unit: tablespoon
-    text: 4 tbsp mirin
   - ingredient: powdered-dashi
     quantity: 2
     unit: teaspoon

@@ -12,7 +12,6 @@ ingredients:
   - ingredient: ground-beef
     quantity: 1
     unit: pound
-    preparation: ground
   - ingredient: salt
     quantity: 1
     unit: teaspoon

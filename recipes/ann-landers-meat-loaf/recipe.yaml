@@ -12,7 +12,6 @@ ingredients:
   - ingredient: ground-round
     quantity: 2
     unit: pound
-    preparation: ground
   - ingredient: egg
     quantity: 2
     unit: egg

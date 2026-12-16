@@ -24,7 +24,6 @@ ingredients:
     quantity: 1
     unit: pound
     preparation: cubed
-    text: 1 pound stew meat cubed
   - ingredient: oil
     quantity: 2
     unit: tablespoon

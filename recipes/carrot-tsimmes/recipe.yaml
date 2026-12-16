@@ -17,7 +17,7 @@ ingredients:
       min: 2
       max: 3
     unit: pound
-    preparation: canned drained
+    preparation: drained
   - ingredient: honey
     unit: to taste
     text: honey  to taste, start with 1/4 cup

@@ -25,7 +25,6 @@ ingredients:
     quantity: 2
     unit: fillet
     preparation: chopped optional
-    text: 2 anchovy fillets chopped (optional)
   - ingredient: parsley
     quantity: 1
     unit: tablespoon

@@ -45,7 +45,6 @@ ingredients:
   - ingredient: anisette
     quantity: 2
     unit: tablespoon
-    text: 2 tablespoons anisette
   - ingredient: powdered-sugar
     quantity: 2
     unit: cup

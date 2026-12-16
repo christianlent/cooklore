@@ -50,7 +50,6 @@ ingredients:
       min: 3
       max: 4
     unit: leave
-    preparation: fresh
     text: 3 to 4 fresh basil leaves or 1 tsp dried
   - ingredient: oregano
     quantity: 1

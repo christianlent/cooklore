@@ -19,7 +19,6 @@ ingredients:
   - ingredient: prosciutto
     quantity: 0.5
     unit: pound
-    text: 1/2 pound prosciutto
   - ingredient: chicken-bouillon
     quantity: 0.5
     unit: bouillon

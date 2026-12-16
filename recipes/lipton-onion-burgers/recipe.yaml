@@ -15,7 +15,6 @@ ingredients:
   - ingredient: ground-chuck
     quantity: 2
     unit: pound
-    preparation: ground
   - ingredient: water
     quantity: 0.5
     unit: cup

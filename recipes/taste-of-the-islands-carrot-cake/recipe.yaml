@@ -46,7 +46,6 @@ ingredients:
     unit: cup
     or:
       - ingredient: currants
-    text: 1/2 cup raisins or currants
   - ingredient: pineapple
     quantity: 2
     unit: cup

@@ -25,7 +25,6 @@ ingredients:
   - ingredient: powdered-pectin
     quantity: 1
     unit: package
-    text: 1 package powdered pectin
   - ingredient: sugar
     quantity: 4.5
     unit: cup

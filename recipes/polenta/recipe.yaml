@@ -16,7 +16,6 @@ ingredients:
     preparation: salted
     or:
       - ingredient: broth
-    text: 8 cups water salted, or broth
   - ingredient: polenta
     quantity: 1
     unit: pound

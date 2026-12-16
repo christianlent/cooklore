@@ -24,7 +24,6 @@ ingredients:
   - ingredient: onion-flakes
     quantity: 1
     unit: tablespoon
-    preparation: dried
   - ingredient: salt
     quantity: 0.5
     unit: teaspoon

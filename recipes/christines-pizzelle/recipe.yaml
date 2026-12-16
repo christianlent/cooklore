@@ -35,7 +35,6 @@ ingredients:
   - ingredient: anise-extract
     quantity: 1
     unit: tablespoon
-    text: 1 tablespoon anise extract
   - ingredient: anise-seeds
     quantity: 1
     unit: tablespoon

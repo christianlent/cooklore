@@ -13,7 +13,6 @@ ingredients:
   - ingredient: angel-food-cake-mix
     quantity: 1
     unit: package
-    text: 1 package angel food cake mix
   - ingredient: egg
     quantity: 1
     unit: egg

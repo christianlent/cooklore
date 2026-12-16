@@ -15,7 +15,6 @@ ingredients:
     unit: pound
     or:
       - ingredient: ziti
-    text: 1 pound penne or ziti
   - ingredient: butter
     quantity: 2
     unit: tablespoon

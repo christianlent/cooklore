@@ -16,7 +16,6 @@ ingredients:
   - ingredient: ground-chuck
     quantity: 1
     unit: pound
-    preparation: ground
   - ingredient: onion
     quantity: 2
     unit: onion

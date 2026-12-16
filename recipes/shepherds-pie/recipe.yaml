@@ -48,7 +48,6 @@ ingredients:
   - ingredient: kitchen-bouquet
     quantity: 0.25
     unit: teaspoon
-    text: 1/4 teaspoon Kitchen Bouquet
   - ingredient: cheddar-cheese
     quantity: 0.25
     unit: cup

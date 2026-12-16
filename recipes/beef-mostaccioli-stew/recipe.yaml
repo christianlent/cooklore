@@ -54,7 +54,6 @@ ingredients:
     quantity: 1
     unit: cup
     preparation: uncooked
-    text: 1 cup mostaccioli uncooked
   - ingredient: mozzarella-cheese
     preparation: shredded
     text: shredded mozzarella cheese

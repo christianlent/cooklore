@@ -15,7 +15,6 @@ ingredients:
       min: 2.5
       max: 3
     unit: pound
-    preparation: ground
     text: 2 1/2 to 3 pounds ground round (or your preference of ground meat)
   - ingredient: italian-bread-crumbs
     quantity: 2

@@ -37,7 +37,6 @@ ingredients:
     unit: pound
     or:
       - ingredient: linguine
-    text: 1/2 pound spaghetti or linguine
 directions:
   - Heat oil, and brown garlic lightly.
   - Add remainder of ingredients and spices.

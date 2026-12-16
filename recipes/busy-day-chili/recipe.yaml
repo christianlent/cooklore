@@ -15,7 +15,6 @@ ingredients:
       min: 1
       max: 2
     unit: pound
-    preparation: ground
   - ingredient: chili-beans
     quantity: 16
     unit: ounce

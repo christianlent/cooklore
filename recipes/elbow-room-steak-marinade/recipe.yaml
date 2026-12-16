@@ -28,11 +28,9 @@ ingredients:
     or:
       - ingredient: beau-monde-seasoning
       - ingredient: msg
-    text: 1 teaspoon seasoned salt or Beau Monde Seasoning or MSG
   - ingredient: gravy-master
     quantity: 2
     unit: tablespoon
-    text: 2 tablespoons Gravy Master
   - ingredient: wine
     quantity: 0.3333333333333333
     unit: cup

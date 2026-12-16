@@ -23,7 +23,6 @@ ingredients:
     quantity: 5
     unit: separated
     preparation: separated
-    text: 5 eggs  separated
   - ingredient: lemon-juice
     quantity: 1
     unit: teaspoon
