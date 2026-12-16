@@ -10,6 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/meatball-food-gourmet-salad-743755/
   license: pixabay
 ingredients:
+  - section: For the meatballs
   - ingredient: ground-turkey
     quantity: 1.5
     unit: pound
@@ -34,6 +35,7 @@ ingredients:
   - ingredient: black-pepper
     quantity: 0.25
     unit: teaspoon
+  - section: For the sauce
   - ingredient: onion
     quantity: 1
     unit: onion
@@ -56,13 +58,12 @@ ingredients:
     unit: cup
     preparation: sliced
 directions:
-  - "Meatballs:"
-  - In a medium bowl combine all ingredients.
+  - section: Meatballs
+  - In a medium bowl combine all the meatball ingredients and shape into balls.
   - Bake at 400° about 15 minutes each side until each meat ball is browned.
-  - "Sauce:"
+  - section: Sauce
   - Saute onion and garlic in frying pan.
   - Add tomatoes, and mushrooms.
   - Simmer.
   - Add more zucchini and simmer together.
   - Put turkey meatballs in pan and simmer with tomato sauce to intermingle flavors.
-notes: "Meatballs:"

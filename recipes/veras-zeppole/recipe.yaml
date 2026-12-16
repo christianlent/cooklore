@@ -1,5 +1,6 @@
 id: db09ef2b-5031-49ee-aa91-52e6419804aa
-title: Vera's  Zeppole
+title: Vera's Zeppole
+author: Aunt Vera
 categories:
   - Desserts
 servings: 1
@@ -13,9 +14,10 @@ ingredients:
   - ingredient: flour
     quantity: 3
     unit: cup
+    preparation: (2 1/2 cups to start; add the last 1/2 cup if needed)
   - ingredient: yeast
     quantity: 2
-    unit: package
+    unit: packet
   - ingredient: salt
     quantity: 1
     unit: teaspoon
@@ -26,10 +28,14 @@ ingredients:
     quantity: 1
     unit: cup
     preparation: warm
+  - ingredient: oil
+    preparation: for frying
+  - ingredient: confectioners-sugar
+    preparation: for dusting
 directions:
   - Mix all the ingredients together.
-  - Dough should not be too dry and stiff (I suggest you use 2 1/2 cups of flour to start and then add the last 1/2 cup if needed).
+  - Dough should not be too dry and stiff.
   - Let rise at least two hours.
   - Drop by spoonfuls in hot oil and brown lightly.
-  - Dust well with confectioner's sugar.
+  - Dust well with confectioners' sugar.
   - Serve hot.

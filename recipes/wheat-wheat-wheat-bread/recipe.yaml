@@ -11,8 +11,9 @@ imageCredit:
   license: pixabay
 ingredients:
   - ingredient: yeast
-    quantity: 1
-    unit: package
+    quantity: 2.5
+    unit: teaspoon
+    quantityNote: 1 package
   - ingredient: ginger
     quantity: 0.125
     unit: teaspoon
@@ -52,7 +53,6 @@ directions:
   - Then add the cooled wheat.
   - Select white bread and push start.
 notes: |-
-  from the Dak Bread Machine recipe book
+  From the Dak Bread Machine recipe book.
 
-
-  I prefer to use the Manual option on the bread machine and roll the dough out and place into two oiled loaf pans.  Allow dough to rest 10 to 15 minutes before rolling out.  Allow dough to rise until double bulk.  Bake in a 350°oven for 30 to 40 minutes.
+  I prefer to use the Manual option on the bread machine and roll the dough out and place into two oiled loaf pans. Allow dough to rest 10 to 15 minutes before rolling out. Allow dough to rise until double in bulk. Bake in a 350° oven for 30 to 40 minutes.

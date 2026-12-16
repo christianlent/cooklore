@@ -1,5 +1,6 @@
 id: dafbb60c-f2e0-49ed-9178-f7ca13f811d5
 title: Vera's Pastries
+author: Aunt Vera
 categories:
   - Desserts
 servings: 1
@@ -10,6 +11,7 @@ imageCredit:
   source: https://pixabay.com/photos/pizza-rolls-baked-food-pizza-rolls-712667/
   license: pixabay
 ingredients:
+  - section: For the dough
   - ingredient: flour
     quantity: 2.25
     unit: cup
@@ -22,10 +24,10 @@ ingredients:
     or:
       - ingredient: margarine
   - ingredient: yeast
-    quantity: 0.5
-    unit: package
-    preparation: warm
-    text: 1/2 package yeast (1 rounded teaspoon), dissolved with 2 tablespoons warm water
+    quantity: 1
+    unit: teaspoon
+    quantityNote: 1/2 package
+    preparation: rounded, dissolved in 2 tablespoons warm water
   - ingredient: egg-yolk
     quantity: 2
     unit: yolk
@@ -35,7 +37,8 @@ ingredients:
   - ingredient: sour-cream
     quantity: 0.25
     unit: cup
-    text: 1/4 cup plus 1 tablespoon sour cream
+    preparation: plus 1 tablespoon
+  - section: For the meringue
   - ingredient: egg-white
     quantity: 2
     unit: white
@@ -45,15 +48,17 @@ ingredients:
   - ingredient: vanilla
     quantity: 0.5
     unit: teaspoon
+  - ingredient: confectioners-sugar
+    preparation: for rolling
 directions:
-  - Take first three ingredients and cut with knife until size of peas.
-  - Then put remaining ingredients (after mixing) into first ingredients and mix into dough.
+  - Cut the butter into the flour and baking powder with a knife until the size of peas.
+  - Mix the remaining dough ingredients, then add them to the flour mixture and mix into a dough.
   - If sticky add more flour.
   - Put in refrigerator for 2 hours, or freeze for one hour.
   - Beat egg whites until soft peaks form.
   - Then gradually add sugar and vanilla.
   - Take out dough and cut in 4's.
   - Make four balls.
-  - Roll out in as much confectioner's sugar as is needed.
+  - Roll out in as much confectioners' sugar as is needed.
   - Roll thin as possible and cut into 8ths.
-  - Add 1 tsp. of meringue to each eighth and roll. Place in 425° oven for about 15 minutes.
+  - Add 1 teaspoon of meringue to each eighth and roll. Place in 425° oven for about 15 minutes.

@@ -10,28 +10,24 @@ imageCredit:
   source: https://pixabay.com/photos/salsa-nachos-mexican-appetizer-hot-840249/
   license: pixabay
 ingredients:
-  - ingredient: tomatoes-in-puree
+  - ingredient: tomato
     quantity: 10
     unit: cup
-    preparation: peeled cored chopped
-    text: 10 cups tomatoes in puree peeled, cored, chopped (about 6 pounds)
+    preparation: peeled, cored, chopped (about 6 pounds)
   - ingredient: green-bell-pepper
     quantity: 7
     unit: cup
-    preparation: seeded chopped
-    text: 7 cups green bell peppers seeded, chopped (about 2 1/2 pounds)
+    preparation: seeded, chopped (about 2 1/2 pounds)
   - ingredient: onion
     quantity: 5
     unit: cup
-    preparation: chopped
-    text: 5 cups onions chopped (about 1 1/2 pounds)
+    preparation: chopped (about 1 1/2 pounds)
   - ingredient: hot-pepper
     quantityRange:
       min: 0.5
       max: 0.75
     unit: cup
-    preparation: hot seeded chopped
-    text: 1/2 to 3/4 cup hot peppers seeded, chopped (about 1/3 pound)
+    preparation: seeded, chopped (about 1/3 pound)
   - ingredient: cider-vinegar
     quantity: 1.25
     unit: cup
@@ -49,7 +45,7 @@ ingredients:
   - ingredient: pepper-sauce
     quantity: 1
     unit: teaspoon
-    preparation: hot optional
+    preparation: (optional)
 directions:
   - Combine all ingredients in a large sauce pot.
   - Bring mixture to a boil. Reduce heat and simmer 10 minutes.
@@ -58,4 +54,5 @@ directions:
   - Process 15 minutes in a boiling water bath.
 notes: |-
   When cutting or seeding hot peppers, wear rubber gloves to prevent hands from burning.
-  We use this salsa as a sauce for pasta and rice, as the basis for crock pot chili, taco meat mixture, etc..  If you like a thicker salsa, drain and discard some of the tomato juice that collects as you chop the tomatoes, or, if you're not canning the salsa, you can add cornstarch to thicken.
+
+  We use this salsa as a sauce for pasta and rice, as the basis for crock pot chili, taco meat mixture, etc. If you like a thicker salsa, drain and discard some of the tomato juice that collects as you chop the tomatoes, or, if you're not canning the salsa, you can add cornstarch to thicken.

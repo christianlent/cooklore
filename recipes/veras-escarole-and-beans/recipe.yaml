@@ -1,5 +1,6 @@
 id: 2895e501-2816-47d2-a0b4-358f3315fb9b
 title: Vera's Escarole and Beans
+author: Aunt Vera
 categories:
   - Vegetables
 servings: 2
@@ -7,31 +8,29 @@ ingredients:
   - ingredient: olive-oil
     quantity: 0.125
     unit: cup
-    preparation: if more is desired
-    text: 1/8 cup olive oil (1/4 cup if more is desired)
+    preparation: (1/4 cup if more is desired)
   - ingredient: escarole
     quantity: 1
     unit: head
-    preparation: washed chopped
-    text: 1 head escarole washed and chopped
+    preparation: washed and chopped
   - ingredient: cannellini-beans
     quantity: 16
     unit: ounce
     quantityNote: 1 can
-    text: 1 16 oz. can beans cannelini or any type you like best
+    preparation: (cannellini or any type you like best)
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
   - ingredient: chicken-broth
     quantity: 1
     unit: cup
-    text: 1 cup chicken broth or stock
+    preparation: or stock (or water)
+  - ingredient: parmesan-cheese
+    preparation: for sprinkling
 directions:
-  - Saute escarole in 1 cup of water or defatted chicken stock (canned chicken broth can be used - place can in fridge, let chill, open and skim off top).
+  - Saute escarole in the oil, with 1 cup of water or defatted chicken stock (canned chicken broth can be used - place the can in the fridge, let chill, open and skim off the top).
   - Add salt and pepper and cook on medium heat until tender.
   - Add beans and mix and heat 5 minutes more on low heat.
   - Sprinkle each dish with Parmesan cheese.
-  - "To make a heartier dish:"
-  - Add 1/2 cup uncooked small pasta.
-  - Boil pasta until done.
-  - Drain and add to escarole and beans.
+notes: "To make a heartier dish: boil 1/2 cup small pasta until done, drain and add to the escarole and beans."

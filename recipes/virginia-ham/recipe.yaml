@@ -13,15 +13,15 @@ ingredients:
   - ingredient: ham
     quantity: 5
     unit: pound
-    preparation: canned cooked
+    preparation: canned, cooked
   - ingredient: brown-sugar
     quantity: 1
     unit: cup
-    text: 1 cup brown sugar (1 1/2 cups brownulated sugar)
+    preparation: (or 1 1/2 cups Brownulated sugar)
   - ingredient: prepared-mustard
     quantity: 2
     unit: tablespoon
-    text: 2 tablespoons prepared mustard or 2 teaspoons dry mustard (dry mustard is preferred)
+    preparation: (or 2 teaspoons dry mustard; dry mustard is preferred)
   - ingredient: cloves
     quantity: 0.5
     unit: teaspoon
@@ -29,13 +29,13 @@ ingredients:
   - ingredient: pineapple-juice
     quantity: 2
     unit: tablespoon
+    preparation: plus more as needed
   - ingredient: cloves
-    text: whole cloves
+    preparation: whole
   - ingredient: pineapple-slices
-    preparation: sliced
+    preparation: rings
     or:
       - ingredient: pineapple-chunks
-    text: sliced pineapple rings or pineapple chunks
 directions:
   - Combine brown sugar, mustard, and ground cloves with pineapple juice.
   - Add more juice until moistened (but not runny).
