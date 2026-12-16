@@ -10,7 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/meat-barbecue-roasted-aroma-beef-8192405/
   license: pixabay
 ingredients:
-  - ingredient: roast-beef
+  - ingredient: beef-roast
     quantityRange:
       min: 4
       max: 5

@@ -10,9 +10,9 @@ imageCredit:
   license: cc0-1.0
 ingredients:
   - ingredient: yeast
-    quantity: 1
-    unit: package
-    text: 1 package yeast (2 1/2 tsp)
+    quantity: 2.5
+    unit: teaspoon
+    quantityNote: 1 package
   - ingredient: flour
     quantity: 3.3333333333333335
     unit: cup
@@ -50,7 +50,7 @@ ingredients:
 directions:
   - In the order listed, place dry ingredients and egg into bread machine.
   - Warm the next set of ingredients and add them.
-  - Put bread machine setting on "Manual" and allow to go through either through the entire cycle before removing dough, or take out dough after the first kneading if pressed for time.
+  - Put bread machine setting on "Manual" and allow it to go through the entire cycle before removing dough, or take out dough after the first kneading if pressed for time.
   - I prefer to make two loaves of bread as opposed to one large loaf.
-  - Oil loaf pans and allow to dough to rise until double bulk.
-  - Cook for 40 minutes in a 350° oven.
+  - Oil loaf pans and allow the dough to rise until double in bulk.
+  - Bake for 40 minutes in a 350° oven.

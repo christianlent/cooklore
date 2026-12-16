@@ -9,6 +9,17 @@ imageCredit:
   via: Pixabay
   source: https://pixabay.com/photos/roast-beef-beef-flesh-steak-cook-4703583/
   license: pixabay
-ingredients: []
-directions: []
-notes: Roast your beef in a preheated 500� oven for five minutes per pound.  At the end of that time turn the oven off and leave the door closed for 2 hours.  That's all there is to it.  Your beef will be beautifully pink all the way through  and not overdone anywhere.  It will also have a lovely dark finish and will make great pan gravy.  (Just remove the roast, add a quart or so of good white stock and boil until reduced by half or more.  Strain, skim and serve.
+ingredients:
+  - ingredient: beef-roast
+  - section: For the pan gravy
+  - ingredient: chicken-broth
+    quantity: 1
+    unit: quart
+    preparation: (good white stock)
+directions:
+  - Preheat the oven to 500°.
+  - Roast the beef for five minutes per pound.
+  - At the end of that time turn the oven off and leave the door closed for 2 hours. That's all there is to it.
+  - section: Pan gravy
+  - Remove the roast, add the stock to the pan and boil until reduced by half or more. Strain, skim and serve.
+notes: Your beef will be beautifully pink all the way through and not overdone anywhere. It will also have a lovely dark finish and will make great pan gravy.

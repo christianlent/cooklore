@@ -11,9 +11,9 @@ imageCredit:
   license: pixabay
 ingredients:
   - ingredient: yeast
-    quantity: 1
-    unit: package
-    text: 1 package yeast (2 1/2 tsp)
+    quantity: 2.5
+    unit: teaspoon
+    quantityNote: 1 package
   - ingredient: bread-flour
     quantity: 3
     unit: cup
@@ -26,8 +26,7 @@ ingredients:
   - ingredient: milk
     quantity: 1
     unit: cup
-    preparation: warm
-    text: 1 cup plus 1 tablespoon warm milk
+    preparation: warm, plus 1 tablespoon
   - ingredient: butter
     quantity: 0.25
     unit: cup
@@ -44,8 +43,8 @@ ingredients:
 directions:
   - Combine all ingredients in the order given.
   - Select "manual" option on bread machine.
-  - Allow to go through entire cycle or just through the first kneading cycle if your pressed for time.
+  - Allow to go through the entire cycle, or just through the first kneading cycle if you're pressed for time.
   - Divide dough in two.
   - Roll out and put each in an oiled loaf pan.
   - Bake in a 350° oven for approx 40 minutes.
-notes: from the "Dak Bread Machine Recipe Book"
+notes: From the "Dak Bread Machine Recipe Book".

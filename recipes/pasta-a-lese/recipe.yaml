@@ -10,20 +10,17 @@ imageCredit:
   source: https://www.flickr.com/photos/41284017@N08/51798577697
   license: public-domain-us-government
 ingredients:
+  - ingredient: anchovy
+    preparation: canned, flat, in olive oil
   - ingredient: olive-oil
     text: olive oil
   - ingredient: garlic
     preparation: fresh
-    text: garlic  fresh
   - ingredient: linguine
-    text: linguine fini
+    preparation: fini
   - ingredient: broccoli
-    preparation: cooked optional
-    text: cooked broccoli florets are optional
+    preparation: florets, cooked, with their cooking water (optional)
 directions:
   - Saute anchovies and olive oil with garlic.
-  - Pour over al dente pasta that hasn't been completely strained (leave some water)
-notes: |-
-  anchovy, canned, flat in olive oil
-
-  This was always just a "traditional" dish until I added the broccoli along with the water I cooked it in.  Then everyone started tasting and loving it despite the anchovies which should be practically unrecognizable after sauteing.
+  - Pour over al dente pasta that hasn't been completely strained (leave some water).
+notes: This was always just a "traditional" dish until I added the broccoli along with the water I cooked it in. Then everyone started tasting and loving it despite the anchovies, which should be practically unrecognizable after sauteing.

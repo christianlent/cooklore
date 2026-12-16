@@ -15,7 +15,7 @@ ingredients:
       min: 1.5
       max: 2
     unit: pound
-    preparation: thinly sliced cut
+    preparation: thinly sliced
   - ingredient: vegetable-oil
     quantity: 0.25
     unit: cup
@@ -23,6 +23,7 @@ ingredients:
     quantity: 28
     unit: ounce
     quantityNote: 1 can
+    preparation: cut up
   - ingredient: water
     quantity: 0.75
     unit: cup
@@ -45,10 +46,18 @@ ingredients:
     unit: strip
     preparation: sliced
   - ingredient: flour
-    text: flour  salt and pepper
+    preparation: for dredging
+  - ingredient: salt
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
+  - ingredient: rice
+    quantity: 2
+    unit: cup
+    preparation: uncooked, cooked for serving
 directions:
   - Brown floured meat in vegetable oil in pressure cooker.
-  - In a large bowl, mix together tomatoes (cut up), water, onions, garlic brown gravy mix, Worchestershire sauce, peppers, and salt and pepper to taste.
+  - In a large bowl, mix together tomatoes, water, onions, garlic, gravy mix, Worcestershire sauce, peppers, and salt and pepper to taste.
   - Add mixture to browned meat and cook at 15 lbs. pressure for 10 minutes.
   - Allow pressure to lower.
-  - Serve over rice (2 cups uncooked)
+  - Serve over rice.

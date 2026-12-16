@@ -11,11 +11,11 @@ imageCredit:
 ingredients:
   - ingredient: onion-soup-mix
     quantity: 1
-    unit: envelope
+    unit: packet
   - ingredient: potato
     quantity: 2
     unit: pound
-    preparation: cut
+    preparation: cut in chunks
   - ingredient: olive-oil
     quantityRange:
       min: 2

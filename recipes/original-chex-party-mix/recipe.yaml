@@ -25,9 +25,7 @@ ingredients:
   - ingredient: chex-cereal
     quantity: 8
     unit: cup
-    text: 8 cups of your favorite Chex cereal
-  - ingredient: chex-cereal
-    text: (Corn  Wheat and/or Rice)
+    preparation: your favorite (Corn, Wheat and/or Rice)
   - ingredient: salted-peanuts
     quantity: 1
     unit: cup
@@ -38,18 +36,18 @@ ingredients:
     unit: cup
 directions:
   - Combine margarine, worcestershire sauce and seasoned salt; mix well.
-  - Pour cereals, nuts and pretzels into large Glad-lock Zipper bag.
+  - Pour cereals, nuts and pretzels into a large zipper bag.
   - Pour margarine mixture over cereal mixture.
-  - Seal to of bag securely.
+  - Seal top of bag securely.
   - Shake bag until all pieces are evenly coated.
   - Pour contents of bag into a large microwave-safe bowl.
   - Microwave on HIGH 5 to 6 minutes, stirring thoroughly every 2 minutes.
   - While stirring, make sure to scrape sides and bottom of bowl.
   - Spread on absorbent paper to cool.
   - Store in airtight container.
-  - "Conventional oven method:"
+  - section: Conventional oven method
   - Preheat oven to 250°.
-  - Combine ingredients in Zipper bag as above.
+  - Combine ingredients in zipper bag as above.
   - Pour contents of bag into open roasting pan.
   - Bake 1 hour, stirring every 15 minutes.
   - Cool and store as directed above.

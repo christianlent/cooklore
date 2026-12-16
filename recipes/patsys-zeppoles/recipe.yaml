@@ -23,11 +23,17 @@ ingredients:
     quantity: 1
     unit: tablespoon
   - ingredient: water
-    text: water  add until moist
+    preparation: added until moist
+  - ingredient: oil
+    quantity: 3
+    unit: quart
+    preparation: for frying
+  - ingredient: confectioners-sugar
+    preparation: for sprinkling
 directions:
   - Mix ingredients together.
   - Let dough rise for about one hour.
   - Drop handfuls of dough in three quarts of hot oil.
   - Cook until golden.
   - Drain and sprinkle with confectioners' sugar.
-notes: from Feast of Mother Cabrini, Brentwood
+notes: From the Feast of Mother Cabrini, Brentwood.

@@ -31,14 +31,17 @@ ingredients:
     quantity: 0.25
     unit: teaspoon
   - ingredient: whole-chicken
-    quantity: 1
-    unit: chicken
+    quantityRange:
+      min: 2.5
+      max: 3
+    unit: pound
+    quantityNote: 1 chicken
     preparation: cut up
 directions:
   - Heat oven to 425°.
   - Melt margarine in oblong pan 13x9x2".
-  - Mix baking mix, paprika, salt and pepper; coat chicken by placing coating mixture in plastic bag.
+  - Mix baking mix, paprika, salt and pepper in a plastic bag; coat chicken by shaking it in the bag.
   - Place chicken, skin sides down, in pan.
   - Bake uncovered 35 minutes.
   - Turn; bake until done, about 20-30 minutes.
-notes: for low-fat chicken remove skin before coating.
+notes: For low-fat chicken, remove skin before coating.

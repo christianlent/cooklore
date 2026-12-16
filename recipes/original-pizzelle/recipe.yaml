@@ -1,5 +1,6 @@
 id: 1b592fed-619c-4b14-ba08-08fe15d34df5
 title: Original Pizzelle
+author: Aunt Vera
 categories:
   - Desserts
 servings: 60
@@ -29,7 +30,7 @@ ingredients:
       - ingredient: oil
   - ingredient: anise-seeds
     unit: to taste
-    text: anise seeds (to taste)
+    preparation: to taste
   - ingredient: vanilla
     quantity: 1
     unit: teaspoon
@@ -37,4 +38,4 @@ directions:
   - Beat eggs, add sugar, then oil, vanilla, and flour a little at a time.
   - Add anise seed. Dough should be soft but not runny.
   - On electric stove top keep at 3 and cook slowly.
-notes: Aunt Vera's recipe to be used with iron only (heated on gas burner)
+notes: Aunt Vera's recipe, to be used with an iron only (heated on a gas burner).

@@ -10,23 +10,15 @@ imageCredit:
   source: https://pixabay.com/photos/salami-sausage-cut-hearty-fat-2645403/
   license: pixabay
 ingredients:
-  - ingredient: round-styrofoam-bases-flat
-    quantity: 2
-    unit: flat
-    text: 2 8" round styrofoam bases (flat)
-  - ingredient: cake-decorating-nail
-    text: cake decorating nail
   - ingredient: pepperoni
     quantity: 1
-    unit: lengthwise
-    preparation: sliced
-    text: 1 pepperoni  sliced lengthwise
+    unit: stick
+    preparation: sliced lengthwise
   - ingredient: pepperoni
     quantity: 1
-    unit: unsliced
-    text: 1 pepperoni  unsliced
-  - ingredient: toothpicks
-    text: toothpicks
+    unit: stick
+    preparation: unsliced
+  - ingredient: parsley
 directions:
   - Place the cake decorating nail in one of the styrofoam bases. Nail sticking up, nail head down.
   - Place the two bases together with toothpicks so that the nail is sticking out of the top base.
@@ -36,5 +28,6 @@ directions:
   - Keep placing branches around - above first layer, to the top.
   - Stick ape on top of tree.
   - Place in center of mirrored tray.
-  - Put hor deurves around edge.
+  - Put hors d'oeuvres around the edge.
   - Put parsley on top of styrofoam.
+notes: You'll need two 8" round flat styrofoam bases, a cake decorating nail, and toothpicks (some fancy), and a mirrored tray.
