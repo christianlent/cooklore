@@ -31,9 +31,9 @@ ingredients:
     unit: tablespoon
     preparation: finely minced
   - ingredient: bread-crumbs
-    text: bread crumbs
+    preparation: for rolling
   - ingredient: shortening
-    text: shortening
+    preparation: for frying
   - ingredient: milk
     quantity: 0.25
     unit: cup

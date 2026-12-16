@@ -17,13 +17,10 @@ ingredients:
   - ingredient: chicken-breast
     quantity: 1
     unit: pound
-    preparation: cut, cut in bite-size pieces
-  - ingredient: scallops
-    quantity: 1
-    unit: pound
-  - ingredient: shrimp
-    quantity: 1
-    unit: pound
+    preparation: cut in bite-size pieces
+    or:
+      - ingredient: scallops
+      - ingredient: shrimp
   - ingredient: mushrooms
     quantity: 6.5
     unit: ounce

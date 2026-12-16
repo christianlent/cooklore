@@ -12,7 +12,7 @@ imageCredit:
 ingredients:
   - ingredient: yellow-cake-mix
     quantity: 1
-    unit: mix
+    unit: package
   - ingredient: chocolate-instant-pudding
     quantity: 1
     unit: package
@@ -28,11 +28,13 @@ ingredients:
   - ingredient: semisweet-chocolate-chips
     quantity: 6
     unit: ounce
+  - ingredient: confectioners-sugar
+    preparation: for dusting
 directions:
   - Blend first five ingredients together.
   - Beat 4 minutes.
   - Spread half in 9x13 pan.
-  - Sprinkle 1/2 of the chocolate ships.
+  - Sprinkle 1/2 of the chocolate chips.
   - Add rest of batter and chips.
   - Bake 350° for 45 to 50 minutes.
   - When cool, dust with confectioners' sugar.

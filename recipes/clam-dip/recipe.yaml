@@ -28,11 +28,9 @@ ingredients:
   - ingredient: pepper
     quantity: 1
     unit: dash
-    text: dash pepper
   - ingredient: garlic-powder
     quantity: 1
     unit: dash
-    text: dash garlic powder
   - ingredient: worcestershire-sauce
     quantity: 1
     unit: teaspoon

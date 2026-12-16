@@ -15,7 +15,6 @@ ingredients:
       min: 2.5
       max: 3
     unit: pound
-    text: 2 1/2 to 3 pounds ground round (or your preference of ground meat)
   - ingredient: italian-bread-crumbs
     quantity: 2
     unit: cup
@@ -28,8 +27,6 @@ ingredients:
   - ingredient: parsley
     quantity: 1
     unit: cup
-    preparation: fresh
-    text: 1 cup fresh parsley or 2 tbs dried parsley
   - ingredient: parmesan-cheese
     quantity: 0.5
     unit: cup
@@ -41,7 +38,6 @@ ingredients:
     quantity: 2
     unit: clove
     preparation: minced
-    text: 2 cloves garlic minced, or 1/2 tsp garlic powder
   - ingredient: onion
     quantity: 1
     unit: onion
@@ -57,3 +53,7 @@ directions:
   - Let stand 1/2 hour.
   - Shape into medium size balls.
   - Fry gently in olive oil until lightly browned or place on cookie sheet lined with foil and bake for 30 minutes at 350°.
+notes: |-
+  You can use your preference of ground meat.
+
+  Instead of the fresh parsley, you can use 2 tablespoons dried parsley. Instead of the garlic, you can use 1/2 teaspoon garlic powder.

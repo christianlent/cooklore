@@ -10,6 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/cake-chocolate-sliced-6186346/
   license: pixabay
 ingredients:
+  - section: For the coconut filling
   - ingredient: egg-white
     quantity: 1
     unit: white
@@ -19,20 +20,22 @@ ingredients:
   - ingredient: sugar
     quantity: 0.5
     unit: cup
-  - ingredient: sweetened-coconut
+  - ingredient: coconut
     quantity: 2
     unit: cup
-    preparation: shredded
-    text: 2 cups shredded coconut (7-oz. pkg) fine-grated or ground
+    quantityNote: one 7-ounce package
+    preparation: shredded, fine-grated or ground
   - ingredient: flour
     quantity: 1
     unit: tablespoon
+  - section: For the cake
   - ingredient: cocoa
     quantity: 0.5
     unit: cup
   - ingredient: coffee
     quantity: 0.75
     unit: cup
+    preparation: hot
   - ingredient: egg-white
     quantity: 3
     unit: white
@@ -64,15 +67,15 @@ ingredients:
     quantity: 2
     unit: cup
 directions:
-  - "Filling:"
+  - section: Coconut filling
   - Beat 1 egg white with vanilla until soft mounds form.
   - Add sugar gradually, beating until stiff peaks form.
   - Stir in coconut and flour.
   - Set aside.
-  - "Cake:"
+  - section: Cake
   - Dissolve cocoa in hot coffee.
   - Beat the egg whites until soft mounds form.
-  - Add sugar !/2 cup sugar gradually, beating until meringue stands in stiff peaks.
+  - Add 1/2 cup sugar gradually, beating until meringue stands in stiff peaks.
   - In another bowl combine baking soda and sour cream.
   - In a large bowl combine 1 1/4 cup sugar, shortening, egg yolks, salt and vanilla and half of the cocoa mixture.
   - Beat until light and creamy, about four minutes.
@@ -86,4 +89,3 @@ directions:
   - Cool completely.
   - Remove from pan.
   - Frost.
-notes: "Coconut filling:"

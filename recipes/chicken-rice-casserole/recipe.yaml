@@ -26,12 +26,10 @@ ingredients:
   - ingredient: chicken-broth
     quantity: 2.5
     unit: cup
-    text: 2 1/2 cups chicken broth or soup
   - ingredient: green-bell-pepper
     quantity: 0.5
     unit: cup
-    preparation: chopped
-    text: 1/2 cup green bell peppers chopped or thinly sliced
+    preparation: chopped or thinly sliced
   - ingredient: celery
     quantity: 0.5
     unit: cup
@@ -48,7 +46,7 @@ ingredients:
   - ingredient: american-cheese
     quantity: 2
     unit: slice
-    preparation: halved, cut diagonally
+    preparation: halved diagonally
 directions:
   - In medium skillet brown rice and onion in butter over medium heat, stirring occasionally.
   - Add broth, green pepper, and celery.

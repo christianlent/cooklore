@@ -17,7 +17,7 @@ ingredients:
   - ingredient: carrot
     quantity: 2
     unit: bia
-    preparation: thin cut
+    preparation: cut thin
   - ingredient: sherry
     quantity: 2
     unit: tablespoon
@@ -36,7 +36,7 @@ ingredients:
   - ingredient: linguine
     quantity: 2
     unit: ounce
-    text: 2 ounces linguine broken into pieces
+    preparation: broken into pieces
   - ingredient: pea-pods
     quantity: 6
     unit: ounce
@@ -48,4 +48,4 @@ directions:
   - Stir in linguine.
   - Cover and cook on high for 1 hour more.
   - Before serving, stir in thawed pea pods.
-notes: crock pot recipe
+notes: Crock pot recipe.

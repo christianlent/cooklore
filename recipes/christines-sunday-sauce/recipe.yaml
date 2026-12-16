@@ -16,7 +16,6 @@ ingredients:
     preparation: minced
   - ingredient: onion
     preparation: minced
-    text: onion  minced
   - ingredient: fresh-cayenne-pepper
     quantityRange:
       min: 1
@@ -33,10 +32,11 @@ ingredients:
     unit: ounce
     quantityNote: 3 cans
   - ingredient: tomato-paste
-    quantity: 19.5
+    quantityRange:
+      min: 13
+      max: 19.5
     unit: ounce
     quantityNote: 2 to 3 cans
-    text: 2 to 3 6 1/2 oz. can tomato paste
   - ingredient: salt
     quantity: 2
     unit: teaspoon
@@ -47,7 +47,7 @@ ingredients:
     quantityRange:
       min: 3
       max: 4
-    unit: leave
+    unit: leaf
     text: 3 to 4 fresh basil leaves or 1 tsp dried
   - ingredient: oregano
     quantity: 1
@@ -63,7 +63,7 @@ ingredients:
     preparation: browned
   - ingredient: italian-sausage
     quantity: 4
-    unit: sausage
+    unit: link
     preparation: browned
 directions:
   - Saute onions, garlic and hot pepper in 1/4 cup olive oil and saute gently 2 to 3 minutes. Add tomatoes and cook for at least 30 minutes (I try and cook the tomatoes 1 to 2 hours).
@@ -72,7 +72,7 @@ directions:
   - Cook approx. 2 hours, checking to see if it needs more oil.
   - Add seasonings during the last 15 minutes of cooking.
   - Skim off any fat on surface.
-  - "To brown Sausages:"
+  - section: To brown the sausages
   - Put sausages in skillet with 1/4" water.
   - Cover and cook 15 minutes or until water evaporates.
-  - Take lid of skillet and brown sausages for ~5 to 10 minutes.
+  - Take the lid off the skillet and brown sausages for about 5 to 10 minutes.

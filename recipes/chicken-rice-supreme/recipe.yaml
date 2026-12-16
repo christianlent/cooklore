@@ -26,13 +26,11 @@ ingredients:
     quantityRange:
       min: 0.5
       max: 1
-    unit: package
-  - ingredient: chicken-breast
-    quantity: 4
-    unit: halve
-    or:
-      - ingredient: chicken-parts
-    text: 4 chicken breast halves or chicken parts
+    unit: packet
+  - ingredient: chicken-breast-bone-in
+    quantity: 2
+    unit: breast
+    quantityNote: 4 halves
   - ingredient: slivered-almonds
     quantity: 0.5
     unit: cup
@@ -42,3 +40,4 @@ directions:
   - Brown chicken and place on top.
   - Cover and bake for 1 to 1 1/2 hours at 350°.
   - Sprinkle with almonds.
+notes: Instead of the chicken breasts, you can use chicken parts.

@@ -31,8 +31,7 @@ ingredients:
   - ingredient: water
     quantity: 1.25
     unit: cup
-    preparation: if the mixture looks dry
-    text: 1 1/4 cups water plus an additional 1 to 2 tablespoons if the mixture looks dry
+    preparation: (plus 1 to 2 tablespoons more if the mixture looks dry)
   - ingredient: virgin-olive-oil
     quantity: 2
     unit: tablespoon
@@ -52,6 +51,7 @@ ingredients:
     quantity: 12
     unit: ounce
     quantityNote: 1 can
+    preparation: with garlic, spices and olive oil added
 directions:
   - Have all ingredients at room temperature.
   - Place all ingredients in the machine.

@@ -13,7 +13,9 @@ ingredients:
   - ingredient: sweet-baking-chocolate
     quantity: 4
     unit: ounce
-    text: 4 ounces German's sweet chocolate or 4 squares Baker's semi-sweet chocolate
+    preparation: (German's)
+    or:
+      - ingredient: semisweet-baking-chocolate
   - ingredient: margarine
     quantity: 2
     unit: tablespoon
@@ -27,7 +29,6 @@ ingredients:
     unit: cup
     or:
       - ingredient: dark-corn-syrup
-    text: 1 cup corn syrup light or dark
   - ingredient: egg
     quantity: 3
     unit: egg
@@ -42,8 +43,8 @@ ingredients:
   - ingredient: pie-crust
     quantity: 1
     unit: crust
+    quantityNote: 9-inch
     preparation: unbaked
-    text: 1 pastry crust unbaked (9")
 directions:
   - Preheat oven to 350°.
   - Break baking chocolate into small pieces.
@@ -54,3 +55,4 @@ directions:
   - Pout into pastry shell.
   - Bake 50 minutes or until filling is firm 2 inches from edge.
   - Cool on wire rack.
+notes: Instead of the German's sweet chocolate, you can use 4 squares of Baker's semi-sweet chocolate.
