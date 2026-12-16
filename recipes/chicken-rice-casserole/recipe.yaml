@@ -37,12 +37,12 @@ ingredients:
   - ingredient: chicken
     quantity: 1.5
     unit: cup
-    preparation: cooked cut up
+    preparation: cooked, cut up
   - ingredient: mushrooms
     quantity: 4
     unit: ounce
     quantityNote: 1 can
-    preparation: sliced drained
+    preparation: sliced, drained
   - ingredient: american-cheese
     quantity: 2
     unit: slice

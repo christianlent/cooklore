@@ -28,7 +28,7 @@ ingredients:
     unit: cup
   - ingredient: bay-leaf
     quantity: 3
-    unit: leave
+    unit: leaf
   - ingredient: onion
     quantityRange:
       min: 2

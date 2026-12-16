@@ -32,7 +32,7 @@ ingredients:
     quantity: 4
     unit: ounce
     quantityNote: 1 can
-    preparation: sliced sauteed
+    preparation: sliced, sauteed
   - ingredient: pie-crust
     quantity: 1
     unit: crust
@@ -41,7 +41,6 @@ ingredients:
     quantity: 1
     unit: teaspoon
   - ingredient: pepper
-    unit: to taste
     preparation: to taste
 directions:
   - Sprinkle cheese in pie shell sprayed with Pam.

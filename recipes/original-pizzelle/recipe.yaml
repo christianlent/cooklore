@@ -29,7 +29,6 @@ ingredients:
     or:
       - ingredient: oil
   - ingredient: anise-seeds
-    unit: to taste
     preparation: to taste
   - ingredient: vanilla
     quantity: 1

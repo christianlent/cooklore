@@ -17,7 +17,7 @@ ingredients:
     preparation: shredded
   - ingredient: onion
     quantity: 1
-    unit: large
+    unit: large onion
     preparation: grated
   - ingredient: green-bell-pepper
     quantity: 1.5
@@ -31,8 +31,8 @@ ingredients:
     preparation: grated
   - ingredient: tomato
     quantity: 1
-    unit: small
-    preparation: diced optional
+    unit: small tomato
+    preparation: diced (optional)
   - ingredient: miracle-whip
     quantityRange:
       min: 1.5

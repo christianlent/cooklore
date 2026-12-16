@@ -13,7 +13,7 @@ ingredients:
   - ingredient: angel-hair-pasta
     quantity: 0.5
     unit: pound
-    preparation: cooked drained
+    preparation: cooked, drained
   - ingredient: egg
     quantity: 4
     unit: egg

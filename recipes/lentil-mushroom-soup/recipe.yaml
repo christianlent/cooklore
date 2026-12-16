@@ -16,7 +16,7 @@ ingredients:
     quantityNote: 1 1/4 cups
   - ingredient: carrot
     quantity: 2
-    unit: thick
+    unit: carrot
     preparation: sliced 1/4" thick
   - ingredient: onion
     quantity: 1

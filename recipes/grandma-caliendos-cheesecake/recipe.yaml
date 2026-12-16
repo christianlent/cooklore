@@ -21,7 +21,7 @@ ingredients:
     unit: cup
   - ingredient: egg
     quantity: 5
-    unit: separated
+    unit: egg
     preparation: separated
   - ingredient: lemon-juice
     quantity: 1

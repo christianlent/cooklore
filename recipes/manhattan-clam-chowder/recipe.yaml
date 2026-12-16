@@ -33,7 +33,6 @@ ingredients:
     quantityNote: 1 can
     preparation: canned
   - ingredient: thyme
-    unit: to taste
     preparation: to taste
     or:
       - ingredient: oregano

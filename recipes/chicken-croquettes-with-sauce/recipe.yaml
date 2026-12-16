@@ -17,7 +17,7 @@ ingredients:
   - ingredient: chicken
     quantity: 1.5
     unit: cup
-    preparation: cooked minced
+    preparation: cooked, minced
   - ingredient: bread-crumbs
     quantity: 0.25
     unit: cup

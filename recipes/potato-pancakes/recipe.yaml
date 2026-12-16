@@ -27,7 +27,6 @@ ingredients:
     quantity: 0.5
     unit: teaspoon
   - ingredient: pepper
-    unit: to taste
     preparation: to taste
   - ingredient: pancake-mix
     quantity: 0.25

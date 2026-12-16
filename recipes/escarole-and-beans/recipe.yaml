@@ -21,13 +21,12 @@ ingredients:
     quantity: 19
     unit: ounce
     quantityNote: 1 can
-    preparation: drained rinsed
+    preparation: drained and rinsed
   - ingredient: escarole
     quantity: 1
     unit: head
     preparation: (small) cut into bite-size pieces
   - ingredient: black-pepper
-    unit: to taste
     preparation: freshly ground, to taste
   - ingredient: oregano
     quantity: 0.5

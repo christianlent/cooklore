@@ -28,7 +28,7 @@ ingredients:
   - ingredient: shrimp
     quantity: 2
     unit: pound
-    preparation: peeled cleaned
+    preparation: peeled, cleaned
   - ingredient: oregano
     quantity: 1
     unit: teaspoon

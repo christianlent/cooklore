@@ -54,7 +54,7 @@ ingredients:
   - ingredient: walnuts
     quantity: 1
     unit: cup
-    preparation: chopped optional
+    preparation: chopped (optional)
 directions:
   - In a large bowl, mix butter, sugar, eggs, banana and vanilla.
   - Add bran and let stand 10 minutes.

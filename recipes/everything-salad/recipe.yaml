@@ -30,7 +30,7 @@ ingredients:
     quantityRange:
       min: 2
       max: 3
-    unit: and
+    unit: carrot
     preparation: peeled and sliced
   - ingredient: mushrooms
     quantity: 16

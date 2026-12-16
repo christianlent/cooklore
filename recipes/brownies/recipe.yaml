@@ -19,7 +19,7 @@ ingredients:
     quantity: 0.25
     unit: cup
   - ingredient: nuts
-    preparation: chopped optional
+    preparation: chopped (optional)
 directions:
   - Mix egg, water and cake mix (batter will be very thick).
   - Press the batter into a greased 9x13x2-inch pan.

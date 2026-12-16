@@ -43,8 +43,8 @@ ingredients:
     unit: teaspoon
   - ingredient: green-bell-pepper
     quantity: 2
-    unit: strip
-    preparation: sliced
+    unit: pepper
+    preparation: sliced in strips
   - ingredient: flour
     preparation: for dredging
   - ingredient: salt

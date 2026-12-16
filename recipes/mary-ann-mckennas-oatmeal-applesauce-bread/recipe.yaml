@@ -43,7 +43,7 @@ ingredients:
   - ingredient: apple
     quantity: 1
     unit: cup
-    preparation: peeled chopped
+    preparation: peeled, chopped
 directions:
   - Have all ingredients at room temperature.
   - Place all the ingredients in the machine, program for White Bread, and press start.

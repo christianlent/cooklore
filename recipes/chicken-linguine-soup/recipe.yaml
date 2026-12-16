@@ -13,11 +13,11 @@ ingredients:
   - ingredient: chicken
     quantity: 2.5
     unit: cup
-    preparation: cooked chopped
+    preparation: cooked, chopped
   - ingredient: carrot
     quantity: 2
-    unit: bia
-    preparation: cut thin
+    unit: carrot
+    preparation: cut thin on the bias
   - ingredient: sherry
     quantity: 2
     unit: tablespoon

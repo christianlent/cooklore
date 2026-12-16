@@ -24,7 +24,6 @@ ingredients:
     quantity: 3
     unit: egg
   - ingredient: nutmeg
-    unit: to taste
     preparation: to taste
   - ingredient: salt
   - ingredient: pepper
