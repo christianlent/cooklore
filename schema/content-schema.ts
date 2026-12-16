@@ -135,10 +135,9 @@ export const IngredientSchema = z
 		 * The casual name used in recipe text, singular where that makes sense:
 		 * "olive oil", "egg". Display text pluralizes it as needed.
 		 *
-		 * LEGACY: names came over verbatim from parsed recipe lines, so the list
-		 * has near-duplicates ("egg"/"eggs", "onion"/"onions"), entries that
-		 * aren't single foods ("salt and pepper"), and odd fragments. Merge and
-		 * rename them (updating the recipes that refer to them).
+		 * One food per ingredient, named plainly; size, preparation and brand
+		 * belong on the recipe line. Keep a brand only where the recipe depends
+		 * on it (Bisquick, Velveeta).
 		 */
 		name: NonEmpty,
 		/**
@@ -146,10 +145,10 @@ export const IngredientSchema = z
 		 * a key of reference/usda-foods.json. The comment after it in the YAML file
 		 * names the food, for reviewers; it's informational only.
 		 *
-		 * LEGACY: optional only because some migrated names have no confident
-		 * match. New ingredients must have one, or `noNutrition`. Some existing matches are also simply wrong ("red food
-		 * coloring" -> sour cherries, "tomato soup" -> grape tomatoes); no check
-		 * can catch those, they need a human or a careful agent.
+		 * LEGACY: optional only because a few migrated ingredients have no USDA
+		 * food close enough (mirin, Old Bay). New ingredients must have one, or
+		 * `noNutrition`. No check can tell a wrong match from a right one: read
+		 * the description `bun run format` writes after the id.
 		 */
 		fdcId: z.number().int().positive().optional(),
 		/**
@@ -197,10 +196,10 @@ export const RecipeIngredientSchema = z
 		 * The measuring word ("cup", "tablespoon", "pound"), or, for things
 		 * counted whole, the thing itself ("egg", "large onion").
 		 *
-		 * LEGACY: free text. The migrated recipes use ~110 distinct values,
-		 * some of them parser debris ("and", "leave", "small oil", "thick",
-		 * "to taste"). This should become a fixed list of units the nutrition
-		 * math can convert to grams.
+		 * LEGACY: free text (about 70 values, no parser debris left). It should
+		 * become a fixed list of units the nutrition math can convert to grams.
+		 * "To taste" is not a unit: leave out quantity and unit and put it in
+		 * `preparation`.
 		 */
 		unit: NonEmpty.optional(),
 		/** Container info kept alongside a total, e.g. "1 can" for "10 3/4 ounces (1 can)". */
@@ -211,11 +210,10 @@ export const RecipeIngredientSchema = z
 		or: z.array(IngredientChoiceSchema).min(1).optional(),
 		/**
 		 * LEGACY: the line exactly as the old cookbook printed it, shown instead
-		 * of the generated text. Present on ~500 migrated lines whose structured
-		 * fields don't fully capture the original wording (unparsed amounts,
-		 * "plus 1 teaspoon", "if desired", "or more to taste", ...). Fix the
-		 * structured fields until the generated text says what this does, then
-		 * delete it. New lines may not have it.
+		 * of the generated text. Left on a handful of migrated lines that the
+		 * site's text generator can't yet say ("3 to 4 fresh basil leaves",
+		 * "15 cubes mozzarella cheese", "1 rack of baby spareribs"). Delete it
+		 * once it can. New lines may not have it.
 		 */
 		text: NonEmpty.optional(),
 	})
@@ -241,9 +239,8 @@ export const SectionSchema = z
  * recipe's slug (its URL: /recipes/<slug>), and the folder also holds its
  * photo.
  *
- * Text fields: LEGACY: four characters in three recipes' text were lost in an
- * earlier migration and show as "\uFFFD" (�), mostly degree signs ("500�
- * oven"). Line breaks are "\n" only; "\r" is an error.
+ * Text fields: line breaks are "\n" only; "\r" is an error, and so is
+ * "\uFFFD" (�), a character lost in an earlier migration.
  */
 export const RecipeSchema = z
 	.object({
@@ -276,18 +273,12 @@ export const RecipeSchema = z
 		image: z.string().optional(),
 		/** Where the photo came from and its license: see ImageCreditSchema. Required with `image`. */
 		imageCredit: ImageCreditSchema.optional(),
-		/**
-		 * LEGACY: may be empty. Four migrated recipes ("Perfect Roast Beef",
-		 * "Turkey in a Bag", ...) keep everything in `notes` as prose, and one
-		 * has ingredients but no directions. Split their notes into proper
-		 * lists, then require at least one of each.
-		 */
-		ingredients: z.array(z.union([RecipeIngredientSchema, SectionSchema])),
+		ingredients: z.array(z.union([RecipeIngredientSchema, SectionSchema])).min(1),
 		/**
 		 * The steps, in order, one per entry, optionally split into sections.
-		 * LEGACY: may be empty, see ingredients. Some migrated recipes also have
-		 * section headings written as steps ("To brown Sausages:"); make those
-		 * sections.
+		 * LEGACY: may be empty. Three migrated recipes lost their directions
+		 * (only the list survived); write them from the printed book, then
+		 * require at least one.
 		 */
 		directions: z.array(z.union([NonEmpty, SectionSchema])),
 		/** Tips, variations, history. Paragraphs separated by blank lines. */

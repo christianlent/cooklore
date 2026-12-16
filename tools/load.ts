@@ -218,13 +218,11 @@ export function loadContent(root = CONTENT_ROOT): LoadedContent {
 			else error(join(dir, file), "unexpected file in the recipe folder");
 		}
 
-		if (recipe.ingredients.length === 0)
-			legacy(path, "no ingredients (the recipe is all in notes?)");
 		if (recipe.directions.length === 0)
 			legacy(path, "no directions (the recipe is all in notes?)");
 		const raw = readFileSync(path, "utf8");
 		if (raw.includes("\uFFFD"))
-			legacy(path, "contains �, a character lost in migration (probably °)");
+			error(path, "contains �, a character lost in an earlier migration (often °)");
 		if (raw.includes("\\r") || raw.includes("\r"))
 			error(path, "contains \\r: use plain \\n line breaks");
 		if (recipe.servings === 1)
