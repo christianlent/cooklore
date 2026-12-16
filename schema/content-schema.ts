@@ -146,16 +146,25 @@ export const IngredientSchema = z
 		 * a key of reference/usda-foods.json. The comment after it in the YAML file
 		 * names the food, for reviewers; it's informational only.
 		 *
-		 * LEGACY: optional only because 120 migrated names had no confident
-		 * match. New ingredients must have one (or, once the schema grows it, an
-		 * explicit "no nutrition" marker for things like water or food
-		 * coloring). Some existing matches are also simply wrong ("red food
+		 * LEGACY: optional only because some migrated names have no confident
+		 * match. New ingredients must have one, or `noNutrition`. Some existing matches are also simply wrong ("red food
 		 * coloring" -> sour cherries, "tomato soup" -> grape tomatoes); no check
 		 * can catch those, they need a human or a careful agent.
 		 */
 		fdcId: z.number().int().positive().optional(),
+		/**
+		 * True for things that are in a recipe but add no nutrition worth
+		 * counting (water, food coloring, anise oil by the drop) or aren't food
+		 * at all: an explicit "no nutrition" instead of an fdcId, so they don't
+		 * count as missing matches.
+		 */
+		noNutrition: z.literal(true).optional(),
 	})
-	.strict();
+	.strict()
+	.refine((entry) => !(entry.fdcId !== undefined && entry.noNutrition), {
+		message: "give fdcId or noNutrition, not both",
+		path: ["noNutrition"],
+	});
 
 const QuantityRangeSchema = z
 	.object({ min: z.number().positive(), max: z.number().positive() })

@@ -27,7 +27,7 @@ const KEY_ORDER = {
 	],
 	theme: ["accentColor", "tileImage"],
 	essay: ["heading", "body"],
-	ingredient: ["name", "fdcId"],
+	ingredient: ["name", "fdcId", "noNutrition"],
 	recipe: [
 		"id",
 		"title",

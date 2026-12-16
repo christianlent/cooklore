@@ -159,7 +159,9 @@ export function loadContent(root = CONTENT_ROOT): LoadedContent {
 		);
 		if (!entry) continue;
 		ingredients.set(id, entry);
-		if (entry.fdcId === undefined) {
+		if (entry.noNutrition) {
+			// Deliberately without nutrition: nothing to check.
+		} else if (entry.fdcId === undefined) {
 			legacy(path, "no fdcId: this ingredient has no nutrition data");
 		} else {
 			const food = foods[entry.fdcId];
