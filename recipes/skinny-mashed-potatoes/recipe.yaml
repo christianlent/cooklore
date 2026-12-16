@@ -12,15 +12,16 @@ imageCredit:
 ingredients:
   - ingredient: potato
     quantity: 5
-    unit: large about
-    preparation: cut
-    text: 5 large potatoes cut into 1" pieces (about 7 1/2 cups)
+    unit: large potato
+    preparation: cut into 1" pieces (about 7 1/2 cups)
   - ingredient: chicken-broth
     quantity: 28
     unit: ounce
     quantityNote: 2 cans
   - ingredient: pepper
-    text: generous dash pepper
+    quantity: 1
+    unit: dash
+    preparation: generous
 directions:
   - In medium saucepan place potatoes and broth.
   - Over high heat, heat to a boil.

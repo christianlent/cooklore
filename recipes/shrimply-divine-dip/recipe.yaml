@@ -23,10 +23,10 @@ ingredients:
     unit: teaspoon
   - ingredient: italian-salad-dressing-mix
     quantity: 1
-    unit: package
+    unit: packet
   - ingredient: shrimp
     quantity: 0.5
-    unit: shrimp
+    unit: cup
     preparation: finely chopped
 directions:
   - Blend cream cheese with remainder of ingredients.

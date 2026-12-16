@@ -13,8 +13,7 @@ ingredients:
     quantity: 12
     unit: ounce
     quantityNote: 2 cans
-    preparation: drained rinsed
-    text: 2 6 oz. cans shrimp tiny, drained and rinsed
+    preparation: tiny, drained and rinsed
   - ingredient: lemon-juice
     quantity: 1
     unit: tablespoon
@@ -34,7 +33,8 @@ ingredients:
     quantity: 0.3333333333333333
     unit: cup
   - ingredient: salt
-    unit: to taste
-    text: salt and pepper to taste
+    preparation: to taste
+  - ingredient: pepper
+    preparation: to taste
 directions:
   - Toss together all ingredients and refrigerate until chilled.

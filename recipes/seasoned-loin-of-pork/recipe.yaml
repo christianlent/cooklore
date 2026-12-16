@@ -25,8 +25,7 @@ ingredients:
   - ingredient: ginger
     quantity: 2
     unit: tablespoon
-    preparation: fresh chopped
-    text: 2 tablespoons fresh ginger chopped, or 2 teaspoons ground ginger
+    preparation: fresh, chopped (or 2 teaspoons ground ginger)
   - ingredient: pork-loin
     quantity: 5
     unit: pound

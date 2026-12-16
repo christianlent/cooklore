@@ -20,8 +20,7 @@ ingredients:
   - ingredient: garlic
     quantity: 0.25
     unit: teaspoon
-    preparation: minced
-    text: 1/4 teaspoon garlic minced, or 6 fresh garlic cloves, minced
+    preparation: minced (or 6 fresh garlic cloves, minced)
   - ingredient: crushed-tomatoes
     quantity: 28
     unit: ounce
@@ -59,4 +58,4 @@ directions:
   - Simmer 15 minutes.
   - Add shrimp (can be frozen), bring back to a boil and cook 10 minutes more, or until shrimp is cooked (but not overcooked).
   - Serve over rice.
-notes: Low Calorie
+notes: Low calorie.

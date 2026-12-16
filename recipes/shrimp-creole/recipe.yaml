@@ -10,6 +10,7 @@ imageCredit:
   source: https://pixabay.com/photos/food-noodles-pasta-bread-plate-2577772/
   license: pixabay
 ingredients:
+  - ingredient: shortening
   - ingredient: onion
     quantity: 1
     unit: cup
@@ -56,10 +57,14 @@ ingredients:
       max: 4
     unit: teaspoon
     preparation: if needed
+  - ingredient: water
+    quantity: 1
+    unit: tablespoon
+    preparation: cold
   - ingredient: rice
     quantity: 6
     unit: cup
-    preparation: cooked
+    preparation: hot cooked, for serving
 directions:
   - In skillet cook onion, celery, and garlic in shortening until tender but not brown.
   - Add tomatoes, tomato sauce, and next 5 ingredients.

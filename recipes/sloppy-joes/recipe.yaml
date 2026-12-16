@@ -36,8 +36,9 @@ ingredients:
     quantity: 0.25
     unit: teaspoon
   - ingredient: hamburger-bun
+    quantity: 4
+    unit: bun
     preparation: toasted
-    text: hamburger bun toasted
 directions:
   - Cook ground beef, onion, and green pepper in skillet until lightly browned; pour off excess fat.
   - Add catsup, water, mustard, salt and pepper.

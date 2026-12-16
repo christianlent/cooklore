@@ -19,7 +19,7 @@ ingredients:
   - ingredient: cream-cheese
     quantity: 3
     unit: ounce
-    preparation: softened, light
+    preparation: light, softened
   - ingredient: milk
     quantity: 1
     unit: cup
@@ -65,5 +65,5 @@ directions:
   - In a separate bowl (very small), mix the water and cornstarch together until perfectly smooth.
   - Then slowly whip the cornstarch into the mixture until the mixture has reached the desired thickness.
   - Fold the crab meat into your mixture.
-  - Serve over approx. 1 pound of your choice of pasta (fettuccine is preferred.
-notes: Christian's creation
+  - Serve over about 1 pound of your choice of pasta (fettuccine is preferred).
+notes: Christian's creation.
