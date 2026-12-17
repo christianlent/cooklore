@@ -1,9 +1,7 @@
 name: Caliendo Cookbook
 description: The Online Caliendo Cookbook!
 language: en
-theme:
-  accentColor: "#5F4BB6"
-  tileImage: tile.png
+theme: strands
 letterFromEditor: letter-from-the-editor
 essays:
   - italians-family-food-happiness

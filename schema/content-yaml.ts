@@ -25,7 +25,6 @@ const KEY_ORDER = {
 		"essays",
 		"categories",
 	],
-	theme: ["accentColor", "tileImage"],
 	essay: ["heading", "body"],
 	ingredient: ["name", "fdcId", "noNutrition"],
 	recipe: [
@@ -92,7 +91,6 @@ export function parseYaml(text: string): unknown {
 
 export function stringifyCookbook(config: CookbookConfig): string {
 	const value = ordered(config, KEY_ORDER.cookbook, ["essays"]);
-	value.theme = ordered(config.theme, KEY_ORDER.theme);
 	return stringify(new Document(value));
 }
 

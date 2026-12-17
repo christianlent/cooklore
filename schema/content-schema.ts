@@ -40,6 +40,13 @@ export const EssaySchema = z
 	})
 	.strict();
 
+/**
+ * The looks the site can take (cooklore.net's sites/cooklore/themes/<name>/):
+ * cookbook.yaml's `theme` picks one. A theme is only styling; every theme
+ * shows the same pages.
+ */
+export const THEMES = ["strands", "recipe-box"] as const;
+
 /** content/cookbook.yaml: the site-wide settings and front matter. */
 export const CookbookConfigSchema = z
 	.object({
@@ -47,14 +54,8 @@ export const CookbookConfigSchema = z
 		description: NonEmpty,
 		/** BCP 47 language tag of the content, e.g. "en". */
 		language: NonEmpty,
-		theme: z
-			.object({
-				/** CSS color for links, buttons, highlights. */
-				accentColor: z.string().regex(/^#[0-9a-fA-F]{6}$/),
-				/** Background tile behind the letter, a file in assets/. */
-				tileImage: z.string().optional(),
-			})
-			.strict(),
+		/** The site's look: one of THEMES. */
+		theme: z.enum(THEMES),
 		/** Slug of the essay (content/essays/<slug>.yaml) shown as the letter from the editor on the home page. */
 		letterFromEditor: Slug.optional(),
 		/** Slugs of further essays on the home page, in order. */

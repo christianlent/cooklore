@@ -6,7 +6,7 @@ ingredient display text, nutrition facts, and pages are all computed when
 the site is built, never stored here.
 
 ```
-cookbook.yaml                  the cookbook's name, theme, categories, and which essays the home page shows
+cookbook.yaml                  the cookbook's name, theme (strands or recipe-box), categories, and which essays the home page shows
 essays/<slug>.yaml             the letter from the editor and other essays: a heading and a body
 ingredients/<id>.yaml          the ingredient list: a name, and the USDA food that gives its nutrition
 recipes/<slug>/recipe.yaml     one recipe; the folder name is its web address (/recipes/<slug>)

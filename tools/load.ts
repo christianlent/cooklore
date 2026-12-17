@@ -301,11 +301,6 @@ export function loadContent(root = CONTENT_ROOT): LoadedContent {
 			if (!essays.has(slug))
 				error(configPath, `essays: no essays/${slug}.yaml`);
 		}
-		if (
-			config.theme.tileImage &&
-			!existsSync(join(root, "assets", config.theme.tileImage))
-		)
-			error(configPath, `theme.tileImage: no assets/${config.theme.tileImage}`);
 	}
 	const recipeIds = new Set(recipes.map((r) => r.recipe.id));
 	for (const { dir, recipe } of recipes) {
