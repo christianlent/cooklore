@@ -1,5 +1,6 @@
 id: a776ab1b-6087-4725-9bd8-3b80de129ddb
 title: Sea-fredo Sauce
+author: Christian
 categories:
   - Pasta, Sauces, Rice, and Grains
 servings: 4
@@ -30,7 +31,7 @@ ingredients:
     quantity: 4
     unit: clove
     preparation: minced
-  - ingredient: onion
+  - ingredient: onion-flakes
     quantity: 2
     unit: teaspoon
     preparation: dried minced
@@ -57,6 +58,10 @@ ingredients:
     unit: ounce
     quantityNote: 1 package
     preparation: shredded
+  - ingredient: fettuccine
+    quantity: 1
+    unit: pound
+    preparation: cooked, for serving
 directions:
   - In a large saucepan, saute garlic and onion in olive oil and margarine.
   - When garlic and onion are slightly brown, melt the cream cheese into the saucepan.
