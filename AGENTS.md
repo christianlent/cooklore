@@ -44,17 +44,17 @@ schema lets them through with allowances, each tagged `LEGACY` in
 `bun run check --list` names each one. As uses are cleaned up, delete the
 allowance from the schema and from this list.
 
-Counts as of 2026-12-16 (`bun run check`: 0 errors, 108 LEGACY uses):
+Counts as of 2026-12-16 (`bun run check`: 0 errors, 105 LEGACY uses):
 
 - `servings: 1` means "unknown" for migrated recipes (82), and the site
   shows it that way (nutrition for the whole recipe only). Most print no
   yield at all; `REVIEW-QUEUE.md` says what to look for.
-- Ingredients with no `fdcId`: 15, all with no USDA food close enough
+- Ingredients with no `fdcId`: 12, all with no USDA food close enough
   (mirin, powdered dashi, Old Bay, Italian seasoning, five-spice powder,
   Beau Monde, MSG, Gravy Master, Kitchen Bouquet, angel food cake mix,
-  two salad dressing mixes, giardiniera, meatballs, turkey carcass).
-  Things with no nutrition worth counting (water, food coloring, anise
-  oil, butter flavoring) are marked `noNutrition: true` instead.
+  two salad dressing mixes). Things with no nutrition worth counting
+  (water, food coloring, anise oil, butter flavoring, a turkey carcass
+  for broth) are marked `noNutrition: true` instead.
 - `text` on an ingredient line (8): kept only where the site's text
   generator can't say the line yet (see "Site limitations" below).
 - Empty `directions` (3): chicken-and-broccoli,
@@ -105,7 +105,7 @@ walnuts; prosciutto uses roasted ham; meat drippings use lard; marinated
 artichoke hearts and canned artichoke hearts use boiled artichoke;
 scungilli uses whelk; Bisquick uses biscuit dry mix; "oil" and "cooking
 oil" use soybean oil; almond liqueur and anisette use coffee liqueur;
-sprinkles use hard candy; a beef roast uses rib roast. Whole birds use
+sprinkles use hard candy; giardiniera uses sour pickles; a beef roast uses rib roast. Whole birds use
 meat-and-skin, which counts the bones as meat, so "1 chicken, 2 1/2 to 3
 pounds" overstates it by about a third.
 
@@ -114,14 +114,6 @@ pounds" overstates it by about a third.
 The site (`../gg-agg`, not this repo) still gets these wrong. Fix them
 there, then simplify the content here.
 
-- **Spoon measures fall back to water density.** `toGrams` in
-  `sites/cooklore/scripts/lib/nutrition.ts` takes a USDA volume portion
-  only when its `unitName` is exactly `cup`, `teaspoon` or `tablespoon`
-  (`VOLUME_UNIT_CODES[p.unitName]`), but USDA writes "tsp", "tbsp",
-  "tsp, ground", "cup chopped". So 287 lines use water density even when
-  the food has the right portion: parsley 38, pepper 34, oregano 20,
-  baking powder 20, cinnamon 14, yeast 12, baking soda 12, paprika 11,
-  basil 11. Normalizing the portion's first word would fix most of them.
 - **A line with no quantity or unit shows only the ingredient's name**:
   its `preparation` and `or` are dropped ("olive oil" for "olive oil, for
   frying"; "Monterey Jack cheese" for "Monterey Jack or cheddar").
@@ -133,6 +125,12 @@ there, then simplify the content here.
   `text`.
 - **The nutrition report lists `noNutrition` ingredients as unmatched**
   (water appears 77 times).
+
+Spoon and cup measures used to fall back to water's density for most
+foods, because the site didn't read USDA's "tbsp" or "tsp, ground"; it
+does since 2026-12-16. About 60 lines still use water's density: wine,
+broth and other liquids, where it's right, and foods USDA gives no
+volume weight (whole-wheat flour, 8).
 
 ## Checking nutrition
 
