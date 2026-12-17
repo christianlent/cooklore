@@ -3,7 +3,7 @@ title: Christine's Sunday Sauce
 author: Christine
 categories:
   - Pasta, Sauces, Rice, and Grains
-servings: 1
+servings: 8
 image: christines-sunday-sauce.jpg
 imageCredit:
   by: Sinawa
@@ -16,6 +16,8 @@ ingredients:
     unit: clove
     preparation: minced
   - ingredient: onion
+    quantity: 1
+    unit: onion
     preparation: minced
   - ingredient: fresh-cayenne-pepper
     quantityRange:
