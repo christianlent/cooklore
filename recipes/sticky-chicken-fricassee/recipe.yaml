@@ -23,13 +23,13 @@ ingredients:
     unit: onion
     preparation: sliced
   - ingredient: garlic-powder
-    preparation: to taste
+    amount: to taste
   - ingredient: oregano
-    preparation: to taste
+    amount: to taste
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: oil
   - ingredient: water
   - ingredient: white-wine

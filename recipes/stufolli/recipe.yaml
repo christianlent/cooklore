@@ -20,11 +20,13 @@ ingredients:
     quantity: 2
     unit: teaspoon
   - ingredient: flour
+    amount: as needed
     preparation: sifted, enough to make a soft, pliable dough
   - ingredient: salt
     quantity: 0.25
     unit: teaspoon
   - ingredient: oil
+    amount: as needed
     preparation: for deep frying
   - section: For the coating
   - ingredient: honey
@@ -34,6 +36,7 @@ ingredients:
     quantity: 0.5
     unit: cup
   - ingredient: butter
+    amount: as needed
     preparation: for greasing the plates and gloves
   - ingredient: sprinkles
     preparation: colored confetti

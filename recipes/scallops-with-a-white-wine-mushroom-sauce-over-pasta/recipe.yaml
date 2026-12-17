@@ -51,10 +51,11 @@ ingredients:
     quantityNote: 2 cans
     preparation: sliced and drained (or 1 pound fresh mushrooms)
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: linguine
+    amount: as needed
     preparation: or other pasta, cooked, for serving
 directions:
   - Melt butter in large pan or pot.

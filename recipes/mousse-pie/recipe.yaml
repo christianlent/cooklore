@@ -25,6 +25,7 @@ ingredients:
     quantity: 4
     unit: ounce
   - ingredient: whipped-topping
+    amount: as needed
     preparation: for serving
 directions:
   - Mix pudding mix with milk.

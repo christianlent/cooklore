@@ -25,9 +25,9 @@ ingredients:
     unit: large onion
     preparation: thinly sliced
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: flour
     quantity: 1
     unit: tablespoon

@@ -42,9 +42,9 @@ ingredients:
     unit: teaspoon
     preparation: dried
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: parmesan-cheese
     quantity: 0.3333333333333333
     unit: cup

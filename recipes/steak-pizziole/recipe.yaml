@@ -48,9 +48,9 @@ ingredients:
     quantity: 2
     unit: cube
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - Saute onions, garlic and peppers in olive oil.
   - Add tomato paste, wine, water, and bouillon cubes.

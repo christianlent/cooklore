@@ -18,10 +18,12 @@ ingredients:
   - ingredient: garlic-powder
   - ingredient: salt
   - ingredient: romano-cheese
-    preparation: grated, a handful
+    amount: handful
+    preparation: grated
   - ingredient: parsley
     preparation: fresh, chopped (optional)
   - ingredient: olive-oil
+    amount: as needed
     preparation: for frying
   - ingredient: mozzarella-cheese
   - section: For the tomato sauce

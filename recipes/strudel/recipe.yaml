@@ -31,6 +31,7 @@ ingredients:
     unit: pound
     preparation: melted (1/2 pound for the strudel)
   - ingredient: powdered-sugar
+    amount: as needed
     preparation: for dusting
 directions:
   - Mix together the pie filling, walnuts, and the raisins soaked in brandy.

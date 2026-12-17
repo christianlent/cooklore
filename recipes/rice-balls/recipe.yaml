@@ -26,18 +26,23 @@ ingredients:
     unit: egg
     preparation: slightly beaten
   - ingredient: parsley
-    preparation: chopped (some)
+    amount: a little
+    preparation: chopped
   - ingredient: salt
-    preparation: to taste (a piacere)
+    amount: to taste
+    preparation: (a piacere)
   - ingredient: pepper
-    preparation: to taste (a piacere)
+    amount: to taste
+    preparation: (a piacere)
   - ingredient: mozzarella-cheese
     quantity: 15
     unit: cube
     text: 15 cubes mozzarella cheese
   - ingredient: bread-crumbs
+    amount: as needed
     preparation: for rolling
   - ingredient: oil
+    amount: as needed
     preparation: for frying
 directions:
   - Boil rice, strain, and while still hot add butter or margarine, cheese, parsley, and salt and pepper.

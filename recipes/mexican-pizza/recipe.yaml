@@ -20,6 +20,7 @@ ingredients:
     quantityNote: 1 can
     preparation: warmed
   - ingredient: corn-tortilla
+    amount: as needed
     preparation: for frying
   - ingredient: monterey-jack-cheese
     or:

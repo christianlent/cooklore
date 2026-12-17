@@ -29,7 +29,7 @@ ingredients:
     or:
       - ingredient: oil
   - ingredient: anise-seeds
-    preparation: to taste
+    amount: to taste
   - ingredient: vanilla
     quantity: 1
     unit: teaspoon

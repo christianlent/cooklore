@@ -16,9 +16,9 @@ ingredients:
     unit: pound
     preparation: rib end, back bone removed
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: caraway-seeds
     quantity: 1
     unit: teaspoon

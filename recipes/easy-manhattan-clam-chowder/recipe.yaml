@@ -31,13 +31,13 @@ ingredients:
     unit: ounce
     quantityNote: 1 can
   - ingredient: thyme
-    preparation: to taste
+    amount: to taste
     or:
       - ingredient: oregano
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - Cook everything together (except clams) in clam juice and enough water needed to cover.
   - After vegetables have cooked, add clams and only heat through or the clams will become tough if overcooked.

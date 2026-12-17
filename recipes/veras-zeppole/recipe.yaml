@@ -29,8 +29,10 @@ ingredients:
     unit: cup
     preparation: warm
   - ingredient: oil
+    amount: as needed
     preparation: for frying
   - ingredient: confectioners-sugar
+    amount: as needed
     preparation: for dusting
 directions:
   - Mix all the ingredients together.

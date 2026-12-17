@@ -28,6 +28,7 @@ ingredients:
     unit: cup
     preparation: plus more for coating
   - ingredient: oil
+    amount: as needed
     preparation: for frying
 directions:
   - Heat frypan with cooking oil nice and hot.

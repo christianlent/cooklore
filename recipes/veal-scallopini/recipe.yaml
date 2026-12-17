@@ -41,6 +41,7 @@ ingredients:
     unit: tablespoon
     preparation: finely chopped
   - ingredient: vegetable-oil
+    amount: as needed
     preparation: for brushing the pan
 directions:
   - Place a large skillet over moderate heat.

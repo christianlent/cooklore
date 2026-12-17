@@ -29,9 +29,9 @@ ingredients:
     quantity: 0.5
     unit: cup
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: white-pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - Place chunks of turkey in food processor.
   - Process until coarsely chopped.

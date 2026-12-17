@@ -49,6 +49,7 @@ ingredients:
     quantity: 0.5
     unit: teaspoon
   - ingredient: confectioners-sugar
+    amount: as needed
     preparation: for rolling
 directions:
   - Cut the butter into the flour and baking powder with a knife until the size of peas.

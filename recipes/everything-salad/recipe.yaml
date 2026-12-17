@@ -81,11 +81,11 @@ ingredients:
     unit: jar
     preparation: liquid saved
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: garlic-powder
-    preparation: to taste
+    amount: to taste
 directions:
   - Place all of the above ingredients in a very large (36 cup food saver or larger) container that has a good fitting lid.
   - Toss together until well mixed.

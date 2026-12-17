@@ -22,7 +22,8 @@ ingredients:
     unit: pound
     preparation: chopped or cut in small pieces
   - ingredient: parsley
-    preparation: chopped, to taste (a piacere o quanto basta)
+    amount: to taste
+    preparation: chopped (a piacere o quanto basta)
   - ingredient: mozzarella-cheese
     quantity: 0.5
     unit: cup
@@ -32,7 +33,8 @@ ingredients:
     unit: cup
     preparation: chopped or cut into small pieces
   - ingredient: parmesan-cheese
-    preparation: grated, to taste (a piacere)
+    amount: to taste
+    preparation: grated (a piacere)
 directions:
   - Place cooked pasta in large bowl.
   - Add eggs that have been beaten until foamy.

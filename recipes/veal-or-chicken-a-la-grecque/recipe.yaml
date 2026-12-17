@@ -17,6 +17,7 @@ ingredients:
     or:
       - ingredient: chicken
   - ingredient: flour
+    amount: as needed
     preparation: for dredging the meat
   - ingredient: oil
     quantity: 2

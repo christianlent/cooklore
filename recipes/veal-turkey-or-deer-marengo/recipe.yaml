@@ -50,8 +50,10 @@ ingredients:
     quantity: 0.25
     unit: teaspoon
   - ingredient: cornstarch
+    amount: as needed
     preparation: to thicken, if needed
   - ingredient: rice
+    amount: as needed
     preparation: cooked, for serving
 directions:
   - Spray the pressure cooker with cooking spray, heat and add oil.

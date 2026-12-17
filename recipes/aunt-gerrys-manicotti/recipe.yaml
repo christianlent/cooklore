@@ -48,9 +48,9 @@ ingredients:
     unit: egg
     preparation: slightly beaten
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - section: Crepes
   - In a large mixer blend eggs, salt and water until foamy.

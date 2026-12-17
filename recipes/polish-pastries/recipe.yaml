@@ -51,6 +51,7 @@ ingredients:
     quantity: 1
     unit: teaspoon
   - ingredient: confectioners-sugar
+    amount: as needed
     preparation: for rolling
 directions:
   - Sift together the flour and salt in a large bowl. Cut in butter until particles are the size of small peas.

@@ -29,8 +29,10 @@ ingredients:
     quantity: 1
     unit: pinch
   - ingredient: jam
+    amount: as needed
     preparation: for serving
   - ingredient: maple-syrup
+    amount: as needed
     preparation: for serving
 directions:
   - Mix all ingredients together in a bowl until most of the lumps are gone.

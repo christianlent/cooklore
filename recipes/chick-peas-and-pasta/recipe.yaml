@@ -41,6 +41,7 @@ ingredients:
       - ingredient: small-pasta
         preparation: uncooked
   - ingredient: parmesan-cheese
+    amount: as needed
     preparation: for sprinkling
 directions:
   - Chop together the garlic, parsley, and rosemary.

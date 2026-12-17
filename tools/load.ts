@@ -26,6 +26,11 @@ import {
 	type RecipeSource,
 	SLUG_PATTERN,
 } from "../schema/content-schema";
+import {
+	IMPORTANT_CALORIES,
+	isOptional,
+	typicalCalories,
+} from "../schema/amounts";
 import { CREDITS_FILE, renderCredits } from "./credits";
 import {
 	parseYaml,
@@ -67,6 +72,7 @@ export interface UsdaFood {
 	source: "sr-legacy" | "foundation";
 	description: string;
 	nutrients: Record<string, number | undefined>;
+	portions?: { unitName: string; amount: number; gramWeight: number }[];
 }
 
 let usdaFoods: Record<string, UsdaFood> | undefined;
@@ -257,6 +263,22 @@ export function loadContent(root = CONTENT_ROOT): LoadedContent {
 			}
 			if (line.text !== undefined)
 				legacy(path, `${where}: verbatim text override "${line.text}"`);
+			const entry = ingredients.get(line.ingredient);
+			const food = entry?.fdcId !== undefined ? foods[entry.fdcId] : undefined;
+			if (
+				food &&
+				line.quantity === undefined &&
+				line.quantityRange === undefined &&
+				line.amount === undefined &&
+				!isOptional(line.preparation)
+			) {
+				const calories = typicalCalories(food);
+				if (calories >= IMPORTANT_CALORIES)
+					legacy(
+						path,
+						`${where}: no amount for "${entry?.name}, about ${Math.round(calories / 10) * 10} calories in a typical amount": give a quantity, or an amount (to taste, a little...) if it's only a little`,
+					);
+			}
 		});
 
 		recipe.directions.forEach((step, index) => {

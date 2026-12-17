@@ -46,6 +46,7 @@ ingredients:
     unit: sparerib
     text: 1 rack of baby spareribs
   - ingredient: honey
+    amount: as needed
     preparation: for glazing
 directions:
   - Put all ingredients except ribs in blender.

@@ -27,11 +27,12 @@ ingredients:
     quantity: 0.5
     unit: teaspoon
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: pancake-mix
     quantity: 0.25
     unit: cup
   - ingredient: oil
+    amount: as needed
     preparation: for frying
 directions:
   - In a small bowl, beat egg with fork until blended.

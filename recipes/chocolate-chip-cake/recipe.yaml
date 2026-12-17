@@ -29,6 +29,7 @@ ingredients:
     quantity: 6
     unit: ounce
   - ingredient: confectioners-sugar
+    amount: as needed
     preparation: for dusting
 directions:
   - Blend first five ingredients together.

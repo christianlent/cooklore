@@ -15,9 +15,9 @@ ingredients:
     unit: pound
     quantityNote: 2 bunches
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: olive-oil
     quantity: 2
     unit: tablespoon

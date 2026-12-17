@@ -27,7 +27,8 @@ ingredients:
     unit: head
     preparation: (small) cut into bite-size pieces
   - ingredient: black-pepper
-    preparation: freshly ground, to taste
+    amount: to taste
+    preparation: freshly ground
   - ingredient: oregano
     quantity: 0.5
     unit: teaspoon

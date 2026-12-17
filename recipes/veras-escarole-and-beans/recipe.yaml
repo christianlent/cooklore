@@ -19,14 +19,15 @@ ingredients:
     quantityNote: 1 can
     preparation: (cannellini or any type you like best)
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: chicken-broth
     quantity: 1
     unit: cup
     preparation: or stock (or water)
   - ingredient: parmesan-cheese
+    amount: as needed
     preparation: for sprinkling
 directions:
   - Saute escarole in the oil, with 1 cup of water or defatted chicken stock (canned chicken broth can be used - place the can in the fridge, let chill, open and skim off the top).

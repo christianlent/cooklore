@@ -45,6 +45,7 @@ ingredients:
     quantity: 0.5
     unit: cup
   - ingredient: sugar
+    amount: as needed
     preparation: for sprinkling (1/4 teaspoon per muffin)
 directions:
   - Sift together flour, baking powder, salt, sugar, cinnamon, and nutmeg.

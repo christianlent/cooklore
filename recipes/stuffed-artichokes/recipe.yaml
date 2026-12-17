@@ -34,9 +34,9 @@ ingredients:
     quantity: 4
     unit: tablespoon
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: olive-oil
     quantity: 0.25
     unit: cup

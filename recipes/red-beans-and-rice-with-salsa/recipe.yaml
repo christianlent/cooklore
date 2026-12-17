@@ -51,8 +51,10 @@ ingredients:
     quantity: 1
     unit: cup
   - ingredient: rice
+    amount: as needed
     preparation: cooked, for serving (or fat-free soft tortillas)
   - ingredient: salsa
+    amount: as needed
     preparation: for topping
 directions:
   - Drain beans in colander (do not rinse).

@@ -28,11 +28,11 @@ ingredients:
     quantity: 1
     unit: tablespoon
   - ingredient: garlic-powder
-    preparation: to taste
+    amount: to taste
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - Preheat oven to 350°.
   - Spray casserole dish with cooking spray.

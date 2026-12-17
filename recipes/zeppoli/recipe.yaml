@@ -16,8 +16,10 @@ ingredients:
     preparation: about 1 heaping tablespoon per cup of flour
   - ingredient: salt
   - ingredient: vegetable-oil
+    amount: as needed
     preparation: for deep frying
   - ingredient: powdered-sugar
+    amount: as needed
     preparation: for sprinkling
 directions:
   - Mix flour, baking powder, and salt.

@@ -36,6 +36,7 @@ ingredients:
     quantityNote: 1 can
     preparation: drained
   - ingredient: wondra-flour
+    amount: as needed
     preparation: to thicken, if needed
   - ingredient: bread-crumbs
     quantity: 0.25

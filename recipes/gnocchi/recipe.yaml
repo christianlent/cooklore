@@ -24,6 +24,7 @@ ingredients:
     quantity: 2
     unit: egg
   - ingredient: water
+    amount: as needed
     preparation: hot, enough to make a pliable dough
 directions:
   - Mix potato flakes, flour, salt and eggs; add hot water, enough to make a pliable dough.

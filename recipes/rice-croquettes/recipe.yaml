@@ -30,9 +30,9 @@ ingredients:
     quantity: 2
     unit: large egg
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: mozzarella-cheese
     quantity: 1
     unit: pound
@@ -45,10 +45,12 @@ ingredients:
     quantity: 2
     unit: tablespoon
   - ingredient: italian-bread-crumbs
+    amount: as needed
     preparation: for coating
   - ingredient: salt
-    preparation: a pinch
+    amount: pinch
   - ingredient: oil
+    amount: as needed
     preparation: for deep frying
 directions:
   - Cook rice 15 minutes (or according to package directions).

@@ -41,7 +41,7 @@ ingredients:
     quantity: 1
     unit: teaspoon
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - Sprinkle cheese in pie shell sprayed with Pam.
   - In blender, mix eggs, milk, onion, salt and pepper. Puree.

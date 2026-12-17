@@ -57,10 +57,11 @@ ingredients:
     quantityNote: 1 can
     preparation: liquid reserved
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: wondra-flour
+    amount: as needed
     preparation: for sprinkling
 directions:
   - section: Pressure cooker method

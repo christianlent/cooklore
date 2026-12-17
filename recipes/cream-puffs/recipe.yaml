@@ -38,11 +38,12 @@ ingredients:
     quantity: 3
     unit: tablespoon
   - ingredient: cinnamon
-    preparation: to taste
+    amount: to taste
   - ingredient: heavy-cream
     quantity: 2
     unit: pint
   - ingredient: powdered-sugar
+    amount: as needed
     preparation: for sprinkling
 directions:
   - In a saucepan on low flame, combine water, butter, flour and baking powder.

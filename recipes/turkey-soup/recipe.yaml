@@ -34,7 +34,8 @@ ingredients:
     unit: bunch
     preparation: minced fine
   - ingredient: salt
-    preparation: to taste (but put some salt in at the beginning of cooking)
+    amount: to taste
+    preparation: (but put some salt in at the beginning of cooking)
 directions:
   - Place turkey carcass, neck, giblets and stock in a large pot.
 notes: It makes an extra good soup if you have stock as well.  Stock is what is left in the roasting pan, cooled, and fat removed after congealing.  It's also good to add any chicken stock you've saved from other cooking.

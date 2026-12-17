@@ -26,8 +26,10 @@ ingredients:
   - ingredient: water
     preparation: added until moist
   - ingredient: oil
+    amount: as needed
     preparation: for frying (3 quarts)
   - ingredient: confectioners-sugar
+    amount: as needed
     preparation: for sprinkling
 directions:
   - Mix ingredients together.

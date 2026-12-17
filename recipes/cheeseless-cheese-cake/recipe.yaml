@@ -38,6 +38,7 @@ ingredients:
     quantity: 0.5
     unit: teaspoon
   - ingredient: cinnamon
+    amount: as needed
     preparation: for sprinkling
 directions:
   - Dissolve gelatin in boiling water. Stir 1-2 minutes.

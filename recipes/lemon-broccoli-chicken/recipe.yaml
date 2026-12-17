@@ -30,9 +30,9 @@ ingredients:
     quantity: 1
     unit: tablespoon
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - In pan place 1 tablespoon of oil.
   - Sprinkle garlic and allow to turn golden.

@@ -12,7 +12,7 @@ imageCredit:
   license: pixabay
 ingredients:
   - ingredient: oil
-    preparation: a little
+    amount: a little
   - ingredient: veal-chop
     quantity: 6
     unit: chop
@@ -33,9 +33,9 @@ ingredients:
     unit: ounce
     quantityNote: 1 can
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: dill-seeds
     quantity: 1
     unit: teaspoon

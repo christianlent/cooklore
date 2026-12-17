@@ -33,6 +33,7 @@ ingredients:
     unit: ounce
     quantityNote: 1 package
   - ingredient: powdered-sugar
+    amount: as needed
     preparation: for dusting
 directions:
   - Beat the eggs, sour cream, water and oil together in a large bowl until thoroughly mixed.

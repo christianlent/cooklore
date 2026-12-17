@@ -50,9 +50,9 @@ ingredients:
     unit: pound
     preparation: broken into 1-inch pieces
   - ingredient: chicken-broth
-    preparation: as needed
+    amount: as needed
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - In hot oil, saute onions, celery, and garlic.
   - Add to the pot carrots, lentils, tomatoes, water, and salt.

@@ -22,6 +22,7 @@ ingredients:
     quantity: 1
     unit: cup
   - ingredient: whipped-topping
+    amount: as needed
     preparation: for garnish (optional)
 directions:
   - Prepare pudding mix as directed on package, using 1 1/2 cups milk.

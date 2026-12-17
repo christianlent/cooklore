@@ -36,9 +36,9 @@ ingredients:
     unit: lemon
     preparation: sliced
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - In a pan sprayed with cooking spray, brown garlic and onions in a little oil.
   - Add tomatoes, spices, salt and pepper to taste.

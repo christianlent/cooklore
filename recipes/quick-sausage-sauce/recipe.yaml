@@ -30,11 +30,11 @@ ingredients:
     unit: jar
     preparation: large (not marinara)
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: red-pepper-flakes
-    preparation: to taste
+    amount: to taste
 directions:
   - Heat oil in pot and saute sausage.
   - Add garlic and lightly brown.

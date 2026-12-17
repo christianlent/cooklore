@@ -23,9 +23,9 @@ ingredients:
       - ingredient: water
         preparation: cold
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - Remove meat to warm place.
   - Pour drippings from pan; skim off excess fat from drippings.

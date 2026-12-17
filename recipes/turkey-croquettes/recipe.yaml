@@ -34,12 +34,14 @@ ingredients:
     unit: teaspoon
     preparation: ground
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: bread-crumbs
+    amount: as needed
     preparation: for rolling
   - ingredient: shortening
+    amount: as needed
     preparation: for frying
   - ingredient: milk
     quantity: 2

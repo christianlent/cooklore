@@ -21,9 +21,9 @@ ingredients:
     unit: teaspoon
     preparation: (or 2 teaspoons chopped garlic)
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: cayenne-pepper
     preparation: optional
     or:
@@ -34,7 +34,7 @@ ingredients:
     unit: cup
     preparation: your favorite
   - ingredient: water
-    preparation: as needed
+    amount: as needed
 directions:
   - Spray a pan generously with cooking spray, heat and add chicken pieces.
   - Sprinkle with garlic, salt and pepper.

@@ -39,9 +39,9 @@ ingredients:
     unit: onion
     preparation: sliced
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - Melt margarine or chicken fat in pan.
   - Add sliced onion and cook until transparent.

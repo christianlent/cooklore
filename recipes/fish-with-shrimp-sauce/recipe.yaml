@@ -41,9 +41,9 @@ ingredients:
     unit: tablespoon
     preparation: chopped
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - PAM a pot and saute onions.
   - Add rest of ingredients except mushrooms and shrimp.

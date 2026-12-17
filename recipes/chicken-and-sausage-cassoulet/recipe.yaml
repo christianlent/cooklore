@@ -59,9 +59,9 @@ ingredients:
     quantity: 0.5
     unit: teaspoon
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - section: In advance
   - Cook navy beans for 1 1/2 hours.

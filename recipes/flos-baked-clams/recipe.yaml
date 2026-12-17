@@ -21,11 +21,13 @@ ingredients:
     or:
       - ingredient: garlic-powder
   - ingredient: olive-oil
+    amount: as needed
     preparation: for pouring over
   - ingredient: parsley
     preparation: fresh, chopped (optional)
   - ingredient: romano-cheese
-    preparation: grated (a big handful)
+    amount: handful
+    preparation: grated
   - ingredient: salt
     preparation: optional
   - ingredient: pepper

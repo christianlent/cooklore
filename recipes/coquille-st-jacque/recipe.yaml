@@ -41,9 +41,9 @@ ingredients:
     quantity: 1
     unit: tablespoon
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - About 2 hours before cooking (or longer), marinate scallops in white wine, lemon juice, garlic, salt and pepper and refrigerate.
   - PAM a skillet well, when hot, add scallops, cream of mushroom soup with marinade.

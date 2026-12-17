@@ -38,9 +38,9 @@ ingredients:
     unit: pound
     preparation: cooked very al dente
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - Cook noodles and drain.
   - In skillet brown beef, onion and green pepper.

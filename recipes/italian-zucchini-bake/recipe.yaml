@@ -47,7 +47,8 @@ ingredients:
     unit: ounce
     quantityNote: 1 can
   - ingredient: cheese
-    preparation: grated, to taste
+    amount: to taste
+    preparation: grated
 directions:
   - Heat oven to 375°.
   - Coat an 8 inch square baking dish with vegetable oil.

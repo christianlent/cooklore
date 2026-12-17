@@ -21,12 +21,16 @@ ingredients:
     preparation: grated (not as much as in baked clams)
   - ingredient: cracker-meal
   - ingredient: olive-oil
+    amount: as needed
     preparation: to moisten the mixture
   - ingredient: lemon-juice
-    preparation: fresh, a squeeze
+    amount: a little
+    preparation: fresh
   - ingredient: paprika
+    amount: as needed
     preparation: for sprinkling
   - ingredient: lemon
+    amount: as needed
     preparation: cut in wedges, for serving
 directions:
   - Mix the crab meat, Parmesan, cracker meal, olive oil and lemon juice.

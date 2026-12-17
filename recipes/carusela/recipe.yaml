@@ -20,12 +20,13 @@ ingredients:
     preparation: per loaf of bread
   - ingredient: milk
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: mozzarella-cheese
     preparation: cut in small slices
   - ingredient: olive-oil
+    amount: as needed
     preparation: for frying
 directions:
   - Cut bread into thin slices.

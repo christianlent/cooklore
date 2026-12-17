@@ -29,10 +29,11 @@ ingredients:
     unit: pound
   - ingredient: parsley
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: chicken-broth
+    amount: as needed
     preparation: to moisten
   - ingredient: egg
     quantity: 2

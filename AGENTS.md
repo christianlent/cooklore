@@ -79,9 +79,21 @@ The 2026-12-16 QA pass applied these everywhere; keep to them.
 - A container becomes a weight with the container in `quantityNote`
   (10.75 `ounce`, note "1 can"); a size range on a count becomes a weight
   when the recipe gives one ("1 eggplant, about 2 pounds").
-- "To taste", "optional", "for frying", "for serving" go in
-  `preparation`, with no quantity or unit. Frying oil has no quantity:
-  it isn't eaten, and counting a quart of it swamps the total.
+- A line with no number gets an `amount` instead of a quantity and unit:
+  `to taste`, `pinch`, `dash`, `sprinkle`, `a little`, `handful` or
+  `as needed` (`schema/amounts.ts`). The site shows it ("a pinch of
+  nutmeg", "salt, to taste") and counts it as a small fixed amount, so
+  it never holds up a recipe's nutrition. What it's for ("for frying",
+  "for dredging") stays in `preparation`, with `amount: as needed`.
+- Anything that adds real calories needs a quantity or an `amount`.
+  `bun run check` reports a line with neither when a typical amount of
+  the food (from its USDA portions) is worth 100 calories or more, and
+  the site withholds the recipe's nutrition while such a gap could be a
+  tenth of it ("We don't show nutrition for this one yet: the recipe
+  doesn't say how much flour..."). A line that says `optional` or `if
+  desired` in `preparation` is left out of nutrition and needs neither.
+- Frying oil is `as needed`: it isn't all eaten, and counting a quart of
+  it swamps the total.
 - "Salt and pepper" is two lines. An alternative at the same amount is
   `or`; one with a different amount ("or 1/2 teaspoon dried") goes in
   `preparation` in parentheses, or in `notes`.
@@ -114,9 +126,6 @@ pounds" overstates it by about a third.
 The site (`../gg-agg`, not this repo) still gets these wrong. Fix them
 there, then simplify the content here.
 
-- **A line with no quantity or unit shows only the ingredient's name**:
-  its `preparation` and `or` are dropped ("olive oil" for "olive oil, for
-  frying"; "Monterey Jack cheese" for "Monterey Jack or cheddar").
 - **Plurals add "s" to the name's last word**: "3 bay leafs", "basils".
   Lines that need "leaves" keep their `text`.
 - **A unit of two or more words shows only its first word**, as a size

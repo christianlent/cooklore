@@ -22,9 +22,9 @@ ingredients:
       max: 3
     unit: tablespoon
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: onion
     quantity: 1
     unit: small onion
@@ -59,6 +59,7 @@ ingredients:
       max: 3
     unit: tablespoon
   - ingredient: noodles
+    amount: as needed
     preparation: cooked, for serving
   - ingredient: italian-dressing
 directions:

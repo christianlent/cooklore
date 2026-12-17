@@ -29,9 +29,9 @@ ingredients:
     unit: egg
     preparation: slightly beaten
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: cooking-oil
     quantity: 2
     unit: tablespoon

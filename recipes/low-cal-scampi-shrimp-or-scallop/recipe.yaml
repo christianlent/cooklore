@@ -32,9 +32,9 @@ ingredients:
     unit: clove
     preparation: minced (or 1/2 teaspoon dried)
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: paprika
   - ingredient: parsley
     quantity: 1

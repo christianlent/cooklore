@@ -51,6 +51,8 @@ ingredients:
       min: 3
       max: 3.5
     unit: cup
+  - ingredient: salt                        # "a pinch of salt": an amount without a number
+    amount: pinch                           # to taste, pinch, dash, sprinkle, a little, handful, as needed
 directions:
   - Beat the eggs until frothy.
   - Add the sugar and beat some more.

@@ -46,11 +46,12 @@ ingredients:
     unit: pepper
     preparation: sliced in strips
   - ingredient: flour
+    amount: as needed
     preparation: for dredging
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: rice
     quantity: 2
     unit: cup

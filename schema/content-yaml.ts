@@ -48,6 +48,7 @@ const KEY_ORDER = {
 		"ingredient",
 		"quantity",
 		"quantityRange",
+		"amount",
 		"unit",
 		"quantityNote",
 		"preparation",

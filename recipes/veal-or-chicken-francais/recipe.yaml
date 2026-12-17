@@ -16,8 +16,10 @@ ingredients:
     or:
       - ingredient: chicken-cutlets
   - ingredient: flour
+    amount: as needed
     preparation: for dredging
   - ingredient: oil
+    amount: as needed
     preparation: for frying (1 tablespoon per batch)
   - ingredient: onion
     quantity: 1
@@ -43,9 +45,9 @@ ingredients:
     or:
       - ingredient: margarine
   - ingredient: black-pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: oregano
-    preparation: to taste
+    amount: to taste
 directions:
   - Pound cutlets thin.
   - Dredge in flour.

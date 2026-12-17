@@ -57,9 +57,9 @@ ingredients:
     quantityNote: 2 cans
     preparation: sliced (or fresh mushrooms)
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - Brown veal in about 2 tablespoons olive oil, add garlic and brown.
   - Add vermouth and simmer a minute.

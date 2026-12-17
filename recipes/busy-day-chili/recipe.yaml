@@ -31,9 +31,9 @@ ingredients:
   - ingredient: onion-powder
   - ingredient: garlic-powder
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - Saute ground chuck, and drain (if time allows, you can add fresh chopped onion and garlic).
   - Mix all ingredients in crock pot.

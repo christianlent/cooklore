@@ -56,7 +56,7 @@ ingredients:
     quantity: 0.25
     unit: teaspoon
   - ingredient: red-pepper-flakes
-    preparation: to taste
+    amount: to taste
   - ingredient: linguine
     quantity: 2
     unit: pound

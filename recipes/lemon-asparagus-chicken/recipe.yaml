@@ -37,8 +37,10 @@ ingredients:
   - ingredient: noodles
     preparation: hot cooked
   - ingredient: lemon
+    amount: as needed
     preparation: cut in wedges, for garnish
   - ingredient: thyme
+    amount: as needed
     preparation: fresh, for garnish (optional)
 directions:
   - In skillet, in hot oil, cook chicken 10 minutes or until browned on both sides.

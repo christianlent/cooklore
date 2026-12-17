@@ -51,10 +51,11 @@ ingredients:
     unit: can
     preparation: large
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
   - ingredient: noodles
+    amount: as needed
     preparation: or spaetzle, for serving
 directions:
   - Saute meat (do not brown) and onion.

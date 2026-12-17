@@ -38,6 +38,7 @@ ingredients:
     quantity: 0.5
     unit: cup
   - ingredient: olive-oil
+    amount: as needed
     preparation: for frying
   - ingredient: marinara-sauce
     preparation: if desired

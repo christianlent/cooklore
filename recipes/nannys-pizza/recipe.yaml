@@ -24,9 +24,10 @@ ingredients:
       max: 3
     unit: tablespoon
   - ingredient: water
+    amount: as needed
     preparation: warm, enough to make a soft dough
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - section: For the topping
   - ingredient: pizza-sauce
     quantity: 20

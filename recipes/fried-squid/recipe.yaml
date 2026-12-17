@@ -25,6 +25,7 @@ ingredients:
     unit: cup
     preparation: seasoned, for dredging
   - ingredient: lemon
+    amount: as needed
     preparation: cut in wedges, for garnish
 directions:
   - Cut squid into 1/2-inch-wide rings.

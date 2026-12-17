@@ -14,6 +14,7 @@
  * them up and then delete the allowance from this file.
  */
 import { z } from "zod";
+import { SMALL_AMOUNT_NAMES } from "./amounts";
 
 /** Lowercase words joined by hyphens: "olive-oil", "anise-biscuits". */
 export const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -188,18 +189,25 @@ export const RecipeIngredientSchema = z
 	.object({
 		/** Id of an ingredient in ingredients/. */
 		ingredient: Slug,
-		/** The amount. Leave it out for a range (see quantityRange) or for "to taste" lines. */
+		/** The amount. Leave it out for a range (see quantityRange), or use `amount` ("to taste", "pinch"). */
 		quantity: z.number().positive().optional(),
 		/** "3 1/2 to 4 cups": both bounds. Nutrition uses the upper one. Use instead of quantity. */
 		quantityRange: QuantityRangeSchema.optional(),
+		/**
+		 * An amount without a number, instead of quantity: "to taste",
+		 * "pinch", "dash", "sprinkle", "a little", "handful", "as needed"
+		 * (schema/amounts.ts). Nutrition counts it as a small fixed amount.
+		 * Give one, or a quantity, for anything that adds real calories:
+		 * `bun run check` reports lines with neither.
+		 */
+		amount: z.enum(SMALL_AMOUNT_NAMES).optional(),
 		/**
 		 * The measuring word ("cup", "tablespoon", "pound"), or, for things
 		 * counted whole, the thing itself ("egg", "large onion").
 		 *
 		 * LEGACY: free text (about 70 values, no parser debris left). It should
 		 * become a fixed list of units the nutrition math can convert to grams.
-		 * "To taste" is not a unit: leave out quantity and unit and put it in
-		 * `preparation`.
+		 * "To taste" is not a unit: it's an `amount`.
 		 */
 		unit: NonEmpty.optional(),
 		/** Container info kept alongside a total, e.g. "1 can" for "10 3/4 ounces (1 can)". */
@@ -221,6 +229,17 @@ export const RecipeIngredientSchema = z
 	.refine(
 		(line) => line.quantity === undefined || line.quantityRange === undefined,
 		"give quantity or quantityRange, not both",
+	)
+	.refine(
+		(line) =>
+			line.amount === undefined ||
+			(line.quantity === undefined &&
+				line.quantityRange === undefined &&
+				line.unit === undefined),
+		{
+			message: "amount stands in for quantity and unit: give one or the other",
+			path: ["amount"],
+		},
 	);
 
 /**

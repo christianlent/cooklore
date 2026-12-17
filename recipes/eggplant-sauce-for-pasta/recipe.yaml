@@ -60,9 +60,9 @@ ingredients:
     unit: teaspoon
     preparation: optional
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - Using a non-stick pan combine eggplant, onion, and garlic in olive oil and wine.
   - Cook until eggplant is tender - about 1o minutes.

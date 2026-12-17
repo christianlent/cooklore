@@ -33,13 +33,13 @@ ingredients:
     quantityNote: 1 can
     preparation: canned
   - ingredient: thyme
-    preparation: to taste
+    amount: to taste
     or:
       - ingredient: oregano
   - ingredient: salt
-    preparation: to taste
+    amount: to taste
   - ingredient: pepper
-    preparation: to taste
+    amount: to taste
 directions:
   - Open clams and save juice.
   - Strain through a handkerchief to remove sand.
