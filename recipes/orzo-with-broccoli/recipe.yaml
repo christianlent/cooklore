@@ -40,10 +40,16 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - Cook orzo according to package directions.
-  - Meanwhile in medium saucepan, heat oil.
-  - Add garlic and saute 1 minute.
-  - Add broccoli and toss well.
-  - Add chicken broth, salt and pepper, cover, and cook 3 to 5 minutes or until tender - crisp.
-  - In a serving bowl toss with orzo.
+  - text: Cook orzo according to package directions.
+    uses: [ orzo ]
+  - text: Meanwhile in medium saucepan, heat oil.
+    uses: [ olive oil ]
+  - text: Add garlic and saute 1 minute.
+    uses: [ garlic ]
+  - text: Add broccoli and toss well.
+    uses: [ broccoli ]
+  - text: Add chicken broth, salt and pepper, cover, and cook 3 to 5 minutes or until tender - crisp.
+    uses: [ chicken broth, salt, pepper ]
+  - text: In a serving bowl toss with orzo.
+    uses: [ orzo ]
   - Makes 6 to 8 side dish servings.

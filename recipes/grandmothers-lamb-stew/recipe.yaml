@@ -66,11 +66,15 @@ ingredients:
     preparation: added after the stew is cooked
     food: { db: usda-fdc, id: 169961, description: "Beans, snap, green, raw" }
 directions:
-  - Spray the pressure cooker with cooking spray and add oil.
-  - Brown lamb and garlic.
-  - Add the rest of the ingredients and stir.
+  - text: Spray the pressure cooker with cooking spray and add oil.
+    uses: [ oil ]
+  - text: Brown lamb and garlic.
+    uses: [ lamb, garlic ]
+  - text: Add the rest of the ingredients and stir.
+    uses: [ oregano, onion soup mix, celery, stewed tomatoes, salt, pepper, wine, potato ]
   - Cook for 20 minutes.
-  - Bring pressure down and add beans.
+  - text: Bring pressure down and add beans.
+    uses: [ green beans ]
   - For deer meat, cook 30 minutes.
   - Let pressure come down slowly.
 notes: You can use deer meat instead of lamb.

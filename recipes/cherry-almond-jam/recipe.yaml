@@ -32,11 +32,15 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
 directions:
-  - Grind or finely chop cherries.
-  - Combine cherries, almond liqueur and lemon juice in a large sauce pot.
-  - Stir in powdered pectin.
+  - text: Grind or finely chop cherries.
+    uses: [ sweet cherries ]
+  - text: Combine cherries, almond liqueur and lemon juice in a large sauce pot.
+    uses: [ sweet cherries, almond liqueur, lemon juice ]
+  - text: Stir in powdered pectin.
+    uses: [ powdered pectin ]
   - Bring to a rolling boil.
-  - Add sugar and return to a rolling boil.
+  - text: Add sugar and return to a rolling boil.
+    uses: [ sugar ]
   - Boil hard 1 minute, stirring constantly.
   - Remove from heat.
   - Skim foam if necessary. Pour hot into hot jars, leaving 1/4" head space.

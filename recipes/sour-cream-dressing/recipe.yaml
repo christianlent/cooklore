@@ -34,6 +34,7 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
 directions:
-  - Shake well in jar or beat, but do not put in blender.
+  - text: Shake well in jar or beat, but do not put in blender.
+    uses: [ mayonnaise, buttermilk, dried parsley, celery salt, onion salt, garlic salt ]
   - May use as a chip dip or on baked potatoes or as a salad dressing.
 notes: Like Hidden Valley.

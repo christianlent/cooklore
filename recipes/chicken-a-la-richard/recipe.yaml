@@ -63,9 +63,12 @@ ingredients:
     preparation: stems and pieces
     food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
 directions:
-  - Brown chicken in skillet in the butter or margarine along with onion and garlic.
-  - When chicken is browned add rest of ingredients except mushrooms.
+  - text: Brown chicken in skillet in the butter or margarine along with onion and garlic.
+    uses: [ butter, boneless chicken breast, onion, garlic ]
+  - text: When chicken is browned add rest of ingredients except mushrooms.
+    uses: [ parsley, dill seed, cream of mushroom soup, wine, oregano ]
   - Stir over heat until ingredients are well blended.
   - Cover and cook 15 minutes, stirring once or twice.
-  - If sauce is too thick, add mushroom juice gradually.
+  - text: If sauce is too thick, add mushroom juice gradually.
+    uses: [ mushrooms ]
   - Serve over noodles or rice.

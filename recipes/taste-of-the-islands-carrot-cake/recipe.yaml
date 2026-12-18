@@ -33,6 +33,7 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
   - name: sugar
+    key: sugar for the cake
     quantity: 1.6666666666666665
     unit: cup
     food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
@@ -46,6 +47,7 @@ ingredients:
     preparation: shredded (about 1 pound)
     food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
   - name: macadamia nuts
+    key: macadamia nuts for the cake
     quantity: 1
     unit: cup
     preparation: unsalted, chopped (about 4 ounces)
@@ -67,6 +69,7 @@ ingredients:
     preparation: fresh, diced
     food: { db: usda-fdc, id: 169124, description: "Pineapple, raw, all varieties" }
   - name: sugar
+    key: sugar for the pineapple filling
     quantity: 0.5
     unit: cup
     food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
@@ -79,6 +82,7 @@ ingredients:
     unit: tablespoon
     food: { db: usda-fdc, id: 169698, description: Cornstarch }
   - name: vanilla
+    key: vanilla for the pineapple filling
     quantity: 1
     unit: teaspoon
     food: { db: usda-fdc, id: 173471, description: Vanilla extract }
@@ -99,11 +103,13 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
   - name: vanilla
+    key: vanilla for the cream cheese icing
     quantity: 1
     unit: teaspoon
     food: { db: usda-fdc, id: 173471, description: Vanilla extract }
   - section: For the topping
   - name: macadamia nuts
+    key: macadamia nuts for the topping
     quantity: 1
     unit: cup
     preparation: finely chopped, toasted, unsalted (about 4 ounces)
@@ -116,11 +122,14 @@ directions:
   - Grease one 10x3 inch round cake pan.
   - Line bottom with circle of parchment or waxed paper.
   - Grease paper and lightly flour pan.
-  - Sift together 1 3/4 cups plus 2 tablespoons flour, baking soda, cinnamon, and salt.
-  - In large mixing bowl, combine oil, sugar, and eggs.
+  - text: Sift together 1 3/4 cups plus 2 tablespoons flour, baking soda, cinnamon, and salt.
+    uses: [ flour, baking soda, cinnamon, salt ]
+  - text: In large mixing bowl, combine oil, sugar, and eggs.
+    uses: [ oil, sugar for the cake, egg ]
   - With electric mixer, beat at medium speed until light in color, about 3-4 minutes.
   - At low speed, gradually add flour mixture, beating until smooth.
-  - Combine carrots, nuts, raisins and the remaining 2 tablespoons of flour.
+  - text: Combine carrots, nuts, raisins and the remaining 2 tablespoons of flour.
+    uses: [ flour, carrot, macadamia nuts for the cake, raisins ]
   - Gently fold into batter.
   - Pour batter into prepared cake pan.
   - Bake for 20 minutes, then reduce heat to 325° and bake for 50 to 55 minutes longer, or until toothpick inserted near center comes out clean and surface springs back when gently pressed with finger.
@@ -135,12 +144,18 @@ directions:
   - Place middle layer of cake on top of filling and spread with a thin layer of icing.
   - Place top layer of cake, top side up, on icing.
   - Spread remaining icing evenly over sides and top of cake.
-  - Press chopped toasted nuts onto sides of cake (if cake is on cardboard circle, press nuts onto cake over wax paper).
+  - text: Press chopped toasted nuts onto sides of cake (if cake is on cardboard circle, press nuts onto cake over wax paper).
+    uses: [ macadamia nuts for the topping ]
   - section: Pineapple filling
-  - In medium saucepan, combine pineapple and sugar.
+  - text: In medium saucepan, combine pineapple and sugar.
+    uses: [ pineapple, sugar for the pineapple filling ]
   - Cook over low heat, stirring occasionally, until pineapple is tender, about 15-20 minutes.
-  - Combine pineapple juice and cornstarch, and stir into cooked pineapple; boil for 1 minute, stirring constantly.
-  - Remove from heat; stir in vanilla. (This can be made a day ahead and chilled, covered, in the refrigerator.)
+  - text: Combine pineapple juice and cornstarch, and stir into cooked pineapple; boil for 1 minute, stirring constantly.
+    uses: [ pineapple juice, cornstarch ]
+  - text: Remove from heat; stir in vanilla. (This can be made a day ahead and chilled, covered, in the refrigerator.)
+    uses: [ vanilla for the pineapple filling ]
   - section: Cream cheese icing
-  - In medium bowl, with electric mixer, beat together cream cheese and butter.
-  - Add sugar and vanilla; beat until smooth.
+  - text: In medium bowl, with electric mixer, beat together cream cheese and butter.
+    uses: [ cream cheese, butter ]
+  - text: Add sugar and vanilla; beat until smooth.
+    uses: [ powdered sugar, vanilla for the cream cheese icing ]

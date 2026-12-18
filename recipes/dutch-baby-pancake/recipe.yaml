@@ -48,11 +48,14 @@ ingredients:
   - name: lemon juice
     food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
 directions:
-  - Blend all ingredients in bowl or blender, beating well.
-  - Put the butter or margarine in a pie plate or cake pan and place in the oven until melted.
+  - text: Blend all ingredients in bowl or blender, beating well.
+    uses: [ milk, egg, lemon rind, flour, sugar, salt ]
+  - text: Put the butter or margarine in a pie plate or cake pan and place in the oven until melted.
+    uses: [ butter ]
   - Pour batter over, covering the butter and bake until it rises and turns golden brown - about 20 to 30 minutes at 350°.
   - section: To serve
-  - Cut into 4 portions and sprinkle with powdered sugar and lemon juice (also good with fresh fruit, whipped cream, syrup, more butter, etc.).
+  - text: Cut into 4 portions and sprinkle with powdered sugar and lemon juice (also good with fresh fruit, whipped cream, syrup, more butter, etc.).
+    uses: [ powdered sugar, lemon juice ]
 notes: |-
   This recipe comes from Peggy's mom, Lucille Celestino.
 

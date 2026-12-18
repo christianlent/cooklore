@@ -58,8 +58,10 @@ ingredients:
     unit: tablespoon
     food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
 directions:
-  - In the order listed, place dry ingredients and egg into bread machine.
-  - Warm the next set of ingredients and add them.
+  - text: In the order listed, place dry ingredients and egg into bread machine.
+    uses: [ yeast, flour, baking soda, salt, egg ]
+  - text: Warm the next set of ingredients and add them.
+    uses: [ water, cottage cheese, sour cream, sugar, onion, dill seed, butter ]
   - Put bread machine setting on "Manual" and allow it to go through the entire cycle before removing dough, or take out dough after the first kneading if pressed for time.
   - I prefer to make two loaves of bread as opposed to one large loaf.
   - Oil loaf pans and allow the dough to rise until double in bulk.

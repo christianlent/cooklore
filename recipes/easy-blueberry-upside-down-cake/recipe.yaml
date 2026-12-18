@@ -21,8 +21,11 @@ ingredients:
     piece: package
     food: { db: usda-fdc, id: 174946, description: "Cake, pudding-type, yellow, dry mix" }
 directions:
-  - Wash and pick over blueberries.
-  - Pour washed blueberries into buttered casserole (1 1/2 quart size) and sprinkle with 1/4 cup sugar.
-  - Prepare cake mix and pour 1/2 of batter over blueberries.
+  - text: Wash and pick over blueberries.
+    uses: [ blueberries ]
+  - text: Pour washed blueberries into buttered casserole (1 1/2 quart size) and sprinkle with 1/4 cup sugar.
+    uses: [ blueberries, sugar ]
+  - text: Prepare cake mix and pour 1/2 of batter over blueberries.
+    uses: [ yellow cake mix ]
   - Bake according to directions.
   - Make cupcakes with remaining batter.

@@ -24,7 +24,8 @@ ingredients:
     food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
 directions:
   - Preheat oven to 450°.
-  - In large plastic bag, add all ingredients.
+  - text: In large plastic bag, add all ingredients.
+    uses: [ onion soup mix, potato, olive oil ]
   - Close bag and shake until all are evenly coated.
   - Empty into shallow baking dish.
   - Bake stirring occasionally 40 minutes or until potatoes are tender and golden brown.

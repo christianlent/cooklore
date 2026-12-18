@@ -43,10 +43,14 @@ ingredients:
     quantity: 2
     unit: teaspoon
 directions:
-  - Begin cooking the rice.
-  - In a medium skillet, add the sesame oil and onion.
+  - text: Begin cooking the rice.
+    uses: [ short-grain rice ]
+  - text: In a medium skillet, add the sesame oil and onion.
+    uses: [ sesame oil, onion ]
   - On high heat, cook onions until caramelized.
-  - Add shaved beef to the skillet and cook until brown.
-  - Add the remaining ingredients (water, soy sauce, mirin, dashi).
+  - text: Add shaved beef to the skillet and cook until brown.
+    uses: [ beef round ]
+  - text: Add the remaining ingredients (water, soy sauce, mirin, dashi).
+    uses: [ water, soy sauce, mirin, dashi powder ]
   - Simmer until reduced (around 10 minutes).
   - Serve gyudon in a bowl over rice.

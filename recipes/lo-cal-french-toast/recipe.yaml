@@ -36,9 +36,11 @@ ingredients:
     piece: packet
     food: { db: usda-fdc, id: 169072, description: "Sweeteners, tabletop, saccharin (sodium saccharin)" }
 directions:
-  - Mix all ingredients except the bread well in blender.
+  - text: Mix all ingredients except the bread well in blender.
+    uses: [ egg, lowfat milk, vanilla, cinnamon, sugar substitute ]
   - Pour half into deep dish.
-  - Soak bread in mixture.
+  - text: Soak bread in mixture.
+    uses: [ whole wheat bread ]
   - Spray griddle with cooking spray.
   - Cook slowly so that center of bread will not be runny.
   - Brown each side.

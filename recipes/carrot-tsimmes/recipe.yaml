@@ -27,12 +27,16 @@ ingredients:
     preparation: for a little lemon juice and butter
     food: { db: usda-fdc, id: 168165, description: "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)" }
 directions:
-  - Clean, cut and boil carrots in salted water until tender.
+  - text: Clean, cut and boil carrots in salted water until tender.
+    uses: [ carrot ]
   - Drain.
   - Beat with mixer (will be lumpy).
-  - Add sweet potatoes and continue beating.
-  - Add honey to taste.
-  - Stir in raisins.
+  - text: Add sweet potatoes and continue beating.
+    uses: [ canned yams ]
+  - text: Add honey to taste.
+    uses: [ honey ]
+  - text: Stir in raisins.
+    uses: [ raisins ]
   - Serve hot.
   - Enjoy!
 notes: Some recipes call for a little lemon juice and butter.

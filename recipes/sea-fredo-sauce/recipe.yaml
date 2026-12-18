@@ -71,12 +71,17 @@ ingredients:
     preparation: shredded
     food: { db: usda-fdc, id: 174203, description: "Crustaceans, crab, alaska king, imitation, made from surimi" }
 directions:
-  - In a large saucepan, saute garlic and onion in olive oil and margarine.
-  - When garlic and onion are slightly brown, melt the cream cheese into the saucepan.
+  - text: In a large saucepan, saute garlic and onion in olive oil and margarine.
+    uses: [ olive oil, margarine, garlic, onion ]
+  - text: When garlic and onion are slightly brown, melt the cream cheese into the saucepan.
+    uses: [ cream cheese ]
   - Cream cheese may look slightly curdled, but this will smooth out.
-  - Whip in the milk, and when the mixture comes to a boil, add the Parmesan cheese and spices.
-  - In a separate bowl (very small), mix the water and cornstarch together until perfectly smooth.
+  - text: Whip in the milk, and when the mixture comes to a boil, add the Parmesan cheese and spices.
+    uses: [ milk, Parmesan cheese, basil, oregano, Old Bay seasoning, white pepper ]
+  - text: In a separate bowl (very small), mix the water and cornstarch together until perfectly smooth.
+    uses: [ cornstarch, water ]
   - Then slowly whip the cornstarch into the mixture until the mixture has reached the desired thickness.
-  - Fold the crab meat into your mixture.
+  - text: Fold the crab meat into your mixture.
+    uses: [ imitation crab ]
   - Serve over about 1 pound of your choice of pasta (fettuccine is preferred).
 notes: Christian's creation.

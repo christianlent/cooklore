@@ -37,10 +37,15 @@ ingredients:
     preparation: finely crushed
     food: { db: usda-fdc, id: 172718, description: "Cookies, chocolate sandwich, with creme filling, regular" }
 directions:
-  - Pour cream or milk into a large bowl.
-  - Add pudding.
+  - text: Pour cream or milk into a large bowl.
+    uses: [ milk ]
+  - text: Add pudding.
+    uses: [ instant vanilla pudding mix ]
   - Beat with wire whisk until blended, 1 minute. Let stand 5 minutes.
-  - Fold in whipped topping and crushed cookies.
-  - Spoon into crust.
+  - text: Fold in whipped topping and crushed cookies.
+    uses: [ whipped topping, Oreo cookies ]
+  - text: Spoon into crust.
+    uses: [ graham cracker crust ]
   - Refrigerate until firm, about 6 hours.
-  - Garnish with more whipped topping, whole or crushed cookies as desired.
+  - text: Garnish with more whipped topping, whole or crushed cookies as desired.
+    uses: [ whipped topping, Oreo cookies ]

@@ -47,8 +47,12 @@ ingredients:
     amount: to taste
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - Open clams and save juice.
+  - text: Open clams and save juice.
+    uses: [ chowder clam ]
   - Strain through a handkerchief to remove sand.
-  - Grind the clams.
-  - Cook everything except the ground clams in the clam juice, adding as much water as needed to cover.
-  - After vegetables have cooked, add clams and only heat through or the clams will be tough.
+  - text: Grind the clams.
+    uses: [ chowder clam ]
+  - text: Cook everything except the ground clams in the clam juice, adding as much water as needed to cover.
+    uses: [ salt pork, potato, carrot, onion, whole tomatoes, thyme, salt, pepper ]
+  - text: After vegetables have cooked, add clams and only heat through or the clams will be tough.
+    uses: [ chowder clam ]

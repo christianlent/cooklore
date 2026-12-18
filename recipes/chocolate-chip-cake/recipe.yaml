@@ -38,10 +38,14 @@ ingredients:
     preparation: for dusting
     food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
-  - Blend first five ingredients together.
+  - text: Blend first five ingredients together.
+    uses: [ yellow cake mix, instant chocolate pudding mix, egg, oil, sour cream ]
   - Beat 4 minutes.
   - Spread half in 9x13 pan.
-  - Sprinkle 1/2 of the chocolate chips.
-  - Add rest of batter and chips.
+  - text: Sprinkle 1/2 of the chocolate chips.
+    uses: [ semisweet chocolate chips ]
+  - text: Add rest of batter and chips.
+    uses: [ semisweet chocolate chips ]
   - Bake 350° for 45 to 50 minutes.
-  - When cool, dust with confectioners' sugar.
+  - text: When cool, dust with confectioners' sugar.
+    uses: [ confectioners' sugar ]

@@ -47,9 +47,11 @@ ingredients:
     food: { db: usda-fdc, id: 170845, description: "Cheese, mozzarella, whole milk" }
   - section: For the coating
   - name: egg
+    key: egg for the coating
     quantity: 1
     food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
   - name: water
+    key: water for the coating
     quantity: 2
     unit: tablespoon
     noNutrition: true
@@ -58,6 +60,7 @@ ingredients:
     preparation: for coating
     food: { db: usda-fdc, id: 172806, description: "Bread, crumbs, dry, grated, seasoned" }
   - name: salt
+    key: salt for the coating
     amount: pinch
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
   - name: oil
@@ -65,12 +68,18 @@ ingredients:
     preparation: for deep frying
     food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
 directions:
-  - Cook rice 15 minutes (or according to package directions).
-  - To hot rice add melted butter, cheese and beaten egg.
+  - text: Cook rice 15 minutes (or according to package directions).
+    uses: [ long-grain white rice, water ]
+  - text: To hot rice add melted butter, cheese and beaten egg.
+    uses: [ butter, Parmesan cheese, egg ]
   - Mix together thoroughly.
-  - Add salt and pepper to taste.
+  - text: Add salt and pepper to taste.
+    uses: [ salt, pepper ]
   - Cool in refrigerator overnight.
-  - Take a handful of rice and push a cube of mozzarella cheese into the center.
+  - text: Take a handful of rice and push a cube of mozzarella cheese into the center.
+    uses: [ mozzarella cheese ]
   - Roll into a ball.
-  - Beat egg, water and salt, and dip rice ball into egg, and then into bread crumbs.
-  - Deep fry at 400° for 3 minutes or until golden.
+  - text: Beat egg, water and salt, and dip rice ball into egg, and then into bread crumbs.
+    uses: [ egg for the coating, water for the coating, Italian bread crumbs, salt for the coating ]
+  - text: Deep fry at 400° for 3 minutes or until golden.
+    uses: [ oil ]

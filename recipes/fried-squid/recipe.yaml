@@ -33,10 +33,14 @@ ingredients:
     preparation: cut in wedges, for garnish
     food: { db: usda-fdc, id: 167746, description: "Lemons, raw, without peel" }
 directions:
-  - Cut squid into 1/2-inch-wide rings.
+  - text: Cut squid into 1/2-inch-wide rings.
+    uses: [ squid ]
   - Cut fins and tentacles in half.
-  - In a skillet, heat oil, and garlic.
+  - text: In a skillet, heat oil, and garlic.
+    uses: [ oil, garlic ]
   - When garlic turns brown, remove and discard.
-  - Dredge pieces of squid in flour; shake off excess and brown them, a few at a time, on all sides in hot oil.
-  - Drain on paper towels, garnish with lemon wedges and serve.
+  - text: Dredge pieces of squid in flour; shake off excess and brown them, a few at a time, on all sides in hot oil.
+    uses: [ squid, flour ]
+  - text: Drain on paper towels, garnish with lemon wedges and serve.
+    uses: [ lemon ]
   - The squid can also be deep fried in "Beer Batter for Fish" (see recipe)

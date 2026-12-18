@@ -24,21 +24,25 @@ ingredients:
     unit: ounce
     food: { db: usda-fdc, id: 171966, description: "Crustaceans, crab, blue, canned" }
   - name: virgin olive oil
+    key: olive oil for roasting
     quantity: 1
     unit: tablespoon
     preparation: for oven roasting
     food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
   - name: virgin olive oil
+    key: olive oil for the soup
     quantity: 1
     unit: tablespoon
     preparation: for soup
     food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
   - name: kosher salt
+    key: salt for roasting
     quantity: 0.5
     unit: tablespoon
     preparation: for oven roading
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
   - name: kosher salt
+    key: salt for the soup
     quantity: 0.5
     unit: tablespoon
     preparation: for soup
@@ -66,12 +70,18 @@ ingredients:
     food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
 directions:
   - Preheat oven to 350° F.
-  - In an 18" x 13" baking sheet, coat the surface with 1 tbsp of olive oil.
-  - Spread onion and butternut squash onto the baking sheet.
-  - Sprinkle 1/2 tbsp of salt onto the butternut squash and onions.
+  - text: In an 18" x 13" baking sheet, coat the surface with 1 tbsp of olive oil.
+    uses: [ olive oil for roasting ]
+  - text: Spread onion and butternut squash onto the baking sheet.
+    uses: [ butternut squash, onion ]
+  - text: Sprinkle 1/2 tbsp of salt onto the butternut squash and onions.
+    uses: [ salt for roasting ]
   - Roast in the oven for 1 hour.
-  - Meanwhile, in a medium sauce pot, make a golden brown roux by stiring the butter, olive oil, and flour on high heat until golden brown.
-  - Whisk in chicken stock, milk, garlic, and salt.
+  - text: Meanwhile, in a medium sauce pot, make a golden brown roux by stiring the butter, olive oil, and flour on high heat until golden brown.
+    uses: [ olive oil for the soup, butter, all-purpose flour ]
+  - text: Whisk in chicken stock, milk, garlic, and salt.
+    uses: [ salt for the soup, chicken broth, 2% milk, garlic ]
   - Reduce to a slow simmer, and cover.
-  - Once the roast is complete, add onion and butternut squash from the baking sheet as well as the crab.
+  - text: Once the roast is complete, add onion and butternut squash from the baking sheet as well as the crab.
+    uses: [ butternut squash, onion, lump crab meat ]
   - Serve hot with your choice of tortilla chips, croutons, oyster crackers, or freshly baked bread.

@@ -33,10 +33,15 @@ ingredients:
     food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
 directions:
   - Spray a large skillet with Pam.
-  - Over low heat, melt margarine.
-  - Add vermicelli and over moderate heat, stirring almost constantly, cook vermicelli until golden brown.
-  - Add rice and stir together until a few kernels of rice are browned.
-  - Add hot broth.
+  - text: Over low heat, melt margarine.
+    uses: [ butter ]
+  - text: Add vermicelli and over moderate heat, stirring almost constantly, cook vermicelli until golden brown.
+    uses: [ vermicelli ]
+  - text: Add rice and stir together until a few kernels of rice are browned.
+    uses: [ converted rice ]
+  - text: Add hot broth.
+    uses: [ chicken broth ]
   - Cover tightly and simmer until broth is entirely absorbed and rice tender - approx. 30 to 40 minutes.
-  - If necessary, add a little more water or broth, but this should be done very carefully because rice should be dry and tender.
+  - text: If necessary, add a little more water or broth, but this should be done very carefully because rice should be dry and tender.
+    uses: [ chicken broth ]
 notes: (home made Rice-a-Roni)

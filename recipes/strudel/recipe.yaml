@@ -40,23 +40,32 @@ ingredients:
     preparation: for dusting
     food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
-  - Mix together the pie filling, walnuts, and the raisins soaked in brandy.
-  - Melt 1/2 pound of butter.
-  - Take the phyllo leaves and place in a damp cloth.
-  - On another damp cloth place one phyllo leaf and brush with butter.
-  - Lay another on top and brush with butter.
+  - text: Mix together the pie filling, walnuts, and the raisins soaked in brandy.
+    uses: [ apple pie filling, walnuts, golden raisins ]
+  - text: Melt 1/2 pound of butter.
+    uses: [ butter ]
+  - text: Take the phyllo leaves and place in a damp cloth.
+    uses: [ phyllo dough ]
+  - text: On another damp cloth place one phyllo leaf and brush with butter.
+    uses: [ phyllo dough, butter ]
+  - text: Lay another on top and brush with butter.
+    uses: [ phyllo dough, butter ]
   - Four leaves total.
   - Then add filling across bottom.
   - Roll all the way up.
-  - Brush top with butter.
+  - text: Brush top with butter.
+    uses: [ butter ]
   - Place on cookie sheet and bake 400° oven 25-35 minutes.
   - section: Puffs
-  - Take one sheet of phyllo and brush with butter.
+  - text: Take one sheet of phyllo and brush with butter.
+    uses: [ phyllo dough, butter ]
   - Cut in quarters.
   - Then cut each quarter in thirds.
   - Put 1 teaspoon of filling on each piece.
   - Fold over.
-  - Brush with butter.
-  - Roll - not tightly and brush again.
+  - text: Brush with butter.
+    uses: [ butter ]
+  - text: Roll - not tightly and brush again.
+    uses: [ butter ]
   - Place end on bottom.
 notes: "Variation: replace the apple pie filling with blueberry pie filling."

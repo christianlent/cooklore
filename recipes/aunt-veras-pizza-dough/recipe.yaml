@@ -39,16 +39,22 @@ ingredients:
 directions:
   - Grease bowl.
   - Set aside.
-  - In a medium bowl, stir together water and sugar.
-  - Sprinkle yeast over the surface.
+  - text: In a medium bowl, stir together water and sugar.
+    uses: [ water, sugar ]
+  - text: Sprinkle yeast over the surface.
+    uses: [ yeast ]
   - Mix and let stand 5 minutes until foamy.
-  - Stir in 2 cups of flour.
-  - Move to a floured board and knead in more flour (the remaining 1/2 cup), until dough is not sticky.
+  - text: Stir in 2 cups of flour.
+    uses: [ flour ]
+  - text: Move to a floured board and knead in more flour (the remaining 1/2 cup), until dough is not sticky.
+    uses: [ flour ]
   - Knead about 2 or 3 minutes.
-  - Place in oiled bowl.
+  - text: Place in oiled bowl.
+    uses: [ oil ]
   - Cover and let rise until double in bulk.
   - When risen, roll out on floured board to shape of round pizza (large one).
-  - Brush oil over surface with pastry brush (so it won't bubble up too much).
+  - text: Brush oil over surface with pastry brush (so it won't bubble up too much).
+    uses: [ oil ]
   - Bake at 425° for 10 minutes until under side is lightly browned.
   - Remove from oven and put tomato sauce and cheese etc.
   - Put back in the oven and bake until cheese melts and under side is brown - about another 10 or 15 minutes.

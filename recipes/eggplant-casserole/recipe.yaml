@@ -75,12 +75,19 @@ ingredients:
         preparation: melted
         food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
 directions:
-  - Cut off ends of eggplant, but do not peel.
+  - text: Cut off ends of eggplant, but do not peel.
+    uses: [ eggplant ]
   - Cut into 1" cubes.
-  - In large skillet or pot, heat oil and cook eggplant, onion and garlic for about 10 minutes.
-  - Add tomatoes, basil, parsley, bay leaf, salt and pepper, and cook for 10 more minutes or until desired doneness and tenderness.
-  - Butter 1 1/2 qt. casserole.
-  - Place in it half of the vegetable mixture, then half of the mozzarella, crumbs and Parmesan cheese.
-  - Add the rest of the vegetables and repeat with the rest of the cheeses and bread crumbs.
-  - Pour melted butter over all and bake 20 minutes or until bubbly in hot oven (350-400°)
+  - text: In large skillet or pot, heat oil and cook eggplant, onion and garlic for about 10 minutes.
+    uses: [ eggplant, oil, onion, garlic ]
+  - text: Add tomatoes, basil, parsley, bay leaf, salt and pepper, and cook for 10 more minutes or until desired doneness and tenderness.
+    uses: [ tomato, parsley, basil, bay leaf, salt, pepper ]
+  - text: Butter 1 1/2 qt. casserole.
+    uses: [ butter ]
+  - text: Place in it half of the vegetable mixture, then half of the mozzarella, crumbs and Parmesan cheese.
+    uses: [ mozzarella cheese, Parmesan cheese, bread crumbs ]
+  - text: Add the rest of the vegetables and repeat with the rest of the cheeses and bread crumbs.
+    uses: [ mozzarella cheese, Parmesan cheese, bread crumbs ]
+  - text: Pour melted butter over all and bake 20 minutes or until bubbly in hot oven (350-400°)
+    uses: [ butter ]
 notes: Instead of the fresh tomatoes, you can use a 28- to 35-ounce can of whole tomatoes, chopped.

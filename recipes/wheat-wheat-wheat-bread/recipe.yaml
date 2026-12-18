@@ -57,10 +57,13 @@ ingredients:
     preparation: boiling
     noNutrition: true
 directions:
-  - Cover the 1/2 cup cracked wheat with the boiling water in a small bowl.
+  - text: Cover the 1/2 cup cracked wheat with the boiling water in a small bowl.
+    uses: [ cracked wheat, water ]
   - Stir and let cool.
-  - Put the rest of the ingredients in the order listed into the bread machine.
-  - Then add the cooled wheat.
+  - text: Put the rest of the ingredients in the order listed into the bread machine.
+    uses: [ yeast, ginger, bread flour, whole wheat flour, wheat germ, salt, honey, evaporated lowfat milk, canola oil ]
+  - text: Then add the cooled wheat.
+    uses: [ cracked wheat ]
   - Select white bread and push start.
 notes: |-
   From the Dak Bread Machine recipe book.

@@ -67,12 +67,16 @@ ingredients:
     food: { db: usda-fdc, id: 170054, description: "Tomato products, canned, sauce" }
 directions:
   - Have all ingredients at room temperature.
-  - Place all ingredients in the machine.
+  - text: Place all ingredients in the machine.
+    uses: [ yeast, sugar, salt, cornmeal, whole wheat flour, bread flour, water, virgin olive oil, garlic powder, Italian seasoning, black pepper ]
   - Program for Manual and press start.
   - Remove the dough and let rest 10 to 15 minutes.
-  - Roll out to fit pie pans. Spray pizza pans with non-stick spray and sprinkle with cornmeal. Place dough in pans.
+  - text: Roll out to fit pie pans. Spray pizza pans with non-stick spray and sprinkle with cornmeal. Place dough in pans.
+    uses: [ cornmeal ]
   - Let rise until double bulk.
-  - Spread a thin layer of pizza sauce on crusts and pre-cook for 7 to 10 minutes at 400° (Or until just starting to turn brown at the edges).
-  - When ready to eat, add more sauce, cheese and toppings.
+  - text: Spread a thin layer of pizza sauce on crusts and pre-cook for 7 to 10 minutes at 400° (Or until just starting to turn brown at the edges).
+    uses: [ tomato sauce ]
+  - text: When ready to eat, add more sauce, cheese and toppings.
+    uses: [ mozzarella cheese, tomato sauce ]
   - Cook for about another 5 to 10 minutes in a 400° oven (middle rack).
   - For a crispy crust take pizza out of pan and cook directly on oven rack for the last 5 minutes of cooking.

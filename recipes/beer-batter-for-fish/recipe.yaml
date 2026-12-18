@@ -26,8 +26,10 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 174902, description: "Biscuits, plain or buttermilk, dry mix" }
 directions:
-  - Coat fish in dry Bisquick.
-  - Blend the beer, salt, egg and 1 cup of Bisquick. If too thick, add more beer.
+  - text: Coat fish in dry Bisquick.
+    uses: [ Bisquick ]
+  - text: Blend the beer, salt, egg and 1 cup of Bisquick. If too thick, add more beer.
+    uses: [ beer, salt, egg, Bisquick ]
   - Heat oil in saucepan.
   - Dip in batter and fry.
 notes: Bisquick baking mix

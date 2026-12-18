@@ -39,7 +39,8 @@ ingredients:
     quantity: 1
     piece: packet
 directions:
-  - Put all ingredients in blender, and puree.
+  - text: Put all ingredients in blender, and puree.
+    uses: [ soy sauce, red wine, onion, garlic, steak sauce, hot pepper sauce, Hidden Valley Vegetable Herb salad dressing mix ]
   - Place meat in pan. Pour enough to cover meat.
   - Keep the rest in the refrigerator.
   - Marinate meat at room temperature for at least 2 hours, or in refrigerator over night.

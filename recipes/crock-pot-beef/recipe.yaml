@@ -57,12 +57,17 @@ ingredients:
     quantity: 2
     unit: teaspoon
 directions:
-  - If you prefer, you can brown the roast or stew beef before adding to the crock pot. I don't find it necessary.
-  - Saute onion, garlic and hot pepper in olive oil.
-  - Add wine, broth, and onion soup mix. Bring to a boil.
-  - Put roast in crock pot, and pour mixture on top.
+  - text: If you prefer, you can brown the roast or stew beef before adding to the crock pot. I don't find it necessary.
+    uses: [ beef chuck roast ]
+  - text: Saute onion, garlic and hot pepper in olive oil.
+    uses: [ dried hot pepper, garlic, onion, virgin olive oil ]
+  - text: Add wine, broth, and onion soup mix. Bring to a boil.
+    uses: [ onion soup mix, Burgundy wine, broth ]
+  - text: Put roast in crock pot, and pour mixture on top.
+    uses: [ beef chuck roast ]
   - Cook 4 to 6 hours on high, or 8 to 10 hours on low.
-  - Thicken sauce with cornstarch and add Gravy Master.
+  - text: Thicken sauce with cornstarch and add Gravy Master.
+    uses: [ cornstarch, water, Gravy Master ]
   - Serve with noodles, rice, or potatoes.
 notes: |-
   This recipe is very versatile, and is different every time we make it.

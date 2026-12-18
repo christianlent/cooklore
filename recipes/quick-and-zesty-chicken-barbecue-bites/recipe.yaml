@@ -43,10 +43,14 @@ ingredients:
     amount: as needed
     noNutrition: true
 directions:
-  - Spray a pan generously with cooking spray, heat and add chicken pieces.
-  - Sprinkle with garlic, salt and pepper.
+  - text: Spray a pan generously with cooking spray, heat and add chicken pieces.
+    uses: [ boneless chicken breast ]
+  - text: Sprinkle with garlic, salt and pepper.
+    uses: [ garlic powder, salt, pepper ]
   - Brown.
-  - Add barbecue sauce and let simmer on low stirring very often, approx. 15 minutes.
-  - Keep adding water so that chicken won't burn, a little at a time.
+  - text: Add barbecue sauce and let simmer on low stirring very often, approx. 15 minutes.
+    uses: [ barbecue sauce ]
+  - text: Keep adding water so that chicken won't burn, a little at a time.
+    uses: [ water ]
   - In the last few minutes (if you like that very browned barbecue look and flavor), don't add the water and let pieces brown.
 notes: Cooked in a pan.

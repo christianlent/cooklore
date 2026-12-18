@@ -69,16 +69,22 @@ ingredients:
     food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
 directions:
   - section: Pressure cooker method
-  - Brown beef well in oil in pressure cooker or pot.
-  - Add the onion, celery, potatoes, carrots, parsley, paprika, salt and pepper to the browned beef.
+  - text: Brown beef well in oil in pressure cooker or pot.
+    uses: [ stew meat, olive oil ]
+  - text: Add the onion, celery, potatoes, carrots, parsley, paprika, salt and pepper to the browned beef.
+    uses: [ onion, potato, celery, parsley, baby carrots, paprika, salt, pepper ]
   - Mix together.
-  - Add wine and liquid from mushrooms.
+  - text: Add wine and liquid from mushrooms.
+    uses: [ Burgundy wine, mushrooms ]
   - Cover and cook 12 minutes.
   - Cool cooker.
-  - Uncover, add mushrooms. Sprinkle Wondra flour on top, stir and heat for 1 minute.
+  - text: Uncover, add mushrooms. Sprinkle Wondra flour on top, stir and heat for 1 minute.
+    uses: [ mushrooms, Wondra flour ]
   - section: Stove top method
-  - Add wine and liquid from mushrooms to make 1 cup of liquid.
+  - text: Add wine and liquid from mushrooms to make 1 cup of liquid.
+    uses: [ Burgundy wine, mushrooms ]
   - Add liquid to browned meat.
   - Simmer 15 minutes.
-  - Add vegetables and remainder of ingredients and cook until meat and vegetables are tender.
+  - text: Add vegetables and remainder of ingredients and cook until meat and vegetables are tender.
+    uses: [ onion, potato, celery, parsley, baby carrots, paprika, mushrooms, salt, pepper ]
 notes: You can leave out the potatoes and serve over noodles.

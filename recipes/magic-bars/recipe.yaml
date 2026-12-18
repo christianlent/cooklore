@@ -41,10 +41,14 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 171275, description: "Milk, canned, condensed, sweetened" }
 directions:
-  - Pour margarine into a 9x13" pan; tilt to cover bottom evenly.
-  - Sprinkle with graham cracker crumbs.
+  - text: Pour margarine into a 9x13" pan; tilt to cover bottom evenly.
+    uses: [ butter ]
+  - text: Sprinkle with graham cracker crumbs.
+    uses: [ graham cracker crumbs ]
   - Press down firmly.
-  - Sprinkle with nuts, chocolate chips, and coconut.
-  - Pour sweetened condensed milk over all.
+  - text: Sprinkle with nuts, chocolate chips, and coconut.
+    uses: [ walnuts, semisweet chocolate chips, sweetened coconut ]
+  - text: Pour sweetened condensed milk over all.
+    uses: [ sweetened condensed milk ]
   - Bake at 350° until lightly browned on top, about 25 minutes.
   - Cool 15 minutes; cut into bars, remove from pan, and finish allow to finish cooling (tastes best when thoroughly cooled).

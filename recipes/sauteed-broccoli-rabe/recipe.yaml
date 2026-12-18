@@ -36,12 +36,18 @@ ingredients:
     food: { db: usda-fdc, id: 170932, description: "Spices, pepper, red or cayenne" }
 directions:
   - Bring a large pot of water to a boil.
-  - Add 1 tablespoon of salt.
-  - Trim bottoms from broccoli rabe and discard.
+  - text: Add 1 tablespoon of salt.
+    uses: [ salt ]
+  - text: Trim bottoms from broccoli rabe and discard.
+    uses: [ broccoli rabe ]
   - Rinse lightly and chop into 1-2-inch pieces.
-  - Add to boiling water; when water returns to boil, cook until tender, about 8 minutes.
+  - text: Add to boiling water; when water returns to boil, cook until tender, about 8 minutes.
+    uses: [ broccoli rabe ]
   - Stir several times while cooking.
   - Drain and pat dry.
-  - Heat olive oil in skillet and saute garlic 1 minute.
-  - Add broccoli rabe and toss well.
-  - Cook 1 minute and season with salt, pepper and red pepper flakes.
+  - text: Heat olive oil in skillet and saute garlic 1 minute.
+    uses: [ olive oil, garlic ]
+  - text: Add broccoli rabe and toss well.
+    uses: [ broccoli rabe ]
+  - text: Cook 1 minute and season with salt, pepper and red pepper flakes.
+    uses: [ salt, pepper, crushed red pepper ]

@@ -31,8 +31,10 @@ ingredients:
     preparation: hot, enough to make a pliable dough
     noNutrition: true
 directions:
-  - Mix potato flakes, flour, salt and eggs; add hot water, enough to make a pliable dough.
-  - Roll small portion at a time in flour to thickness of a pen.
+  - text: Mix potato flakes, flour, salt and eggs; add hot water, enough to make a pliable dough.
+    uses: [ instant mashed potato flakes, flour, salt, egg, water ]
+  - text: Roll small portion at a time in flour to thickness of a pen.
+    uses: [ flour ]
   - Cut in 1/2 to 3/4" lengths.
   - When water boils (salted) add plateful of gnocchi (luncheon size plate) to water.
   - When gnocchi come to the top, let boil 1 minute.

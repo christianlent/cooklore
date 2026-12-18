@@ -39,9 +39,12 @@ ingredients:
     preparation: for sprinkling
     food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
-  - Mix ingredients together.
+  - text: Mix ingredients together.
+    uses: [ flour, sugar, yeast, salt, water ]
   - Let dough rise for about one hour.
-  - Drop handfuls of dough in three quarts of hot oil.
+  - text: Drop handfuls of dough in three quarts of hot oil.
+    uses: [ oil ]
   - Cook until golden.
-  - Drain and sprinkle with confectioners' sugar.
+  - text: Drain and sprinkle with confectioners' sugar.
+    uses: [ confectioners' sugar ]
 notes: From the Feast of Mother Cabrini, Brentwood.

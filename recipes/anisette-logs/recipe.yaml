@@ -52,17 +52,22 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
-  - In a large bowl, sift 3 1/2 cups flour with baking powder and salt.
-  - Add raisins and nuts.
-  - In a small bowl mix oil, eggs, sugar and almost all of the bottle of anise oil (leaving a few drops for icing) and beat well.
+  - text: In a large bowl, sift 3 1/2 cups flour with baking powder and salt.
+    uses: [ baking powder, flour, salt ]
+  - text: Add raisins and nuts.
+    uses: [ walnuts, raisins ]
+  - text: In a small bowl mix oil, eggs, sugar and almost all of the bottle of anise oil (leaving a few drops for icing) and beat well.
+    uses: [ egg, anise oil, canola oil, sugar ]
   - Add liquids to flour mixture and mix until well blended.
-  - Turn on a floured board and knead in rest of the flour until it can be handled and isn't sticky anymore.
+  - text: Turn on a floured board and knead in rest of the flour until it can be handled and isn't sticky anymore.
+    uses: [ flour ]
   - Take pieces of dough in your hands and roll into 3 inch logs (approx.) not too thick and not pencil thin either.
   - Place on lightly sprayed cookie sheet and bake at 400° for 10 to 15 minutes or until golden brown.
   - If after 15 minutes undersides are brown and tops are still light, place in broiler part of oven and watching carefully, brown lightly on top.
   - Cool thoroughly.
   - section: Icing
-  - Mix the confectioners' sugar, the last few drops of anise oil, and a few drops of water at a time until you get a creamy consistency.
+  - text: Mix the confectioners' sugar, the last few drops of anise oil, and a few drops of water at a time until you get a creamy consistency.
+    uses: [ anise oil, confectioners' sugar ]
   - Using pastry brush, brush each log until icing is gone (Brush and let dry a bit, and then brush again).
 notes: |-
   revised from Aunt Fanny's recipe

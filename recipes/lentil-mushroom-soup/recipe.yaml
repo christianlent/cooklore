@@ -48,7 +48,9 @@ ingredients:
     preparation: granules
     food: { db: usda-fdc, id: 171560, description: "Soup, beef broth or bouillon, powder, dry" }
 directions:
-  - Combine first five ingredients in crock pot.
-  - Stir in water, soup, and beef granules.
+  - text: Combine first five ingredients in crock pot.
+    uses: [ lentils, carrot, onion, celery, parsley ]
+  - text: Stir in water, soup, and beef granules.
+    uses: [ water, cream of mushroom soup, beef bouillon ]
   - Cook on low for 10-12 hours or on high for 5 to 6 hours.
 notes: Crock pot recipe.

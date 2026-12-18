@@ -31,7 +31,10 @@ ingredients:
     unit: tablespoon
     food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
 directions:
-  - Measure cold milk into saucepan.
-  - Thoroughly blend in Wondra, salt and pepper.
-  - Add butter and bring to a boil over medium heat, stirring constantly.
+  - text: Measure cold milk into saucepan.
+    uses: [ milk ]
+  - text: Thoroughly blend in Wondra, salt and pepper.
+    uses: [ Wondra flour, salt, pepper ]
+  - text: Add butter and bring to a boil over medium heat, stirring constantly.
+    uses: [ butter ]
   - Boil 1 minute.

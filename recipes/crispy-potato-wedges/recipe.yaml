@@ -35,7 +35,8 @@ ingredients:
     optional: true
     food: { db: usda-fdc, id: 168556, description: Catsup }
 directions:
-  - "Place potatoes in a large bowl: add cold water to cover."
+  - text: "Place potatoes in a large bowl: add cold water to cover."
+    uses: [ russet potato ]
   - Let stand for 15 minutes.
   - Preheat oven to 425°.
   - Spray a nonstick baking sheet with vegetable cooking spray.
@@ -45,9 +46,12 @@ directions:
   - Cover with a second layer of paper towels.
   - Press down on the towels to dry potatoes.
   - Transfer potatoes to a clean large bowl.
-  - Sprinkle with oil, pepper and salt; toss gently to combine.
+  - text: Sprinkle with oil, pepper and salt; toss gently to combine.
+    uses: [ vegetable oil, black pepper, salt ]
   - Arrange seasoned potatoes in a single layer on prepared baking sheet.
   - Bake potatoes for 20 minutes.
-  - Using a spatula, turn potatoes; sprinkle with garlic.
+  - text: Using a spatula, turn potatoes; sprinkle with garlic.
+    uses: [ garlic ]
   - Bake until golden about 20 minutes, turning baking sheet after 10 minutes for even browning.
-  - Serve immediately with ketchup on the side.
+  - text: Serve immediately with ketchup on the side.
+    uses: [ ketchup ]

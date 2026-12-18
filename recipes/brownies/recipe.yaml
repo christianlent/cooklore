@@ -25,7 +25,8 @@ ingredients:
     optional: true
     food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
 directions:
-  - Mix egg, water and cake mix (batter will be very thick).
+  - text: Mix egg, water and cake mix (batter will be very thick).
+    uses: [ devil's food cake mix, egg, water ]
   - Press the batter into a greased 9x13x2-inch pan.
   - Bake at 350° just 20 to 25 minutes for a chewy type brownie...slightly longer for the cake type.
 notes: (from a devil's food cake mix)

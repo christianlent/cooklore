@@ -51,7 +51,9 @@ ingredients:
     preparation: sliced
     food: { db: usda-fdc, id: 332791, description: "Olives, green, Manzanilla, stuffed with pimiento" }
 directions:
-  - Place first 6 ingredients in a skillet, saute 18 minutes.
-  - Add remaining ingredients and mix well.
+  - text: Place first 6 ingredients in a skillet, saute 18 minutes.
+    uses: [ eggplant, green bell pepper, mushrooms, garlic, olive oil, tomato paste ]
+  - text: Add remaining ingredients and mix well.
+    uses: [ water, red wine vinegar, pimiento-stuffed green olives ]
   - Cover and simmer until eggplant is tender.
   - Serve on sliced long thin bread.

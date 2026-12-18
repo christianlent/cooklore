@@ -44,9 +44,12 @@ ingredients:
     quantityNote: 1 can
     food: { db: usda-fdc, id: 170054, description: "Tomato products, canned, sauce" }
 directions:
-  - In a mixing bowl combine ground round, eggs, bread crumbs, ketchup, water and onion soup mix.
+  - text: In a mixing bowl combine ground round, eggs, bread crumbs, ketchup, water and onion soup mix.
+    uses: [ ground round, egg, bread crumbs, ketchup, water, onion soup mix ]
   - Mix until well blended.
   - Pack mixture into a 10 x 5 x 3 inch loaf pan.
-  - Cover with bacon strips.
-  - Pour tomato sauce over top.
+  - text: Cover with bacon strips.
+    uses: [ bacon ]
+  - text: Pour tomato sauce over top.
+    uses: [ tomato sauce ]
   - Bake in a 350° oven for 1 hour.

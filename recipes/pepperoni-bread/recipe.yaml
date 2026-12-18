@@ -30,11 +30,14 @@ ingredients:
     preparation: slightly beaten
     food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
 directions:
-  - Take the frozen dough and place it in a dish, cover it with plastic wrap, and let rise about 10-12 hours in the refrigerator.
+  - text: Take the frozen dough and place it in a dish, cover it with plastic wrap, and let rise about 10-12 hours in the refrigerator.
+    uses: [ bread dough ]
   - Or let it sit on the counter top about six hours.
   - It should triple in size.
   - Take it out, place it on a board and roll it out until it is flat.
-  - Place the sliced pepperoni on top of the dough. Sprinkle on shredded mozzarella cheese.
+  - text: Place the sliced pepperoni on top of the dough. Sprinkle on shredded mozzarella cheese.
+    uses: [ pepperoni, mozzarella cheese ]
   - Roll lengthwise, and using your fingers seal the edges.
-  - Brush beaten egg on top of the dough. Place in 400° oven for 20 minutes.
+  - text: Brush beaten egg on top of the dough. Place in 400° oven for 20 minutes.
+    uses: [ egg ]
 notes: "Variations: use 6 ounces grated Swiss cheese with 6 ounces mushrooms and onions sauteed in butter, or 1/2 pound sauteed sausage cooked with green peppers and onions."

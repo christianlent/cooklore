@@ -54,12 +54,16 @@ ingredients:
 directions:
   - Heat oven to 400°.
   - Grease pie plate.
-  - Cook and stir ground beef in 10" skillet until brown.
+  - text: Cook and stir ground beef in 10" skillet until brown.
+    uses: [ lean ground beef ]
   - Drain.
-  - Stir in onion, tomatoes, and seasoning mix (dry).
+  - text: Stir in onion, tomatoes, and seasoning mix (dry).
+    uses: [ onion, whole tomatoes, chili seasoning mix ]
   - Spread in plate.
-  - Sprinkle with olives and cheese.
-  - Beat remaining ingredients until smooth, 15 seconds in blender on high or 1 minute with hand beater.
+  - text: Sprinkle with olives and cheese.
+    uses: [ ripe olives, cheddar cheese ]
+  - text: Beat remaining ingredients until smooth, 15 seconds in blender on high or 1 minute with hand beater.
+    uses: [ milk, Bisquick, egg ]
   - Pour into plate.
   - Bake until knife inserted between center and edge comes out clean, 30 to 35 minutes.
   - Cool 5 minutes.

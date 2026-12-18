@@ -52,8 +52,10 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 170929, description: "Spices, mustard seed, ground" }
 directions:
-  - Brown chops on both sides; pour off drippings.
-  - Combine remaining ingredients.
+  - text: Brown chops on both sides; pour off drippings.
+    uses: [ pork chop ]
+  - text: Combine remaining ingredients.
+    uses: [ beef broth, pineapple chunks, green bell pepper, ketchup, wine vinegar, brown sugar, soy sauce, dry mustard ]
   - Pour over chops.
   - Cook uncovered, 45 minutes or until tender.
   - Spoon sauce over chops often.

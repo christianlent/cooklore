@@ -53,16 +53,23 @@ ingredients:
     preparation: for sprinkling
     food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
 directions:
-  - Chop together the garlic, parsley, and rosemary.
-  - Saute in olive oil until garlic is lightly browned.
-  - Add anchovies (chopped) and stir in.
+  - text: Chop together the garlic, parsley, and rosemary.
+    uses: [ garlic, parsley, rosemary ]
+  - text: Saute in olive oil until garlic is lightly browned.
+    uses: [ olive oil ]
+  - text: Add anchovies (chopped) and stir in.
+    uses: [ anchovy fillet ]
   - Remove from flame.
-  - Crush tomatoes in food mill.
+  - text: Crush tomatoes in food mill.
+    uses: [ plum tomatoes ]
   - Add to garlic mixture on medium flame.
   - Bring to a boil, and simmer about 15 minutes on low flame.
-  - Puree some (about 1/4 cup) chick peas and simmer another 10 minutes.
+  - text: Puree some (about 1/4 cup) chick peas and simmer another 10 minutes.
+    uses: [ chickpeas ]
   - If it thickens too much add a bit of water to loosen.
-  - Boil tubettini until done.
+  - text: Boil tubettini until done.
+    uses: [ tubettini ]
   - Add tomato mixture.
-  - Stir and sprinkle with Parmesan cheese.
+  - text: Stir and sprinkle with Parmesan cheese.
+    uses: [ Parmesan cheese ]
   - '"mangia"'

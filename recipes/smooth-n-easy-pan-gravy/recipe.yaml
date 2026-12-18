@@ -33,10 +33,14 @@ ingredients:
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Remove meat to warm place.
-  - Pour drippings from pan; skim off excess fat from drippings.
+  - text: Pour drippings from pan; skim off excess fat from drippings.
+    uses: [ meat drippings ]
   - Measure amount of drippings needed back into pan.
-  - Sprinkle flour evenly over drippings.
-  - Pour cold liquid over and blend thoroughly.
+  - text: Sprinkle flour evenly over drippings.
+    uses: [ Wondra flour ]
+  - text: Pour cold liquid over and blend thoroughly.
+    uses: [ milk ]
   - Heat to boiling over medium heat, stirring constantly.
   - Boil and stir 1 minute.
-  - Stir in seasonings.
+  - text: Stir in seasonings.
+    uses: [ salt, pepper ]

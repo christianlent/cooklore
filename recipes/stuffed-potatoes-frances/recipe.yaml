@@ -37,7 +37,10 @@ ingredients:
   - name: paprika
     food: { db: usda-fdc, id: 171329, description: "Spices, paprika" }
 directions:
-  - Scrub potatoes and dry; bake in a hot oven (425°) until soft in center when pierced with a fork - about 1 hour.
-  - Cut in half lengthwise; scoop out pulp (saving shells) and put pulp through ricer; beat in the butter, milk, sour cream, salt and pepper.
-  - Spoon back into the 8 shells; ruffle with fork tines and sprinkle with paprika.
+  - text: Scrub potatoes and dry; bake in a hot oven (425°) until soft in center when pierced with a fork - about 1 hour.
+    uses: [ baking potato ]
+  - text: Cut in half lengthwise; scoop out pulp (saving shells) and put pulp through ricer; beat in the butter, milk, sour cream, salt and pepper.
+    uses: [ baking potato, butter, milk, sour cream, salt, white pepper ]
+  - text: Spoon back into the 8 shells; ruffle with fork tines and sprinkle with paprika.
+    uses: [ paprika ]
   - Place on cookie sheet or foil and reheat in a hot (425°) oven until tops are browned - 20 to 30 minutes.

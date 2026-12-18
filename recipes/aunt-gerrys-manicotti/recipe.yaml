@@ -12,10 +12,12 @@ imageCredit:
 ingredients:
   - section: For the crepes
   - name: egg
+    key: egg for the crepes
     quantity: 12
     size: large
     food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
   - name: salt
+    key: salt for the crepes
     quantity: 1
     unit: teaspoon
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
@@ -52,10 +54,12 @@ ingredients:
     preparation: cut fine
     food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
   - name: egg
+    key: egg for the filling
     quantity: 2
     preparation: slightly beaten
     food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
   - name: salt
+    key: salt for the filling
     amount: to taste
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
   - name: pepper
@@ -63,17 +67,22 @@ ingredients:
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - section: Crepes
-  - In a large mixer blend eggs, salt and water until foamy.
-  - In a sifter, sift flour into the egg mixture a little at a time - only so much that it is blended into the egg mixture without becoming lumpy.
-  - You can add more flour, if needed but only until it's the consistency of thick syrup.
-  - If egg mixture becomes too thick as it sits, you can add cold water until it is the proper consistency.
+  - text: In a large mixer blend eggs, salt and water until foamy.
+    uses: [ egg for the crepes, salt for the crepes, water ]
+  - text: In a sifter, sift flour into the egg mixture a little at a time - only so much that it is blended into the egg mixture without becoming lumpy.
+    uses: [ flour ]
+  - text: You can add more flour, if needed but only until it's the consistency of thick syrup.
+    uses: [ flour ]
+  - text: If egg mixture becomes too thick as it sits, you can add cold water until it is the proper consistency.
+    uses: [ water ]
   - Spray a two egg pan with Pam and heat.
   - Add a scant 1/4 cup or less of batter to pan and turn until the pan is coated.
   - Cook on medium heat until dry spots appear on surface.
   - Turn and cook on the other side.
   - Repeat until all the batter is used up.
   - section: Filling
-  - For filling, blend all ingredients together.
+  - text: For filling, blend all ingredients together.
+    uses: [ ricotta cheese, mozzarella cheese, Parmesan cheese, parsley, egg for the filling, salt for the filling, pepper ]
   - Using large serving spoon, fill center of each pancake with spoonful of filling.
   - Wet quarter size edge of pancake on one side and press together.
   - section: Assembly

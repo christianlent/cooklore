@@ -71,10 +71,14 @@ ingredients:
     preparation: for the turkey
     food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
 directions:
-  - Saute celery, onion and parsley in 3/4 cup of the butter or margarine.
-  - Cook sausage, drain, and add to celery mixture.
-  - Mix stuffing cubes, broth and eggs with the celery mixture, pecans and apples.
+  - text: Saute celery, onion and parsley in 3/4 cup of the butter or margarine.
+    uses: [ butter, celery, onion, parsley ]
+  - text: Cook sausage, drain, and add to celery mixture.
+    uses: [ pork sausage ]
+  - text: Mix stuffing cubes, broth and eggs with the celery mixture, pecans and apples.
+    uses: [ herb-seasoned stuffing cubes, egg, chicken broth, pecans, apple ]
   - Toss lightly until ingredients are completely moistened.
   - Spoon into neck and body cavity of an 18 to 24 pound turkey.
-  - Rub turkey with the lemon juice and the remaining 1/4 cup melted butter.
+  - text: Rub turkey with the lemon juice and the remaining 1/4 cup melted butter.
+    uses: [ butter, lemon juice ]
   - Stuffing can also be baked separately in a covered casserole for 30 minutes at 350°.

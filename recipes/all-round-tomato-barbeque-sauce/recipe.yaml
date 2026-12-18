@@ -36,6 +36,7 @@ ingredients:
     unit: tablespoon
     food: { db: usda-fdc, id: 171610, description: "Sauce, worcestershire" }
 directions:
-  - Combine all ingredients.
+  - text: Combine all ingredients.
+    uses: [ tomato soup, sweet pickle relish, onion, brown sugar, vinegar, Worcestershire sauce ]
   - Cover; simmer until onion is cooked and flavors blend.
 notes: from Campbell's "Cooking With Soup"

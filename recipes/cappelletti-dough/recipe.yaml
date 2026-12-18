@@ -28,13 +28,18 @@ ingredients:
   - name: flour
     food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
 directions:
-  - Place all ingredients except flour in large bowl and beat with egg beater until foamy.
-  - Add flour with egg beater until pasty.
-  - Then add flour until doughy.
-  - Put 1/2 to 1 cup of flour on board and add dough.
+  - text: Place all ingredients except flour in large bowl and beat with egg beater until foamy.
+    uses: [ egg, milk, salt, oil ]
+  - text: Add flour with egg beater until pasty.
+    uses: [ flour ]
+  - text: Then add flour until doughy.
+    uses: [ flour ]
+  - text: Put 1/2 to 1 cup of flour on board and add dough.
+    uses: [ flour ]
   - Knead dough.
   - If too bulky, cut dough in half and knead half at a time.
-  - Knead until dough will not take any more flour.
+  - text: Knead until dough will not take any more flour.
+    uses: [ flour ]
   - Then place dough on board with bowl over it.
   - Re knead dough at regular intervals until silky in texture.
   - Roll out and fill.

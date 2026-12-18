@@ -35,5 +35,6 @@ directions:
   - This batter can't be stored.
   - All the batter must be used up, so make all your waffles and if you have leftovers place in the refrigerator or freezer until needed. I always like to make extra waffles.
   - Heat waffle iron and spray with Pam (need only be done in the beginning).
-  - Mix all ingredients only until moistened and large lumps are gone. Batter will not be smooth. Ladle onto hot iron.
+  - text: Mix all ingredients only until moistened and large lumps are gone. Batter will not be smooth. Ladle onto hot iron.
+    uses: [ Bisquick, egg, oil, club soda, sugar substitute ]
 notes: You can put sugar in the batter, but that makes the waffles brown faster. Actually, the sugar makes the waffles crispier on the outside, as some people prefer. It's a matter of taste.

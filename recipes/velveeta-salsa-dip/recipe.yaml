@@ -20,5 +20,6 @@ ingredients:
     quantityNote: 1 bottle
     food: { db: usda-fdc, id: 324038, description: "Sauce, salsa, ready-to-serve" }
 directions:
-  - Microwave in a 1 1/2 quart microwavable bowl on HIGH 5 minutes or until Velveeta is melted, stirring after 3 minutes.
+  - text: Microwave in a 1 1/2 quart microwavable bowl on HIGH 5 minutes or until Velveeta is melted, stirring after 3 minutes.
+    uses: [ Velveeta, salsa ]
   - Serve hot with tortilla chips.

@@ -42,22 +42,28 @@ ingredients:
     unit: tablespoon
     food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
   - name: clams
+    key: minced clams
     quantity: 13
     unit: ounce
     quantityNote: 2 cans
     preparation: minced
     food: { db: usda-fdc, id: 171976, description: "Mollusks, clam, mixed species, canned, drained solids" }
   - name: clams
+    key: whole baby clams
     quantity: 21.5
     unit: ounce
     quantityNote: 2 cans
     preparation: whole baby
     food: { db: usda-fdc, id: 171976, description: "Mollusks, clam, mixed species, canned, drained solids" }
 directions:
-  - Melt the margarine in large pot or pan.
-  - Lightly brown the garlic in it.
-  - Drain the clams, reserving liquid.
-  - Add rest of the ingredients above, including clams (not the juice).
+  - text: Melt the margarine in large pot or pan.
+    uses: [ butter ]
+  - text: Lightly brown the garlic in it.
+    uses: [ garlic ]
+  - text: Drain the clams, reserving liquid.
+    uses: [ minced clams, whole baby clams ]
+  - text: Add rest of the ingredients above, including clams (not the juice).
+    uses: [ Italian bread crumbs, oregano, Parmesan cheese, dry vermouth, parsley, minced clams, whole baby clams ]
   - If still dry, add only enough clam juice to moisten.
   - It will not take much.
   - Save the remaining liquid for clam chowder.

@@ -53,13 +53,18 @@ ingredients:
 directions:
   - Heat oven to 400°.
   - Grease pie plate.
-  - Cook and stir ground beef and onion in 10" skillet until beef is brown.
+  - text: Cook and stir ground beef and onion in 10" skillet until beef is brown.
+    uses: [ lean ground beef, onion ]
   - Drain.
-  - Stir in seasoning mix (dry).
-  - Spread in pie plate; sprinkle with chilies.
-  - Beat milk, eggs and baking mix 15 seconds in blender, 1 minute with wire whisk or hand beater or until smooth.
+  - text: Stir in seasoning mix (dry).
+    uses: [ taco seasoning mix ]
+  - text: Spread in pie plate; sprinkle with chilies.
+    uses: [ green chilies ]
+  - text: Beat milk, eggs and baking mix 15 seconds in blender, 1 minute with wire whisk or hand beater or until smooth.
+    uses: [ 2% milk, egg, Bisquick ]
   - Pour over chilies.
   - Bake 25 minutes.
-  - Top with tomato and cheese.
+  - text: Top with tomato and cheese.
+    uses: [ tomato, mozzarella cheese ]
   - Bake 8 to 10 minutes longer or until knife inserted in center comes out clean.
   - Let stand 5 minutes.

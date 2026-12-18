@@ -90,13 +90,18 @@ ingredients:
     food: { db: usda-fdc, id: 169731, description: "Noodles, egg, dry, enriched" }
 directions:
   - Spray the pressure cooker with Pam.
-  - Heat pot with oil.
-  - Brown meat.
-  - Add the rest of the ingredients except noodles and sour cream or yogurt.
+  - text: Heat pot with oil.
+    uses: [ oil ]
+  - text: Brown meat.
+    uses: [ beef chuck roast ]
+  - text: Add the rest of the ingredients except noodles and sour cream or yogurt.
+    uses: [ crushed tomatoes, celery, onion, water, wine, garlic, dried parsley, Worcestershire sauce, paprika, prepared mustard, salt, pepper ]
   - Cook for 12 minutes.
   - Bring pressure down quickly.
-  - Bring fluid back to a boil, add noodles and cook until barely tender.
-  - Remove from heat and add sour cream or yogurt.
+  - text: Bring fluid back to a boil, add noodles and cook until barely tender.
+    uses: [ noodles ]
+  - text: Remove from heat and add sour cream or yogurt.
+    uses: [ plain yogurt ]
   - Serve immediately.
 notes: |-
   You can use veal instead of the beef.

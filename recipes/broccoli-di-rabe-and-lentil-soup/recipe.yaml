@@ -64,10 +64,16 @@ ingredients:
     amount: to taste
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - In hot oil, saute onions, celery, and garlic.
-  - Add to the pot carrots, lentils, tomatoes, water, and salt.
+  - text: In hot oil, saute onions, celery, and garlic.
+    uses: [ olive oil, onion, celery, garlic ]
+  - text: Add to the pot carrots, lentils, tomatoes, water, and salt.
+    uses: [ carrot, lentils, crushed tomatoes, water, salt ]
   - Bring to a boil, reduce heat and simmer for 1 hour, stirring often.
-  - Add the broccoli rabe and simmer about 1 hour more or until lentils are tender.
-  - Add spaghetti and cook only until al dente (spaghetti will continue to cook in hot soup).
-  - Add chicken broth as needed when lentils thicken too much (I use at least 2 cans of chicken broth).
-  - Add pepper, and more salt, to taste.
+  - text: Add the broccoli rabe and simmer about 1 hour more or until lentils are tender.
+    uses: [ broccoli rabe ]
+  - text: Add spaghetti and cook only until al dente (spaghetti will continue to cook in hot soup).
+    uses: [ spaghetti ]
+  - text: Add chicken broth as needed when lentils thicken too much (I use at least 2 cans of chicken broth).
+    uses: [ chicken broth ]
+  - text: Add pepper, and more salt, to taste.
+    uses: [ salt, pepper ]

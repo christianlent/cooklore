@@ -52,10 +52,15 @@ ingredients:
     preparation: Italian-style
     food: { db: usda-fdc, id: 170052, description: "Tomatoes, red, ripe, canned, stewed" }
 directions:
-  - In a bag, combine salt, pepper, and flour.
-  - Shake chops in bag to coat.
-  - In a large skillet brown chops in oil and remove.
-  - Saute mushrooms, onions and garlic in drippings until tender.
-  - Stir in tomatoes.
+  - text: In a bag, combine salt, pepper, and flour.
+    uses: [ flour, salt, pepper ]
+  - text: Shake chops in bag to coat.
+    uses: [ pork chop ]
+  - text: In a large skillet brown chops in oil and remove.
+    uses: [ pork chop, oil ]
+  - text: Saute mushrooms, onions and garlic in drippings until tender.
+    uses: [ mushrooms, onion, garlic ]
+  - text: Stir in tomatoes.
+    uses: [ stewed tomatoes ]
   - Return chops to skillet and spoon sauce over.
   - Cover and simmer 20-30 minutes.

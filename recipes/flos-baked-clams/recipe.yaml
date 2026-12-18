@@ -43,8 +43,12 @@ ingredients:
     optional: true
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - Open clams (I put them in hot water - they open easily), take from shell and chop lightly.
-  - Add canned clams with juice, cheese, garlic or garlic powder, and bread crumbs very slowly.
-  - You don't want the mixture too thick, as it will continue to thicken as it absorbs liquid. Pour olive oil lightly over the mixture.
-  - Work in. Salt and pepper and fresh chopped parsley are optional and can be added anytime.
+  - text: Open clams (I put them in hot water - they open easily), take from shell and chop lightly.
+    uses: [ clam ]
+  - text: Add canned clams with juice, cheese, garlic or garlic powder, and bread crumbs very slowly.
+    uses: [ clams, bread crumbs, garlic, Romano cheese ]
+  - text: You don't want the mixture too thick, as it will continue to thicken as it absorbs liquid. Pour olive oil lightly over the mixture.
+    uses: [ olive oil ]
+  - text: Work in. Salt and pepper and fresh chopped parsley are optional and can be added anytime.
+    uses: [ parsley, salt, pepper ]
   - Spoon into scrubbed shells (to remove all slivers of shell) and bake until browned in 400° oven.

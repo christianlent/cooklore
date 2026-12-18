@@ -53,12 +53,18 @@ ingredients:
     preparation: for frying
     food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
 directions:
-  - Boil rice, strain, and while still hot add butter or margarine, cheese, parsley, and salt and pepper.
+  - text: Boil rice, strain, and while still hot add butter or margarine, cheese, parsley, and salt and pepper.
+    uses: [ rice, Parmesan cheese, butter, parsley, salt, pepper ]
   - Mix well.
-  - Beat egg and add to rice mixture.
+  - text: Beat egg and add to rice mixture.
+    uses: [ egg ]
   - Let cool at least 2 hours or even over night (it holds together better).
-  - Cut mozzarella in small squares.
-  - Take a tablespoon of rice mixture in your hand and push piece of mozzarella in center.
-  - Roll in breadcrumbs and keep packing breadcrumbs (in your hands) until ball is nice and round and hard and stays together.
-  - Brown in hot oil and drain on paper towel.
+  - text: Cut mozzarella in small squares.
+    uses: [ mozzarella cheese ]
+  - text: Take a tablespoon of rice mixture in your hand and push piece of mozzarella in center.
+    uses: [ mozzarella cheese ]
+  - text: Roll in breadcrumbs and keep packing breadcrumbs (in your hands) until ball is nice and round and hard and stays together.
+    uses: [ bread crumbs ]
+  - text: Brown in hot oil and drain on paper towel.
+    uses: [ oil ]
 notes: Instead of the eggs, you can use 1/2 cup egg substitute.

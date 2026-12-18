@@ -61,12 +61,18 @@ ingredients:
     food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
 directions:
   - Heat oven to 375°.
-  - Coat an 8 inch square baking dish with vegetable oil.
-  - In a small skillet heat 1 tablespoon oil.
-  - Saute onion until tender.
+  - text: Coat an 8 inch square baking dish with vegetable oil.
+    uses: [ vegetable oil ]
+  - text: In a small skillet heat 1 tablespoon oil.
+    uses: [ vegetable oil ]
+  - text: Saute onion until tender.
+    uses: [ onion ]
   - Transfer to a large bowl.
-  - Add zucchini, oats, mozzarella, egg, basil or oregano and pepper.
+  - text: Add zucchini, oats, mozzarella, egg, basil or oregano and pepper.
+    uses: [ zucchini, rolled oats, part-skim mozzarella cheese, egg, basil, pepper ]
   - Mix well.
-  - Pour into baking dish and spread tomato sauce evenly over the top.
-  - Sprinkle with grated cheese to taste.
+  - text: Pour into baking dish and spread tomato sauce evenly over the top.
+    uses: [ tomato sauce ]
+  - text: Sprinkle with grated cheese to taste.
+    uses: [ cheese ]
   - Cover and bake 30 minutes or until heated through.

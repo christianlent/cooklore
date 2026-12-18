@@ -31,9 +31,11 @@ ingredients:
     unit: ounce
     food: { db: usda-fdc, id: 167568, description: "Baking chocolate, unsweetened, squares" }
 directions:
-  - Mix together butter, peanut butter and sugar (use hands to do it well).
+  - text: Mix together butter, peanut butter and sugar (use hands to do it well).
+    uses: [ butter, peanut butter, powdered sugar ]
   - Form into small balls and freeze.
-  - Melt together chocolate chips and unsweetened chocolate in double boiler.
+  - text: Melt together chocolate chips and unsweetened chocolate in double boiler.
+    uses: [ semisweet chocolate chips, unsweetened chocolate ]
   - Dip until almost covered.
   - Make it look like a buckeye. Place on a waxed paper covered cookie sheet.
   - Freeze 1 hour and then store in a plastic bag.

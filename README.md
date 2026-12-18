@@ -62,8 +62,11 @@ ingredients:
     unit: cup
     noNutrition: true                       # instead of food, for things with none worth counting
 directions:
-  - Beat the eggs until frothy.
-  - Add the sugar and beat some more.
+  - text: Beat the eggs until frothy.       # a step, and the lines it uses
+    uses: [egg]
+  - text: Add the oil and beat some more.
+    uses: [canola oil]
+  - Bake at 375° for 15 minutes.            # a step that adds nothing
 notes: |
   Optional tips, variations and history.
 ```
@@ -75,6 +78,11 @@ name for it, so a reviewer can see what the id means. Find foods on
 FoodData Central's site; prefer an "SR Legacy" one, which has portion
 weights (a cup, a large one). A line without a food is fine: its
 nutrition just isn't counted, and the editor can match it later.
+
+A step's `uses` names the lines it adds or works on, so the site can
+show which ingredients go into it. Two lines with the same name (salt in
+the dough and in the filling) get a `key` each (`key: salt for the
+filling`), and steps use that.
 
 Units mean what `cookbook.yaml`'s `measures: us` says: US customary, as
 NIST defines them (schema/v1/units.json).

@@ -30,12 +30,15 @@ ingredients:
   - name: fruit pie filling
     food: { db: usda-fdc, id: 168824, description: "Pie fillings, canned, cherry" }
 directions:
-  - Blend cream cheese with sugar, eggs, and vanilla.
+  - text: Blend cream cheese with sugar, eggs, and vanilla.
+    uses: [ cream cheese, sugar, egg, vanilla ]
   - Beat until smooth.
-  - Place a vanilla wafer in each paper muffin cup.
+  - text: Place a vanilla wafer in each paper muffin cup.
+    uses: [ vanilla wafers ]
   - Fill cups 2/3 full with cream cheese mixture.
   - Bake at 400° for 10 minutes.
-  - After cooling, top with fruit pie filling.
+  - text: After cooling, top with fruit pie filling.
+    uses: [ fruit pie filling ]
   - Refrigerate.
 notes: |-
   I use light cream cheese.

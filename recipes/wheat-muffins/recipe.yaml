@@ -38,8 +38,10 @@ ingredients:
     quantity: 1
     food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
 directions:
-  - Sift dry ingredients.
-  - Mix milk, beaten egg and shortening.
+  - text: Sift dry ingredients.
+    uses: [ flour, salt, baking powder, sugar ]
+  - text: Mix milk, beaten egg and shortening.
+    uses: [ shortening, milk, egg ]
   - Combine the 2 mixtures.
   - Stir only until the flour mixture is moistened.
   - Pour into lined cupcake pans.

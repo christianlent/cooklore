@@ -56,13 +56,20 @@ ingredients:
     preparation: shredded
     food: { db: usda-fdc, id: 171251, description: "Cheese, swiss" }
 directions:
-  - Bake pie shell at 400° for 8 to 10 minutes.
-  - Prepare asparagus as directed on package; drain.
-  - Combine milk, cream, onion, salt, nutmeg, and pepper in saucepan.
+  - text: Bake pie shell at 400° for 8 to 10 minutes.
+    uses: [ pie crust ]
+  - text: Prepare asparagus as directed on package; drain.
+    uses: [ asparagus ]
+  - text: Combine milk, cream, onion, salt, nutmeg, and pepper in saucepan.
+    uses: [ milk, half-and-half, onion, salt, nutmeg, pepper ]
   - Bring to a boil; then simmer 1 minute.
-  - Stir hot mixture into eggs.
-  - Sprinkle 2/3 of cheese into partially baked pie shell.
-  - Arrange asparagus over cheese, trimming spears if necessary.
+  - text: Stir hot mixture into eggs.
+    uses: [ egg ]
+  - text: Sprinkle 2/3 of cheese into partially baked pie shell.
+    uses: [ Swiss cheese ]
+  - text: Arrange asparagus over cheese, trimming spears if necessary.
+    uses: [ asparagus ]
   - Pour in egg mixture.
-  - Sprinkle remaining cheese over top.
+  - text: Sprinkle remaining cheese over top.
+    uses: [ Swiss cheese ]
   - Bake at 375° for 20 to 25 minutes or until knife inserted 1 inch from center comes out clean.

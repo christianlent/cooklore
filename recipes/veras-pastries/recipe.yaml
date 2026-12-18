@@ -36,6 +36,7 @@ ingredients:
     quantity: 2
     food: { db: usda-fdc, id: 172184, description: "Egg, yolk, raw, fresh" }
   - name: vanilla
+    key: vanilla for the dough
     quantity: 1
     unit: teaspoon
     food: { db: usda-fdc, id: 173471, description: Vanilla extract }
@@ -53,6 +54,7 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
   - name: vanilla
+    key: vanilla for the meringue
     quantity: 0.5
     unit: teaspoon
     food: { db: usda-fdc, id: 173471, description: Vanilla extract }
@@ -61,14 +63,20 @@ ingredients:
     preparation: for rolling
     food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
-  - Cut the butter into the flour and baking powder with a knife until the size of peas.
-  - Mix the remaining dough ingredients, then add them to the flour mixture and mix into a dough.
-  - If sticky add more flour.
+  - text: Cut the butter into the flour and baking powder with a knife until the size of peas.
+    uses: [ flour, baking powder, butter ]
+  - text: Mix the remaining dough ingredients, then add them to the flour mixture and mix into a dough.
+    uses: [ yeast, egg yolk, vanilla for the dough, sour cream ]
+  - text: If sticky add more flour.
+    uses: [ flour ]
   - Put in refrigerator for 2 hours, or freeze for one hour.
-  - Beat egg whites until soft peaks form.
-  - Then gradually add sugar and vanilla.
+  - text: Beat egg whites until soft peaks form.
+    uses: [ egg white ]
+  - text: Then gradually add sugar and vanilla.
+    uses: [ sugar, vanilla for the meringue ]
   - Take out dough and cut in 4's.
   - Make four balls.
-  - Roll out in as much confectioners' sugar as is needed.
+  - text: Roll out in as much confectioners' sugar as is needed.
+    uses: [ confectioners' sugar ]
   - Roll thin as possible and cut into 8ths.
   - Add 1 teaspoon of meringue to each eighth and roll. Place in 425° oven for about 15 minutes.

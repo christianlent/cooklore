@@ -39,11 +39,14 @@ ingredients:
     preparation: mashed
     food: { db: usda-fdc, id: 170026, description: "Potatoes, flesh and skin, raw" }
 directions:
-  - In skillet, brown beef and cook celery and onion until tender.
+  - text: In skillet, brown beef and cook celery and onion until tender.
+    uses: [ ground chuck, onion, celery ]
   - Stir to separate meat.
   - Pour off fat.
-  - Add soup and salt.
+  - text: Add soup and salt.
+    uses: [ vegetable soup, salt ]
   - Spoon into 1 quart casserole.
-  - Mound potatoes around edge of casserole.
+  - text: Mound potatoes around edge of casserole.
+    uses: [ potato ]
   - Bake at 425° for 15 minutes.
 notes: aka Girl Scout Stew

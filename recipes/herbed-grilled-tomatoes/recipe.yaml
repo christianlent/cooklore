@@ -44,11 +44,16 @@ ingredients:
     preparation: freshly ground
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - Brush half of oil over sides and bottoms of tomatoes.
-  - Brush tops with mustard.
-  - Combine cheese, bread crumbs, and herbs; sprinkle on top of tomatoes.
-  - Drizzle on rest of oil to dampen bread crumb topping.
-  - Add pepper.
+  - text: Brush half of oil over sides and bottoms of tomatoes.
+    uses: [ tomato, virgin olive oil ]
+  - text: Brush tops with mustard.
+    uses: [ Dijon mustard ]
+  - text: Combine cheese, bread crumbs, and herbs; sprinkle on top of tomatoes.
+    uses: [ bread crumbs, fresh basil leaf, thyme, Parmesan cheese ]
+  - text: Drizzle on rest of oil to dampen bread crumb topping.
+    uses: [ virgin olive oil ]
+  - text: Add pepper.
+    uses: [ black pepper ]
   - Put tomatoes on grill, cut side up; cover.
   - Grill till skin shrinks from top of tomatoes and tomatoes are soft but not mushy - 10 to 20 minutes, depending on heat of grill.
   - section: Alternate methods

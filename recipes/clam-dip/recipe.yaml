@@ -41,6 +41,7 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 171610, description: "Sauce, worcestershire" }
 directions:
-  - Drain clams and combine with sour cream and remaining ingredients.
+  - text: Drain clams and combine with sour cream and remaining ingredients.
+    uses: [ clams, sour cream, onion, salt, pepper, garlic powder, Worcestershire sauce ]
   - Chill for 1/2 hour.
   - Serve with crackers, chips or vegetable dippers.

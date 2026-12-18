@@ -55,14 +55,19 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
   - name: sugar
+    key: sugar for sprinkling
     amount: as needed
     preparation: for sprinkling (1/4 teaspoon per muffin)
     food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
 directions:
-  - Sift together flour, baking powder, salt, sugar, cinnamon, and nutmeg.
-  - Cut in butter and add raisins.
+  - text: Sift together flour, baking powder, salt, sugar, cinnamon, and nutmeg.
+    uses: [ flour, baking powder, salt, sugar, cinnamon, nutmeg ]
+  - text: Cut in butter and add raisins.
+    uses: [ butter, raisins ]
   - Stir to coat raisins.
-  - In another mixing bowl combine beaten egg with pumpkin, and milk.
+  - text: In another mixing bowl combine beaten egg with pumpkin, and milk.
+    uses: [ egg, pumpkin puree, milk ]
   - Add pumpkin mixture to flour mixture and mix only to combine.
-  - Fill greased muffin pans 2/3 full and sprinkle with 1/4 teaspoon sugar over each muffin.
+  - text: Fill greased muffin pans 2/3 full and sprinkle with 1/4 teaspoon sugar over each muffin.
+    uses: [ sugar for sprinkling ]
   - Bake in a preheated 400° oven 20 to 22 minutes.

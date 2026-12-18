@@ -29,15 +29,19 @@ ingredients:
     food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
 directions:
   - section: To prepare the chopped figs
-  - Cover figs with boiling water.
+  - text: Cover figs with boiling water.
+    uses: [ figs ]
   - Let stand 10 minutes.
-  - Drain, stem and chop figs.
+  - text: Drain, stem and chop figs.
+    uses: [ figs ]
   - section: To make the jam
-  - Combine figs, sugar, and 3/4 cup water in a large sauce pot.
+  - text: Combine figs, sugar, and 3/4 cup water in a large sauce pot.
+    uses: [ figs, sugar, water ]
   - Bring slowly to a boil, stirring until sugar dissolves.
   - Cook rapidly until thick.
   - Stir frequently to prevent sticking.
-  - Add lemon juice and cook 1 minute longer.
+  - text: Add lemon juice and cook 1 minute longer.
+    uses: [ lemon juice ]
   - Pour hot into hot jars, leaving 1/4" head space.
   - Adjust caps.
   - Process 15 minutes in boiling water bath.

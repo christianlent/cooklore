@@ -10,11 +10,13 @@ imageCredit:
   license: pixabay
 ingredients:
   - name: pepperoni
+    key: sliced pepperoni
     quantity: 1
     piece: stick
     preparation: sliced lengthwise
     food: { db: usda-fdc, id: 174575, description: "Pepperoni, beef and pork, sliced" }
   - name: pepperoni
+    key: whole pepperoni
     quantity: 1
     piece: stick
     preparation: unsliced
@@ -24,12 +26,15 @@ ingredients:
 directions:
   - Place the cake decorating nail in one of the styrofoam bases. Nail sticking up, nail head down.
   - Place the two bases together with toothpicks so that the nail is sticking out of the top base.
-  - Cut end off the unsliced pepperoni, and stick it on the nail.
+  - text: Cut end off the unsliced pepperoni, and stick it on the nail.
+    uses: [ whole pepperoni ]
   - Around the base of the pepperoni place three fancy toothpicks at an angle.
-  - Thread the bottom of pepperoni slice around 2" down from the top - all around.
+  - text: Thread the bottom of pepperoni slice around 2" down from the top - all around.
+    uses: [ sliced pepperoni ]
   - Keep placing branches around - above first layer, to the top.
   - Stick ape on top of tree.
   - Place in center of mirrored tray.
   - Put hors d'oeuvres around the edge.
-  - Put parsley on top of styrofoam.
+  - text: Put parsley on top of styrofoam.
+    uses: [ parsley ]
 notes: You'll need two 8" round flat styrofoam bases, a cake decorating nail, and toothpicks (some fancy), and a mirrored tray.

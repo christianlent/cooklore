@@ -33,7 +33,9 @@ ingredients:
     quantityNote: 1 package
     food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
 directions:
-  - Bring to a boil the stewed tomatoes, chicken broth, oil, and Italian seasoning.
-  - Add pasta.
+  - text: Bring to a boil the stewed tomatoes, chicken broth, oil, and Italian seasoning.
+    uses: [ stewed tomatoes, chicken broth, oil, Italian seasoning ]
+  - text: Add pasta.
+    uses: [ spiral pasta ]
   - Cover and simmer 16 to 18 minutes.
   - Stir twice.

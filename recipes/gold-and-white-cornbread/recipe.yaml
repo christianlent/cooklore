@@ -61,7 +61,9 @@ ingredients:
     preparation: beaten
     food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
 directions:
-  - Combine first five dry ingredients in a large bowl; mix well.
-  - Combine corn, butter, milk and eggs.
+  - text: Combine first five dry ingredients in a large bowl; mix well.
+    uses: [ cornmeal, flour, sugar, baking powder, salt ]
+  - text: Combine corn, butter, milk and eggs.
+    uses: [ white corn, cream-style corn, butter, milk, egg ]
   - Pour into flour mixture; stir just enough to blend. Pour into 12 large greased muffin cups.
   - Bake in a preheated 400° oven, 15-20 minutes or until golden brown, or bake in 8-inch square pan for 25-30 minutes.

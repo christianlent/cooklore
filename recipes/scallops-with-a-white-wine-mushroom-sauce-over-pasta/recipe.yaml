@@ -70,11 +70,17 @@ ingredients:
     preparation: or other pasta, cooked, for serving
     food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
 directions:
-  - Melt butter in large pan or pot.
-  - Heat butter and oil and lightly brown garlic.
-  - Add scallops, stir and cook 5 minutes or until scallops are tender.
-  - Add wine, parsley, and basil, cook 1 more minute.
-  - Stir in condensed soup, milk and mushrooms.
+  - text: Melt butter in large pan or pot.
+    uses: [ butter ]
+  - text: Heat butter and oil and lightly brown garlic.
+    uses: [ butter, olive oil, garlic ]
+  - text: Add scallops, stir and cook 5 minutes or until scallops are tender.
+    uses: [ bay scallops ]
+  - text: Add wine, parsley, and basil, cook 1 more minute.
+    uses: [ parsley, basil, white wine ]
+  - text: Stir in condensed soup, milk and mushrooms.
+    uses: [ evaporated milk, cream of mushroom soup, mushrooms ]
   - Stir constantly over low heat until bubbly and smooth.
-  - Season with salt and pepper and serve over pasta.
+  - text: Season with salt and pepper and serve over pasta.
+    uses: [ salt, pepper, linguine ]
 notes: If you prefer fresh mushrooms (which taste so much better), add them to the browned garlic before adding the scallops. Stir and cook until tender, then add scallops. Proceed as above.

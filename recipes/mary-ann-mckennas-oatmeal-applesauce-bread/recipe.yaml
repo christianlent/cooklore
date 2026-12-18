@@ -57,7 +57,8 @@ ingredients:
     food: { db: usda-fdc, id: 171688, description: "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)" }
 directions:
   - Have all ingredients at room temperature.
-  - Place all the ingredients in the machine, program for White Bread, and press start.
+  - text: Place all the ingredients in the machine, program for White Bread, and press start.
+    uses: [ yeast, bread flour, quick-cooking rolled oats, sugar, instant nonfat dry milk, salt, apple pie spice, apple cider, butter, apple ]
 notes: |-
   From "Bread Machine Baking" by Lora Brody.
 

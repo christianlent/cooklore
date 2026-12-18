@@ -69,10 +69,15 @@ ingredients:
     preparation: minced
     food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
 directions:
-  - Cook onion and garlic in butter until transparent.
-  - Add meat and cook and stir until it has lost its red color.
-  - Add flour, salt and pepper and mushrooms.
+  - text: Cook onion and garlic in butter until transparent.
+    uses: [ onion, garlic, butter ]
+  - text: Add meat and cook and stir until it has lost its red color.
+    uses: [ flank steak ]
+  - text: Add flour, salt and pepper and mushrooms.
+    uses: [ flour, salt, pepper, mushrooms ]
   - Cook 5 minutes.
-  - Add soup, simmer 10 minutes.
-  - Add sour cream and top with parsley.
+  - text: Add soup, simmer 10 minutes.
+    uses: [ cream of mushroom soup ]
+  - text: Add sour cream and top with parsley.
+    uses: [ sour cream, parsley ]
   - Serve over noodles or rice.

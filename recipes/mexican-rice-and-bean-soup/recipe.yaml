@@ -81,22 +81,28 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
   - name: water
+    key: water for the rice
     quantity: 1
     unit: cup
     preparation: for the rice
     noNutrition: true
   - name: salt
+    key: salt for the rice
     quantity: 0.5
     unit: teaspoon
     preparation: for the rice
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
 directions:
-  - Cook onion, peppers, and garlic in oil (I chop the vegetables in a mini-food processor to chop very fine).
+  - text: Cook onion, peppers, and garlic in oil (I chop the vegetables in a mini-food processor to chop very fine).
+    uses: [ onion, fresh cayenne pepper, green bell pepper, garlic, oil ]
   - Transfer to crock pot.
-  - Cut beef into strips and add to pot.
-  - Add tomato juice, water, undrained beans, paprika, chili powder, salt and pepper.
+  - text: Cut beef into strips and add to pot.
+    uses: [ dried beef ]
+  - text: Add tomato juice, water, undrained beans, paprika, chili powder, salt and pepper.
+    uses: [ tomato juice, water, pinto beans, paprika, chili powder, salt, pepper ]
   - Stir to mix.
   - Cook on low 4 to 6 hours.
-  - Toward the end of the cooking time, cook 1/2 cup of rice in 1 cup of water and 1/2 teaspoon of salt.
+  - text: Toward the end of the cooking time, cook 1/2 cup of rice in 1 cup of water and 1/2 teaspoon of salt.
+    uses: [ long-grain white rice, water for the rice, salt for the rice ]
   - Stir into crock pot and cook another 5 to 10 minutes.
 notes: You can add the rice to the crock pot along with the 1 cup of water when you add the rest of the ingredients. The rice becomes very soft, so I prefer to cook it separately.

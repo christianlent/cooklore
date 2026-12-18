@@ -69,6 +69,7 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 171329, description: "Spices, paprika" }
   - name: salt
+    key: salt for the chicken
     amount: to taste
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
   - name: pepper
@@ -76,18 +77,23 @@ ingredients:
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - section: In advance
-  - Cook navy beans for 1 1/2 hours.
+  - text: Cook navy beans for 1 1/2 hours.
+    uses: [ dry navy beans ]
   - Pour beans and liquid in bowl.
   - Refrigerate over night.
-  - Shape sausage into 18 balls; brown in skillet.
+  - text: Shape sausage into 18 balls; brown in skillet.
+    uses: [ pork sausage ]
   - Remove meatballs; reserve drippings.
   - Cover meatballs; refrigerate over night.
-  - Sprinkle chicken with salt and pepper; brown in drippings.
+  - text: Sprinkle chicken with salt and pepper; brown in drippings.
+    uses: [ chicken, salt for the chicken, pepper ]
   - Remove chicken.
   - Cover and refrigerate over night.
   - section: Before serving
-  - In crock pot, place chicken, meatballs, carrot, celery and onion.
-  - Drain beans; mix with remaining ingredients.
+  - text: In crock pot, place chicken, meatballs, carrot, celery and onion.
+    uses: [ pork sausage, chicken, carrot, celery, onion ]
+  - text: Drain beans; mix with remaining ingredients.
+    uses: [ dry navy beans, tomato juice, Worcestershire sauce, beef bouillon, salt, basil, oregano, paprika ]
   - Pour over meat.
   - Cover and cook on low 8 hours.
   - Remove chicken and meatballs.

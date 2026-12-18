@@ -55,15 +55,21 @@ ingredients:
     food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
 directions:
   - Place a large skillet over moderate heat.
-  - Brush pan lightly with oil.
-  - Add veal pieces and brown quickly on both sides.
+  - text: Brush pan lightly with oil.
+    uses: [ vegetable oil ]
+  - text: Add veal pieces and brown quickly on both sides.
+    uses: [ veal scallops ]
   - Remove from heat.
   - Remove meat from skillet.
-  - Add the water and stir over moderate heat to loosen browned particles.
-  - Add wine, garlic, rosemary, salt and pepper.
+  - text: Add the water and stir over moderate heat to loosen browned particles.
+    uses: [ water ]
+  - text: Add wine, garlic, rosemary, salt and pepper.
+    uses: [ dry white wine, garlic, rosemary, salt, pepper ]
   - Mix together.
   - Return meat to skillet.
-  - Sprinkle with mushrooms.
+  - text: Sprinkle with mushrooms.
+    uses: [ mushrooms ]
   - Cover and cook over moderately low heat for about 20 minutes, or until veal is tender.
   - Skim off any fat from surface of sauce.
-  - Serve garnished with chopped parsley.
+  - text: Serve garnished with chopped parsley.
+    uses: [ parsley ]

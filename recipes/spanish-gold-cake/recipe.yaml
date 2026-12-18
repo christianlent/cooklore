@@ -32,5 +32,6 @@ ingredients:
     piece: package
     food: { db: usda-fdc, id: 169654, description: "Puddings, lemon, dry mix, instant" }
 directions:
-  - Mix according to package directions.
+  - text: Mix according to package directions.
+    uses: [ white cake mix, egg, orange juice, oil, instant lemon pudding mix ]
   - Bake in 350° oven for 45-50 minutes.

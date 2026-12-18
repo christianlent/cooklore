@@ -69,11 +69,14 @@ ingredients:
       - name: lemon extract
         food: { db: usda-fdc, id: 173471, description: Vanilla extract }
 directions:
-  - Beat together the eggs, egg yolks, shortening, and sugar until light and creamy. Add the orange rind and juice, milk, and the 2 tablespoons of anisette.
+  - text: Beat together the eggs, egg yolks, shortening, and sugar until light and creamy. Add the orange rind and juice, milk, and the 2 tablespoons of anisette.
+    uses: [ egg, egg yolk, shortening, sugar, orange, milk, anisette ]
   - Put aside.
-  - Sift together the flour, baking powder and salt.
+  - text: Sift together the flour, baking powder and salt.
+    uses: [ flour, baking powder, salt ]
   - Combine the liquid and dry ingredients.
   - Drop by teaspoons on ungreased baking sheet.
   - Bake at 375° for about 10 minutes.
-  - When cool, mix the powdered sugar, hot water and anise extract into an icing and spread it on the cookies.
+  - text: When cool, mix the powdered sugar, hot water and anise extract into an icing and spread it on the cookies.
+    uses: [ powdered sugar, water, anise extract ]
 notes: You can use anisette instead of the orange rind and juice.

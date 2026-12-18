@@ -58,9 +58,12 @@ ingredients:
     food: { db: usda-fdc, id: 167980, description: "Candies, confectioner's coating, butterscotch" }
 directions:
   - Preheat oven to 375°.
-  - In a small bowl, combine flour, baking soda, salt, and cinnamon; set aside.
-  - In a large mixing bowl, beat butter, sugar, brown sugar, eggs, and vanilla extract until creamy.
+  - text: In a small bowl, combine flour, baking soda, salt, and cinnamon; set aside.
+    uses: [ all-purpose flour, baking soda, salt, cinnamon ]
+  - text: In a large mixing bowl, beat butter, sugar, brown sugar, eggs, and vanilla extract until creamy.
+    uses: [ butter, sugar, brown sugar, egg, vanilla ]
   - Gradually beat in flour mixture.
-  - Stir in oats and butterscotch morsels.
+  - text: Stir in oats and butterscotch morsels.
+    uses: [ quick-cooking rolled oats, butterscotch chips ]
   - Drop by tablespoonfuls onto ungreased cookie sheets.
   - Bake 7-8 minutes for chewier cookies, 9-10 minutes for crispier cookies.

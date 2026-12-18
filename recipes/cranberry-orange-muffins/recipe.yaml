@@ -55,10 +55,13 @@ ingredients:
     food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
 directions:
   - Spray muffin tins with cooking spray.
-  - In large bowl combine flour, sugar, baking powder and salt.
-  - In small bowl, blend egg, orange peel, orange juice and oil.
+  - text: In large bowl combine flour, sugar, baking powder and salt.
+    uses: [ flour, sugar, baking powder, salt ]
+  - text: In small bowl, blend egg, orange peel, orange juice and oil.
+    uses: [ egg, orange rind, orange juice, canola oil ]
   - Stir into flour mixture until moistened.
-  - Stir in cranberries and nuts.
+  - text: Stir in cranberries and nuts.
+    uses: [ cranberries, walnuts ]
   - Dough will be a bit stiff.
   - Spoon into muffin tins and bake in a 400° oven for 18-22 minutes or until toothpick comes out clean.
 notes: |-

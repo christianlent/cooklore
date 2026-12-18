@@ -59,15 +59,22 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - Remove the tops and seeds from peppers.
+  - text: Remove the tops and seeds from peppers.
+    uses: [ green bell pepper ]
   - Cook in boiling salted water 7 minutes; drain.
-  - Cook rice according to directions.
+  - text: Cook rice according to directions.
+    uses: [ long-grain white rice ]
   - Set aside.
-  - Cook meat, onion, and garlic in pot until browned, drain fat.
-  - Add tomato paste 1/2 cup sauce and water to meat.
+  - text: Cook meat, onion, and garlic in pot until browned, drain fat.
+    uses: [ ground chuck, onion, garlic ]
+  - text: Add tomato paste 1/2 cup sauce and water to meat.
+    uses: [ tomato paste, tomato sauce, water ]
   - Cook 10 minutes.
-  - Add cooked rice, Worcestershire sauce, salt and pepper to meat mixture.
-  - Spoon into peppers.
-  - Pour remaining tomato sauce in baking dish.
+  - text: Add cooked rice, Worcestershire sauce, salt and pepper to meat mixture.
+    uses: [ long-grain white rice, Worcestershire sauce, salt, pepper ]
+  - text: Spoon into peppers.
+    uses: [ green bell pepper ]
+  - text: Pour remaining tomato sauce in baking dish.
+    uses: [ tomato sauce ]
   - Add peppers and bake at 375° for 30 minutes.
   - "Optional: Top with parmesan cheese."

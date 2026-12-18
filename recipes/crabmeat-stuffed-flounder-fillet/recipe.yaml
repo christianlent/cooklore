@@ -59,15 +59,19 @@ ingredients:
     quantityNote: 1 can
     food: { db: usda-fdc, id: 171155, description: "Soup, cream of mushroom, canned, condensed" }
 directions:
-  - Place 1/2 can of mushrooms, vermouth, and onion in blender.
+  - text: Place 1/2 can of mushrooms, vermouth, and onion in blender.
+    uses: [ mushrooms, dry vermouth, onion ]
   - Puree.
-  - Add this mixture, crab meat, bread crumbs, parsley, oregano, garlic, and 1/3 can of soup.
+  - text: Add this mixture, crab meat, bread crumbs, parsley, oregano, garlic, and 1/3 can of soup.
+    uses: [ crab meat, bread crumbs, parsley, oregano, garlic powder, cream of mushroom soup ]
   - Mix thoroughly.
-  - Place generous amount of crab meat stuffing on fillets.
+  - text: Place generous amount of crab meat stuffing on fillets.
+    uses: [ flounder fillet ]
   - Divide stuffing equally.
   - Roll each fillet, tie with toothpick (it will look like cannoli).
   - Spray a deep frying pan with cooking spray and place rolled fillets in pan.
-  - Mix remaining mushrooms with the rest of the soup, adding enough mushroom liquid to thin to just barely pouring consistency.
+  - text: Mix remaining mushrooms with the rest of the soup, adding enough mushroom liquid to thin to just barely pouring consistency.
+    uses: [ mushrooms, cream of mushroom soup ]
   - Spoon soup over fillets.
   - Cover pan and cook about 3-5 minutes, or bake in the oven for about 15 minutes at 350°.
   - Serve hot.

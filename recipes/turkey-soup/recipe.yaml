@@ -43,5 +43,6 @@ ingredients:
     preparation: (but put some salt in at the beginning of cooking)
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
 directions:
-  - Place turkey carcass, neck, giblets and stock in a large pot.
+  - text: Place turkey carcass, neck, giblets and stock in a large pot.
+    uses: [ turkey carcass, turkey neck and giblets ]
 notes: It makes an extra good soup if you have stock as well.  Stock is what is left in the roasting pan, cooled, and fat removed after congealing.  It's also good to add any chicken stock you've saved from other cooking.

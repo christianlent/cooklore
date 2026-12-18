@@ -67,10 +67,14 @@ ingredients:
     amount: to taste
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - Brown veal in about 2 tablespoons olive oil, add garlic and brown.
-  - Add vermouth and simmer a minute.
-  - Add broth and cream of mushroom soup.
+  - text: Brown veal in about 2 tablespoons olive oil, add garlic and brown.
+    uses: [ olive oil, veal, garlic ]
+  - text: Add vermouth and simmer a minute.
+    uses: [ dry vermouth ]
+  - text: Add broth and cream of mushroom soup.
+    uses: [ chicken broth, cream of mushroom soup ]
   - Stir until smooth.
-  - Add vegetables, and salt and pepper.
+  - text: Add vegetables, and salt and pepper.
+    uses: [ onion, celery, carrot, potato, mushrooms, salt, pepper ]
   - Stir in thoroughly.
   - Cook in pressure cooker 10 minutes.

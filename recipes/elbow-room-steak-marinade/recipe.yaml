@@ -36,7 +36,8 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 173185, description: "Alcoholic beverage, wine, table, all" }
 directions:
-  - Combine all ingredients in blender until smooth.
+  - text: Combine all ingredients in blender until smooth.
+    uses: [ soy sauce, onion, garlic, seasoned salt, Gravy Master, wine ]
   - Use about 1 cup for each steak, 1/4 cup for each chop, or for cubed beef for kabobs.
   - Pour marinade over meat and allow to stand at room temperature 2 hours, or in refrigerator for up to 24 hours.
   - If stored in the refrigerator, bring meat back to room temperature and broil or barbeque.

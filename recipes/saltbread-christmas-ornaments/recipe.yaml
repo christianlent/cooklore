@@ -22,8 +22,10 @@ ingredients:
     unit: cup
     noNutrition: true
 directions:
-  - Process the flour and salt in the bowl of a food processor for about 15 seconds.
-  - Then drizzle the water through the feed tube.
+  - text: Process the flour and salt in the bowl of a food processor for about 15 seconds.
+    uses: [ all-purpose flour, salt ]
+  - text: Then drizzle the water through the feed tube.
+    uses: [ water ]
   - Once a ball has formed, continue to process for 3 minutes more.
   - Transfer the dough to a work surface and knead it 5 or 6 times, until it is no longer sticky to the touch.
   - Put the dough in a plastic bag to keep it moist while you are shaping the ornaments.

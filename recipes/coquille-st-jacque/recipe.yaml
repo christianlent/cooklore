@@ -55,9 +55,12 @@ ingredients:
     amount: to taste
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - About 2 hours before cooking (or longer), marinate scallops in white wine, lemon juice, garlic, salt and pepper and refrigerate.
-  - PAM a skillet well, when hot, add scallops, cream of mushroom soup with marinade.
+  - text: About 2 hours before cooking (or longer), marinate scallops in white wine, lemon juice, garlic, salt and pepper and refrigerate.
+    uses: [ scallops, garlic, white wine, lemon juice, salt, pepper ]
+  - text: PAM a skillet well, when hot, add scallops, cream of mushroom soup with marinade.
+    uses: [ scallops, cream of mushroom soup ]
   - Stir well and cook a few minutes. Continue cooking until scallops are done.
-  - Add mushrooms and crab meat and cook until bubbly and heated thru.
+  - text: Add mushrooms and crab meat and cook until bubbly and heated thru.
+    uses: [ crab meat, mushrooms ]
   - Serve immediately.
   - May be served over a bed of rice or spaghetti.

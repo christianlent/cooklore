@@ -48,9 +48,11 @@ ingredients:
     quantityNote: 1 can
     food: { db: usda-fdc, id: 170501, description: "Tomatoes, crushed, canned" }
 directions:
-  - Place the rice, water, parsley and salt and pepper in oblong (13x9x2) ovenproof pan or casserole.
+  - text: Place the rice, water, parsley and salt and pepper in oblong (13x9x2) ovenproof pan or casserole.
+    uses: [ converted rice, water, parsley, salt, pepper ]
   - Heat to boiling on top of stove and continue simmering until water is almost all absorbed.
-  - Add garlic, oil and tomatoes to pan.
+  - text: Add garlic, oil and tomatoes to pan.
+    uses: [ garlic powder, vegetable oil, crushed tomatoes ]
   - Stir until it comes to a boil again.
   - Transfer to a preheated 400° oven for approx. 30-45 minutes or until rice is dry and tender.
 notes: |-

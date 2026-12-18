@@ -56,12 +56,16 @@ ingredients:
     preparation: cold
     noNutrition: true
 directions:
-  - Wash and remove large outer leaves around base.
+  - text: Wash and remove large outer leaves around base.
+    uses: [ artichoke ]
   - Cut off stems and with a pair of scissors trim point 1 1/2" down from the top.
   - Spread leaves apart gently.
-  - Combine crumbs, garlic, anchovies, parsley, cheese, salt and pepper and oil, and mix thoroughly.
-  - Place crumb mixture between loosened artichoke leaves.
-  - Stand artichokes straight up in saucepan, and pour water into pan from side, so not to pour over the artichokes.
+  - text: Combine crumbs, garlic, anchovies, parsley, cheese, salt and pepper and oil, and mix thoroughly.
+    uses: [ bread crumbs, garlic, anchovy fillet, parsley, Parmesan cheese, salt, pepper, olive oil ]
+  - text: Place crumb mixture between loosened artichoke leaves.
+    uses: [ artichoke ]
+  - text: Stand artichokes straight up in saucepan, and pour water into pan from side, so not to pour over the artichokes.
+    uses: [ water ]
   - "Cover pan and simmer until leaves pull off easily: about 1/2 hour."
   - If further cooking time is needed (some artichokes are tougher than others), make sure water has not evaporated too much.
   - Add more if needed and cook until done.

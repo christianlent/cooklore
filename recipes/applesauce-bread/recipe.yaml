@@ -58,6 +58,7 @@ ingredients:
     preparation: grated
     food: { db: usda-fdc, id: 171688, description: "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)" }
 directions:
-  - Put all ingredients in the order listed into the bread machine.
+  - text: Put all ingredients in the order listed into the bread machine.
+    uses: [ yeast, bread flour, whole wheat flour, salt, sugar, cinnamon, nutmeg, applesauce, butter, apple juice, apple ]
   - Select White Bread and press start.
 notes: I prefer to set bread machine for Manual, and bake 2 loaves of bread in the oven.  Allow dough to rest for 10 to 15 minutes before rolling out.  Place in oiled loaf pans and bake at 350° for 30 to 40 minutes.

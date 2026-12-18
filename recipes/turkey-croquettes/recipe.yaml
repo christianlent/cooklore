@@ -45,6 +45,7 @@ ingredients:
     amount: to taste
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
   - name: bread crumbs
+    key: bread crumbs for rolling
     amount: as needed
     preparation: for rolling
     food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
@@ -58,11 +59,15 @@ ingredients:
     preparation: for the sauce
     food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
 directions:
-  - Combine all ingredients above in large bowl.
+  - text: Combine all ingredients above in large bowl.
+    uses: [ turkey, cream of mushroom soup, bread crumbs, onion, parsley, nutmeg, salt, pepper ]
   - Taste for salt.
-  - Form into croquettes; roll in bread crumbs.
+  - text: Form into croquettes; roll in bread crumbs.
+    uses: [ bread crumbs for rolling ]
   - Chill or place in freezer 15 minutes.
-  - Fry in shortening until browned.
-  - Blend remaining soup with 2 tablespoons milk, until the consistency of sauce (or you can use left over gravy instead).
+  - text: Fry in shortening until browned.
+    uses: [ shortening ]
+  - text: Blend remaining soup with 2 tablespoons milk, until the consistency of sauce (or you can use left over gravy instead).
+    uses: [ cream of mushroom soup, milk ]
   - Heat and serve over hot croquettes.
 notes: Makes about 6-9 large croquettes. These freeze well; defrost before frying.

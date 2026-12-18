@@ -39,13 +39,19 @@ ingredients:
     preparation: unblanched (1 per cookie)
     food: { db: usda-fdc, id: 170567, description: "Nuts, almonds" }
 directions:
-  - Have the butter and egg yolks at room temperature.
-  - Combine butter and sugar.
-  - Beat egg yolks and mix with butter mixture.
-  - Add the flour, sifted with the salt.
+  - text: Have the butter and egg yolks at room temperature.
+    uses: [ butter, egg yolk ]
+  - text: Combine butter and sugar.
+    uses: [ butter, sugar ]
+  - text: Beat egg yolks and mix with butter mixture.
+    uses: [ egg yolk ]
+  - text: Add the flour, sifted with the salt.
+    uses: [ all-purpose flour, salt ]
   - Roll dough into small balls.
   - Flatten with thumb in center.
   - Bake at 325° for about 20 minutes or until just starting to brown.
-  - While hot, place a dab of red jelly in the center of each cookie.
-  - Sprinkle with powdered sugar and top with 1 unblanched slivered almond.
+  - text: While hot, place a dab of red jelly in the center of each cookie.
+    uses: [ jelly ]
+  - text: Sprinkle with powdered sugar and top with 1 unblanched slivered almond.
+    uses: [ powdered sugar, slivered almonds ]
 notes: Very elegant and rich.

@@ -41,6 +41,7 @@ ingredients:
     preparation: cloves
     food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
   - name: olive oil
+    key: olive oil for the tomato sauce
     food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
   - name: tomato puree
     preparation: (Progresso)
@@ -48,21 +49,31 @@ ingredients:
   - name: water
     noNutrition: true
   - name: salt
+    key: salt for the tomato sauce
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
   - name: basil
     preparation: fresh
     food: { db: usda-fdc, id: 171317, description: "Spices, basil, dried" }
 directions:
-  - Peel and slice eggplant.
-  - Dip into egg that has been scrambled with milk.
-  - Coat with bread crumbs that are mixed with garlic powder, salt, and grated cheese.
-  - Fresh chopped parsley is optional but I add it for the color and extra flavor.
-  - Fry until brown, but don't over-cook.
-  - Layer with sauce, eggplant, mozzarella, sauce, eggplant mozzarella, etc.. Don't put mozzarella on top (last layer).
+  - text: Peel and slice eggplant.
+    uses: [ eggplant ]
+  - text: Dip into egg that has been scrambled with milk.
+    uses: [ egg, milk ]
+  - text: Coat with bread crumbs that are mixed with garlic powder, salt, and grated cheese.
+    uses: [ bread crumbs, garlic powder, salt, Romano cheese ]
+  - text: Fresh chopped parsley is optional but I add it for the color and extra flavor.
+    uses: [ parsley ]
+  - text: Fry until brown, but don't over-cook.
+    uses: [ olive oil ]
+  - text: Layer with sauce, eggplant, mozzarella, sauce, eggplant mozzarella, etc.. Don't put mozzarella on top (last layer).
+    uses: [ mozzarella cheese ]
   - Sprinkle left over bread crumbs mixture over top.
   - Bake at 350° for 45 minutes.
   - section: Tomato sauce
-  - Saute garlic cloves in olive oil until brown.
-  - Add puree and 1 can of water for each can used.
-  - Add salt and fresh basil.
+  - text: Saute garlic cloves in olive oil until brown.
+    uses: [ garlic, olive oil for the tomato sauce ]
+  - text: Add puree and 1 can of water for each can used.
+    uses: [ tomato puree, water ]
+  - text: Add salt and fresh basil.
+    uses: [ salt for the tomato sauce, basil ]
   - Bring to a boil, then half cover and simmer for at least 3 hours.

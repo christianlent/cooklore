@@ -48,7 +48,10 @@ ingredients:
     preparation: toasted
     food: { db: usda-fdc, id: 172796, description: "Rolls, hamburger or hotdog, plain" }
 directions:
-  - Cook ground beef, onion, and green pepper in skillet until lightly browned; pour off excess fat.
-  - Add catsup, water, mustard, salt and pepper.
+  - text: Cook ground beef, onion, and green pepper in skillet until lightly browned; pour off excess fat.
+    uses: [ ground beef, onion, green bell pepper ]
+  - text: Add catsup, water, mustard, salt and pepper.
+    uses: [ ketchup, water, prepared mustard, salt, pepper ]
   - Simmer 10 minutes.
-  - Serve on buns.
+  - text: Serve on buns.
+    uses: [ hamburger bun ]

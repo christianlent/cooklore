@@ -23,9 +23,11 @@ ingredients:
     unit: tablespoon
     food: { db: usda-fdc, id: 171009, description: "Salad dressing, mayonnaise, regular" }
 directions:
-  - Cut up ham in large cubes.
+  - text: Cut up ham in large cubes.
+    uses: [ ham ]
   - Place in processor.
-  - Slice pickle and place in processor along with mayonnaise. Chop until blended.
+  - text: Slice pickle and place in processor along with mayonnaise. Chop until blended.
+    uses: [ dill pickle, mayonnaise ]
   - Store in covered container in refrigerator.
   - Can serve on bread squares or crackers as appetizers or in sandwiches.
   - This is a hit as hors d'oeuvres served on pumpernickel rounds (available in most delis and supermarkets).

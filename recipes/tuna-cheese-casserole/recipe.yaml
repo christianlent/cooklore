@@ -29,7 +29,9 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 171610, description: "Sauce, worcestershire" }
 directions:
-  - Grease bottom of casserole dish and press biscuits in bottom.
-  - Mix other ingredients and pour over the top.
+  - text: Grease bottom of casserole dish and press biscuits in bottom.
+    uses: [ refrigerated biscuits ]
+  - text: Mix other ingredients and pour over the top.
+    uses: [ tuna, cheddar cheese soup, Worcestershire sauce ]
   - Bake for 20-25 minutes at 375-400°.
 notes: You may also add vegetables (broccoli, cut beans, peas, etc.).

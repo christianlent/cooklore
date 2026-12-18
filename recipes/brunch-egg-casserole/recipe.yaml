@@ -50,9 +50,12 @@ ingredients:
     food: { db: usda-fdc, id: 168277, description: "Pork, cured, bacon, unprepared" }
 directions:
   - Grease a 9x13-inch dish.
-  - Combine croutons and shredded cheese and place in bottom of casserole dish.
-  - Combine eggs and remaining ingredients; mix until blended.
+  - text: Combine croutons and shredded cheese and place in bottom of casserole dish.
+    uses: [ plain croutons, cheddar cheese ]
+  - text: Combine eggs and remaining ingredients; mix until blended.
+    uses: [ egg, milk, salt, prepared mustard, onion powder, pepper ]
   - Pour over crouton mixture in casserole.
-  - Cook bacon until crisp; drain and crumble (equivalent for sausage or ham).
+  - text: Cook bacon until crisp; drain and crumble (equivalent for sausage or ham).
+    uses: [ bacon ]
   - Sprinkle over top of casserole and bake at 325° for 55 to 60 minutes.
 notes: Instead of the bacon, you can use 1/2 pound sausage or ham.

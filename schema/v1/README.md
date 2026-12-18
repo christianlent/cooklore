@@ -13,7 +13,8 @@ it did (a cookbook that uses one needs a copy that has it). Any other
 change (one that could make a valid cookbook invalid, or change what a
 valid one means) is a new version in a new folder.
 
-Added to version 1 since it was first published: a recipe's `video`.
+Added to version 1 since it was first published: a recipe's `video`;
+steps' `uses`, and lines' `key`.
 
 ## Layout
 
@@ -45,6 +46,32 @@ break, not refuse the cookbook over it:
 - `featured[].recipe` and a recipe's `components` are ids of recipes.
 - An essay's `pullQuote` appears in its `body`.
 - A `quantityRange`'s `min` is less than its `max`.
+- Each of a step's `uses` names one of its recipe's lines: the line with
+  that `key`, or else the one line with that `name` and no key. A `key`
+  differs from every other line's key and name.
+
+## Steps
+
+A step is its text, or its text and the lines it `uses`, so a reader can
+show which ingredients go into it. A step uses a line when it adds or
+works on it ("Mix first 5 ingredients", "Combine the dry ingredients"),
+not when it only mentions what's already in the pot. A line can be used
+by several steps.
+
+```yaml
+directions:
+  - text: Saute the onion and garlic in the oil.
+    uses: [onion, garlic, olive oil]
+  - Simmer 20 minutes.
+```
+
+Two lines with the same name (salt for the dough, salt for the filling)
+get a `key` each, which steps use instead:
+
+```yaml
+  - name: salt
+    key: salt for the filling
+```
 
 ## Ingredient lines
 

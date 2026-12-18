@@ -67,9 +67,11 @@ ingredients:
     quantityNote: 2 cans
     food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
 directions:
-  - Heat oil in pressure cooker, add onions, then peppers and chicken.
+  - text: Heat oil in pressure cooker, add onions, then peppers and chicken.
+    uses: [ boneless chicken breast, green bell pepper, onion, oil ]
   - Mix and heat in cooker.
-  - Add remaining spices and tomatoes.
+  - text: Add remaining spices and tomatoes.
+    uses: [ parsley, garlic powder, pepper, salt, Italian seasoning, basil, crushed tomatoes ]
   - Bring to cook position and cook 10 minutes.
   - Allow cooker to return to down position.
   - Serve over rice or noodles.

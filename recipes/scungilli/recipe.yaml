@@ -55,14 +55,19 @@ ingredients:
         preparation: crushed
         food: { db: usda-fdc, id: 170932, description: "Spices, pepper, red or cayenne" }
 directions:
-  - Cut up scungilli into large slices. Wash in cold water.
-  - In a pot, heat the oil and add garlic until lightly browned.
-  - Add tomato paste plus one paste can of water, two cans of drained juice, and the wine.
+  - text: Cut up scungilli into large slices. Wash in cold water.
+    uses: [ scungilli ]
+  - text: In a pot, heat the oil and add garlic until lightly browned.
+    uses: [ oil, garlic ]
+  - text: Add tomato paste plus one paste can of water, two cans of drained juice, and the wine.
+    uses: [ scungilli, tomato paste, Burgundy wine ]
   - Stir until well blended.
-  - Add salt, pepper, and hot pepper. Let simmer approx. 45 minutes, or until sauce is cooked.
+  - text: Add salt, pepper, and hot pepper. Let simmer approx. 45 minutes, or until sauce is cooked.
+    uses: [ salt, black pepper, cayenne pepper ]
   - Add more wine or juice if too thick.
   - Stir often to avoid sticking.
-  - Cook approx. 10 minutes or until tender. Add scungilli and heat thru.
+  - text: Cook approx. 10 minutes or until tender. Add scungilli and heat thru.
+    uses: [ scungilli ]
   - Do not overcook, or the scungilli will be tough.
 notes: |-
   The sauce should be sufficient for 1 pound of spaghetti or 1 1/2 pounds of linguine.

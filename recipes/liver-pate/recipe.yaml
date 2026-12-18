@@ -46,13 +46,17 @@ ingredients:
     amount: to taste
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - Melt margarine or chicken fat in pan.
-  - Add sliced onion and cook until transparent.
-  - Add livers and rest of ingredients.
+  - text: Melt margarine or chicken fat in pan.
+    uses: [ margarine ]
+  - text: Add sliced onion and cook until transparent.
+    uses: [ onion ]
+  - text: Add livers and rest of ingredients.
+    uses: [ chicken liver, chicken broth, Worcestershire sauce, parsley ]
   - Cook 15 minutes.
   - Blend in blender.
   - Taste.
-  - Add salt and pepper to taste.
+  - text: Add salt and pepper to taste.
+    uses: [ salt, pepper ]
   - Refrigerate or freeze.
   - Serve on crackers or spread on trimmed white bread.
   - Roll like jelly roll.

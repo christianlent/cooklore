@@ -60,14 +60,19 @@ ingredients:
     preparation: sifted
     food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
-  - Beat egg whites until foamy.
-  - Gradually add sugar and beat until mixture forms stiff shiny peaks.
-  - Blend in flour and coconut; set aside.
-  - Combine remaining ingredients in large mixer bowl.
+  - text: Beat egg whites until foamy.
+    uses: [ egg white ]
+  - text: Gradually add sugar and beat until mixture forms stiff shiny peaks.
+    uses: [ sugar ]
+  - text: Blend in flour and coconut; set aside.
+    uses: [ flour, sweetened coconut ]
+  - text: Combine remaining ingredients in large mixer bowl.
+    uses: [ chocolate cake mix, instant chocolate pudding mix, egg, egg yolk, water, oil ]
   - Blend; then beat at medium speed for 2 minutes.
   - Pour 1/3 of the batter into greased and floured 10" bundt pan.
   - Spoon in coconut mixture and top with remaining batter.
   - Bake at 350° for 50 to 55 minutes or until cake tester inserted in center comes out clean.
   - Cool in pan about 15 minutes.
   - Remove from pan and finish cooling on rack.
-  - Top with glaze. To make the glaze, gradually add about 1 tablespoon of milk to the powdered sugar in a bowl. Makes about 1/3 cup.
+  - text: Top with glaze. To make the glaze, gradually add about 1 tablespoon of milk to the powdered sugar in a bowl. Makes about 1/3 cup.
+    uses: [ milk, powdered sugar ]

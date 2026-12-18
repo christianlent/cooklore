@@ -49,7 +49,8 @@ ingredients:
     food: { db: usda-fdc, id: 169640, description: Honey }
 directions:
   - Have all ingredients at room temperature.
-  - Place all ingredients in the machine, program for white bread and press start.
+  - text: Place all ingredients in the machine, program for white bread and press start.
+    uses: [ yeast, salt, quick-cooking rolled oats, bread flour, water, butter, molasses, honey ]
 notes: |-
   From "Bread Machine Baking" by Lora Brody.
 

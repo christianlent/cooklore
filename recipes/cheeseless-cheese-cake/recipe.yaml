@@ -51,9 +51,12 @@ ingredients:
     preparation: for sprinkling
     food: { db: usda-fdc, id: 171320, description: "Spices, cinnamon, ground" }
 directions:
-  - Dissolve gelatin in boiling water. Stir 1-2 minutes.
-  - Add milk, pineapple with its juice, and all other ingredients.
+  - text: Dissolve gelatin in boiling water. Stir 1-2 minutes.
+    uses: [ water, gelatin dessert mix ]
+  - text: Add milk, pineapple with its juice, and all other ingredients.
+    uses: [ pineapple chunks, instant nonfat dry milk, sugar substitute, vanilla, lemon juice, butter flavoring ]
   - Blend for 2 minutes.
-  - Pour into pie pan and sprinkle cinnamon on top.
+  - text: Pour into pie pan and sprinkle cinnamon on top.
+    uses: [ cinnamon ]
   - Refrigerate at least 1 hour.
 notes: 1/4 pie equals 1 milk and 1 fruit exchange.

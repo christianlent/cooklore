@@ -69,13 +69,18 @@ ingredients:
     preparation: browned
     food: { db: usda-fdc, id: 171631, description: "Sausage, Italian, pork, mild, raw" }
 directions:
-  - Saute onions, garlic and hot pepper in 1/4 cup olive oil and saute gently 2 to 3 minutes. Add tomatoes and cook for at least 30 minutes (I try and cook the tomatoes 1 to 2 hours).
-  - Add paste, meatballs, sausages and wine.
+  - text: Saute onions, garlic and hot pepper in 1/4 cup olive oil and saute gently 2 to 3 minutes. Add tomatoes and cook for at least 30 minutes (I try and cook the tomatoes 1 to 2 hours).
+    uses: [ garlic, onion, fresh cayenne pepper, virgin olive oil, crushed tomatoes ]
+  - text: Add paste, meatballs, sausages and wine.
+    uses: [ tomato paste, Burgundy wine, meatball, Italian sausage ]
   - Gently heat to boiling, stirring often.
   - Cook approx. 2 hours, checking to see if it needs more oil.
-  - Add seasonings during the last 15 minutes of cooking.
+  - text: Add seasonings during the last 15 minutes of cooking.
+    uses: [ salt, sugar, fresh basil leaf, oregano ]
   - Skim off any fat on surface.
   - section: To brown the sausages
-  - Put sausages in skillet with 1/4" water.
+  - text: Put sausages in skillet with 1/4" water.
+    uses: [ Italian sausage ]
   - Cover and cook 15 minutes or until water evaporates.
-  - Take the lid off the skillet and brown sausages for about 5 to 10 minutes.
+  - text: Take the lid off the skillet and brown sausages for about 5 to 10 minutes.
+    uses: [ Italian sausage ]

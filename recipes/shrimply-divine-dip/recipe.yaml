@@ -32,5 +32,6 @@ ingredients:
     preparation: finely chopped
     food: { db: usda-fdc, id: 175179, description: "Crustaceans, shrimp, raw" }
 directions:
-  - Blend cream cheese with remainder of ingredients.
+  - text: Blend cream cheese with remainder of ingredients.
+    uses: [ cream cheese, sour cream, lemon juice, Italian salad dressing mix, shrimp ]
   - Chill at least 1 hour before serving.

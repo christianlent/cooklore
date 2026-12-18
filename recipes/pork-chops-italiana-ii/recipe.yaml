@@ -55,13 +55,19 @@ ingredients:
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Pam pressure cooker.
-  - Heat cooker and add oil.
-  - Brown chops until well browned.
+  - text: Heat cooker and add oil.
+    uses: [ oil ]
+  - text: Brown chops until well browned.
+    uses: [ pork chop ]
   - Remove.
   - Discard most of oil and fat (leave approx. 2 tablespoons).
-  - Add onion and garlic and cook a few minutes.
-  - Add rice and saute a few minutes more.
-  - Add rest of ingredients and stir until bubbly.
-  - Add chops and cook 25 minutes.
+  - text: Add onion and garlic and cook a few minutes.
+    uses: [ onion, garlic ]
+  - text: Add rice and saute a few minutes more.
+    uses: [ rice ]
+  - text: Add rest of ingredients and stir until bubbly.
+    uses: [ mushrooms, Burgundy wine, Italian seasoning, stewed tomatoes, salt, pepper ]
+  - text: Add chops and cook 25 minutes.
+    uses: [ pork chop ]
   - Cool cooker at once.
 notes: This is the "Delmarized" version of Pork Chops Italiana, which was taken from a magazine.

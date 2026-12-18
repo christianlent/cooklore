@@ -43,10 +43,14 @@ ingredients:
     preparation: sliced and drained
     food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
 directions:
-  - Combine flour and pepper.
-  - Pound into steak with a meat hammer or the edge of a heavy saucer.
-  - In large skillet, brown steak on both sides in shortening.
-  - Add soup, mushrooms and water.
+  - text: Combine flour and pepper.
+    uses: [ flour, pepper ]
+  - text: Pound into steak with a meat hammer or the edge of a heavy saucer.
+    uses: [ round steak ]
+  - text: In large skillet, brown steak on both sides in shortening.
+    uses: [ shortening ]
+  - text: Add soup, mushrooms and water.
+    uses: [ cream of mushroom soup, water, mushrooms ]
   - Cover and cook over low heat about 45 minutes or until tender.
   - Stir now and then.
 notes: This steak can be cooked in a pressure cooker for 15 minutes.

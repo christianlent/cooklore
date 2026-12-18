@@ -63,10 +63,15 @@ ingredients:
     food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
 directions:
   - Pound cutlets thin.
-  - Dredge in flour.
-  - Spray a large frying pan generously with cooking spray, and add 1 tablespoon oil each time you fry a layer of meat.
+  - text: Dredge in flour.
+    uses: [ veal, flour ]
+  - text: Spray a large frying pan generously with cooking spray, and add 1 tablespoon oil each time you fry a layer of meat.
+    uses: [ oil ]
   - Make sure oil is very hot and brown very quickly on both sides then put aside.
-  - Slice onion very thin and cook in pan until transparent.
-  - Add mushrooms (drained very well) and cook only 2 minutes.
-  - Add meat to pan with the sherry, water, chicken base, butter and spices, and cook over medium heat until water is decreased and sauce is creamy.
+  - text: Slice onion very thin and cook in pan until transparent.
+    uses: [ onion ]
+  - text: Add mushrooms (drained very well) and cook only 2 minutes.
+    uses: [ mushrooms ]
+  - text: Add meat to pan with the sherry, water, chicken base, butter and spices, and cook over medium heat until water is decreased and sauce is creamy.
+    uses: [ veal, sherry, water, chicken bouillon, butter, black pepper, oregano ]
   - Serve hot.

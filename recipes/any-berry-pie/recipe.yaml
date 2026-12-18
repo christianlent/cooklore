@@ -40,10 +40,14 @@ ingredients:
     quantity: 1
     food: { db: usda-fdc, id: 167520, description: "Pie Crust, Cookie-type, Graham Cracker, Ready Crust" }
 directions:
-  - In blender place 1 cup of berries, water or juice, sweetener and cornstarch.
+  - text: In blender place 1 cup of berries, water or juice, sweetener and cornstarch.
+    uses: [ berries, water, Equal sweetener, cornstarch ]
   - Puree.
   - Place in small pan, over medium heat, until boiling.
   - Stirring constantly, cook for 1 minute.
-  - In larger pan place blueberries (do not heat strawberries or other berries) and stirring constantly, add sauce to berries until heated thru (or mixed thoroughly).
-  - Pour into shell and refrigerate 2 hours.
-  - Strawberries need only be mixed in a bowl and then poured into pie shell.
+  - text: In larger pan place blueberries (do not heat strawberries or other berries) and stirring constantly, add sauce to berries until heated thru (or mixed thoroughly).
+    uses: [ berries ]
+  - text: Pour into shell and refrigerate 2 hours.
+    uses: [ graham cracker crust ]
+  - text: Strawberries need only be mixed in a bowl and then poured into pie shell.
+    uses: [ berries, graham cracker crust ]

@@ -21,7 +21,10 @@ ingredients:
     optional: true
     food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
 directions:
-  - Heat a small amount of vegetable oil or margarine or both in a frying pan until very hot but not smoking. (set electric skillet to 350°).
-  - Coat fish with seasoned flour if desired.
-  - Fry fish 10 minutes for each inch of thickness, turning it halfway through cooking time.
+  - text: Heat a small amount of vegetable oil or margarine or both in a frying pan until very hot but not smoking. (set electric skillet to 350°).
+    uses: [ vegetable oil ]
+  - text: Coat fish with seasoned flour if desired.
+    uses: [ catfish fillet, flour ]
+  - text: Fry fish 10 minutes for each inch of thickness, turning it halfway through cooking time.
+    uses: [ catfish fillet ]
   - Cook until fish is firm, flaky and tender.

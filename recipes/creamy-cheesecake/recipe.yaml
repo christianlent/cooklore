@@ -53,14 +53,17 @@ ingredients:
     food: { db: usda-fdc, id: 171257, description: "Cream, sour, cultured" }
 directions:
   - section: Crust
-  - Melt butter and add to graham cracker crumbs, sugar and crushed pecans.
+  - text: Melt butter and add to graham cracker crumbs, sugar and crushed pecans.
+    uses: [ butter, graham cracker crumbs, powdered sugar, pecans ]
   - Line bottom and sides of springform pan with mixture, packing it down firmly.
   - section: Filling
-  - Put all ingredients into a food processor and mix well, using metal blade. Pour into springform pan and bake at 350° for 50 minutes.
+  - text: Put all ingredients into a food processor and mix well, using metal blade. Pour into springform pan and bake at 350° for 50 minutes.
+    uses: [ cream cheese, sugar, vanilla, egg ]
   - Remove Cheesecake.
   - Do not turn oven off.
   - section: Topping
-  - Top cheesecake with sour cream and return to oven for 5 more minutes.
+  - text: Top cheesecake with sour cream and return to oven for 5 more minutes.
+    uses: [ sour cream ]
   - Let cool.
   - Chill overnight.
 notes: Recipe is from "Eat This... It'll Make You Feel Better" by Dom DeLuise.

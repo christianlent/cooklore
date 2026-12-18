@@ -75,9 +75,11 @@ ingredients:
     amount: to taste
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - Using a non-stick pan combine eggplant, onion, and garlic in olive oil and wine.
+  - text: Using a non-stick pan combine eggplant, onion, and garlic in olive oil and wine.
+    uses: [ eggplant, onion, garlic, olive oil, dry white wine ]
   - Cook until eggplant is tender - about 1o minutes.
-  - Stir both cans of tomatoes into the pan. Mix in mushrooms, cheese, basil, oregano, and parsley.
+  - text: Stir both cans of tomatoes into the pan. Mix in mushrooms, cheese, basil, oregano, and parsley.
+    uses: [ whole tomatoes, tomato sauce, mushrooms, Parmesan cheese, basil, parsley, oregano ]
   - Break up tomatoes.
   - Heat to boiling.
   - Reduce heat and simmer about 45 minutes.

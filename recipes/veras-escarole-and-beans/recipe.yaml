@@ -37,8 +37,12 @@ ingredients:
     preparation: for sprinkling
     food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
 directions:
-  - Saute escarole in the oil, with 1 cup of water or defatted chicken stock (canned chicken broth can be used - place the can in the fridge, let chill, open and skim off the top).
-  - Add salt and pepper and cook on medium heat until tender.
-  - Add beans and mix and heat 5 minutes more on low heat.
-  - Sprinkle each dish with Parmesan cheese.
+  - text: Saute escarole in the oil, with 1 cup of water or defatted chicken stock (canned chicken broth can be used - place the can in the fridge, let chill, open and skim off the top).
+    uses: [ olive oil, escarole, chicken broth ]
+  - text: Add salt and pepper and cook on medium heat until tender.
+    uses: [ salt, pepper ]
+  - text: Add beans and mix and heat 5 minutes more on low heat.
+    uses: [ cannellini beans ]
+  - text: Sprinkle each dish with Parmesan cheese.
+    uses: [ Parmesan cheese ]
 notes: "To make a heartier dish: boil 1/2 cup small pasta until done, drain and add to the escarole and beans."

@@ -47,5 +47,6 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 174902, description: "Biscuits, plain or buttermilk, dry mix" }
 directions:
-  - Put all in a casserole dish sprayed with Pam.
+  - text: Put all in a casserole dish sprayed with Pam.
+    uses: [ zucchini, Parmesan cheese, onion, oregano, garlic, oil, egg, Bisquick ]
   - Bake in a 350° oven for 1 hour.

@@ -99,7 +99,8 @@ ingredients:
     amount: to taste
     food: { db: usda-fdc, id: 171325, description: "Spices, garlic powder" }
 directions:
-  - Place all of the above ingredients in a very large (36 cup food saver or larger) container that has a good fitting lid.
+  - text: Place all of the above ingredients in a very large (36 cup food saver or larger) container that has a good fitting lid.
+    uses: [ cauliflower, broccoli, zucchini, celery, carrot, mushrooms, ripe olives, marinated artichoke hearts, pimiento-stuffed green olives, provolone cheese, pepperoni, vinegar, wine vinegar, olive oil, giardiniera, salt, pepper, garlic powder ]
   - Toss together until well mixed.
   - Taste for seasoning.
   - Add as needed.

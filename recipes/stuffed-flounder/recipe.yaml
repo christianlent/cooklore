@@ -41,11 +41,15 @@ ingredients:
     preparation: cut in wedges, for serving
     food: { db: usda-fdc, id: 167746, description: "Lemons, raw, without peel" }
 directions:
-  - Mix the crab meat, Parmesan, cracker meal, olive oil and lemon juice.
+  - text: Mix the crab meat, Parmesan, cracker meal, olive oil and lemon juice.
+    uses: [ crab meat, Parmesan cheese, cracker meal, olive oil, lemon juice ]
   - The mixture should be tight but not too dry.
-  - Cut fillets into half pieces and put filling onto each slice.
+  - text: Cut fillets into half pieces and put filling onto each slice.
+    uses: [ flounder fillet ]
   - Roll closed and line up on a Teflon baking sheet.
-  - Sprinkle top with olive oil or use a brush, but don't use too much or it will be too oily.
+  - text: Sprinkle top with olive oil or use a brush, but don't use too much or it will be too oily.
+    uses: [ olive oil ]
   - Bake at 350° until fillets are opaque.
-  - Sprinkle with paprika and serve with lemon wedges.
+  - text: Sprinkle with paprika and serve with lemon wedges.
+    uses: [ paprika, lemon ]
 notes: Salt should be unnecessary.

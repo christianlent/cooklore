@@ -42,8 +42,10 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 167555, description: "Snacks, pretzels, hard, plain, salted" }
 directions:
-  - Combine margarine, worcestershire sauce and seasoned salt; mix well.
-  - Pour cereals, nuts and pretzels into a large zipper bag.
+  - text: Combine margarine, worcestershire sauce and seasoned salt; mix well.
+    uses: [ margarine, Worcestershire sauce, seasoned salt ]
+  - text: Pour cereals, nuts and pretzels into a large zipper bag.
+    uses: [ Chex cereal, salted peanuts, pretzels ]
   - Pour margarine mixture over cereal mixture.
   - Seal top of bag securely.
   - Shake bag until all pieces are evenly coated.
@@ -54,7 +56,8 @@ directions:
   - Store in airtight container.
   - section: Conventional oven method
   - Preheat oven to 250°.
-  - Combine ingredients in zipper bag as above.
+  - text: Combine ingredients in zipper bag as above.
+    uses: [ margarine, Worcestershire sauce, seasoned salt, Chex cereal, salted peanuts, pretzels ]
   - Pour contents of bag into open roasting pan.
   - Bake 1 hour, stirring every 15 minutes.
   - Cool and store as directed above.

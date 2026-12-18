@@ -46,9 +46,13 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - Boil potatoes and mash.
-  - Brown the onion in butter, add bread crumbs to browned onion.
-  - Mix this with eggs, parsley, salt and pepper, and add to the potatoes.
-  - Heat milk and add gradually in small amounts to the mixture while stirring.
+  - text: Boil potatoes and mash.
+    uses: [ potato ]
+  - text: Brown the onion in butter, add bread crumbs to browned onion.
+    uses: [ bread crumbs, butter, onion ]
+  - text: Mix this with eggs, parsley, salt and pepper, and add to the potatoes.
+    uses: [ egg, parsley, salt, pepper ]
+  - text: Heat milk and add gradually in small amounts to the mixture while stirring.
+    uses: [ milk ]
   - (Mixture will be thin).
   - Put into a casserole and bake 30 minutes at 400°.

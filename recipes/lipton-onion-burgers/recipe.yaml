@@ -23,6 +23,7 @@ ingredients:
     preparation: cold
     noNutrition: true
 directions:
-  - In large bowl, combine all ingredients.
+  - text: In large bowl, combine all ingredients.
+    uses: [ onion soup mix, ground chuck, water ]
   - Shape into 8 patties.
   - Grill or broil until well done (all ground meat should be well done).

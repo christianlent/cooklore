@@ -56,20 +56,28 @@ ingredients:
     preparation: for sprinkling
     food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
-  - In a saucepan on low flame, combine water, butter, flour and baking powder.
+  - text: In a saucepan on low flame, combine water, butter, flour and baking powder.
+    uses: [ water, butter, flour, baking powder ]
   - When mixed well, put in a bowl.
-  - Add 4 eggs, one at a time, mixing well after each egg (completely before adding another egg).
+  - text: Add 4 eggs, one at a time, mixing well after each egg (completely before adding another egg).
+    uses: [ egg ]
   - On an ungreased cookie sheet, place a scant teaspoon of batter about 2" apart.
   - Bake at 350° until very light tan.
   - section: Filling
-  - Start with the ricotta.
-  - Mix in each until smooth and whipped.
-  - When you come to the heavy cream, add only one pint and whip for about 10 minutes until thick and creamy.
-  - Add part of the other pint, beat 5 to 10 minutes.
-  - Add rest of the cream and beat again until light and fluffy.
+  - text: Start with the ricotta.
+    uses: [ ricotta cheese ]
+  - text: Mix in each until smooth and whipped.
+    uses: [ sugar, vanilla, cinnamon ]
+  - text: When you come to the heavy cream, add only one pint and whip for about 10 minutes until thick and creamy.
+    uses: [ heavy cream ]
+  - text: Add part of the other pint, beat 5 to 10 minutes.
+    uses: [ heavy cream ]
+  - text: Add rest of the cream and beat again until light and fluffy.
+    uses: [ heavy cream ]
   - If mixture is very thick, add cream as you need it.
   - Refrigerate and fill puffs or pizzelle shells right before serving.
-  - Sprinkle with powdered sugar.
+  - text: Sprinkle with powdered sugar.
+    uses: [ powdered sugar ]
   - The filling is for two batches.
 notes: |-
   I believe this is Aunt Gerry's recipe.

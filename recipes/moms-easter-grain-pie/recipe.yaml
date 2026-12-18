@@ -48,13 +48,17 @@ ingredients:
     preparation: cooked (wheat grain may be found in health food stores)
     food: { db: usda-fdc, id: 169720, description: "Wheat, soft white" }
 directions:
-  - First make the pie crust by blending together flour and shortening.
-  - Add 1/2 cup sugar, 2 eggs, 1 teaspoon vanilla and orange and lemon rind.
+  - text: First make the pie crust by blending together flour and shortening.
+    uses: [ flour, shortening ]
+  - text: Add 1/2 cup sugar, 2 eggs, 1 teaspoon vanilla and orange and lemon rind.
+    uses: [ sugar, egg, vanilla, lemon rind, orange rind ]
   - Blend well and roll flat on a floured cutting board.
   - Place in a 10x13x2 inch baking pan and set aside.
-  - To make filling, separate remaining 6 eggs and beat egg whites until they form soft peaks.
+  - text: To make filling, separate remaining 6 eggs and beat egg whites until they form soft peaks.
+    uses: [ egg ]
   - Set aside.
-  - Beat egg yolks well and add 1 teaspoon vanilla, ricotta cheese, 2 cups sugar, and grain.
+  - text: Beat egg yolks well and add 1 teaspoon vanilla, ricotta cheese, 2 cups sugar, and grain.
+    uses: [ sugar, egg, vanilla, ricotta cheese, wheat berries ]
   - Blend well and slowly fold in egg whites.
   - Carefully pour into pie crust and bake at 400° for 10 minutes.
   - Reduce heat to 350° and bake 40 minutes more until light and golden brown.

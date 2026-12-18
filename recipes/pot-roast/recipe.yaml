@@ -51,20 +51,28 @@ ingredients:
     optional: true
     food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
 directions:
-  - In large pressure cooker, heat oil, brown roast on all sides.
+  - text: In large pressure cooker, heat oil, brown roast on all sides.
+    uses: [ oil, beef chuck roast ]
   - Spoon off fat.
-  - Place potatoes, carrots, and onions around roast.
-  - Mix water and soup mix.
+  - text: Place potatoes, carrots, and onions around roast.
+    uses: [ onion, potato, carrot ]
+  - text: Mix water and soup mix.
+    uses: [ onion soup mix, water ]
   - Pour evenly over vegetables and roast.
-  - Add the bay leaves.
+  - text: Add the bay leaves.
+    uses: [ bay leaf ]
   - Bring pressure up to 3, lower and cook 45 minutes.
-  - If you want to thicken the sauce, remove vegetables and meat, and stir in the flour, simmering until thickened.
+  - text: If you want to thicken the sauce, remove vegetables and meat, and stir in the flour, simmering until thickened.
+    uses: [ flour ]
   - Can be cooked in a slow cooker.
   - section: Stove top
-  - Brown meat.
-  - Add soup mix, water, bay leaves and onions.
+  - text: Brown meat.
+    uses: [ beef chuck roast ]
+  - text: Add soup mix, water, bay leaves and onions.
+    uses: [ onion soup mix, water, bay leaf, onion ]
   - Cover and cook 45 minutes to an hour or until roast is fork tender.
-  - Then add vegetables and cook until tender (another 30 to 40 minutes).
+  - text: Then add vegetables and cook until tender (another 30 to 40 minutes).
+    uses: [ potato, carrot ]
   - Thicken sauce.
 notes: |-
   Made in the pressure cooker.

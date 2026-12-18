@@ -66,9 +66,12 @@ ingredients:
     unit: cup
     noNutrition: true
 directions:
-  - Mix first 5 ingredients together in a bowl.
-  - Combine the dry ingredients and add to the ingredients in the bowl.
-  - Stir in water.
+  - text: Mix first 5 ingredients together in a bowl.
+    uses: [ egg white, oil, honey, molasses, plain yogurt ]
+  - text: Combine the dry ingredients and add to the ingredients in the bowl.
+    uses: [ baking soda, salt, cinnamon, nutmeg, cloves, bran, whole wheat flour ]
+  - text: Stir in water.
+    uses: [ water ]
   - Line muffin pan with muffin liners.
   - Fill each 2/3 full.
   - Bake at 350° for 10 to 15 minutes.

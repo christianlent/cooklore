@@ -42,7 +42,8 @@ ingredients:
     preparation: for serving
     food: { db: usda-fdc, id: 169661, description: "Syrups, maple" }
 directions:
-  - Mix all ingredients together in a bowl until most of the lumps are gone.
+  - text: Mix all ingredients together in a bowl until most of the lumps are gone.
+    uses: [ flour, milk, butter, egg, salt ]
   - Batter will be thin.
   - Heat a non-stick frypan sprayed with cooking spray nice and hot.
   - Pour batter from ladle for small pancakes or pour in enough to cover bottom of frypan for one large pancake.

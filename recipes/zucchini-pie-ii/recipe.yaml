@@ -52,6 +52,7 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 170930, description: "Spices, parsley, dried" }
 directions:
-  - Mix all together until well coated.
+  - text: Mix all together until well coated.
+    uses: [ zucchini, onion, egg, oil, Parmesan cheese, Bisquick, salt, pepper, marjoram, dried parsley ]
   - Spread into buttered 13x9 baking dish.
   - Bake at 350° 20-30 minutes.

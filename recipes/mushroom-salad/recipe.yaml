@@ -41,6 +41,7 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
 directions:
-  - Toss the mushrooms with the other ingredients.
+  - text: Toss the mushrooms with the other ingredients.
+    uses: [ mushrooms, olive oil, cider vinegar, onion, garlic, parsley ]
   - Refrigerate.
   - Serve cold.

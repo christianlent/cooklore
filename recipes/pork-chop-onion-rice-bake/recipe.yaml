@@ -42,14 +42,21 @@ ingredients:
     preparation: hot
     noNutrition: true
 directions:
-  - Brown chops in bacon fat.
-  - Spread rice in bottom of 13 x 9 inch baking dish.
+  - text: Brown chops in bacon fat.
+    uses: [ pork chop, bacon fat ]
+  - text: Spread rice in bottom of 13 x 9 inch baking dish.
+    uses: [ long-grain white rice ]
   - Reserve 1 tablespoon of seasonings from envelope of onion soup mix.
-  - Sprinkle the remaining seasonings and onion over rice. Drain mushrooms, reserving liquid.
-  - Place mushrooms and pimiento over rice.
-  - Add hot water to reserved mushroom liquid to make three cups.
+  - text: Sprinkle the remaining seasonings and onion over rice. Drain mushrooms, reserving liquid.
+    uses: [ onion soup mix, mushrooms ]
+  - text: Place mushrooms and pimiento over rice.
+    uses: [ mushrooms, pimientos ]
+  - text: Add hot water to reserved mushroom liquid to make three cups.
+    uses: [ water ]
   - Pour over rice.
-  - Arrange browned chops on top of rice mixture.
-  - Sprinkle chops with reserved seasonings.
+  - text: Arrange browned chops on top of rice mixture.
+    uses: [ pork chop ]
+  - text: Sprinkle chops with reserved seasonings.
+    uses: [ onion soup mix ]
   - Cover tightly with foil and bake at 350° until chops are tender, 45 minutes to 1 hour, depending on the thickness of the chops.
   - Remove foil and continue cooking 10 minutes longer, or until excess liquid evaporates.

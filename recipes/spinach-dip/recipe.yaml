@@ -31,5 +31,6 @@ ingredients:
     preparation: (Knorr's)
     food: { db: usda-fdc, id: 171166, description: "Soup, cream of vegetable, dry, powder" }
 directions:
-  - Blend all ingredients together thoroughly.
+  - text: Blend all ingredients together thoroughly.
+    uses: [ sour cream, spinach, onion, vegetable soup mix ]
   - Cover and refrigerate at least 1/2 hour before serving.

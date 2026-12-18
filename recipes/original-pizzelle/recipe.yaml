@@ -38,7 +38,9 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 173471, description: Vanilla extract }
 directions:
-  - Beat eggs, add sugar, then oil, vanilla, and flour a little at a time.
-  - Add anise seed. Dough should be soft but not runny.
+  - text: Beat eggs, add sugar, then oil, vanilla, and flour a little at a time.
+    uses: [ egg, flour, sugar, shortening, vanilla ]
+  - text: Add anise seed. Dough should be soft but not runny.
+    uses: [ anise seeds ]
   - On electric stove top keep at 3 and cook slowly.
 notes: Aunt Vera's recipe, to be used with an iron only (heated on a gas burner).

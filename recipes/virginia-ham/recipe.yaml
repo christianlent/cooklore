@@ -26,6 +26,7 @@ ingredients:
     preparation: (or 2 teaspoons dry mustard; dry mustard is preferred)
     food: { db: usda-fdc, id: 172234, description: "Mustard, prepared, yellow" }
   - name: cloves
+    key: ground cloves
     quantity: 0.5
     unit: teaspoon
     preparation: ground
@@ -36,6 +37,7 @@ ingredients:
     preparation: plus more as needed
     food: { db: usda-fdc, id: 168187, description: "Pineapple juice, canned or bottled, unsweetened, with added ascorbic acid" }
   - name: cloves
+    key: whole cloves
     preparation: whole
     food: { db: usda-fdc, id: 171321, description: "Spices, cloves, ground" }
   - name: pineapple slices
@@ -45,10 +47,15 @@ ingredients:
       - name: pineapple chunks
         food: { db: usda-fdc, id: 169126, description: "Pineapple, canned, juice pack, solids and liquids" }
 directions:
-  - Combine brown sugar, mustard, and ground cloves with pineapple juice.
-  - Add more juice until moistened (but not runny).
-  - Score ham in diamond pattern.
-  - Stud with whole cloves.
-  - Put sugar mixture on top of ham (it will run down the sides as it cooks). Half way through the baking process, place pineapple on top of ham (and sides with toothpicks).
+  - text: Combine brown sugar, mustard, and ground cloves with pineapple juice.
+    uses: [ brown sugar, prepared mustard, ground cloves, pineapple juice ]
+  - text: Add more juice until moistened (but not runny).
+    uses: [ pineapple juice ]
+  - text: Score ham in diamond pattern.
+    uses: [ ham ]
+  - text: Stud with whole cloves.
+    uses: [ whole cloves ]
+  - text: Put sugar mixture on top of ham (it will run down the sides as it cooks). Half way through the baking process, place pineapple on top of ham (and sides with toothpicks).
+    uses: [ ham, pineapple slices ]
   - Baste often.
   - Bake in 350° oven for about 1 1/2 hours or until heated through.

@@ -32,8 +32,11 @@ ingredients:
     optional: true
     food: { db: usda-fdc, id: 171257, description: "Cream, sour, cultured" }
 directions:
-  - Pound flour into the round steak.
-  - Brown both sides in shortening in a heavy skillet.
-  - Pour in the onion soup (add the sour cream if you like).
+  - text: Pound flour into the round steak.
+    uses: [ flour, round steak ]
+  - text: Brown both sides in shortening in a heavy skillet.
+    uses: [ shortening ]
+  - text: Pour in the onion soup (add the sour cream if you like).
+    uses: [ onion soup, sour cream ]
   - Cover.
   - Cook over low heat for about 1 hour or until meat is tender.

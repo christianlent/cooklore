@@ -42,9 +42,12 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 168816, description: "Fruit butters, apple" }
 directions:
-  - Combine flour, baking soda, and salt in a large bowl; add oats and sugar.
-  - Stir in butter, and mix well.
-  - Press half of mixture into a greased 13x9x2-inch baking pan; top with apple butter.
+  - text: Combine flour, baking soda, and salt in a large bowl; add oats and sugar.
+    uses: [ all-purpose flour, baking soda, salt, quick-cooking rolled oats, sugar ]
+  - text: Stir in butter, and mix well.
+    uses: [ butter ]
+  - text: Press half of mixture into a greased 13x9x2-inch baking pan; top with apple butter.
+    uses: [ apple butter ]
   - Sprinkle with remaining crumb mixture, and press in gently with spoon.
   - Bake at 350° for 55 minutes or until browned.
   - Cool and cut into bars.

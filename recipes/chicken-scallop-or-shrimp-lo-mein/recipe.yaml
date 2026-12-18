@@ -76,10 +76,14 @@ ingredients:
     unit: tablespoon
     food: { db: usda-fdc, id: 169698, description: Cornstarch }
 directions:
-  - Marinate chicken or seafood for 10 minutes or more.
-  - Pam a large pan or pot. Heat oil (1 tbs.) Add seafood or chicken, garlic and pea pods.
+  - text: Marinate chicken or seafood for 10 minutes or more.
+    uses: [ boneless chicken breast ]
+  - text: Pam a large pan or pot. Heat oil (1 tbs.) Add seafood or chicken, garlic and pea pods.
+    uses: [ boneless chicken breast, pea pods, cooking oil, garlic ]
   - Cook 3-5 minutes.
-  - Add more wine if needed and more soy sauce to taste.
-  - Add all remaining ingredients when chicken or seafood is cooked.
+  - text: Add more wine if needed and more soy sauce to taste.
+    uses: [ wine, soy sauce ]
+  - text: Add all remaining ingredients when chicken or seafood is cooked.
+    uses: [ spaghetti, mushrooms, salt, pepper, bamboo shoots, bean sprouts, cornstarch ]
   - Stir, tasting for needed soy sauce.
   - Heat thoroughly.

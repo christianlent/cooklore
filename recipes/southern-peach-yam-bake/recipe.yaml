@@ -54,8 +54,12 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 167995, description: "Candies, marshmallows" }
 directions:
-  - Combine sugar, flour, and nutmeg; cut in butter/margarine until mixture resembles coarse crumbs.
-  - Add nuts.
-  - Arrange yams and peaches in a 1 1/2 quart casserole; sprinkle with sugar mixture.
+  - text: Combine sugar, flour, and nutmeg; cut in butter/margarine until mixture resembles coarse crumbs.
+    uses: [ brown sugar, flour, nutmeg, butter ]
+  - text: Add nuts.
+    uses: [ walnuts ]
+  - text: Arrange yams and peaches in a 1 1/2 quart casserole; sprinkle with sugar mixture.
+    uses: [ canned yams, sliced peaches ]
   - Bake at 350° for 35 minutes.
-  - For the last 10 minutes, top with the marshmallows and broil until lightly browned and melted.
+  - text: For the last 10 minutes, top with the marshmallows and broil until lightly browned and melted.
+    uses: [ mini marshmallows ]

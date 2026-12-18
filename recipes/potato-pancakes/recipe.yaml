@@ -41,10 +41,14 @@ ingredients:
     preparation: for frying
     food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
 directions:
-  - In a small bowl, beat egg with fork until blended.
-  - Add water and mix well.
-  - Add potato flakes, dried onions, salt, pepper and pancake mix.
+  - text: In a small bowl, beat egg with fork until blended.
+    uses: [ egg ]
+  - text: Add water and mix well.
+    uses: [ water ]
+  - text: Add potato flakes, dried onions, salt, pepper and pancake mix.
+    uses: [ instant mashed potato flakes, dried onion flakes, salt, pepper, pancake mix ]
   - Allow batter to thicken for 3 to 4 minutes. Stir.
-  - Cover the bottom of a large skillet with oil.
+  - text: Cover the bottom of a large skillet with oil.
+    uses: [ oil ]
   - Heat and drop tablespoons of batter into the skillet.
   - Brown on both sides.

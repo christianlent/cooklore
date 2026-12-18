@@ -45,11 +45,15 @@ ingredients:
     food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
 directions:
   - Heat oven to 400°. Lightly grease pie plate, 10 x 1 1/2 inches.
-  - Cook and stir ground beef and onion until beef is brown; drain.
-  - Stir in salt and pepper.
+  - text: Cook and stir ground beef and onion until beef is brown; drain.
+    uses: [ ground chuck, onion ]
+  - text: Stir in salt and pepper.
+    uses: [ salt, pepper ]
   - Spread in pie plate.
-  - Sprinkle with cheese.
-  - Beat remaining ingredients until smooth, 15 seconds in blender on high speed or 1 minute with hand beater.
+  - text: Sprinkle with cheese.
+    uses: [ cheddar cheese ]
+  - text: Beat remaining ingredients until smooth, 15 seconds in blender on high speed or 1 minute with hand beater.
+    uses: [ milk, Bisquick, egg ]
   - Pour into pie plate.
   - Bake until golden brown and knife inserted in center comes out clean, about 30 minutes.
   - Let stand 5 minutes before cutting.

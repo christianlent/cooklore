@@ -28,13 +28,17 @@ ingredients:
     unit: ounce
     food: { db: usda-fdc, id: 170868, description: "Dessert topping, semi solid, frozen" }
   - name: whipped topping
+    key: whipped topping for serving
     amount: as needed
     preparation: for serving
     food: { db: usda-fdc, id: 170868, description: "Dessert topping, semi solid, frozen" }
 directions:
-  - Mix pudding mix with milk.
-  - Fold in whipped topping, and turn mixture into pie crust.
-  - Serve topped with more whipped topping.
+  - text: Mix pudding mix with milk.
+    uses: [ instant pudding mix, milk ]
+  - text: Fold in whipped topping, and turn mixture into pie crust.
+    uses: [ graham cracker crust, whipped topping ]
+  - text: Serve topped with more whipped topping.
+    uses: [ whipped topping for serving ]
 notes: |-
   Also called Dream Pie.
 

@@ -25,14 +25,18 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 170868, description: "Dessert topping, semi solid, frozen" }
   - name: whipped topping
+    key: whipped topping for garnish
     amount: as needed
     preparation: for garnish
     optional: true
     food: { db: usda-fdc, id: 170868, description: "Dessert topping, semi solid, frozen" }
 directions:
-  - Prepare pudding mix as directed on package, using 1 1/2 cups milk.
+  - text: Prepare pudding mix as directed on package, using 1 1/2 cups milk.
+    uses: [ instant pudding mix, milk ]
   - Spoon 1/4 cup of the pudding into each of 4 dessert glasses.
-  - Fold whipped topping into remaining pudding.
+  - text: Fold whipped topping into remaining pudding.
+    uses: [ whipped topping ]
   - Spoon over plain pudding in glasses.
-  - Garnish each with additional whipped topping, if desired.
+  - text: Garnish each with additional whipped topping, if desired.
+    uses: [ whipped topping for garnish ]
 notes: Makes 2 cups.

@@ -12,13 +12,16 @@ imageCredit:
 ingredients:
   - section: For the coconut filling
   - name: egg white
+    key: egg white for the filling
     quantity: 1
     food: { db: usda-fdc, id: 172183, description: "Egg, white, raw, fresh" }
   - name: vanilla
+    key: vanilla for the filling
     quantity: 1
     unit: teaspoon
     food: { db: usda-fdc, id: 173471, description: Vanilla extract }
   - name: sugar
+    key: sugar for the filling
     quantity: 0.5
     unit: cup
     food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
@@ -43,9 +46,11 @@ ingredients:
     preparation: hot
     food: { db: usda-fdc, id: 171890, description: "Beverages, coffee, brewed, prepared with tap water" }
   - name: egg white
+    key: egg whites for the cake
     quantity: 3
     food: { db: usda-fdc, id: 172183, description: "Egg, white, raw, fresh" }
   - name: sugar
+    key: sugar for the meringue
     quantity: 0.5
     unit: cup
     food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
@@ -58,6 +63,7 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 171257, description: "Cream, sour, cultured" }
   - name: sugar
+    key: sugar for the cake
     quantity: 1.25
     unit: cup
     food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
@@ -73,6 +79,7 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
   - name: vanilla
+    key: vanilla for the cake
     quantity: 1
     unit: teaspoon
     food: { db: usda-fdc, id: 173471, description: Vanilla extract }
@@ -82,18 +89,27 @@ ingredients:
     food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
 directions:
   - section: Coconut filling
-  - Beat 1 egg white with vanilla until soft mounds form.
-  - Add sugar gradually, beating until stiff peaks form.
-  - Stir in coconut and flour.
+  - text: Beat 1 egg white with vanilla until soft mounds form.
+    uses: [ egg white for the filling, vanilla for the filling ]
+  - text: Add sugar gradually, beating until stiff peaks form.
+    uses: [ sugar for the filling ]
+  - text: Stir in coconut and flour.
+    uses: [ coconut, flour ]
   - Set aside.
   - section: Cake
-  - Dissolve cocoa in hot coffee.
-  - Beat the egg whites until soft mounds form.
-  - Add 1/2 cup sugar gradually, beating until meringue stands in stiff peaks.
-  - In another bowl combine baking soda and sour cream.
-  - In a large bowl combine 1 1/4 cup sugar, shortening, egg yolks, salt and vanilla and half of the cocoa mixture.
+  - text: Dissolve cocoa in hot coffee.
+    uses: [ cocoa, coffee ]
+  - text: Beat the egg whites until soft mounds form.
+    uses: [ egg whites for the cake ]
+  - text: Add 1/2 cup sugar gradually, beating until meringue stands in stiff peaks.
+    uses: [ sugar for the meringue ]
+  - text: In another bowl combine baking soda and sour cream.
+    uses: [ baking soda, sour cream ]
+  - text: In a large bowl combine 1 1/4 cup sugar, shortening, egg yolks, salt and vanilla and half of the cocoa mixture.
+    uses: [ sugar for the cake, shortening, egg yolk, salt, vanilla for the cake ]
   - Beat until light and creamy, about four minutes.
-  - Add two cups sifted flour, the sour cream and the remaining cocoa mixture.
+  - text: Add two cups sifted flour, the sour cream and the remaining cocoa mixture.
+    uses: [ all-purpose flour ]
   - Fold in beaten egg whites.
   - Turn 1/3 of the chocolate batter into a 10" tube pan, greased at the bottom.
   - Place 1/2 coconut mixture on top.

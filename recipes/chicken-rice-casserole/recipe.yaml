@@ -58,11 +58,15 @@ ingredients:
     preparation: halved diagonally
     food: { db: usda-fdc, id: 747429, description: "Cheese, American, restaurant" }
 directions:
-  - In medium skillet brown rice and onion in butter over medium heat, stirring occasionally.
-  - Add broth, green pepper, and celery.
+  - text: In medium skillet brown rice and onion in butter over medium heat, stirring occasionally.
+    uses: [ long-grain white rice, onion, butter ]
+  - text: Add broth, green pepper, and celery.
+    uses: [ chicken broth, green bell pepper, celery ]
   - Cook covered, 15 minutes, or until rice is barely tender (not completely cooked).
-  - Add chicken and sliced mushrooms; mix well.
+  - text: Add chicken and sliced mushrooms; mix well.
+    uses: [ chicken, mushrooms ]
   - Transfer to 1 1/2 quart casserole.
   - Bake, covered, in a moderate (350°) oven for15 to 20 minutes, or until heated thoroughly.
-  - Remove casserole from oven and top with halved cheese slices, forming a pinwheel design, and return to oven for a few minutes until cheese begins to melt.
+  - text: Remove casserole from oven and top with halved cheese slices, forming a pinwheel design, and return to oven for a few minutes until cheese begins to melt.
+    uses: [ American cheese ]
   - Garnish with sliced ripe olives if desired.

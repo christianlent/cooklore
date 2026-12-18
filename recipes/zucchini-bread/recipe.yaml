@@ -51,7 +51,8 @@ ingredients:
     food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
 directions:
   - Preheat oven to 350°. Grease bottom only of 9x5x3" loaf pan.
-  - Combine all ingredients and mix on low speed of an electric mixer for 30 seconds, then on medium speed for 1 minute.
+  - text: Combine all ingredients and mix on low speed of an electric mixer for 30 seconds, then on medium speed for 1 minute.
+    uses: [ Bisquick, zucchini, sugar, vegetable oil, egg, vanilla, cinnamon, nutmeg, walnuts ]
   - Bake until wooden pick inserted in center comes our clean, about 50 to 55 minutes.
   - Cool completely before slicing.
   - Makes 16 servings.

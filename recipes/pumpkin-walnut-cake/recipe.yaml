@@ -61,12 +61,17 @@ ingredients:
     optional: true
     food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
-  - Sift together flour, baking powder, baking soda, salt and cinnamon.
-  - At high speed, beat eggs until yolks and whites are combined.
-  - Gradually add sugar, beating until thick and lemon color.
-  - Beating constantly, pour in corn oil.
+  - text: Sift together flour, baking powder, baking soda, salt and cinnamon.
+    uses: [ flour, baking powder, baking soda, salt, cinnamon ]
+  - text: At high speed, beat eggs until yolks and whites are combined.
+    uses: [ egg ]
+  - text: Gradually add sugar, beating until thick and lemon color.
+    uses: [ sugar ]
+  - text: Beating constantly, pour in corn oil.
+    uses: [ oil ]
   - With mixer on low speed, blend in sifted dry ingredients; beat until smooth after each addition.
-  - Stir in walnuts.
+  - text: Stir in walnuts.
+    uses: [ walnuts ]
   - Turn into 10 x 4" tube pan.
   - Bake at 350° until cake tester comes out clean, about 1 hour 10 minutes.
   - Place cake in pan on wire rack to cool completely before removing from pan.

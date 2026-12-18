@@ -57,11 +57,16 @@ ingredients:
     food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
 directions:
   - Grease a 9x5x3 inch loaf pan.
-  - Preheat oven to 350°. Beat eggs until foamy.
-  - Gradually add sugar and then oil.
-  - Sift together flour, baking powder, baking soda and cinnamon.
-  - Add the vanilla.
-  - Mix well. Add zucchini and nuts.
+  - text: Preheat oven to 350°. Beat eggs until foamy.
+    uses: [ egg ]
+  - text: Gradually add sugar and then oil.
+    uses: [ sugar, vegetable oil ]
+  - text: Sift together flour, baking powder, baking soda and cinnamon.
+    uses: [ flour, baking powder, baking soda, cinnamon ]
+  - text: Add the vanilla.
+    uses: [ vanilla ]
+  - text: Mix well. Add zucchini and nuts.
+    uses: [ zucchini, nuts ]
   - Blend well.
   - Bake one hour or more until done.
 notes: |-

@@ -69,10 +69,14 @@ ingredients:
     unit: ounce
     food: { db: usda-fdc, id: 173190, description: "Alcoholic beverage, wine, table, red" }
 directions:
-  - Heat oil in large pot.
-  - Add onion and garlic and cook until lightly browned.
-  - Then add basil, parsley, Italian seasoning, oregano, red and black pepper and salt.
-  - Then add tomatoes, paste and one paste can of hearty burgundy wine.
+  - text: Heat oil in large pot.
+    uses: [ olive oil ]
+  - text: Add onion and garlic and cook until lightly browned.
+    uses: [ onion, garlic ]
+  - text: Then add basil, parsley, Italian seasoning, oregano, red and black pepper and salt.
+    uses: [ basil, parsley, Italian seasoning, oregano, crushed red pepper, black pepper, salt ]
+  - text: Then add tomatoes, paste and one paste can of hearty burgundy wine.
+    uses: [ crushed tomatoes, tomato paste, Burgundy wine ]
   - Let come to a boil and simmer 45 minutes, stirring occasionally, scraping the bottom of the pot.
 notes: |-
   You may add to basic marinara sauce: tuna fish, clams, crabs, lobster tails, mussels, calamari.

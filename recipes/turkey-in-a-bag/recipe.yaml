@@ -20,9 +20,12 @@ ingredients:
   - name: oil
     food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
 directions:
-  - Sprinkle salt and pepper generously inside and outside of the turkey. Rub salt and pepper and some oil on the turkey.
-  - Pour the rest of the oil in a large paper bag (you will need two bags for a turkey of 18 pounds or more) and turn the bag until it is completely coated and soaked through. Dump out most of the excess.
-  - Place the turkey in the bag and staple it shut (if using 2 bags, staple them at the opening over the center of the bird).
+  - text: Sprinkle salt and pepper generously inside and outside of the turkey. Rub salt and pepper and some oil on the turkey.
+    uses: [ turkey, salt, pepper, oil ]
+  - text: Pour the rest of the oil in a large paper bag (you will need two bags for a turkey of 18 pounds or more) and turn the bag until it is completely coated and soaked through. Dump out most of the excess.
+    uses: [ oil ]
+  - text: Place the turkey in the bag and staple it shut (if using 2 bags, staple them at the opening over the center of the bird).
+    uses: [ turkey ]
   - Bake the turkey in a 275-300° oven for 30 minutes per pound.
   - Cut away the bag and drain out the juices (for gravy).
   - Right before eating (around 1/2 hour to 45 minutes), baste the turkey with the juices and place it in a 400° oven, checking every 15 minutes so that the turkey is not over-browned.

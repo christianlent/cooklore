@@ -69,11 +69,15 @@ ingredients:
     preparation: shredded
     food: { db: usda-fdc, id: 170845, description: "Cheese, mozzarella, whole milk" }
 directions:
-  - Place tomatoes, vegetables, oil and beef in the crock pot.
-  - Combine water, salt, paprika, chili powder, and pepper.
+  - text: Place tomatoes, vegetables, oil and beef in the crock pot.
+    uses: [ stew meat, whole tomatoes, onion, carrot, celery, virgin olive oil ]
+  - text: Combine water, salt, paprika, chili powder, and pepper.
+    uses: [ water, salt, paprika, chili powder, pepper ]
   - Mix well and pour over meat.
   - Cook on high 4 hours.
-  - Cook mostaccioli.
+  - text: Cook mostaccioli.
+    uses: [ mostaccioli ]
   - Drain well and stir into stew.
-  - Pass mozzarella to sprinkle on top.
+  - text: Pass mozzarella to sprinkle on top.
+    uses: [ mozzarella cheese ]
 notes: crock pot recipe

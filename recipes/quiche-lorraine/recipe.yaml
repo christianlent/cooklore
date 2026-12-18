@@ -49,8 +49,10 @@ ingredients:
       - name: evaporated milk
         food: { db: usda-fdc, id: 172194, description: "Milk, canned, evaporated, with added vitamin A" }
 directions:
-  - Pre-cook pie crust at 400° for 7 minutes. Spread cheese and onion in pie shell.
-  - Combine next five ingredients, turn into pie shell.
+  - text: Pre-cook pie crust at 400° for 7 minutes. Spread cheese and onion in pie shell.
+    uses: [ pie crust, Swiss cheese, onion ]
+  - text: Combine next five ingredients, turn into pie shell.
+    uses: [ egg, salt, Worcestershire sauce, pepper, light cream ]
   - Sprinkle with paprika.
   - Bake 35-45 minutes or until a knife inserted near center comes out clean.
   - Allow to stand 10 minutes.

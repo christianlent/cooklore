@@ -16,6 +16,7 @@ ingredients:
     unit: pound
     food: { db: usda-fdc, id: 171505, description: "Turkey, Ground, raw" }
   - name: zucchini
+    key: zucchini for the meatballs
     quantity: 2
     unit: cup
     preparation: shredded
@@ -30,6 +31,7 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 172806, description: "Bread, crumbs, dry, grated, seasoned" }
   - name: onion
+    key: onion for the meatballs
     quantity: 1
     unit: cup
     preparation: chopped
@@ -43,6 +45,7 @@ ingredients:
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
   - section: For the sauce
   - name: onion
+    key: onion for the sauce
     quantity: 1
     preparation: chopped
     food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
@@ -63,17 +66,22 @@ ingredients:
     quantityNote: 1 can
     food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
   - name: zucchini
+    key: zucchini for the sauce
     quantity: 1
     unit: cup
     preparation: sliced
     food: { db: usda-fdc, id: 169291, description: "Squash, summer, zucchini, includes skin, raw" }
 directions:
   - section: Meatballs
-  - In a medium bowl combine all the meatball ingredients and shape into balls.
+  - text: In a medium bowl combine all the meatball ingredients and shape into balls.
+    uses: [ ground turkey, zucchini for the meatballs, carrot, Italian bread crumbs, onion for the meatballs, egg, black pepper ]
   - Bake at 400° about 15 minutes each side until each meat ball is browned.
   - section: Sauce
-  - Saute onion and garlic in frying pan.
-  - Add tomatoes, and mushrooms.
+  - text: Saute onion and garlic in frying pan.
+    uses: [ onion for the sauce, garlic ]
+  - text: Add tomatoes, and mushrooms.
+    uses: [ stewed tomatoes, mushrooms ]
   - Simmer.
-  - Add more zucchini and simmer together.
+  - text: Add more zucchini and simmer together.
+    uses: [ zucchini for the sauce ]
   - Put turkey meatballs in pan and simmer with tomato sauce to intermingle flavors.

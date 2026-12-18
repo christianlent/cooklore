@@ -41,14 +41,20 @@ ingredients:
   - name: pepper
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - In a big pot, make the sauce, by first sauteing 4 large cloves garlic.
-  - When delicately browned add 1 can whole tomatoes plus 1 can crushed tomatoes with 1 can of water.
+  - text: In a big pot, make the sauce, by first sauteing 4 large cloves garlic.
+    uses: [ olive oil, garlic ]
+  - text: When delicately browned add 1 can whole tomatoes plus 1 can crushed tomatoes with 1 can of water.
+    uses: [ whole tomatoes, crushed tomatoes, water ]
   - Cook for at least 3 hours on a very low setting with a cover.
-  - Add basil before covering along with salt and pepper.
-  - Scrub mussels thoroughly being sure to remove all beards and seaweed.
+  - text: Add basil before covering along with salt and pepper.
+    uses: [ basil, salt, pepper ]
+  - text: Scrub mussels thoroughly being sure to remove all beards and seaweed.
+    uses: [ mussels ]
   - I use cultivated mussels - they are much cleaner to start with, but they still have to be scrubbed.
-  - Bring sauce to a boil and add mussels.
+  - text: Bring sauce to a boil and add mussels.
+    uses: [ mussels ]
   - Cover and cook until all mussels are opened completely.
   - Maybe 8-10 minutes.
-  - Serve with or over linguine.
+  - text: Serve with or over linguine.
+    uses: [ linguine ]
 notes: For the tomatoes, use tomatoes in puree or crushed tomatoes (Progresso), or home grown (tough to get in December).

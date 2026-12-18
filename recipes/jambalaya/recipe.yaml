@@ -51,11 +51,16 @@ ingredients:
     preparation: chopped or ground
     food: { db: usda-fdc, id: 168284, description: "Pork, cured, ham, whole, separable lean only, roasted" }
 directions:
-  - In a skillet fry bacon slices until crisp.
-  - Remove bacon and saute garlic and onions in the bacon drippings.
-  - When onions are golden, add tomatoes, parsley, pepper, and Worcestershire sauce.
+  - text: In a skillet fry bacon slices until crisp.
+    uses: [ bacon ]
+  - text: Remove bacon and saute garlic and onions in the bacon drippings.
+    uses: [ garlic, onion ]
+  - text: When onions are golden, add tomatoes, parsley, pepper, and Worcestershire sauce.
+    uses: [ tomatoes, parsley, pepper, Worcestershire sauce ]
   - Simmer 15 minutes.
-  - Add cooked rice and ham.
+  - text: Add cooked rice and ham.
+    uses: [ rice, ham ]
   - Mix well.
   - Pour into a casserole and bake in a preheated 350° oven for 30 to 40 minutes.
-  - You may garnish with the browned bacon, crumbled.
+  - text: You may garnish with the browned bacon, crumbled.
+    uses: [ bacon ]

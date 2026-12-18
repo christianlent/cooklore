@@ -27,10 +27,13 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 173887, description: "Cereals ready-to-eat, RALSTON CRISP RICE" }
 directions:
-  - Melt butter in 3 quart saucepan.
-  - Add marshmallows and cook over low heat, stirring constantly, until marshmallows are melted and mixture is syrupy.
+  - text: Melt butter in 3 quart saucepan.
+    uses: [ butter ]
+  - text: Add marshmallows and cook over low heat, stirring constantly, until marshmallows are melted and mixture is syrupy.
+    uses: [ marshmallows ]
   - Remove from heat.
-  - Add the cereal and stir until well coated.
+  - text: Add the cereal and stir until well coated.
+    uses: [ crisp rice cereal ]
   - Press warm mixture evenly and firmly into buttered 13x9-inch pan.
   - Cut into squares when cool.
 notes: Instead of the large marshmallows, you can use 4 cups miniature marshmallows.

@@ -20,5 +20,6 @@ ingredients:
     quantityNote: 1 can
     food: { db: usda-fdc, id: 172097, description: "Chili con carne with beans, canned entree" }
 directions:
-  - Microwave in 2-quart microwavable bowl on HIGH for 5 minutes or until Velveeta is melted, stirring after 3 minutes.
+  - text: Microwave in 2-quart microwavable bowl on HIGH for 5 minutes or until Velveeta is melted, stirring after 3 minutes.
+    uses: [ Velveeta, chili ]
   - Serve hot with tortilla chips, French bread chunks, or corn bread sticks.

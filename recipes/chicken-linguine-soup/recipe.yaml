@@ -51,9 +51,12 @@ ingredients:
     preparation: frozen
     food: { db: usda-fdc, id: 170012, description: "Peas, edible-podded, frozen, unprepared" }
 directions:
-  - Combine first seven ingredients.
+  - text: Combine first seven ingredients.
+    uses: [ chicken, carrot, sherry, soy sauce, ginger, pepper, chicken broth ]
   - Cook on low 9 to 11 hours (or high 4 to 6 hours).
-  - Stir in linguine.
+  - text: Stir in linguine.
+    uses: [ linguine ]
   - Cover and cook on high for 1 hour more.
-  - Before serving, stir in thawed pea pods.
+  - text: Before serving, stir in thawed pea pods.
+    uses: [ pea pods ]
 notes: Crock pot recipe.

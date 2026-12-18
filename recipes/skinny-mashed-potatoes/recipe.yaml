@@ -26,9 +26,11 @@ ingredients:
     preparation: generous
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - In medium saucepan place potatoes and broth.
+  - text: In medium saucepan place potatoes and broth.
+    uses: [ potato, chicken broth ]
   - Over high heat, heat to a boil.
   - Cover and cook over medium heat 10 minutes or until potatoes are tender.
   - Drain, reserving broth.
-  - Mash potatoes with 1 1/4 cups broth and pepper.
+  - text: Mash potatoes with 1 1/4 cups broth and pepper.
+    uses: [ chicken broth, pepper ]
   - If needed, add additional broth until potatoes are desired consistency.

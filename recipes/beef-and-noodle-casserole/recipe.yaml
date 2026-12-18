@@ -50,12 +50,16 @@ ingredients:
     amount: to taste
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - Cook noodles and drain.
-  - In skillet brown beef, onion and green pepper.
+  - text: Cook noodles and drain.
+    uses: [ noodles ]
+  - text: In skillet brown beef, onion and green pepper.
+    uses: [ ground chuck, onion, green bell pepper ]
   - Drain off most of the fat.
-  - Add tomato sauce and oregano and salt and pepper.
+  - text: Add tomato sauce and oregano and salt and pepper.
+    uses: [ tomato sauce, oregano, salt, pepper ]
   - Cook a few minutes.
-  - Mix together beef mixture, vegetables and noodle in casserole.
+  - text: Mix together beef mixture, vegetables and noodle in casserole.
+    uses: [ mixed vegetables, noodles ]
   - Bake in 425° oven until hot and bubbly (about 20 to 30 minutes).
 notes: |-
   Instead of the mixed vegetables, you can use 1 can of Campbell's Vegetable soup.

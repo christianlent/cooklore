@@ -63,18 +63,25 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
 directions:
-  - Cook pasta according to package directions.
+  - text: Cook pasta according to package directions.
+    uses: [ penne ]
   - Drain.
-  - Meanwhile, in a small saucepan, melt butter.
-  - Add garlic.
+  - text: Meanwhile, in a small saucepan, melt butter.
+    uses: [ butter ]
+  - text: Add garlic.
+    uses: [ garlic ]
   - Cook over medium heat 1 minute.
-  - Add flour.
+  - text: Add flour.
+    uses: [ all-purpose flour ]
   - Cook 1 minute stirring constantly.
-  - Stir in broth and milk.
+  - text: Stir in broth and milk.
+    uses: [ chicken broth, milk ]
   - Cook, stirring frequently, until sauce boils and thickens.
-  - Add parsley, salt, pepper, and cheese.
+  - text: Add parsley, salt, pepper, and cheese.
+    uses: [ parsley, salt, pepper, Parmesan cheese ]
   - Stir until cheese is melted.
-  - Toss pasta with sauce.
+  - text: Toss pasta with sauce.
+    uses: [ penne ]
   - Serve immediately.
 notes: |-
   This tastes a lot like Alfredo sauce with a lot less fat and calories.

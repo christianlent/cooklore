@@ -19,11 +19,15 @@ ingredients:
   - name: lemon juice
     food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
 directions:
-  - Open clams.
+  - text: Open clams.
+    uses: [ clam ]
   - Put in blender (juice also - very important!).
-  - Fry bacon and chop.
-  - Mix clams, bacon, and bacon grease in big bowl.
-  - Add lemon juice and garlic (chopped very fine) and then add bread crumbs.
+  - text: Fry bacon and chop.
+    uses: [ bacon ]
+  - text: Mix clams, bacon, and bacon grease in big bowl.
+    uses: [ clam, bacon ]
+  - text: Add lemon juice and garlic (chopped very fine) and then add bread crumbs.
+    uses: [ garlic, bread crumbs, lemon juice ]
   - Put clams in clam shells.
   - Bake for about 15 minutes.
   - Broil until brown.

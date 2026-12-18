@@ -69,13 +69,19 @@ ingredients:
     preparation: chopped
     food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
 directions:
-  - Combine flour, cocoa, baking powder, soda, salt and cinnamon; set aside.
-  - Beat together margarine and sugar until smooth.
-  - Add eggs 1 at a time.
+  - text: Combine flour, cocoa, baking powder, soda, salt and cinnamon; set aside.
+    uses: [ all-purpose flour, cocoa, baking powder, baking soda, salt, cinnamon ]
+  - text: Beat together margarine and sugar until smooth.
+    uses: [ margarine, sugar ]
+  - text: Add eggs 1 at a time.
+    uses: [ egg ]
   - Beat well.
-  - Stir in vanilla, orange peel and zucchini.
-  - Alternately stir in dry ingredients and milk.
-  - Add nuts.
+  - text: Stir in vanilla, orange peel and zucchini.
+    uses: [ vanilla, orange rind, zucchini ]
+  - text: Alternately stir in dry ingredients and milk.
+    uses: [ milk ]
+  - text: Add nuts.
+    uses: [ nuts ]
   - Bake at 350° in greased and floured 10" tube pan or bundt pan for about 1 hour.
   - Cool in pan 15 minutes.
   - Turn out.

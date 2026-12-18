@@ -60,11 +60,15 @@ ingredients:
     unit: pound
     food: { db: usda-fdc, id: 174036, description: "Beef, ground, 80% lean meat / 20% fat, raw" }
 directions:
-  - Begin cooking the basmati rice.
-  - Combine spices (parsley, cilantro, paprika, cumin, salt, cayenne, cinnamon, garlic) and divide into two portions (each around 4 tablespoons).
-  - Chop tomatoes, onion, and one portion of spices in a blender until homogenized but still textured.
+  - text: Begin cooking the basmati rice.
+    uses: [ basmati rice ]
+  - text: Combine spices (parsley, cilantro, paprika, cumin, salt, cayenne, cinnamon, garlic) and divide into two portions (each around 4 tablespoons).
+    uses: [ parsley, cilantro, paprika, cumin, salt, cayenne pepper, cinnamon, garlic ]
+  - text: Chop tomatoes, onion, and one portion of spices in a blender until homogenized but still textured.
+    uses: [ tomato, onion ]
   - Pour into a large saucepan and begin cooking covered on medium heat.
-  - Meanwhile, knead the other portion of the spices into the ground beef.
+  - text: Meanwhile, knead the other portion of the spices into the ground beef.
+    uses: [ ground beef ]
   - Roll the ground beef into balls (around 2-3" in diameter), and add to sauce.
   - Simmer the tomatoes and meatballs covered for around 10 minutes.
   - Serve in a bowl over basmati rice.

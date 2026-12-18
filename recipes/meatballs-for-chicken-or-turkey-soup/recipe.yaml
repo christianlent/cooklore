@@ -34,5 +34,6 @@ ingredients:
   - name: pepper
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - Mix all ingredients and shape into small balls.
+  - text: Mix all ingredients and shape into small balls.
+    uses: [ ground chuck, bread crumbs, Parmesan cheese, egg, nutmeg, salt, pepper ]
   - Cook in soup 15 to 20 minutes.

@@ -27,8 +27,10 @@ ingredients:
     preparation: hot
     food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
 directions:
-  - Saute onion in butter until transparent.
-  - Combine onion, rice and hot broth.
+  - text: Saute onion in butter until transparent.
+    uses: [ onion, butter ]
+  - text: Combine onion, rice and hot broth.
+    uses: [ long-grain white rice, chicken broth ]
   - Bring to a boil on top of range.
   - Cover and place in 325° oven for 20 minutes.
   - Serve and listen to the compliments.

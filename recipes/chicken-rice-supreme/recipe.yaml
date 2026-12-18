@@ -39,8 +39,11 @@ ingredients:
     optional: true
     food: { db: usda-fdc, id: 170567, description: "Nuts, almonds" }
 directions:
-  - Combine rice, soup, water, and onion mix in large casserole dish.
-  - Brown chicken and place on top.
+  - text: Combine rice, soup, water, and onion mix in large casserole dish.
+    uses: [ rice, cream of mushroom soup, water, onion soup mix ]
+  - text: Brown chicken and place on top.
+    uses: [ chicken breast ]
   - Cover and bake for 1 to 1 1/2 hours at 350°.
-  - Sprinkle with almonds.
+  - text: Sprinkle with almonds.
+    uses: [ slivered almonds ]
 notes: Instead of the chicken breasts, you can use chicken parts.

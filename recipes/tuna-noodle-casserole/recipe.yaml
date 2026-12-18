@@ -47,8 +47,10 @@ ingredients:
     optional: true
     food: { db: usda-fdc, id: 171326, description: "Spices, nutmeg, ground" }
 directions:
-  - Mix all ingredients together (except for half of the cheese).
+  - text: Mix all ingredients together (except for half of the cheese).
+    uses: [ cream of mushroom soup, milk, tuna, onion, cheddar cheese, noodles, nutmeg ]
   - Place in buttered (large) casserole.
-  - Sprinkle the rest of the cheese on top.
+  - text: Sprinkle the rest of the cheese on top.
+    uses: [ cheddar cheese ]
   - Bake in a 400° oven for 30 minutes or until hot and bubbly.
 notes: This is a double recipe.

@@ -50,7 +50,8 @@ ingredients:
     unit: dash
     food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
 directions:
-  - Put all ingredients into blender.
+  - text: Put all ingredients into blender.
+    uses: [ dry red wine, vinegar, vegetable oil, onion, garlic, salt, pepper, cayenne pepper, thyme, oregano ]
   - Cover and blend until smooth.
   - Place meat in deep baking dish and pour wine marinade over.
   - Cover well and allow to remain overnight, turning once to be sure both sides are well marinated.

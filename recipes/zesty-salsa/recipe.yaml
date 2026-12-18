@@ -53,7 +53,8 @@ ingredients:
     optional: true
     food: { db: usda-fdc, id: 171605, description: "Sauce, chili, peppers, hot, immature green, canned" }
 directions:
-  - Combine all ingredients in a large sauce pot.
+  - text: Combine all ingredients in a large sauce pot.
+    uses: [ tomato, green bell pepper, onion, hot pepper, cider vinegar, garlic, cilantro, salt, hot pepper sauce ]
   - Bring mixture to a boil. Reduce heat and simmer 10 minutes.
   - Pour hot into hot jars, leaving 1/4 inch head space.
   - Adjust caps.

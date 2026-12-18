@@ -50,18 +50,24 @@ ingredients:
     food: { db: usda-fdc, id: 167932, description: "Pie crust, refrigerated, regular, unbaked" }
 directions:
   - section: Orange and lemon rind
-  - Using a zester or sharp potato peeler, carefully peel the scrubbed and dried fruit, taking just the rind and none of the white (which is bitter).
+  - text: Using a zester or sharp potato peeler, carefully peel the scrubbed and dried fruit, taking just the rind and none of the white (which is bitter).
+    uses: [ orange rind, lemon rind ]
   - Put a few of the skins in the blender and turn on low.
   - While blender is going, feed rest of rinds into the top of feeder, until all the rinds are chopped fine.
   - You can also use food processor for grating the rinds.
   - section: Filling
-  - Place ricotta cheese, flour, and orange and lemon rinds in a large bowl.
+  - text: Place ricotta cheese, flour, and orange and lemon rinds in a large bowl.
+    uses: [ ricotta cheese, flour, orange rind, lemon rind ]
   - Blend together.
-  - Add vanilla and blend.
-  - In a small bowl whip eggs and salt until foamy.
-  - Gradually stir in sugar and beat until it holds soft peaks and granulation of sugar is dissolved.
+  - text: Add vanilla and blend.
+    uses: [ vanilla ]
+  - text: In a small bowl whip eggs and salt until foamy.
+    uses: [ egg, salt ]
+  - text: Gradually stir in sugar and beat until it holds soft peaks and granulation of sugar is dissolved.
+    uses: [ sugar ]
   - Add egg mixture to ricotta mixture and fold together.
-  - Partially bake three deep dish pie shells (must be deep dish) which have been punctured with fork to prevent bubbling.
+  - text: Partially bake three deep dish pie shells (must be deep dish) which have been punctured with fork to prevent bubbling.
+    uses: [ pie crust ]
   - Bake only until pie shell is cooked, not browned, 2-4 minutes in a 400° oven is usually sufficient.
   - Lower temperature of oven to 350°.
   - When shells are cool, pour mixture into the three pie shells.

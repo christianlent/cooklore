@@ -44,6 +44,7 @@ ingredients:
 directions:
   - Preheat oven to 350°.
   - Spray casserole dish with cooking spray.
-  - Combine all ingredients in a bowl. Mix well.
+  - text: Combine all ingredients in a bowl. Mix well.
+    uses: [ long-grain white rice, cream of mushroom soup, water, mushrooms, parsley, garlic powder, salt, pepper ]
   - Pour into covered casserole dish.
   - Bake 1 hour or until moisture is absorbed.

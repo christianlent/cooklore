@@ -33,6 +33,7 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 171257, description: "Cream, sour, cultured" }
   - name: vanilla
+    key: vanilla for the dough
     quantity: 1
     unit: teaspoon
     food: { db: usda-fdc, id: 173471, description: Vanilla extract }
@@ -57,6 +58,7 @@ ingredients:
         preparation: ground
         food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
   - name: vanilla
+    key: vanilla for the filling
     quantity: 1
     unit: teaspoon
     food: { db: usda-fdc, id: 173471, description: Vanilla extract }
@@ -65,14 +67,17 @@ ingredients:
     preparation: for rolling
     food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
-  - Sift together the flour and salt in a large bowl. Cut in butter until particles are the size of small peas.
-  - Blend together the egg yolks, sour cream, vanilla, and yeast.
+  - text: Sift together the flour and salt in a large bowl. Cut in butter until particles are the size of small peas.
+    uses: [ flour, salt, butter ]
+  - text: Blend together the egg yolks, sour cream, vanilla, and yeast.
+    uses: [ egg yolk, sour cream, vanilla for the dough, yeast ]
   - Mix well.
   - Add to the flour mixture.
   - Stir to form dough.
   - Chill somewhat (about 1/2 to 1 hour).
   - Divide dough into 4 parts.
-  - Roll each part on a board dusted with confectioners' sugar.
+  - text: Roll each part on a board dusted with confectioners' sugar.
+    uses: [ confectioners' sugar ]
   - Roll into an 11" circle about 1/8" thick.
   - Cut into wedges (8).
   - Spread with filling.
@@ -80,6 +85,9 @@ directions:
   - Place point side down in greased baking dish, curving ends a bit to form a crescent.
   - Bake at 350° for 25 to 30 minutes until lightly browned. Watch closely while baking that undersides do not burn.
   - section: Filling
-  - Beat egg whites until stiff straight peaks form when beaters are raised.
-  - Add sugar and beat until stiff peaks form.
-  - Add ground nuts and vanilla. Fold in to blend well.
+  - text: Beat egg whites until stiff straight peaks form when beaters are raised.
+    uses: [ egg white ]
+  - text: Add sugar and beat until stiff peaks form.
+    uses: [ sugar ]
+  - text: Add ground nuts and vanilla. Fold in to blend well.
+    uses: [ pecans, vanilla for the filling ]

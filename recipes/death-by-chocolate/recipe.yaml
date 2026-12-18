@@ -43,10 +43,14 @@ ingredients:
     preparation: for dusting
     food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
-  - Beat the eggs, sour cream, water and oil together in a large bowl until thoroughly mixed.
-  - Add the cake mix and instant pudding mix.
+  - text: Beat the eggs, sour cream, water and oil together in a large bowl until thoroughly mixed.
+    uses: [ egg, sour cream, water, oil ]
+  - text: Add the cake mix and instant pudding mix.
+    uses: [ chocolate cake mix, instant chocolate pudding mix ]
   - Beat until smooth.
-  - Stir in chocolate chips.
+  - text: Stir in chocolate chips.
+    uses: [ semisweet chocolate chips ]
   - Pour into a buttered Bundt pan and bake at 350° for 1 hour.
-  - When cool, sift powdered sugar on top.
+  - text: When cool, sift powdered sugar on top.
+    uses: [ powdered sugar ]
 notes: From "Eat This... It'll Make You Feel Better" by Dom DeLuise.

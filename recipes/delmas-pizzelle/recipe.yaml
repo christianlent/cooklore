@@ -57,11 +57,13 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
 directions:
-  - Beat ingredients together with wire whip or hand beater, beginning with eggs and adding each successive ingredient, sifting flour and powder together, right into the mixture,, a little at a time.
+  - text: Beat ingredients together with wire whip or hand beater, beginning with eggs and adding each successive ingredient, sifting flour and powder together, right into the mixture,, a little at a time.
+    uses: [ egg, sugar, butter, flour, baking powder, vanilla, milk, anise extract, anise seeds, salt ]
   - Mix well with each ingredient.
   - Let stand 10 minutes while pizzelle iron is heating.
   - Set thermostat on Hi and preheat with lid closed until the signal goes off.
-  - If batter has thickened, add milk until the consistency of pancake batter.
+  - text: If batter has thickened, add milk until the consistency of pancake batter.
+    uses: [ milk ]
   - Put a tablespoon of mix on the center of each design and close lid and latch immediately.
   - Bake about 1 minute, remove with a fork and allow to cool on paper towel.
   - Sprinkle with powdered sugar.

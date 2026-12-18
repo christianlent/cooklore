@@ -44,9 +44,12 @@ ingredients:
     optional: true
     food: { db: usda-fdc, id: 170567, description: "Nuts, almonds" }
 directions:
-  - Beat eggs. Add sugar and beat some more.
-  - Add anise and oil and mix well.
-  - Sift flour and baking powder. Combine with egg mixture, add nuts and mix again.
+  - text: Beat eggs. Add sugar and beat some more.
+    uses: [ egg, sugar ]
+  - text: Add anise and oil and mix well.
+    uses: [ canola oil, anise oil ]
+  - text: Sift flour and baking powder. Combine with egg mixture, add nuts and mix again.
+    uses: [ baking powder, flour, almonds ]
   - Place on cookie sheet in the form of 2 long logs or loaves.
   - Bake a 375° for 15 to 20 minutes or until golden brown.
   - Let cool and slice into 1/2" slices.

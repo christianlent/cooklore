@@ -43,6 +43,8 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 173584, description: "Shortening, vegetable, household, composite" }
 directions:
-  - In a medium-size bowl, combine bread crumbs, flour, salt, paprika, garlic powder, poultry seasoning and pepper.
-  - Cut in shortening with two knives or a pastry mixer.
+  - text: In a medium-size bowl, combine bread crumbs, flour, salt, paprika, garlic powder, poultry seasoning and pepper.
+    uses: [ bread crumbs, flour, salt, paprika, garlic powder, poultry seasoning, pepper ]
+  - text: Cut in shortening with two knives or a pastry mixer.
+    uses: [ shortening ]
   - Store in a tightly covered container in a cool place.

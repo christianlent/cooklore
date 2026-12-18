@@ -45,5 +45,7 @@ ingredients:
     amount: to taste
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - Cook everything together (except clams) in clam juice and enough water needed to cover.
-  - After vegetables have cooked, add clams and only heat through or the clams will become tough if overcooked.
+  - text: Cook everything together (except clams) in clam juice and enough water needed to cover.
+    uses: [ potato, carrot, onion, stewed tomatoes, thyme, salt, pepper ]
+  - text: After vegetables have cooked, add clams and only heat through or the clams will become tough if overcooked.
+    uses: [ clams ]

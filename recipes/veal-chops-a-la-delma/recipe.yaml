@@ -52,10 +52,14 @@ ingredients:
     preparation: small whole (or sliced)
     food: { db: usda-fdc, id: 170026, description: "Potatoes, flesh and skin, raw" }
 directions:
-  - Brown veal chops in pressure cooker, in a little oil.
-  - In blender, puree onion with wine and half of liquid from mushrooms.
-  - To browned chops add onion puree, cream of mushroom soup, and dill seed.
-  - Add salt and pepper to taste.
+  - text: Brown veal chops in pressure cooker, in a little oil.
+    uses: [ oil, veal chop ]
+  - text: In blender, puree onion with wine and half of liquid from mushrooms.
+    uses: [ onion, wine, mushrooms ]
+  - text: To browned chops add onion puree, cream of mushroom soup, and dill seed.
+    uses: [ cream of mushroom soup, dill seed ]
+  - text: Add salt and pepper to taste.
+    uses: [ salt, pepper ]
   - Mix together.
   - Cook 8 minutes.
   - Let indicator come down slowly.

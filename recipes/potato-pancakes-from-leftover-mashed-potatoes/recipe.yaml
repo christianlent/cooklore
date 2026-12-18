@@ -32,9 +32,12 @@ ingredients:
     preparation: for frying
     food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
 directions:
-  - Heat frypan with cooking oil nice and hot.
-  - Mix all ingredients including bread crumbs.
-  - Form into patties and dip both sides in bread crumbs.
+  - text: Heat frypan with cooking oil nice and hot.
+    uses: [ oil ]
+  - text: Mix all ingredients including bread crumbs.
+    uses: [ potato, onion, egg, bread crumbs ]
+  - text: Form into patties and dip both sides in bread crumbs.
+    uses: [ bread crumbs ]
   - Fry until golden on each side.
   - Lay on paper towels to soak up excess oil and serve hot with applesauce and sour cream on the side.
 notes: As Mr. Food says, "Ooooooh... it's so goooood!"

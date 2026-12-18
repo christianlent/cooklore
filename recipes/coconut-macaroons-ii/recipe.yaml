@@ -29,5 +29,6 @@ ingredients:
     preparation: shredded
     food: { db: usda-fdc, id: 168586, description: "Nuts, coconut meat, dried (desiccated), sweetened, shredded" }
 directions:
-  - Mix all ingredients. Drop by teaspoonfuls and bake at 375° for 8-10 minutes.
+  - text: Mix all ingredients. Drop by teaspoonfuls and bake at 375° for 8-10 minutes.
+    uses: [ angel food cake mix, egg, butter, water, coconut ]
 notes: Made from an angel food cake mix.

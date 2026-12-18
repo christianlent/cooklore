@@ -43,13 +43,18 @@ ingredients:
     preparation: chopped
     food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
 directions:
-  - Brown chops in oil in skillet.
+  - text: Brown chops in oil in skillet.
+    uses: [ pork chop, oil ]
   - Remove from pan.
-  - Add onion and cook until limp.
+  - text: Add onion and cook until limp.
+    uses: [ onion ]
   - Return chops to skillet.
-  - Top with stewed tomatoes, salt and worcestershire.
+  - text: Top with stewed tomatoes, salt and worcestershire.
+    uses: [ stewed tomatoes, salt, Worcestershire sauce ]
   - Bring to a boil.
-  - Stir in rice.
+  - text: Stir in rice.
+    uses: [ long-grain white rice ]
   - Cover and simmer until chops are tender and rice is cooked.
   - Stir occasionally.
-  - Garnish with parsley.
+  - text: Garnish with parsley.
+    uses: [ parsley ]

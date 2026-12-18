@@ -46,6 +46,7 @@ ingredients:
     unit: tablespoon
     food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
   - name: sugar
+    key: sugar for the crust
     quantity: 2
     unit: tablespoon
     food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
@@ -56,10 +57,15 @@ ingredients:
     preparation: well drained
     food: { db: usda-fdc, id: 169126, description: "Pineapple, canned, juice pack, solids and liquids" }
 directions:
-  - Gradually cream sugar and cheese and blend well.
-  - Add egg yolks one at a time and blend well.
-  - Add sour cream, vanilla, lemon juice and blend well.
-  - Beat egg whites until stiff and fold in.
+  - text: Gradually cream sugar and cheese and blend well.
+    uses: [ cream cheese, sugar ]
+  - text: Add egg yolks one at a time and blend well.
+    uses: [ egg ]
+  - text: Add sour cream, vanilla, lemon juice and blend well.
+    uses: [ light sour cream, lemon juice, vanilla ]
+  - text: Beat egg whites until stiff and fold in.
+    uses: [ egg ]
   - section: Crust
-  - Mix and press the zwieback crumbs, butter and sugar into a greased cheesecake pan, then spread the pineapple on top. Pour in the filling.
+  - text: Mix and press the zwieback crumbs, butter and sugar into a greased cheesecake pan, then spread the pineapple on top. Pour in the filling.
+    uses: [ zwieback crumbs, butter, sugar for the crust, crushed pineapple ]
 notes: This recipe is incomplete (the baking directions are missing), and it's not certain that it's Grandma's recipe. Please let us know if you have any information.

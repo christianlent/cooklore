@@ -66,11 +66,16 @@ ingredients:
     preparation: cooked, for serving
     food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
 directions:
-  - Spray the pressure cooker with cooking spray, heat and add oil.
-  - Brown veal.
-  - Add other ingredients (except mushrooms).
+  - text: Spray the pressure cooker with cooking spray, heat and add oil.
+    uses: [ oil ]
+  - text: Brown veal.
+    uses: [ veal ]
+  - text: Add other ingredients (except mushrooms).
+    uses: [ stewed tomatoes, onion, garlic, white wine, salt, pepper, oregano ]
   - Mix.
   - Cook 15 minutes.
   - Cool down.
-  - If the sauce is too thin, add cornstarch mixed with some of the juice from the stewed tomatoes.
-  - Serve over rice.
+  - text: If the sauce is too thin, add cornstarch mixed with some of the juice from the stewed tomatoes.
+    uses: [ cornstarch ]
+  - text: Serve over rice.
+    uses: [ rice ]

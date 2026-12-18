@@ -33,11 +33,15 @@ ingredients:
       - name: cheddar cheese
         food: { db: usda-fdc, id: 328637, description: "Cheese, cheddar" }
 directions:
-  - Dice vegetables and mix together.
-  - Deep fry tortillas and dry with paper towels.
-  - Spread beans on tortillas.
+  - text: Dice vegetables and mix together.
+    uses: [ jalapeño pepper, tomatoes, lettuce, green onion ]
+  - text: Deep fry tortillas and dry with paper towels.
+    uses: [ corn tortilla ]
+  - text: Spread beans on tortillas.
+    uses: [ refried beans ]
   - Spread vegetable mixture over beans.
-  - Sprinkle cheese on top.
+  - text: Sprinkle cheese on top.
+    uses: [ Monterey Jack cheese ]
   - Cover with tortilla.
   - Make another layer of beans, vegetables and cheese.
   - Place in oven until cheese melts.

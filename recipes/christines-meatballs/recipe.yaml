@@ -56,7 +56,8 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
 directions:
-  - Place all ingredients in a large bowl and mix thoroughly.
+  - text: Place all ingredients in a large bowl and mix thoroughly.
+    uses: [ ground round, Italian bread crumbs, egg, milk, parsley, Parmesan cheese, olive oil, garlic, onion, basil, oregano ]
   - Let stand 1/2 hour.
   - Shape into medium size balls.
   - Fry gently in olive oil until lightly browned or place on cookie sheet lined with foil and bake for 30 minutes at 350°.

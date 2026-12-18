@@ -46,8 +46,11 @@ ingredients:
     preparation: shredded
     food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
 directions:
-  - Cook elbow macaroni as directed, rinse with cold water, drain and chill.
-  - Mix first four ingredients (not macaroni).
-  - Combine all ingredients with macaroni.
+  - text: Cook elbow macaroni as directed, rinse with cold water, drain and chill.
+    uses: [ elbow macaroni ]
+  - text: Mix first four ingredients (not macaroni).
+    uses: [ mayonnaise, lemon juice, salt, pepper ]
+  - text: Combine all ingredients with macaroni.
+    uses: [ elbow macaroni, green bell pepper, celery, carrot ]
   - Chill thoroughly.
 notes: For 2 pounds of macaroni, the vegetables are about 1 large bunch of celery (minus core), 1 1/2 pounds carrots, and 3 large bell peppers (4 medium). 2 cups of mayonnaise is about 1/2 of a quart jar.

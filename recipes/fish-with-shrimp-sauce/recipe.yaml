@@ -54,13 +54,18 @@ ingredients:
     amount: to taste
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - PAM a pot and saute onions.
-  - Add rest of ingredients except mushrooms and shrimp.
+  - text: PAM a pot and saute onions.
+    uses: [ onion ]
+  - text: Add rest of ingredients except mushrooms and shrimp.
+    uses: [ chicken broth, lemon juice, white wine, parsley, salt, pepper ]
   - Cook until onions are translucent.
-  - Add more wine, chicken broth and water if needed to make sauce.
-  - Mix in the mushrooms and shrimp.
+  - text: Add more wine, chicken broth and water if needed to make sauce.
+    uses: [ chicken broth, white wine ]
+  - text: Mix in the mushrooms and shrimp.
+    uses: [ mushrooms, shrimp ]
   - PAM an ovenproof pan.
-  - Add fish, pour on mixture.
+  - text: Add fish, pour on mixture.
+    uses: [ fish fillets ]
   - Cover with foil and bake at 400° for 20 minutes. This can be microwaved - substitute wax paper for foil.
 notes: |-
   Low calorie.

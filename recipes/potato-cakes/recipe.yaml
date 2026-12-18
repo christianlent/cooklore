@@ -36,8 +36,12 @@ ingredients:
     preparation: for frying (about 1/2" deep)
     food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
 directions:
-  - Cube potatoes and boil until tender.
-  - Mash and add ingredients.
-  - Don't over add cracker meal.
+  - text: Cube potatoes and boil until tender.
+    uses: [ potato ]
+  - text: Mash and add ingredients.
+    uses: [ Romano cheese, egg, cracker meal, garlic, salt, pepper, parsley ]
+  - text: Don't over add cracker meal.
+    uses: [ cracker meal ]
   - Mixture should not be too tight.
-  - Drop spoonful into hot olive oil (about 1/2") and fry until golden brown and cooked in the center.
+  - text: Drop spoonful into hot olive oil (about 1/2") and fry until golden brown and cooked in the center.
+    uses: [ olive oil ]

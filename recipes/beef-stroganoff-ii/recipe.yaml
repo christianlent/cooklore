@@ -58,10 +58,16 @@ ingredients:
     quantityNote: 1 can
     food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
 directions:
-  - Cut meat into strips.
-  - Dust with flour mixed with salt and pepper.
-  - In skillet fry the meat and onion in 2 tablespoons of shortening about 3 minutes.
-  - Add remaining shortening and stir in remaining 1 tablespoon of flour.
-  - Gradually stir in beef stock and cook, stirring until sauce is smooth and thickened.
-  - Stir in mustard, sour cream and mushrooms.
+  - text: Cut meat into strips.
+    uses: [ round steak ]
+  - text: Dust with flour mixed with salt and pepper.
+    uses: [ flour, salt, pepper ]
+  - text: In skillet fry the meat and onion in 2 tablespoons of shortening about 3 minutes.
+    uses: [ round steak, shortening, onion ]
+  - text: Add remaining shortening and stir in remaining 1 tablespoon of flour.
+    uses: [ flour, shortening ]
+  - text: Gradually stir in beef stock and cook, stirring until sauce is smooth and thickened.
+    uses: [ beef broth ]
+  - text: Stir in mustard, sour cream and mushrooms.
+    uses: [ prepared mustard, sour cream, mushrooms ]
   - Cover and cook over low heat for 1 hour (or until meat is cooked thoroughly and tender).

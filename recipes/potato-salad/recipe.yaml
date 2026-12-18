@@ -44,10 +44,13 @@ ingredients:
     preparation: or more to taste
     food: { db: usda-fdc, id: 171009, description: "Salad dressing, mayonnaise, regular" }
 directions:
-  - In saucepan, cover potatoes with salted water.
+  - text: In saucepan, cover potatoes with salted water.
+    uses: [ potato ]
   - When water boils cook 20 minutes in jackets.
   - Peel and slice thin.
-  - Mix together the remaining ingredients.
+  - text: Mix together the remaining ingredients.
+    uses: [ water, wine vinegar, salt, pepper, onion, green bell pepper, sugar ]
   - Mix with potato slices with hands, fingers spread apart.
-  - After the potatoes have absorbed the mixture, add the mayonnaise.
+  - text: After the potatoes have absorbed the mixture, add the mayonnaise.
+    uses: [ mayonnaise ]
   - Garnish with green peppers, carrot curls and/or tomatoes.

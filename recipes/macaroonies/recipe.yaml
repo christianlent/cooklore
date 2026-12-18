@@ -52,10 +52,14 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 173471, description: Vanilla extract }
 directions:
-  - Beat eggs and salt until foamy.
-  - Gradually add sugar; continue beating until thick and ivory colored, 5 to 7 minutes.
-  - Fold in flour and butter.
-  - Stir in coconut, chocolate chips, lemon rind, and vanilla.
+  - text: Beat eggs and salt until foamy.
+    uses: [ egg, salt ]
+  - text: Gradually add sugar; continue beating until thick and ivory colored, 5 to 7 minutes.
+    uses: [ sugar ]
+  - text: Fold in flour and butter.
+    uses: [ flour, butter ]
+  - text: Stir in coconut, chocolate chips, lemon rind, and vanilla.
+    uses: [ coconut, semisweet chocolate chips, lemon rind, vanilla ]
   - Drop dough by rounded teaspoonfuls onto lightly greased and floured cookie sheets.
   - Bake at 325° for 12 to 15 minutes until delicately browned.
   - Cool 1 minute; remove from cookie sheet.

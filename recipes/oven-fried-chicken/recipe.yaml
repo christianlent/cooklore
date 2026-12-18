@@ -46,8 +46,10 @@ ingredients:
     food: { db: usda-fdc, id: 171447, description: "Chicken, broilers or fryers, meat and skin, raw" }
 directions:
   - Heat oven to 425°.
-  - Melt margarine in oblong pan 13x9x2".
-  - Mix baking mix, paprika, salt and pepper in a plastic bag; coat chicken by shaking it in the bag.
+  - text: Melt margarine in oblong pan 13x9x2".
+    uses: [ margarine ]
+  - text: Mix baking mix, paprika, salt and pepper in a plastic bag; coat chicken by shaking it in the bag.
+    uses: [ Bisquick, paprika, salt, pepper, chicken ]
   - Place chicken, skin sides down, in pan.
   - Bake uncovered 35 minutes.
   - Turn; bake until done, about 20-30 minutes.

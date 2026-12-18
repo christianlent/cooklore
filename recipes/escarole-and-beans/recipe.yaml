@@ -43,9 +43,13 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 171317, description: "Spices, basil, dried" }
 directions:
-  - Steam escarole for about 15 minutes, or until tender.
+  - text: Steam escarole for about 15 minutes, or until tender.
+    uses: [ escarole ]
   - Set aside, reserving water.
-  - Saute garlic in oil and add cooked beans and 1/4 to 1/2 cup of escarole cooking water.
-  - Add oregano, basil and black pepper.
+  - text: Saute garlic in oil and add cooked beans and 1/4 to 1/2 cup of escarole cooking water.
+    uses: [ olive oil, garlic, cannellini beans ]
+  - text: Add oregano, basil and black pepper.
+    uses: [ black pepper, oregano, basil ]
   - Simmer for 5 minutes.
-  - Add escarole and simmer 5 more minutes.
+  - text: Add escarole and simmer 5 more minutes.
+    uses: [ escarole ]

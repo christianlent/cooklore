@@ -62,12 +62,16 @@
 			}
 		},
 		"directions": {
-			"description": "The steps, in order, one per item, optionally split by sections.",
+			"description": "The steps, in order, one per item, optionally split by sections. A step is its text, or its text and the ingredient lines it uses.",
 			"type": "array",
 			"items": {
-				"if": { "type": "object" },
+				"if": { "type": "object", "required": ["section"] },
 				"then": { "$ref": "#/$defs/section" },
-				"else": { "$ref": "#/$defs/text" }
+				"else": {
+					"if": { "type": "object" },
+					"then": { "$ref": "#/$defs/step" },
+					"else": { "$ref": "#/$defs/text" }
+				}
 			}
 		},
 		"notes": {
@@ -93,6 +97,22 @@
 		"uuid": {
 			"type": "string",
 			"pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+		},
+		"step": {
+			"description": "A step and the ingredient lines it uses, so a reader can show which go into it.",
+			"type": "object",
+			"additionalProperties": false,
+			"required": ["text"],
+			"properties": {
+				"text": { "$ref": "#/$defs/text" },
+				"uses": {
+					"description": "The lines this step uses, each by its key, or by its name when it has none. A line can be used in several steps.",
+					"type": "array",
+					"minItems": 1,
+					"uniqueItems": true,
+					"items": { "$ref": "#/$defs/text" }
+				}
+			}
 		},
 		"section": {
 			"description": "A heading inside the ingredients or directions (\"For the filling\"). It titles the items after it, up to the next one.",
@@ -173,6 +193,10 @@
 			"additionalProperties": false,
 			"required": ["name"],
 			"properties": {
+				"key": {
+					"description": "What steps call this line in their uses, when two lines share a name (\"dough salt\"). Different from every other line's key and name.",
+					"$ref": "#/$defs/text"
+				},
 				"name": {
 					"description": "What it is, in the cookbook's own words, singular where that makes sense (\"egg\", \"olive oil\", \"Rummo rigatoni\").",
 					"$ref": "#/$defs/text"

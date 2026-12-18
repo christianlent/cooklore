@@ -62,11 +62,15 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 173190, description: "Alcoholic beverage, wine, table, red" }
 directions:
-  - Heat oil in large skillet.
-  - Add sliced onion and garlic.
+  - text: Heat oil in large skillet.
+    uses: [ olive oil ]
+  - text: Add sliced onion and garlic.
+    uses: [ onion, garlic ]
   - Cook until onions are transparent and garlic is browned.
-  - Add tomatoes, spices and wine.
+  - text: Add tomatoes, spices and wine.
+    uses: [ crushed tomatoes, oregano, Italian seasoning, basil, parsley, salt, pepper, red wine ]
   - Simmer 15 minutes.
-  - Add shrimp (can be frozen), bring back to a boil and cook 10 minutes more, or until shrimp is cooked (but not overcooked).
+  - text: Add shrimp (can be frozen), bring back to a boil and cook 10 minutes more, or until shrimp is cooked (but not overcooked).
+    uses: [ shrimp ]
   - Serve over rice.
 notes: Low calorie.

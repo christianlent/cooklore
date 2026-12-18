@@ -56,11 +56,14 @@ ingredients:
     preparation: chopped
     food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
 directions:
-  - Measure flour, wheat germ, baking soda and salt into a large bowl.
+  - text: Measure flour, wheat germ, baking soda and salt into a large bowl.
+    uses: [ whole wheat flour, wheat germ, baking soda, salt ]
   - Stir to blend.
-  - In a bowl of food processor, combine eggs, banana, honey, vegetable oil, lemon juice and vanilla until blended.
+  - text: In a bowl of food processor, combine eggs, banana, honey, vegetable oil, lemon juice and vanilla until blended.
+    uses: [ egg, banana, honey, vegetable oil, lemon juice, vanilla ]
   - Pour over flour mixture.
-  - Add walnuts.
+  - text: Add walnuts.
+    uses: [ walnuts ]
   - Stir with rubber spatula just until blended.
   - Pour into a greased and floured 8x5x3" loaf pan.
   - Bake at 350° until sides pull away from pan and pick inserted in center comes out clean, 45 to 55 minutes. Cool on rack before removing from pan.

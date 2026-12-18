@@ -60,23 +60,32 @@ ingredients:
     unit: pinch
     food: { db: usda-fdc, id: 170933, description: "Spices, pepper, white" }
 directions:
-  - If using fresh spinach, wash the leaves and place in a large pot over high heat.
+  - text: If using fresh spinach, wash the leaves and place in a large pot over high heat.
+    uses: [ spinach ]
   - Cover and cook. stirring occasionally, until leaves are wilted, about three minutes.
-  - Drain and chop coarsely. If using frozen spinach, place in a strainer and squeeze to remove excess water.
-  - Meanwhile, place potatoes in a large pot of water.
+  - text: Drain and chop coarsely. If using frozen spinach, place in a strainer and squeeze to remove excess water.
+    uses: [ spinach ]
+  - text: Meanwhile, place potatoes in a large pot of water.
+    uses: [ potato ]
   - Bring to a boil over high heat and cook 15 minutes or until almost tender. Drain; set aside.
-  - When cool enough to handle, grate potatoes or put through a ricer.
-  - In a large bowl combine spinach and potatoes.
-  - Heat 1 tablespoon olive oil in a medium non-stick skillet over medium heat.
-  - Add onions and garlic.
+  - text: When cool enough to handle, grate potatoes or put through a ricer.
+    uses: [ potato ]
+  - text: In a large bowl combine spinach and potatoes.
+    uses: [ spinach, potato ]
+  - text: Heat 1 tablespoon olive oil in a medium non-stick skillet over medium heat.
+    uses: [ olive oil ]
+  - text: Add onions and garlic.
+    uses: [ onion, garlic ]
   - Saute three to five minutes, or until light brown and softened.
   - Cool slightly and add to spinach mixture.
-  - Add bread crumbs, cheese, egg white and seasonings.
+  - text: Add bread crumbs, cheese, egg white and seasonings.
+    uses: [ bread crumbs, Parmesan cheese, egg white, kosher salt, rosemary, white pepper ]
   - Combine well.
   - Use 1/4 cup of the mixture to form a small patty that is 1 inch thick.
   - Repeat until all mixture is used.
   - Wipe out skillet and return skillet to medium heat.
-  - Brush with additional olive oil and place patties in pan without crowding.
+  - text: Brush with additional olive oil and place patties in pan without crowding.
+    uses: [ olive oil ]
   - Cook 5 to 6 minutes making sure center is heated through.
   - Repeat until all patties are cooked.
 notes: Instead of the fresh spinach, you can use a 10-ounce package of frozen chopped spinach.

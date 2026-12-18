@@ -42,9 +42,12 @@ ingredients:
     quantity: 4
     food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
 directions:
-  - Mix together the coffee, sugar, butter and chocolate in a heavy pan over medium heat.
-  - Also mix in the nuts if you are using them.
-  - While the mixture is melting, in a separate bowl, beat 4 eggs together with a whisk.
+  - text: Mix together the coffee, sugar, butter and chocolate in a heavy pan over medium heat.
+    uses: [ coffee, sugar, unsalted butter, sweet baking chocolate ]
+  - text: Also mix in the nuts if you are using them.
+    uses: [ hazelnuts ]
+  - text: While the mixture is melting, in a separate bowl, beat 4 eggs together with a whisk.
+    uses: [ egg ]
   - Set bowl aside.
   - Keep stirring the mixture in the pot.
   - Don't let it boil.

@@ -70,10 +70,15 @@ ingredients:
     unit: pound
     food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
 directions:
-  - Clean mussels and cut up calamari.
-  - Saute onion and garlic in olive oil.
-  - Add all ingredients except fish.
+  - text: Clean mussels and cut up calamari.
+    uses: [ mussels, squid ]
+  - text: Saute onion and garlic in olive oil.
+    uses: [ onion, garlic, olive oil ]
+  - text: Add all ingredients except fish.
+    uses: [ Burgundy wine, crushed tomatoes, oregano, basil, parsley, salt, black pepper, crushed red pepper ]
   - Cook 20 to 30 minutes, or until cooked to taste.
-  - Add more hot pepper (if desired).
-  - Add calamari and mussels and cook 5 minutes more (or until calamari are tender).
+  - text: Add more hot pepper (if desired).
+    uses: [ crushed red pepper ]
+  - text: Add calamari and mussels and cook 5 minutes more (or until calamari are tender).
+    uses: [ mussels, squid ]
 notes: This is my variation of Dom DeLuise's recipe

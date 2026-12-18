@@ -45,7 +45,10 @@ ingredients:
       - name: linguine
         food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
 directions:
-  - Heat oil, and brown garlic lightly.
-  - Add remainder of ingredients and spices.
+  - text: Heat oil, and brown garlic lightly.
+    uses: [ olive oil, garlic ]
+  - text: Add remainder of ingredients and spices.
+    uses: [ parsley, clams, salt, pepper ]
   - Only heat thru to boiling and simmer 1 minute (or clams will get tough).
-  - Stir into spaghetti or linguine.
+  - text: Stir into spaghetti or linguine.
+    uses: [ spaghetti ]

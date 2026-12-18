@@ -53,12 +53,16 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
 directions:
-  - Combine All-Bran cereal, milk and molasses.
+  - text: Combine All-Bran cereal, milk and molasses.
+    uses: [ All-Bran cereal, milk, molasses ]
   - Let stand until most of the liquid is taken up.
-  - Add egg and shortening.
+  - text: Add egg and shortening.
+    uses: [ egg, shortening ]
   - Beat well.
-  - Stir in raisins.
-  - Sift together flour, baking powder and salt.
+  - text: Stir in raisins.
+    uses: [ raisins ]
+  - text: Sift together flour, baking powder and salt.
+    uses: [ flour, baking powder, salt ]
   - Add to All-Bran mixture, stirring only until combined.
   - Fill greased muffin pans 2/3 full.
   - Bake in moderately hot oven (400°) about 20 minutes.

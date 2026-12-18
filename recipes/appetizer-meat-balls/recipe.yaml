@@ -50,11 +50,13 @@ ingredients:
   - name: barbecue sauce
     food: { db: usda-fdc, id: 174523, description: "Sauce, barbecue" }
 directions:
-  - Mix the ground beef, salt, pepper, ketchup, Worcestershire sauce, onion, corn flake crumbs and evaporated milk.
+  - text: Mix the ground beef, salt, pepper, ketchup, Worcestershire sauce, onion, corn flake crumbs and evaporated milk.
+    uses: [ lean ground beef, salt, pepper, ketchup, Worcestershire sauce, onion, corn flake crumbs, evaporated milk ]
   - Shape beef mixture into about 3 dozen tiny meatballs, using a teaspoon of mixture for each one.
   - Place in a 13 x 9-inch pan.
   - Bake in 400° oven 12 to 15 minutes, or until brown.
   - It is not necessary to turn the meat balls as they bake.
   - Insert a toothpick into each.
-  - Serve with hot barbecue sauce.
+  - text: Serve with hot barbecue sauce.
+    uses: [ barbecue sauce ]
 notes: Appetizer meat balls can be frozen after baking. Just before serving, reheat them either on top of the stove in barbecue sauce, or in the oven. Then insert toothpicks.

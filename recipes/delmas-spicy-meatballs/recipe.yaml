@@ -48,7 +48,8 @@ ingredients:
     preparation: grated
     food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
 directions:
-  - Thoroughly mix all ingredients with hands until blended. Shape into balls.
+  - text: Thoroughly mix all ingredients with hands until blended. Shape into balls.
+    uses: [ ground beef, Italian bread crumbs, parsley, salt, pepper, garlic powder, egg, Italian seasoning, Parmesan cheese ]
   - Line a cookie sheet with aluminum foil and spray with cooking spray.
   - Place meatballs on sheet and bake at 400° for 20 minutes or until browned.
   - Makes 12 3-ounce balls per pound of meat.

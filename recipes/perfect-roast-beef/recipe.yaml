@@ -20,8 +20,10 @@ ingredients:
     food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
 directions:
   - Preheat the oven to 500°.
-  - Roast the beef for five minutes per pound.
+  - text: Roast the beef for five minutes per pound.
+    uses: [ beef roast ]
   - At the end of that time turn the oven off and leave the door closed for 2 hours. That's all there is to it.
   - section: Pan gravy
-  - Remove the roast, add the stock to the pan and boil until reduced by half or more. Strain, skim and serve.
+  - text: Remove the roast, add the stock to the pan and boil until reduced by half or more. Strain, skim and serve.
+    uses: [ chicken broth ]
 notes: Your beef will be beautifully pink all the way through and not overdone anywhere. It will also have a lovely dark finish and will make great pan gravy.

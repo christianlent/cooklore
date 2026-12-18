@@ -69,8 +69,12 @@ ingredients:
     preparation: for topping
     food: { db: usda-fdc, id: 324038, description: "Sauce, salsa, ready-to-serve" }
 directions:
-  - Drain beans in colander (do not rinse).
-  - Place in a large pot with the rest of the ingredients. Bring to a boil on medium to high heat then cook on low for about 60 minutes.
-  - Serve over rice or with fat free soft tortillas.
-  - Top with salsa.
+  - text: Drain beans in colander (do not rinse).
+    uses: [ chili beans ]
+  - text: Place in a large pot with the rest of the ingredients. Bring to a boil on medium to high heat then cook on low for about 60 minutes.
+    uses: [ chili beans, onion, garlic, oregano, bay leaf, chili powder, cumin, coriander, jalapeño pepper, tomato juice ]
+  - text: Serve over rice or with fat free soft tortillas.
+    uses: [ rice ]
+  - text: Top with salsa.
+    uses: [ salsa ]
 notes: Instead of the tomato juice, you can use tomato sauce mixed with a little water.

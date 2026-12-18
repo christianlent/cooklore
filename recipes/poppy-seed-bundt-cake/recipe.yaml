@@ -44,14 +44,17 @@ ingredients:
     unit: tablespoon
     food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
   - name: water
+    key: water for the lemon glaze
     quantityRange: { min: 1, max: 2 }
     unit: teaspoon
     noNutrition: true
 directions:
-  - Soak poppy seed in 2/3 cup water 30 minutes.
+  - text: Soak poppy seed in 2/3 cup water 30 minutes.
+    uses: [ poppy seeds, water ]
   - Heat oven to 350°.
   - Generously grease and flour 12-cup bundt cake pan.
-  - Blend cake mix (dry), butter, eggs, poppy seed and water until moistened.
+  - text: Blend cake mix (dry), butter, eggs, poppy seed and water until moistened.
+    uses: [ poppy seeds, water, yellow cake mix, butter, egg ]
   - Beat 4 minutes on medium speed.
   - Pour into pan.
   - Bake 45 to 50 minutes or until cake springs back when touched lightly in center.
@@ -59,4 +62,5 @@ directions:
   - Cool completely.
   - Spread cake with lemon glaze, allowing some to drizzle down side.
   - section: Glaze
-  - Mix sugar and lemon juice, and stir in just enough water to reach proper glaze consistency.
+  - text: Mix sugar and lemon juice, and stir in just enough water to reach proper glaze consistency.
+    uses: [ confectioners' sugar, lemon juice, water for the lemon glaze ]

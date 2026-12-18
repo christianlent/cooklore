@@ -67,8 +67,11 @@ ingredients:
     preparation: uncooked, cooked for serving
     food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
 directions:
-  - Brown floured meat in vegetable oil in pressure cooker.
-  - In a large bowl, mix together tomatoes, water, onions, garlic, gravy mix, Worcestershire sauce, peppers, and salt and pepper to taste.
+  - text: Brown floured meat in vegetable oil in pressure cooker.
+    uses: [ round steak, vegetable oil, flour ]
+  - text: In a large bowl, mix together tomatoes, water, onions, garlic, gravy mix, Worcestershire sauce, peppers, and salt and pepper to taste.
+    uses: [ tomatoes, water, onion, garlic, onion gravy mix, Worcestershire sauce, green bell pepper, salt, pepper ]
   - Add mixture to browned meat and cook at 15 lbs. pressure for 10 minutes.
   - Allow pressure to lower.
-  - Serve over rice.
+  - text: Serve over rice.
+    uses: [ rice ]

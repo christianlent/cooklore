@@ -38,8 +38,10 @@ ingredients:
     amount: to taste
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - Saute ground chuck, and drain (if time allows, you can add fresh chopped onion and garlic).
-  - Mix all ingredients in crock pot.
+  - text: Saute ground chuck, and drain (if time allows, you can add fresh chopped onion and garlic).
+    uses: [ ground chuck ]
+  - text: Mix all ingredients in crock pot.
+    uses: [ chili beans, salsa, chili powder, onion powder, garlic powder, salt, pepper ]
   - If you have time to put crock pot on in the morning, it can cook all day on low.
   - This can also be made on the stove, and just cooked for 10 to 15 minutes.
   - Serve with soft flour tortillas (warm in microwave between dampened paper towels).

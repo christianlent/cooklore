@@ -40,11 +40,15 @@ ingredients:
   - name: white wine
     food: { db: usda-fdc, id: 174837, description: "Alcoholic beverage, wine, table, white" }
 directions:
-  - Brown chicken well in small amounts of oil in deep heavy skillet (electric fry pan is perfect).
+  - text: Brown chicken well in small amounts of oil in deep heavy skillet (electric fry pan is perfect).
+    uses: [ chicken, oil ]
   - Remove chicken to separate plate.
-  - Add sliced onions to fry pan and brown well.
-  - Return chicken to pan and season with salt, pepper, garlic powder and oregano to taste.
-  - Add enough water and white wine to half cover chicken.
+  - text: Add sliced onions to fry pan and brown well.
+    uses: [ onion ]
+  - text: Return chicken to pan and season with salt, pepper, garlic powder and oregano to taste.
+    uses: [ chicken, garlic powder, oregano, salt, pepper ]
+  - text: Add enough water and white wine to half cover chicken.
+    uses: [ water, white wine ]
   - Simmer covered until tender.
   - Serve with green vegetables and fluffy white rice.
 notes: Great to make ahead and freezes very well.

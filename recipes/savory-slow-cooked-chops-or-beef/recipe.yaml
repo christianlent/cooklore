@@ -67,21 +67,28 @@ ingredients:
     piece: packet
     food: { db: usda-fdc, id: 171565, description: "Gravy, brown, dry" }
   - name: water
+    key: water for the gravy
     quantity: 1
     unit: cup
     preparation: for the gravy (more if needed)
     noNutrition: true
 directions:
-  - Brown meat and garlic in olive oil in Chef's Pot heated to 350°.
-  - Sprinkle meat with salt and pepper.
+  - text: Brown meat and garlic in olive oil in Chef's Pot heated to 350°.
+    uses: [ pork chop, olive oil, garlic ]
+  - text: Sprinkle meat with salt and pepper.
+    uses: [ salt, pepper ]
   - Remove garlic and excess fat.
-  - Add marsala and bouillon cubes dissolved in hot water.
+  - text: Add marsala and bouillon cubes dissolved in hot water.
+    uses: [ Marsala, water, beef bouillon ]
   - Cover, lower to 200° and cook 45 minutes.
-  - Add onions, carrots and potatoes and drained mushrooms.
-  - Sprinkle with salt and pepper. Cover and cook at 200° for 45 minutes more.
+  - text: Add onions, carrots and potatoes and drained mushrooms.
+    uses: [ onion, carrot, potato, mushrooms ]
+  - text: Sprinkle with salt and pepper. Cover and cook at 200° for 45 minutes more.
+    uses: [ salt, pepper ]
   - Check.
   - If vegetables and meat are not tender, raise temperature to 250° and check again in 15 minutes.
-  - When vegetables and meat are tender, sprinkle the brown gravy mix over all and add 1 cup of water (more if needed).
+  - text: When vegetables and meat are tender, sprinkle the brown gravy mix over all and add 1 cup of water (more if needed).
+    uses: [ brown gravy mix, water for the gravy ]
   - Stir until thickened.
   - Let simmer 1 minute more, then serve.
 notes: This recipe may be made with 4 pork chops, 4 lamb chops, 4 veal chops, or 1 chuck steak cubed.

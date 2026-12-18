@@ -72,9 +72,14 @@ ingredients:
     preparation: or spaetzle, for serving
     food: { db: usda-fdc, id: 169731, description: "Noodles, egg, dry, enriched" }
 directions:
-  - Saute meat (do not brown) and onion.
-  - Reduce liquid to half; add paprika, salt and pepper to taste.
-  - Add the bread flour.
+  - text: Saute meat (do not brown) and onion.
+    uses: [ beef chuck, oil, onion ]
+  - text: Reduce liquid to half; add paprika, salt and pepper to taste.
+    uses: [ paprika, salt, pepper ]
+  - text: Add the bread flour.
+    uses: [ bread flour ]
   - Cook 5 minutes blending well.
-  - Add a sachet bag (caraway seeds, bay leaf, parsley), the water and bouillon (or brown stock), and the tomato puree. Cook uncovered 1 1/2 hours or until tender, or in a 350° oven for 1 1/2 hours.
-  - Serve with noodles or spaetzle.
+  - text: Add a sachet bag (caraway seeds, bay leaf, parsley), the water and bouillon (or brown stock), and the tomato puree. Cook uncovered 1 1/2 hours or until tender, or in a 350° oven for 1 1/2 hours.
+    uses: [ parsley, water, caraway seeds, bay leaf, beef bouillon, tomato puree ]
+  - text: Serve with noodles or spaetzle.
+    uses: [ noodles ]

@@ -52,8 +52,10 @@ ingredients:
     preparation: cut up
     food: { db: usda-fdc, id: 171447, description: "Chicken, broilers or fryers, meat and skin, raw" }
 directions:
-  - Shake the marinade ingredients vigorously in a jar.
-  - Pour over chicken.
+  - text: Shake the marinade ingredients vigorously in a jar.
+    uses: [ salt, pepper, olive oil, garlic powder, paprika, parsley, lemon juice, white wine ]
+  - text: Pour over chicken.
+    uses: [ chicken ]
   - Cover and marinate a few hours or overnight in the refrigerator.
   - Bake in 350° (marinade included) until well browned (approx. 1 hour to 1 hour 15 minutes).
   - Baste often, add liquid if needed so that there is always a covering of fluid in bottom of pan.

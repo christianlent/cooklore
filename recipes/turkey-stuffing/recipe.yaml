@@ -32,7 +32,9 @@ ingredients:
     preparation: drained, sliced
     food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
 directions:
-  - Prepare stuffing according to package directions.
-  - "Variations: before adding the water you can add sauteed chopped celery and onions, then add them to the water and mix in the bread cubes. Or add the artichoke hearts, or the mushrooms."
+  - text: Prepare stuffing according to package directions.
+    uses: [ herb-seasoned stuffing cubes ]
+  - text: "Variations: before adding the water you can add sauteed chopped celery and onions, then add them to the water and mix in the bread cubes. Or add the artichoke hearts, or the mushrooms."
+    uses: [ herb-seasoned stuffing cubes, celery, onion, artichoke hearts, mushrooms ]
   - If you stuff the turkey, when the turkey is cooked check the stuffing with a meat thermometer to make sure it has been cooked to 185°. If it hasn't, place it in a casserole dish and put it back in the oven for 15 minutes, or in the microwave for 7-10 minutes.
 notes: My mom will use any one (or all) of the variations, depending on what finicky eaters are going to be eating.

@@ -57,6 +57,7 @@ ingredients:
     optional: true
     food: { db: usda-fdc, id: 171330, description: "Spices, poppy seed" }
 directions:
-  - Add ingredients into the pan in the order listed.
+  - text: Add ingredients into the pan in the order listed.
+    uses: [ yeast, bread flour, whole wheat flour, salt, banana, honey, water, egg, oil, vanilla, poppy seeds ]
   - Select White Bread and push start.
 notes: I prefer to use the Manual option on the bread machine and bake 2 loaves of bread.  Allow dough to rest 10 to 15 minutes before rolling out. Place in oiled loaf pans and bake in a 350° oven for 30 to 40 minutes.

@@ -64,12 +64,17 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 171564, description: "Gravy, beef, canned, ready-to-serve" }
 directions:
-  - Place pork roast in roasting pan.
-  - Sprinkle on salt, pepper, caraway seeds, worcestershire sauce, thyme and garlic powder.
-  - Pour oil in pan.
-  - Place chopped celery, carrot and onion around the roast.
+  - text: Place pork roast in roasting pan.
+    uses: [ pork loin ]
+  - text: Sprinkle on salt, pepper, caraway seeds, worcestershire sauce, thyme and garlic powder.
+    uses: [ salt, pepper, caraway seeds, Worcestershire sauce, thyme, garlic powder ]
+  - text: Pour oil in pan.
+    uses: [ oil ]
+  - text: Place chopped celery, carrot and onion around the roast.
+    uses: [ celery, carrot, onion ]
   - Place in 450° oven to brown on both sides, about 30 minutes total.
-  - Pour wine over the pork and add brown gravy to the pan.
+  - text: Pour wine over the pork and add brown gravy to the pan.
+    uses: [ dry white wine, brown gravy ]
   - Cover with foil and bake at 315 to 350° for about 2 hours.
   - Pierce roast with a fork.
   - When juices run clear, it is done.

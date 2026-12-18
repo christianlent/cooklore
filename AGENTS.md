@@ -47,7 +47,7 @@ attribution or share-alike are allowed: `own`, `cc0-1.0`,
 
 The 282 recipes migrated from the old site are incomplete in ways the
 format allows but Cooklore warns about. Counts as of 2026-12-17
-(`bun run content:check`: 0 errors, 161 warnings):
+(`bun run content:check`: 0 errors, 201 warnings):
 
 - No `servings` (81): most print no yield at all; `REVIEW-QUEUE.md` says
   what to look for. Nutrition shows for the whole recipe only.
@@ -62,6 +62,10 @@ format allows but Cooklore warns about. Counts as of 2026-12-17
 - One name, two foods (13 lines): "chicken" and "turkey" are matched to
   different USDA foods in different recipes. Pick one each, or name them
   apart ("chicken breast").
+- In no step (40 lines): ingredients the directions never mention.
+  Mostly salt and pepper or things to serve with, but some are real
+  gaps: pumpkin-walnut-cake never adds its pumpkin, hungarian-beef-goulash
+  its garlic; nannys-pizza and turkey-soup stop early.
 - No directions (3): chicken-and-broccoli,
   homemade-spaghetti-or-fettuccine, veal-or-chicken-a-la-grecque. The
   printed book has to supply them.
@@ -97,6 +101,12 @@ The 2026-12-16 QA pass applied these everywhere; keep to them.
 - "Salt and pepper" is two lines. An alternative at the same amount is
   `or`; one with a different amount ("or 1/2 teaspoon dried") goes in
   `preparation` in parentheses, or in `notes`.
+- Each step's `uses` lists the lines it adds or works on, by name
+  ("Mix first 5 ingredients" uses those five; "Combine the dry
+  ingredients" uses the dry ones). Not the lines it only mentions
+  ("simmer until the onion is soft"). Lines sharing a name get a `key`
+  that says which is which ("salt for the filling"). The 2026-12-18 pass
+  wired every recipe by reading it; keep them wired when changing steps.
 - Headings are sections, in both lists ("For the filling", "Stove top
   method"). Variations, tips and yields ("Makes 2 dozen") go in `notes`.
 - `author` is set when the title or a note names whose recipe it is

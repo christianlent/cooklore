@@ -33,6 +33,7 @@ ingredients:
     preparation: warm
     noNutrition: true
   - name: oil
+    key: oil for frying
     amount: as needed
     preparation: for frying
     food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
@@ -41,9 +42,12 @@ ingredients:
     preparation: for dusting
     food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
-  - Mix all the ingredients together.
+  - text: Mix all the ingredients together.
+    uses: [ flour, yeast, salt, oil, water ]
   - Dough should not be too dry and stiff.
   - Let rise at least two hours.
-  - Drop by spoonfuls in hot oil and brown lightly.
-  - Dust well with confectioners' sugar.
+  - text: Drop by spoonfuls in hot oil and brown lightly.
+    uses: [ oil for frying ]
+  - text: Dust well with confectioners' sugar.
+    uses: [ confectioners' sugar ]
   - Serve hot.

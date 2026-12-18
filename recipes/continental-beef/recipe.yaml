@@ -68,16 +68,26 @@ ingredients:
   - name: Italian dressing
     food: { db: usda-fdc, id: 171019, description: "Salad dressing, italian dressing, commercial, regular" }
 directions:
-  - Sprinkle beef with salt and pepper.
-  - Brown well in oil in pressure cooker.
-  - While the meat is browning, add onion, celery and parsley mixing well.
-  - Sprinkle with 1 teaspoon paprika, then add the liquid from the drained mushrooms and green beans, saving one cup of it.
+  - text: Sprinkle beef with salt and pepper.
+    uses: [ stew meat, salt, pepper ]
+  - text: Brown well in oil in pressure cooker.
+    uses: [ oil ]
+  - text: While the meat is browning, add onion, celery and parsley mixing well.
+    uses: [ onion, celery, parsley ]
+  - text: Sprinkle with 1 teaspoon paprika, then add the liquid from the drained mushrooms and green beans, saving one cup of it.
+    uses: [ paprika, mushrooms, green beans ]
   - Cover and cook 15 minutes.
-  - Uncover and add mushrooms.
-  - Stir the flour into the reserved liquid.
+  - text: Uncover and add mushrooms.
+    uses: [ mushrooms ]
+  - text: Stir the flour into the reserved liquid.
+    uses: [ flour ]
   - Add this to the cooked beef and stir over medium heat until thickened.
-  - Serve over cooked noodles.
-  - Refrigerate the green beans for 2 to 3 hours.
-  - Make Italian dressing, to which you add the other teaspoon of paprika.
-  - Pour over green beans and refrigerate again until ready to eat.
+  - text: Serve over cooked noodles.
+    uses: [ noodles ]
+  - text: Refrigerate the green beans for 2 to 3 hours.
+    uses: [ green beans ]
+  - text: Make Italian dressing, to which you add the other teaspoon of paprika.
+    uses: [ paprika, Italian dressing ]
+  - text: Pour over green beans and refrigerate again until ready to eat.
+    uses: [ green beans ]
   - Serve as a green bean salad with the Continental Beef.

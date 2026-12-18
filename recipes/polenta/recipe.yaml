@@ -24,9 +24,12 @@ ingredients:
     preparation: for the water
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
 directions:
-  - Bring water or broth to a boil in a large pot.
-  - Add salt, only to water; broth may be sufficiently salted.
-  - Add the polenta by pouring it in a constant stream while stirring with a wooden spoon. This will prevent lumps.
+  - text: Bring water or broth to a boil in a large pot.
+    uses: [ water ]
+  - text: Add salt, only to water; broth may be sufficiently salted.
+    uses: [ salt ]
+  - text: Add the polenta by pouring it in a constant stream while stirring with a wooden spoon. This will prevent lumps.
+    uses: [ polenta ]
   - If some form, mash them against the sides of the pot.
   - Continue stirring and cooking for about 25-30 minutes.
   - Let the polenta sit in its pot for a few minutes off the heat, then pour it out on a large serving dish or a wooden plank.

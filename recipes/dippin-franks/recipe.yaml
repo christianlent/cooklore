@@ -42,10 +42,14 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
 directions:
-  - Combine pancake mix and corn meal.
-  - Stir in egg and milk.
-  - Dip hot dogs into batter.
+  - text: Combine pancake mix and corn meal.
+    uses: [ pancake mix, cornmeal ]
+  - text: Stir in egg and milk.
+    uses: [ egg, milk ]
+  - text: Dip hot dogs into batter.
+    uses: [ hot dog ]
   - Fry in deep hot fat (375°).
   - Turn to brown on all sides.
-  - Combine remaining ingredients and heat.
+  - text: Combine remaining ingredients and heat.
+    uses: [ ketchup, prepared mustard, garlic salt ]
   - Use as a dip for hot dogs.

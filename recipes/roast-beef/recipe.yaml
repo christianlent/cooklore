@@ -27,8 +27,10 @@ ingredients:
     preparation: generously
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
 directions:
-  - Pour wine over roast.
-  - Salt generously, and add sliced onion on top.
+  - text: Pour wine over roast.
+    uses: [ beef roast, Burgundy wine ]
+  - text: Salt generously, and add sliced onion on top.
+    uses: [ onion, salt ]
   - Place in a 500° oven for 30-35 minutes.
   - Lower to 300° and cook approximately 30 minutes per pound.
 notes: This recipe is made using a completely frozen roast.

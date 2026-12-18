@@ -62,7 +62,8 @@ ingredients:
     preparation: crushed
     food: { db: usda-fdc, id: 170562, description: "Seeds, sunflower seed kernels, dried" }
 directions:
-  - Have all ingredients at room temperature. Place all ingredients in the machine, program for White Bread, and then press start.
+  - text: Have all ingredients at room temperature. Place all ingredients in the machine, program for White Bread, and then press start.
+    uses: [ yeast, bran, salt, bread flour, whole wheat flour, wheat gluten, wheat germ, molasses, honey, vegetable oil, water, sunflower seeds ]
 notes: |-
   from "Bread Machine Baking" by Lora Brody
 

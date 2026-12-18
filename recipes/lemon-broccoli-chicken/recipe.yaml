@@ -43,11 +43,15 @@ ingredients:
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - In pan place 1 tablespoon of oil.
-  - Sprinkle garlic and allow to turn golden.
-  - Add chicken and brown well on both sides.
+  - text: Sprinkle garlic and allow to turn golden.
+    uses: [ garlic powder ]
+  - text: Add chicken and brown well on both sides.
+    uses: [ boneless chicken breast ]
   - Remove to dish.
-  - Add soup, milk, lemon juice, salt and pepper.
+  - text: Add soup, milk, lemon juice, salt and pepper.
+    uses: [ cream of broccoli soup, milk, lemon juice, salt, pepper ]
   - Blend and heat.
-  - Place chicken in ovenproof dish.
+  - text: Place chicken in ovenproof dish.
+    uses: [ boneless chicken breast ]
   - Add soup and a slice of lemon to each piece of chicken.
   - Bake in 375° oven for 20 to 30 minutes.

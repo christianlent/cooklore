@@ -30,10 +30,13 @@ ingredients:
     preparation: shredded
     food: { db: usda-fdc, id: 168586, description: "Nuts, coconut meat, dried (desiccated), sweetened, shredded" }
 directions:
-  - Beat egg white with vanilla and salt until soft peaks form.
-  - Gradually add sugar.
+  - text: Beat egg white with vanilla and salt until soft peaks form.
+    uses: [ egg white, vanilla, salt ]
+  - text: Gradually add sugar.
+    uses: [ sugar ]
   - Beat until stiff.
-  - Fold in coconut.
+  - text: Fold in coconut.
+    uses: [ coconut ]
   - Drop by teaspoon on greased cookie sheet.
   - Bake in 325° oven for 20 minutes.
   - Remove to rack and cool.

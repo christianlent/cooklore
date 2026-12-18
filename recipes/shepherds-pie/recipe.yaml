@@ -77,11 +77,18 @@ ingredients:
         preparation: shredded
         food: { db: usda-fdc, id: 747429, description: "Cheese, American, restaurant" }
 directions:
-  - Prepare the mashed potatoes according to package directions.
-  - In a skillet cook celery and onion in margarine until tender but not brown.
-  - Blend in flour.
-  - Add milk and broth (all at once). Cook and stir until mixture thickens and bubbles.
-  - Stir in lamb, parsley, salt, pepper, dill weed, and Kitchen Bouquet.
-  - Pour meat mixture into 1 1/2 quart casserole and top evenly with potatoes.
-  - Sprinkle with cheese.
+  - text: Prepare the mashed potatoes according to package directions.
+    uses: [ mashed potatoes ]
+  - text: In a skillet cook celery and onion in margarine until tender but not brown.
+    uses: [ celery, onion, margarine ]
+  - text: Blend in flour.
+    uses: [ flour ]
+  - text: Add milk and broth (all at once). Cook and stir until mixture thickens and bubbles.
+    uses: [ milk, beef broth ]
+  - text: Stir in lamb, parsley, salt, pepper, dill weed, and Kitchen Bouquet.
+    uses: [ lamb, parsley, dill weed, salt, pepper, Kitchen Bouquet ]
+  - text: Pour meat mixture into 1 1/2 quart casserole and top evenly with potatoes.
+    uses: [ mashed potatoes ]
+  - text: Sprinkle with cheese.
+    uses: [ cheddar cheese ]
   - Bake at 400° for 20 to 25 minutes or until brown.

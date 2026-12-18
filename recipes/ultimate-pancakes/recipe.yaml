@@ -35,7 +35,8 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 172803, description: "Leavening agents, baking powder, double-acting, sodium aluminum sulfate" }
 directions:
-  - Stir ingredients until blended.
+  - text: Stir ingredients until blended.
+    uses: [ Bisquick, milk, egg, lemon juice, sugar, baking powder ]
   - Pour by scant 1/4 cupfuls onto hot griddle.
   - Cook until edges are dry.
   - Turn; cook until golden.

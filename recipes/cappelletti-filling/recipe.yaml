@@ -55,7 +55,10 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 171326, description: "Spices, nutmeg, ground" }
 directions:
-  - Place butter in pan and cook chicken, veal, parsley, salt and pepper and enough chicken broth to moisten.
-  - When cool put chicken and prosciutto through meat grinder, with bread.
-  - Add the eggs, Parmesan, and nutmeg to the meat mixture.
+  - text: Place butter in pan and cook chicken, veal, parsley, salt and pepper and enough chicken broth to moisten.
+    uses: [ boneless chicken breast, veal, butter, parsley, salt, pepper, chicken broth ]
+  - text: When cool put chicken and prosciutto through meat grinder, with bread.
+    uses: [ boneless chicken breast, prosciutto, Italian bread ]
+  - text: Add the eggs, Parmesan, and nutmeg to the meat mixture.
+    uses: [ egg, Parmesan cheese, nutmeg ]
   - Blend together and refrigerate.

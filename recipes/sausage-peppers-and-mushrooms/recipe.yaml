@@ -44,9 +44,12 @@ ingredients:
     preparation: (or 1 pound fresh, sliced)
     food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
 directions:
-  - In skillet place sausage and about 1/2" of water.
+  - text: In skillet place sausage and about 1/2" of water.
+    uses: [ Italian sausage ]
   - Bring to a boil and cook over high heat until water evaporates.
   - Lower heat and allow sausages to brown, turning frequently.
   - Drain off fat and discard.
-  - Meanwhile, in second skillet, place sliced peppers in heated oil, along with garlic, parsley, salt and pepper and cook over medium heat until tender.
-  - Mix peppers with the sausage, and mushrooms and cook together for 5 to 10 minutes.
+  - text: Meanwhile, in second skillet, place sliced peppers in heated oil, along with garlic, parsley, salt and pepper and cook over medium heat until tender.
+    uses: [ bell pepper, olive oil, garlic, parsley, salt, pepper ]
+  - text: Mix peppers with the sausage, and mushrooms and cook together for 5 to 10 minutes.
+    uses: [ mushrooms ]

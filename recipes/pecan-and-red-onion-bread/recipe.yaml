@@ -49,7 +49,8 @@ ingredients:
       - name: walnuts
         food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
 directions:
-  - Combine all ingredients in the order given.
+  - text: Combine all ingredients in the order given.
+    uses: [ yeast, bread flour, sugar, salt, milk, butter, red onion, pecans ]
   - Select "manual" option on bread machine.
   - Allow to go through the entire cycle, or just through the first kneading cycle if you're pressed for time.
   - Divide dough in two.

@@ -45,6 +45,7 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
   - name: olive oil
+    key: olive oil for frying
     amount: as needed
     preparation: for frying
     food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
@@ -56,11 +57,16 @@ ingredients:
     optional: true
     food: { db: usda-fdc, id: 170845, description: "Cheese, mozzarella, whole milk" }
 directions:
-  - In a large saucepan, heat oil and gently saute garlic until golden brown.
-  - Add diced eggplant and the tablespoon of water, and cover. Reduce heat and gently steam until eggplant is very soft.
-  - In a mixing bowl combine eggplant, bread crumbs, parsley, eggs and cheese.
+  - text: In a large saucepan, heat oil and gently saute garlic until golden brown.
+    uses: [ olive oil, garlic ]
+  - text: Add diced eggplant and the tablespoon of water, and cover. Reduce heat and gently steam until eggplant is very soft.
+    uses: [ eggplant, water ]
+  - text: In a mixing bowl combine eggplant, bread crumbs, parsley, eggs and cheese.
+    uses: [ eggplant, Italian bread crumbs, parsley, egg, Parmesan cheese ]
   - Mix well and let stand about 20 minutes.
-  - Form into balls and fry on all sides in olive oil.
+  - text: Form into balls and fry on all sides in olive oil.
+    uses: [ olive oil for frying ]
   - Or, place eggplant balls on greased pan, and bake in the oven for 30 minutes at 325°.
-  - They can be covered with marinara sauce and sprinkled with grated mozzarella or drop them in spaghetti sauce and serve in place of meatballs.
+  - text: They can be covered with marinara sauce and sprinkled with grated mozzarella or drop them in spaghetti sauce and serve in place of meatballs.
+    uses: [ marinara sauce, mozzarella cheese ]
 notes: From "Eat This... It'll Make You Feel Better" by Dom DeLuise.

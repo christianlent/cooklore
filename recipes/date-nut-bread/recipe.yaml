@@ -52,8 +52,10 @@ ingredients:
 directions:
   - Preheat oven to 350°.
   - Butter a loaf pan.
-  - Bring 3/4 cup water to a boil. Mix water with dates, sugar, and butter in a large bowl.
+  - text: Bring 3/4 cup water to a boil. Mix water with dates, sugar, and butter in a large bowl.
+    uses: [ water, dates, sugar, butter ]
   - Let cool to lukewarm.
-  - Stir in egg, baking soda, flour, salt and nuts and blend well.
+  - text: Stir in egg, baking soda, flour, salt and nuts and blend well.
+    uses: [ egg, baking soda, flour, salt, walnuts ]
   - Spoon into pan and bake for about 50 minutes.
   - Remove from pan and cool on rack.

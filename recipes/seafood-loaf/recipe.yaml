@@ -41,9 +41,12 @@ ingredients:
     unit: tablespoon
     food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
 directions:
-  - Drain salmon; save 1/4 cup liquid.
-  - Remove skin and bones from salmon; flake.
-  - Thoroughly mix with salmon liquid and other ingredients; pack into a well-greased loaf pan (9 x 5 x 3") .
+  - text: Drain salmon; save 1/4 cup liquid.
+    uses: [ salmon ]
+  - text: Remove skin and bones from salmon; flake.
+    uses: [ salmon ]
+  - text: Thoroughly mix with salmon liquid and other ingredients; pack into a well-greased loaf pan (9 x 5 x 3") .
+    uses: [ cream of mushroom soup, bread crumbs, egg, onion, lemon juice ]
   - Mixture is soft before baking.
   - Bake in a 375° oven 1 hour or until nicely browned.
   - Cool loaf in pan for 10 minutes.

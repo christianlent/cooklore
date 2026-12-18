@@ -51,13 +51,19 @@ ingredients:
     food: { db: usda-fdc, id: 171326, description: "Spices, nutmeg, ground" }
 directions:
   - Preheat oven to 400°.
-  - Fry the bacon in a large skillet until just crisp.
+  - text: Fry the bacon in a large skillet until just crisp.
+    uses: [ bacon ]
   - Do not overcook.
   - Drain on paper towels and crumble; set aside.
-  - Discard the bacon fat and in the same pan melt the butter, add the onion slices and crushed bacon.
+  - text: Discard the bacon fat and in the same pan melt the butter, add the onion slices and crushed bacon.
+    uses: [ bacon, butter, onion ]
   - Saute, stirring occasionally until onions are wilted and slightly soft.
-  - Add salt and pepper to taste.
-  - Remove the pan from the stove and sprinkle on the flour.
-  - Gently beat the eggs and cream together and slowly add to the pan, and continue to mix until all is incorporated.
-  - Pour the mixture into the prepared pie shell, sprinkle with nutmeg and bake for 35-40 minutes or until the top is brown.
+  - text: Add salt and pepper to taste.
+    uses: [ salt, pepper ]
+  - text: Remove the pan from the stove and sprinkle on the flour.
+    uses: [ flour ]
+  - text: Gently beat the eggs and cream together and slowly add to the pan, and continue to mix until all is incorporated.
+    uses: [ heavy cream, egg ]
+  - text: Pour the mixture into the prepared pie shell, sprinkle with nutmeg and bake for 35-40 minutes or until the top is brown.
+    uses: [ pie crust, nutmeg ]
 notes: Serves 4 for dinner or 8 as an appetizer.

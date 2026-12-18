@@ -44,4 +44,5 @@ ingredients:
     amount: to taste
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - Toss together all ingredients and refrigerate until chilled.
+  - text: Toss together all ingredients and refrigerate until chilled.
+    uses: [ canned shrimp, lemon juice, celery, onion, bread crumbs, mayonnaise, salt, pepper ]

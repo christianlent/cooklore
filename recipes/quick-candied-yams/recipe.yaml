@@ -34,8 +34,10 @@ ingredients:
     preparation: from the can
     food: { db: usda-fdc, id: 169127, description: "Pineapple, canned, light syrup pack, solids and liquids" }
 directions:
-  - Place yams in shallow baking dish.
-  - Combine syrup from can, sugar, and butter in saucepan, stirring to a boil to thicken.
+  - text: Place yams in shallow baking dish.
+    uses: [ canned yams ]
+  - text: Combine syrup from can, sugar, and butter in saucepan, stirring to a boil to thicken.
+    uses: [ butter, sugar, syrup ]
   - Pour over yams.
   - Bake in 350° oven for 20 to 30 minutes, basting frequently.
 notes: |-

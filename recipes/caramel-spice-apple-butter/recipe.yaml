@@ -42,14 +42,18 @@ ingredients:
     unit: tablespoon
     food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
 directions:
-  - Wash apples and cut into pieces;combine with water in a large, covered sauce pot. Cook until soft, about 30 minutes.
+  - text: Wash apples and cut into pieces;combine with water in a large, covered sauce pot. Cook until soft, about 30 minutes.
+    uses: [ Rome apple, Granny Smith apple, water ]
   - Press through a food mill; measure 12 cups of apple pulp; and return to sauce pot.
-  - Heat 2 cups of sugar in a saucepan, stirring until the sugar melts and turns a rich golden brown.
+  - text: Heat 2 cups of sugar in a saucepan, stirring until the sugar melts and turns a rich golden brown.
+    uses: [ sugar ]
   - Carefully pour into apple pulp.
   - Sugar will crackle and harden.
-  - Add remaining 2 cups of sugar and spices.
+  - text: Add remaining 2 cups of sugar and spices.
+    uses: [ sugar, cinnamon, cloves, ginger ]
   - Cook uncovered, about 1 hour or until apple butter thickens, stirring occasionally to prevent sticking.
-  - Stir in lemon juice.
+  - text: Stir in lemon juice.
+    uses: [ lemon juice ]
   - Pour hot into hot jars, leaving 1/4 inch head space.
   - Adjust caps.
   - Process 10 minutes in boiling water bath.

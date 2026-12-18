@@ -59,9 +59,13 @@ ingredients:
       - name: Swiss cheese
         food: { db: usda-fdc, id: 171251, description: "Cheese, swiss" }
 directions:
-  - Cook onion and scallops in butter until tender.
-  - Stir in soup, wine, parsley and mushrooms.
+  - text: Cook onion and scallops in butter until tender.
+    uses: [ scallops, onion, butter ]
+  - text: Stir in soup, wine, parsley and mushrooms.
+    uses: [ cream of mushroom soup, white wine, parsley, mushrooms ]
   - Heat until bubbly, stirring now and then.
-  - If too thin, add a little Wondra and cook until thickened slightly.
-  - Pour into oven proof dish, and top with crumbs and cheese.
+  - text: If too thin, add a little Wondra and cook until thickened slightly.
+    uses: [ Wondra flour ]
+  - text: Pour into oven proof dish, and top with crumbs and cheese.
+    uses: [ bread crumbs, Parmesan cheese ]
   - Broil until crumbs are browned.

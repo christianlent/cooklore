@@ -25,6 +25,8 @@ ingredients:
     optional: true
     food: { db: usda-fdc, id: 170379, description: "Broccoli, raw" }
 directions:
-  - Saute anchovies and olive oil with garlic.
-  - Pour over al dente pasta that hasn't been completely strained (leave some water).
+  - text: Saute anchovies and olive oil with garlic.
+    uses: [ anchovy fillet, olive oil, garlic ]
+  - text: Pour over al dente pasta that hasn't been completely strained (leave some water).
+    uses: [ linguine ]
 notes: This was always just a "traditional" dish until I added the broccoli along with the water I cooked it in. Then everyone started tasting and loving it despite the anchovies, which should be practically unrecognizable after sauteing.

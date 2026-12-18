@@ -79,12 +79,17 @@ ingredients:
     preparation: hot cooked, for serving
     food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
 directions:
-  - In skillet cook onion, celery, and garlic in shortening until tender but not brown.
-  - Add tomatoes, tomato sauce, and next 5 ingredients.
+  - text: In skillet cook onion, celery, and garlic in shortening until tender but not brown.
+    uses: [ shortening, onion, celery, garlic ]
+  - text: Add tomatoes, tomato sauce, and next 5 ingredients.
+    uses: [ crushed tomatoes, tomato sauce, salt, sugar, Worcestershire sauce, chili sauce ]
   - Simmer uncovered 45 minutes.
-  - Mix cornstarch with 1 tablespoon cold water.
+  - text: Mix cornstarch with 1 tablespoon cold water.
+    uses: [ cornstarch, water ]
   - Stir into sauce.
   - Cook and stir until mixture thickens and bubbles.
-  - Add shrimp and green peppers.
+  - text: Add shrimp and green peppers.
+    uses: [ shrimp, green bell pepper ]
   - Cover, simmer 5 minutes.
-  - Serve with hot rice or Parsley Rice Ring.
+  - text: Serve with hot rice or Parsley Rice Ring.
+    uses: [ rice ]

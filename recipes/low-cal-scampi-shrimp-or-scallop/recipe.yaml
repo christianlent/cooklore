@@ -49,7 +49,8 @@ ingredients:
     unit: tablespoon
     food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
 directions:
-  - Melt butter (or margarine) and add to drained scallops, along with the rest of the ingredients.
+  - text: Melt butter (or margarine) and add to drained scallops, along with the rest of the ingredients.
+    uses: [ scallops, butter, dry white wine, garlic, salt, pepper, paprika, parsley ]
   - Marinate at least one hour.
   - Preheat broiler.
   - Spread scallops in single layer in shallow broiling pan.

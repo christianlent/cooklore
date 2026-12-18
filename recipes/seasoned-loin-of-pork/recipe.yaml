@@ -36,11 +36,14 @@ ingredients:
     unit: pound
     food: { db: usda-fdc, id: 167818, description: "Pork, fresh, loin, whole, separable lean and fat, raw" }
 directions:
-  - Combine lemon juice, soy sauce, marsala, garlic powder, and ginger.
-  - Pour over pork in shallow dish.
+  - text: Combine lemon juice, soy sauce, marsala, garlic powder, and ginger.
+    uses: [ lemon juice, soy sauce, Marsala, garlic powder, ginger ]
+  - text: Pour over pork in shallow dish.
+    uses: [ pork loin ]
   - Refrigerate, covered, several hours, or overnight, turning pork occasionally.
   - Remove pork; reserve marinade.
-  - Secure pork on spit.
+  - text: Secure pork on spit.
+    uses: [ pork loin ]
   - Insert barbeque-meat thermometer in pork, to be sure of doneness.
   - Adjust spit 8 inches from prepared coals. Place pan under pork for drippings.
   - Roast until temperature reaches 185° - about 2 hours.

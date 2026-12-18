@@ -58,9 +58,12 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
 directions:
-  - Follow directions for mixing cake.
+  - text: Follow directions for mixing cake.
+    uses: [ lemon cake mix, water, egg, oil ]
   - Pour 2/3 batter into a generously greased 13x9x2" pan.
-  - Sprinkle 1/2 crumb mixture on top.
+  - text: Sprinkle 1/2 crumb mixture on top.
+    uses: [ graham cracker crumbs, walnuts, brown sugar, cinnamon, butter ]
   - Pour remaining batter.
-  - Sprinkle the rest of crumbs.
+  - text: Sprinkle the rest of crumbs.
+    uses: [ graham cracker crumbs, walnuts, brown sugar, cinnamon, butter ]
   - Bake 40-50 minutes in a 350° oven.

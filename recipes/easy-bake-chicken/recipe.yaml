@@ -23,7 +23,8 @@ ingredients:
   - name: bread crumbs
     food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
 directions:
-  - Dip chicken in melted butter or margarine, then in bread crumbs.
+  - text: Dip chicken in melted butter or margarine, then in bread crumbs.
+    uses: [ chicken parts, butter, bread crumbs ]
   - Place on cookie sheet sprayed with cooking spray.
   - Bake at 300° for approximately 30 to 45 minutes, turning once.
   - Check for doneness by poking a thick piece of chicken meat to see if pink inside.

@@ -47,9 +47,12 @@ ingredients:
     piece: packet
     food: { db: usda-fdc, id: 171565, description: "Gravy, brown, dry" }
 directions:
-  - In bowl combine all ingredients except cooking oil; mix thoroughly.
+  - text: In bowl combine all ingredients except cooking oil; mix thoroughly.
+    uses: [ ground turkey, onion, bread crumbs, water, egg, salt, pepper ]
   - Shape mixture into 1 1/2 to 2" meatballs.
-  - In hot skillet with 2 tablespoons cooking oil, brown meatballs.
-  - In large sauce pan mix one package brown gravy mix according to package directions.
+  - text: In hot skillet with 2 tablespoons cooking oil, brown meatballs.
+    uses: [ cooking oil ]
+  - text: In large sauce pan mix one package brown gravy mix according to package directions.
+    uses: [ brown gravy mix ]
   - Add meatballs and simmer for one hour.
   - Serve with rice or cooked noodles.

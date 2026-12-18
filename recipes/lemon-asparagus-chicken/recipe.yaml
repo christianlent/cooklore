@@ -53,13 +53,19 @@ ingredients:
     optional: true
     food: { db: usda-fdc, id: 170938, description: "Spices, thyme, dried" }
 directions:
-  - In skillet, in hot oil, cook chicken 10 minutes or until browned on both sides.
+  - text: In skillet, in hot oil, cook chicken 10 minutes or until browned on both sides.
+    uses: [ oil, boneless chicken breast ]
   - Remove; set aside.
   - Spoon off fat.
-  - In skillet, combine soup, milk, lemon juice, and pepper.
+  - text: In skillet, combine soup, milk, lemon juice, and pepper.
+    uses: [ cream of mushroom soup, milk, lemon juice, pepper ]
   - Heat to boiling.
-  - Add asparagus.
-  - Return chicken to skillet.
+  - text: Add asparagus.
+    uses: [ asparagus ]
+  - text: Return chicken to skillet.
+    uses: [ boneless chicken breast ]
   - Cover; cook over low heat 5 minutes or until chicken is no longer pink, stirring occasionally.
-  - Serve over noodles.
-  - Garnish with lemon wedges and fresh thyme if desired.
+  - text: Serve over noodles.
+    uses: [ noodles ]
+  - text: Garnish with lemon wedges and fresh thyme if desired.
+    uses: [ lemon, thyme ]

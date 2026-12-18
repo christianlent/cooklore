@@ -41,8 +41,10 @@ ingredients:
     food: { db: usda-fdc, id: 167932, description: "Pie crust, refrigerated, regular, unbaked" }
 directions:
   - Preheat oven to 400°.
-  - Mix first 5 ingredients.
-  - Pour half of mixture into pie shell and layer the American cheese on top.
+  - text: Mix first 5 ingredients.
+    uses: [ New England clam chowder, onion, sour cream, egg, oregano ]
+  - text: Pour half of mixture into pie shell and layer the American cheese on top.
+    uses: [ American cheese, pie crust ]
   - Then pour in the remaining batter.
   - Bake at 400° for 15 minutes.
   - Reduce heat to 350° and bake for another 45-55 minutes or until center is firm and golden brown.

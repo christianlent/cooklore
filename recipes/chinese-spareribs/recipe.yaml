@@ -55,14 +55,18 @@ ingredients:
     piece: rack
     food: { db: usda-fdc, id: 167853, description: "Pork, fresh, spareribs, separable lean and fat, raw" }
   - name: honey
+    key: honey for glazing
     amount: as needed
     preparation: for glazing
     food: { db: usda-fdc, id: 169640, description: Honey }
 directions:
-  - Put all ingredients except ribs in blender.
+  - text: Put all ingredients except ribs in blender.
+    uses: [ soy sauce, honey, garlic, sherry, ketchup, red food coloring, peanut butter, sugar, five-spice powder ]
   - Blend on low until just blended.
-  - Marinate ribs in sauce overnight in the refrigerator turning once or twice. Precook in microwave 15 minutes. Grease oven rack and place ribs on it.
+  - text: Marinate ribs in sauce overnight in the refrigerator turning once or twice. Precook in microwave 15 minutes. Grease oven rack and place ribs on it.
+    uses: [ baby spareribs ]
   - Put in a roasting pan partially filled with water (to catch the drippings).
   - Bake in a 425° oven for 25 minutes or longer if you like them well done. Brush occasionally with the marinade.
-  - Just before taking out of the oven brush lightly with additional honey to achieve a high glaze.
+  - text: Just before taking out of the oven brush lightly with additional honey to achieve a high glaze.
+    uses: [ honey for glazing ]
 notes: This is a messy and tedious recipe, but absolutely delicious.

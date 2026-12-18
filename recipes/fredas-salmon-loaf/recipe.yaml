@@ -39,8 +39,10 @@ ingredients:
     unit: tablespoon
     food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
 directions:
-  - Drain salmon, reserving 1/4 cup liquid.
+  - text: Drain salmon, reserving 1/4 cup liquid.
+    uses: [ salmon ]
   - Pick over salmon; removing skin and bones.
-  - Flake salmon and combine with reserved liquid and remaining ingredients.
+  - text: Flake salmon and combine with reserved liquid and remaining ingredients.
+    uses: [ salmon, cream of mushroom soup, egg, bread crumbs, onion, lemon juice ]
   - Pack mixture into a 9x5x3 inch loaf pan sprayed with Pam.
   - Bake at 375° for 60 minutes.

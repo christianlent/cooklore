@@ -37,8 +37,11 @@ ingredients:
     amount: to taste
     food: { db: usda-fdc, id: 170933, description: "Spices, pepper, white" }
 directions:
-  - Place chunks of turkey in food processor.
+  - text: Place chunks of turkey in food processor.
+    uses: [ turkey ]
   - Process until coarsely chopped.
-  - Add celery, onion, and salt and pepper.
-  - Add mayonnaise until right consistency.
+  - text: Add celery, onion, and salt and pepper.
+    uses: [ celery, onion, salt, white pepper ]
+  - text: Add mayonnaise until right consistency.
+    uses: [ mayonnaise ]
   - Taste for salt.

@@ -56,12 +56,17 @@ ingredients:
     food: { db: usda-fdc, id: 167932, description: "Pie crust, refrigerated, regular, unbaked" }
 directions:
   - Preheat oven to 350°.
-  - Break baking chocolate into small pieces.
-  - Microwave chocolate and margarine in microwavable bowl on HIGH 1 to 2 minutes or until margarine is melted, stirring halfway through heating time.
+  - text: Break baking chocolate into small pieces.
+    uses: [ sweet baking chocolate ]
+  - text: Microwave chocolate and margarine in microwavable bowl on HIGH 1 to 2 minutes or until margarine is melted, stirring halfway through heating time.
+    uses: [ sweet baking chocolate, margarine ]
   - Stir until chocolate is completely melted.
-  - Stir in sugar, corn syrup, eggs and vanilla until well blended.
-  - Stir in pecans.
-  - Pout into pastry shell.
+  - text: Stir in sugar, corn syrup, eggs and vanilla until well blended.
+    uses: [ sugar, light corn syrup, egg, vanilla ]
+  - text: Stir in pecans.
+    uses: [ pecans ]
+  - text: Pout into pastry shell.
+    uses: [ pie crust ]
   - Bake 50 minutes or until filling is firm 2 inches from edge.
   - Cool on wire rack.
 notes: Instead of the German's sweet chocolate, you can use 4 squares of Baker's semi-sweet chocolate.

@@ -43,15 +43,18 @@ ingredients:
   - name: oregano
     food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
   - name: oil
+    key: oil for the topping
     food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
   - name: Parmesan cheese
     food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
   - name: salt
+    key: salt for the topping
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
   - name: pepper
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - Mix together adding enough water to make soft dough.
+  - text: Mix together adding enough water to make soft dough.
+    uses: [ flour, yeast, oil, water, salt ]
   - Knead.
   - Put in warm place and let rise.
   - Punch down and let rise again.

@@ -27,9 +27,12 @@ ingredients:
     preparation: for sprinkling
     food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
-  - Mix flour, baking powder, and salt.
-  - Add water until mixture is loose enough to be spoon dropped into very hot oil.
+  - text: Mix flour, baking powder, and salt.
+    uses: [ flour, baking powder, salt ]
+  - text: Add water until mixture is loose enough to be spoon dropped into very hot oil.
+    uses: [ water, vegetable oil ]
   - Use a slotted spoon to keep moving in hot oil.
   - When browned to a golden color, remove and put in a colander.
-  - Sprinkle with powdered sugar.
+  - text: Sprinkle with powdered sugar.
+    uses: [ powdered sugar ]
   - If the oil isn't hot enough, they won't cook in the center.

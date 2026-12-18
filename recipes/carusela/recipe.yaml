@@ -35,11 +35,15 @@ ingredients:
     preparation: for frying
     food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
 directions:
-  - Cut bread into thin slices.
-  - Scramble eggs and milk and salt and pepper.
+  - text: Cut bread into thin slices.
+    uses: [ French bread ]
+  - text: Scramble eggs and milk and salt and pepper.
+    uses: [ egg, milk, salt, pepper ]
   - Drench each slice of bread.
-  - Fry bread in hot olive oil.
+  - text: Fry bread in hot olive oil.
+    uses: [ olive oil ]
   - Remove when browned on both sides.
-  - Make a sandwich while bread is still hot.
+  - text: Make a sandwich while bread is still hot.
+    uses: [ mozzarella cheese ]
   - Stack in a shallow pan and cover until served.
 notes: (Mozzarella Bread) Italian bread or French bread; I prefer French bread.

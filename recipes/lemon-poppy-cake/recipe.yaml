@@ -44,10 +44,12 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
-  - Combine all the cake ingredients and beat 5 minutes.
+  - text: Combine all the cake ingredients and beat 5 minutes.
+    uses: [ white cake mix, instant lemon pudding mix, egg, oil, water, poppy seeds ]
   - Pour into greased and floured bundt pan.
   - Bake at 350° for 40 minutes.
   - Test with toothpick.
   - Remove cake from oven and let stand for 10 minutes before turning cake out onto wire rack.
   - section: Glaze
-  - Dissolve powdered sugar in lemon juice, pierce the cake with a fork and drizzle glaze over the top.
+  - text: Dissolve powdered sugar in lemon juice, pierce the cake with a fork and drizzle glaze over the top.
+    uses: [ lemon juice, powdered sugar ]

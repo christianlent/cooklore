@@ -32,6 +32,7 @@ ingredients:
     piece: clove
     food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
 directions:
-  - Place all ingredients in blender.
+  - text: Place all ingredients in blender.
+    uses: [ soy sauce, lemon juice, barbecue sauce, onion, garlic ]
   - Puree.
   - Pour over meat and place in refrigerator for at least 3 hours.

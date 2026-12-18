@@ -30,7 +30,10 @@ ingredients:
     preparation: chopped
     food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
 directions:
-  - Soften cream cheese.
-  - Mix cream cheese and blue cheese together.
-  - Chill. Make balls and roll in paprika, chopped nuts or chopped parsley.
+  - text: Soften cream cheese.
+    uses: [ cream cheese ]
+  - text: Mix cream cheese and blue cheese together.
+    uses: [ cream cheese, blue cheese ]
+  - text: Chill. Make balls and roll in paprika, chopped nuts or chopped parsley.
+    uses: [ paprika, nuts, parsley ]
   - Stick sprig of holly in each cheese ball.

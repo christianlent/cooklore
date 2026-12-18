@@ -12,11 +12,13 @@ imageCredit:
 ingredients:
   - section: For the pastry
   - name: all-purpose flour
+    key: all-purpose flour for the pastry
     quantity: 2
     unit: cup
     preparation: sifted
     food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
   - name: salt
+    key: salt for the pastry
     quantity: 1
     unit: teaspoon
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
@@ -25,6 +27,7 @@ ingredients:
     unit: cup
     food: { db: usda-fdc, id: 173584, description: "Shortening, vegetable, household, composite" }
   - name: water
+    key: water for the pastry
     quantityRange: { min: 4, max: 5 }
     unit: tablespoon
     preparation: ice-cold
@@ -34,6 +37,7 @@ ingredients:
     quantity: 1
     food: { db: usda-fdc, id: 172184, description: "Egg, yolk, raw, fresh" }
   - name: water
+    key: water for the glaze
     quantity: 1
     unit: tablespoon
     noNutrition: true
@@ -47,11 +51,13 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 171320, description: "Spices, cinnamon, ground" }
   - name: all-purpose flour
+    key: all-purpose flour for the filling
     quantity: 0.25
     unit: cup
     preparation: sifted
     food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
   - name: salt
+    key: salt for the filling
     quantity: 1
     unit: dash
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
@@ -69,9 +75,12 @@ ingredients:
         food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
 directions:
   - section: Flaky pastry
-  - Sift the flour with salt into a medium bowl.
-  - With a pastry blender or 2 knives, cut in shortening until mixture resembles coarse cornmeal.
-  - Quickly sprinkle ice water, 1 tablespoon at a time, over flour mixture, tossing it lightly with a fork after each addition and pushing dampened portion of the mixture to the side of the bowl. (Pastry should be just moist enough to hold together, not sticky.)
+  - text: Sift the flour with salt into a medium bowl.
+    uses: [ all-purpose flour for the pastry, salt for the pastry ]
+  - text: With a pastry blender or 2 knives, cut in shortening until mixture resembles coarse cornmeal.
+    uses: [ shortening ]
+  - text: Quickly sprinkle ice water, 1 tablespoon at a time, over flour mixture, tossing it lightly with a fork after each addition and pushing dampened portion of the mixture to the side of the bowl. (Pastry should be just moist enough to hold together, not sticky.)
+    uses: [ water for the pastry ]
   - Shape into a ball; halve; flatten each half.
   - Place one half of pastry between two sheets of waxed paper.
   - On dampened counter top (this prevents paper from slipping), roll out pastry to an 11-inch circle, rolling from center out to the edge and alternating direction with each stroke.
@@ -79,21 +88,26 @@ directions:
   - Refrigerate pastry circles, still between paper, for 30 minutes (or freeze for 10 minutes).
   - Preheat the oven to 425°.
   - section: Apple filling
-  - In a large bowl, combine the sugar, cinnamon, flour and salt; mix well.
-  - Pare, quarter, core, and slice apples. (Apple slices should measure at least 7 cups.)
-  - Add apples to the sugar mixture and toss lightly.
+  - text: In a large bowl, combine the sugar, cinnamon, flour and salt; mix well.
+    uses: [ sugar, cinnamon, all-purpose flour for the filling, salt for the filling ]
+  - text: Pare, quarter, core, and slice apples. (Apple slices should measure at least 7 cups.)
+    uses: [ tart apple ]
+  - text: Add apples to the sugar mixture and toss lightly.
+    uses: [ tart apple ]
   - Peel off top waxed paper from one pastry circle for the bottom crust.
   - Invert pastry into a 9-inch pie plate.
   - Peel off other paper.
   - Carefully fit pastry into pie plate, pressing toward center. Turn the apple mixture into pie plate, mounding it in the center.
-  - Dot the filling with butter.
+  - text: Dot the filling with butter.
+    uses: [ butter ]
   - Trim edge even with pie plate, if necessary.
   - Peel off top sheet of waxed paper from remaining pastry circle.
   - Make several slits for steam vents.
   - Invert pastry over filling; peel off paper.
   - Fold top crust under bottom crust; press together to seal.
   - Crimp edge decoratively.
-  - To glaze crust, beat the egg yolk with 1 tablespoon water.
+  - text: To glaze crust, beat the egg yolk with 1 tablespoon water.
+    uses: [ egg yolk, water for the glaze ]
   - Brush mixture over top crust with pastry brush.
   - Bake pie 45 to 50 minutes, or until the apples are tender and the crust is golden brown.
   - Cool the pie partially on wire rack.

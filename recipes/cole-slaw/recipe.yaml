@@ -57,6 +57,8 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 170933, description: "Spices, pepper, white" }
 directions:
-  - Make dressing by mixing the Miracle Whip, vinegar, lemon juice, salt and pepper.
-  - Pour over vegetables and mix well.
+  - text: Make dressing by mixing the Miracle Whip, vinegar, lemon juice, salt and pepper.
+    uses: [ Miracle Whip, vinegar, lemon juice, salt, white pepper ]
+  - text: Pour over vegetables and mix well.
+    uses: [ cabbage, onion, green bell pepper, carrot, tomato ]
   - Chill in the refrigerator several hours, stirring occasionally (even better if made the day before).

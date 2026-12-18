@@ -43,11 +43,15 @@ ingredients:
     preparation: cut in 2" pieces (or a 9-ounce package frozen cut green beans)
     food: { db: usda-fdc, id: 169961, description: "Beans, snap, green, raw" }
 directions:
-  - In skillet, in 1 tablespoon hot margarine, cook chops 10 minutes or until browned on both sides.
+  - text: In skillet, in 1 tablespoon hot margarine, cook chops 10 minutes or until browned on both sides.
+    uses: [ margarine, pork chop ]
   - Remove.
-  - In remaining 1 tablespoon hot margarine, cook mushrooms with rosemary until tender and liquid is evaporated, stirring often.
-  - Add soup, water and green beans.
+  - text: In remaining 1 tablespoon hot margarine, cook mushrooms with rosemary until tender and liquid is evaporated, stirring often.
+    uses: [ margarine, mushrooms, rosemary ]
+  - text: Add soup, water and green beans.
+    uses: [ cream of mushroom soup, water, green beans ]
   - Heat to boiling.
-  - Return chops to skillet.
+  - text: Return chops to skillet.
+    uses: [ pork chop ]
   - Cover, and cook over low heat 10 minutes or until chops well done and green beans are tender, stirring occasionally.
   - Serve over hot cooked fettuccine (or noodles).

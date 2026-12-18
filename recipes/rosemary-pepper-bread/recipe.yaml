@@ -57,7 +57,8 @@ ingredients:
     noNutrition: true
 directions:
   - Have all ingredients at room temperature.
-  - Place all ingredients in the machine, program for White Bread, and press start.
+  - text: Place all ingredients in the machine, program for White Bread, and press start.
+    uses: [ yeast, quick-cooking rolled oats, cornmeal, bread flour, salt, black pepper, rosemary, honey, olive oil, instant nonfat dry milk, water ]
 notes: |-
   From "Bread Machine Baking" by Lora Brody.
 

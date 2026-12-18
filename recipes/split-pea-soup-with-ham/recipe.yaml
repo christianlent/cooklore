@@ -44,15 +44,21 @@ ingredients:
     preparation: diced
     food: { db: usda-fdc, id: 168284, description: "Pork, cured, ham, whole, separable lean only, roasted" }
 directions:
-  - Wash and soak peas in cold water for 1 to 2 hours.
+  - text: Wash and soak peas in cold water for 1 to 2 hours.
+    uses: [ split peas ]
   - Drain.
-  - Take end of whole celery stalk and slice off about 1/2" of bottom.
+  - text: Take end of whole celery stalk and slice off about 1/2" of bottom.
+    uses: [ celery ]
   - Discard.
-  - Then slice from bottom of whole celery in about 1/4" slices until you have about 2 cups.
+  - text: Then slice from bottom of whole celery in about 1/4" slices until you have about 2 cups.
+    uses: [ celery ]
   - Wash in cold water and drain.
-  - Place peas, cold water, onion, carrots, and celery in large stock pot.
+  - text: Place peas, cold water, onion, carrots, and celery in large stock pot.
+    uses: [ split peas, water, carrot, onion, celery ]
   - Bring to a boil.
-  - Add chicken granules.
+  - text: Add chicken granules.
+    uses: [ chicken bouillon ]
   - Stir and simmer, covered, for 30 minutes.
-  - Add ham and continue simmering until peas are very tender.
+  - text: Add ham and continue simmering until peas are very tender.
+    uses: [ ham ]
   - Add salt and pepper to taste.

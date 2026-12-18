@@ -41,8 +41,11 @@ ingredients:
     amount: to taste
     food: { db: usda-fdc, id: 170932, description: "Spices, pepper, red or cayenne" }
 directions:
-  - Heat oil in pot and saute sausage.
-  - Add garlic and lightly brown.
-  - Add wine and sauce.
+  - text: Heat oil in pot and saute sausage.
+    uses: [ Italian sausage, olive oil ]
+  - text: Add garlic and lightly brown.
+    uses: [ garlic ]
+  - text: Add wine and sauce.
+    uses: [ red wine, spaghetti sauce ]
   - Simmer 30 minutes.
   - Serve.

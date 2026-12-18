@@ -50,7 +50,10 @@ ingredients:
     amount: to taste
     food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
-  - Sprinkle cheese in pie shell sprayed with Pam.
-  - In blender, mix eggs, milk, onion, salt and pepper. Puree.
-  - Sprinkle crab and mushrooms over pie, after you've poured the milk and egg mixture over cheese.
+  - text: Sprinkle cheese in pie shell sprayed with Pam.
+    uses: [ Swiss cheese, pie crust ]
+  - text: In blender, mix eggs, milk, onion, salt and pepper. Puree.
+    uses: [ egg, evaporated lowfat milk, onion, salt, pepper ]
+  - text: Sprinkle crab and mushrooms over pie, after you've poured the milk and egg mixture over cheese.
+    uses: [ crab meat, mushrooms ]
   - Bake at 375° approx. 45-60 minutes or until firm and knife comes out clean.

@@ -40,7 +40,8 @@ ingredients:
     unit: cup
     noNutrition: true
 directions:
-  - Have all ingredients at room temperature. Place all the ingredients in the machine.
+  - text: Have all ingredients at room temperature. Place all the ingredients in the machine.
+    uses: [ yeast, bread flour, buttermilk powder, salt, butter, maple syrup, water ]
   - Program for white bread and press start.
 notes: |-
   From "Bread Machine Baking" by Lora Brody.

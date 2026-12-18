@@ -39,8 +39,10 @@ ingredients:
     unit: teaspoon
     food: { db: usda-fdc, id: 172803, description: "Leavening agents, baking powder, double-acting, sodium aluminum sulfate" }
 directions:
-  - In a bowl, cream shortening and sugar; add eggs and beat with electric hand mixer until blended.
-  - Add flavoring, then alternate milk and flour. Beat at least 3 minutes, add baking powder and beat one more minutes.
+  - text: In a bowl, cream shortening and sugar; add eggs and beat with electric hand mixer until blended.
+    uses: [ shortening, sugar, egg ]
+  - text: Add flavoring, then alternate milk and flour. Beat at least 3 minutes, add baking powder and beat one more minutes.
+    uses: [ vanilla, milk, all-purpose flour, baking powder ]
   - Pour into 9-inch tube pan that has been greased and floured.
   - Bake in preheated 350° oven 35 minutes or until cake tests done.
   - When cool, ice with icing made with 1 1/2 cups confectioners' sugar mixed with small amount of milk and about a teaspoon of flavoring, until it is the consistency of very heavy cream.

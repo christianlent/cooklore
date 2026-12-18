@@ -50,8 +50,10 @@ ingredients:
     food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
 directions:
   - Spray 10" pan with Pam.
-  - Sprinkle crumbled bacon first, then crumbled onion rings and shredded cheddar cheese.
-  - Place rest of ingredients in blender and blend just until combined thoroughly.
+  - text: Sprinkle crumbled bacon first, then crumbled onion rings and shredded cheddar cheese.
+    uses: [ bacon, Swiss cheese, French-fried onions ]
+  - text: Place rest of ingredients in blender and blend just until combined thoroughly.
+    uses: [ flour, pepper, salt, evaporated milk, egg ]
   - Pour gently into pie pan.
   - Bake in 375° oven for 30 to 35 minutes or until knife inserted in the center is clean.
   - Let stand 5 minutes and serve or reheat in microwave.
