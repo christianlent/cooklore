@@ -194,7 +194,15 @@
 				},
 				"amount": {
 					"description": "An amount without a number, instead of quantity: \"salt, to taste\", \"a pinch of nutmeg\". Counted as a teaspoon or so (sprinkle 1, a little 3, as needed 3, handful 12; to taste and dash 1/8, pinch 1/16).",
-					"enum": ["to taste", "pinch", "dash", "sprinkle", "a little", "handful", "as needed"]
+					"enum": [
+						"to taste",
+						"pinch",
+						"dash",
+						"sprinkle",
+						"a little",
+						"handful",
+						"as needed"
+					]
 				},
 				"unit": {
 					"description": "What the quantity measures: a name, whose meaning the cookbook's `measures` settles, or a UCUM code (units.json).",
@@ -301,7 +309,10 @@
 						]
 					},
 					"then": {
-						"anyOf": [{ "required": ["quantity"] }, { "required": ["quantityRange"] }]
+						"anyOf": [
+							{ "required": ["quantity"] },
+							{ "required": ["quantityRange"] }
+						]
 					}
 				}
 			]

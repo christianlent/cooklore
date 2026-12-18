@@ -1,21 +1,18 @@
-# Cooklore content
+# The Caliendo Cookbook
 
-Everything people write for the Caliendo family cookbook lives here, as
-YAML. The site, [cooklore.net](https://cooklore.net), is built from it:
-ingredient display text, nutrition facts, and pages are all computed when
-the site is built, never stored here.
+The Caliendo family's recipes and stories, as YAML, written in the
+[cookbook format](schema/v1/README.md) (version 1). The format is the
+whole contract: this repo holds data and the format's schemas, no code.
+[cooklore.net](https://cooklore.net) publishes it with Cooklore; any
+other program that reads the format could too.
 
 ```
-cookbook.yaml                  the cookbook's name, theme (strands or recipe-box), categories, and which essays the home page shows
-essays/<slug>.yaml             the letter from the editor and other essays: a heading and a body
-ingredients/<id>.yaml          the ingredient list: a name, and the USDA food that gives its nutrition
+cookbook.yaml                  the cookbook: name, locale and measures, categories, featured recipes, the family
+essays/<slug>.yaml             the letter from the editor and other essays
 recipes/<slug>/recipe.yaml     one recipe; the folder name is its web address (/recipes/<slug>)
 recipes/<slug>/<photo>         its photo
-IMAGE-CREDITS.md               every photo's credit (generated: bun run format)
-assets/                        site images (the background tile)
-reference/usda-foods.json      the USDA FoodData Central foods ingredients can point to
-schema/                        the rules (Zod), and the writer for the standard file layout
-tools/                         check and format
+schema/v1/                     the cookbook format: JSON Schemas, units, and the rules (README.md). An unedited copy.
+cooklore.yaml                  how cooklore.net publishes it (theme, address): Cooklore's, not the format's
 ```
 
 ## A recipe
@@ -28,31 +25,42 @@ author: Nanny                               # whose recipe it is (optional)
 contributor: Christine                      # who added it (optional)
 categories:
   - Desserts                                # from cookbook.yaml's list
-servings: 36
+servings: 36                                # optional: leave it out when unknown
 image: anise-biscuits.jpg                   # a file in this folder
 imageCredit:                                # required with image
   by: LoboStudioHamburg                     # who took the photo
   via: Pixabay                              # where it was published (optional)
-  source: https://pixabay.com/photos/biscotti-pastries-sweet-biscuits-66510/   # the page it came from
+  source: https://pixabay.com/photos/biscotti-pastries-sweet-biscuits-66510/
   license: pixabay                          # own, cc0-1.0, public-domain-us-government or pixabay
 ingredients:
   - section: For the biscuits               # optional headings, in ingredients or directions
-  - ingredient: canola-oil                  # an id from ingredients/
+  - name: canola oil                        # in the cookbook's own words
     quantity: 1
-    unit: cup
+    unit: cup                               # cup, tablespoon, ounce, pound, gram... (schema/v1/units.json)
+    food: { db: usda-fdc, id: 748278, description: "Oil, canola" }   # its USDA food, for nutrition
     or:
-      - ingredient: vegetable-oil           # same amount
-  - ingredient: almonds
+      - name: vegetable oil                 # same amount
+        food: { db: usda-fdc, id: 172370 }
+  - name: egg
+    quantity: 6                             # counted: no unit
+    size: large                             # optional: small, medium, large, extra-large, jumbo
+  - name: garlic
+    quantity: 2
+    piece: clove                            # counted in pieces: clove, can, package, stick...
+  - name: flour                             # "3 to 3 1/2 cups flour"
+    quantityRange: { min: 3, max: 3.5 }
+    unit: cup
+  - name: salt                              # "a pinch of salt": an amount without a number
+    amount: pinch                           # to taste, pinch, dash, sprinkle, a little, handful, as needed
+  - name: almonds
     quantity: 1
     unit: cup
     preparation: sliced
-  - ingredient: flour                       # "3 to 3 1/2 cups flour"
-    quantityRange:
-      min: 3
-      max: 3.5
+    optional: true
+  - name: water
+    quantity: 1
     unit: cup
-  - ingredient: salt                        # "a pinch of salt": an amount without a number
-    amount: pinch                           # to taste, pinch, dash, sprinkle, a little, handful, as needed
+    noNutrition: true                       # instead of food, for things with none worth counting
 directions:
   - Beat the eggs until frothy.
   - Add the sugar and beat some more.
@@ -60,31 +68,32 @@ notes: |
   Optional tips, variations and history.
 ```
 
-Ingredient lines refer to the ingredient list by id rather than spelling
-foods out, so a correction to an ingredient (a better USDA match) reaches
-every recipe that uses it. A new ingredient is a new file in
-`ingredients/`, with the USDA FoodData Central id (`fdcId`) of the food
-that best matches it.
+A line's `food` names a food in USDA FoodData Central
+(https://fdc.nal.usda.gov/food-details/748278 for the canola oil): that's
+where its nutrition comes from. `description` is FoodData Central's own
+name for it, so a reviewer can see what the id means. Find foods on
+FoodData Central's site; prefer an "SR Legacy" one, which has portion
+weights (a cup, a large one). A line without a food is fine: its
+nutrition just isn't counted, and the editor can match it later.
 
-(The comments above are only explanation. Files hold no comments of their
-own, apart from the USDA food's name after each `fdcId`, which is written
-automatically.)
-
-The full rules are in `schema/content-schema.ts`.
+Units mean what `cookbook.yaml`'s `measures: us` says: US customary, as
+NIST defines them (schema/v1/units.json).
 
 ## Checking
 
+Pull requests run the format's check (`.github/workflows/check.yml`):
+every file against its schema. To run it yourself, with Python:
+
 ```bash
-bun install
-bun run check                    # must pass before anything is merged
-bun run check --strict <paths>   # what new recipes and ingredients are held to
-bun run format                   # rewrite files in the standard layout
+pipx run check-jsonschema --schemafile schema/v1/recipe.schema.json recipes/*/recipe.yaml
 ```
 
-Pull requests run both checks automatically.
+Editors that understand JSON Schema check as you type: VS Code with the
+YAML extension does, through `.vscode/settings.json`.
 
-Some recipes from the old printed cookbook don't meet today's rules yet.
-The check counts those `LEGACY` exceptions; they're being cleaned up.
+Cooklore also reports what's missing or doubtful (recipes without
+servings, lines without amounts or foods): `bun run content:check` in
+Cooklore's repo, which reads this one.
 
 ## Photos
 
@@ -92,12 +101,5 @@ A recipe's photo must be one you took yourself, in the public domain
 (CC0, or a U.S. government work), or under the
 [Pixabay Content License](https://pixabay.com/service/license-summary/).
 Nothing under a license that needs attribution or share-alike (CC BY,
-CC BY-SA), and nothing copied from another site.
-
-Every photo needs an `imageCredit`: who took it (`by`), the site it was
-published on (`via`), the page it came from (`source`, unless it's your
-own), and its `license`, one of the ids in `IMAGE_LICENSES`
-(`schema/content-schema.ts`): `own`, `cc0-1.0`,
-`public-domain-us-government` or `pixabay`. The site shows the credit
-under the photo. `IMAGE-CREDITS.md` is generated from these: run
-`bun run format` after adding a photo (`bun run check` fails until you do).
+CC BY-SA), and nothing copied from another site. Every photo needs an
+`imageCredit`; the site shows it under the photo.

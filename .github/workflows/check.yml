@@ -1,7 +1,5 @@
-# Quality control for every pull request and push to main: the content must
-# pass `bun run check`, and new recipes and ingredients must also pass
-# `--strict` (no LEGACY allowances; those are only for the migrated recipes).
-# This only checks. Publishing is done by hand, from cooklore.net's repo.
+# Every file against the cookbook format's schemas (schema/v1/), on every
+# pull request and push to main. Publishing is done by hand, from Cooklore.
 name: Check
 
 on:
@@ -17,25 +15,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-      - uses: oven-sh/setup-bun@v2
-      - run: bun install --frozen-lockfile
-      - name: Types
-        run: bunx tsc
-      - name: Content
-        run: bun run check
-      - name: New recipes and ingredients meet the full standard
-        if: github.event_name == 'pull_request'
-        run: |
-          added=$(git diff --name-only --diff-filter=A "origin/${{ github.base_ref }}...HEAD" -- 'recipes/*/recipe.yaml' 'ingredients/*.yaml')
-          if [ -n "$added" ]; then
-            bun run check --strict $added
-          else
-            echo "No new recipes or ingredients."
-          fi
-      - name: LEGACY uses in changed files (for information)
-        if: github.event_name == 'pull_request'
-        run: |
-          changed=$(git diff --name-only "origin/${{ github.base_ref }}...HEAD" -- 'recipes/' 'ingredients/')
-          if [ -n "$changed" ]; then bun run check --list $changed || true; fi
+      - run: pipx run check-jsonschema --schemafile schema/v1/cookbook.schema.json cookbook.yaml
+      - run: pipx run check-jsonschema --schemafile schema/v1/essay.schema.json essays/*.yaml
+      - run: pipx run check-jsonschema --schemafile schema/v1/recipe.schema.json recipes/*/recipe.yaml

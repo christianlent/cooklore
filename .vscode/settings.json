@@ -1,0 +1,8 @@
+{
+	"yaml.schemas": {
+		"./schema/v1/cookbook.schema.json": "cookbook.yaml",
+		"./schema/v1/essay.schema.json": "essays/*.yaml",
+		"./schema/v1/recipe.schema.json": "recipes/*/recipe.yaml",
+		"https://cooklore.net/schema/cooklore.schema.json": "cooklore.yaml"
+	}
+}
