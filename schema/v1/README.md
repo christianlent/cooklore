@@ -14,7 +14,9 @@ change (one that could make a valid cookbook invalid, or change what a
 valid one means) is a new version in a new folder.
 
 Added to version 1 since it was first published: a recipe's `video`;
-steps' `uses`, and lines' `key`.
+steps' `uses`, and lines' `key`; a recipe's `times`, `ingredientsImage`,
+`equipment`, `tips`, `variations`, `storage`, `faq` and `serveWith`,
+steps' `image`, lines' `note`, and the cookbook's `collections`.
 
 ## Layout
 
@@ -22,7 +24,7 @@ steps' `uses`, and lines' `key`.
 cookbook.yaml                 the cookbook: name, locale, measures, categories, front matter   cookbook.schema.json
 essays/<slug>.yaml            an essay or the letter from the editor                           essay.schema.json
 recipes/<slug>/recipe.yaml    one recipe                                                       recipe.schema.json
-recipes/<slug>/<photo>        its photo (.jpg, .jpeg, .png or .webp)
+recipes/<slug>/<photo>        its photos (.jpg, .jpeg, .png or .webp)
 ```
 
 A `<slug>` is lowercase letters and digits in words joined by hyphens
@@ -41,9 +43,11 @@ break, not refuse the cookbook over it:
 
 - Every recipe `id` is different.
 - A recipe's `categories` are among `cookbook.yaml`'s.
-- A recipe's `image` is a file in its folder.
+- A recipe's `image`, `ingredientsImage` and steps' `image` are files in
+  its folder.
 - `cookbook.yaml`'s `letterFromEditor` and `essays` name files in `essays/`.
-- `featured[].recipe` and a recipe's `components` are ids of recipes.
+- `featured[].recipe`, `collections[].recipes`, and a recipe's
+  `components` and `serveWith` are ids of recipes.
 - An essay's `pullQuote` appears in its `body`.
 - A `quantityRange`'s `min` is less than its `max`.
 - Each of a step's `uses` names one of its recipe's lines: the line with
@@ -72,6 +76,38 @@ get a `key` each, which steps use instead:
   - name: salt
     key: salt for the filling
 ```
+
+A step can have a photo, `image`. Without its own `imageCredit` it is the
+cookbook's own, like `ingredientsImage` (a photo of the ingredients laid
+out) without `ingredientsImageCredit`.
+
+## Around the recipe
+
+All optional, so a recipe can be as short as a card in a box:
+
+```yaml
+times: { prep: 20, cook: 180 }     # minutes; also rest (rising, chilling), and total when it isn't their sum
+equipment:
+  - A heavy 8-quart pot
+tips:
+  - Stir from the bottom; tomato paste scorches easily.
+variations:
+  - Add a pork bone with the meat.
+storage: |-
+  Keeps 4 days in the refrigerator, and freezes for 3 months.
+faq:
+  - question: Can I use fresh tomatoes?
+    answer: Yes, about 5 pounds, peeled and crushed.
+serveWith:
+  - 0132c426-fb76-4bec-85f8-bf8d51bf0944   # another recipe's id
+```
+
+`notes` is the family's own words about the recipe: its history,
+memories. A line's `note` is advice about that ingredient: what to buy,
+what to use instead.
+
+`cookbook.yaml`'s `collections` name groups of recipes ("Christmas Eve"),
+each a `name`, an optional `description`, and recipe ids.
 
 ## Ingredient lines
 

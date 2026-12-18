@@ -84,6 +84,15 @@ show which ingredients go into it. Two lines with the same name (salt in
 the dough and in the filling) get a `key` each (`key: salt for the
 filling`), and steps use that.
 
+A recipe can also say how long it takes (`times: { prep: 20, cook: 180 }`,
+in minutes), what special tools it needs (`equipment`), and give `tips`,
+`variations`, `storage` (keeping and reheating), questions people ask
+(`faq`), and other recipes to serve with it (`serveWith`, by id). Steps
+and the ingredients can have photos, and a line a `note` ("regular olive
+oil, not extra virgin"). `notes` stays the family's own words: history
+and memories. `cookbook.yaml`'s `collections` group recipes under a name
+("Christmas Eve"). All of it is optional (schema/v1/README.md).
+
 Units mean what `cookbook.yaml`'s `measures: us` says: US customary, as
 NIST defines them (schema/v1/units.json).
 

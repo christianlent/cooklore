@@ -11,7 +11,9 @@
 			"description": "Permanent id: a lowercase UUID. Never changes, even when the recipe is renamed or its folder moves. Other files refer to the recipe by it.",
 			"$ref": "#/$defs/uuid"
 		},
-		"title": { "$ref": "#/$defs/text" },
+		"title": {
+			"$ref": "#/$defs/text"
+		},
 		"description": {
 			"description": "One or two sentences introducing the dish.",
 			"$ref": "#/$defs/text"
@@ -29,24 +31,64 @@
 			"type": "array",
 			"minItems": 1,
 			"uniqueItems": true,
-			"items": { "$ref": "#/$defs/text" }
+			"items": {
+				"$ref": "#/$defs/text"
+			}
 		},
 		"tags": {
 			"type": "array",
 			"uniqueItems": true,
-			"items": { "$ref": "#/$defs/text" }
+			"items": {
+				"$ref": "#/$defs/text"
+			}
 		},
 		"servings": {
 			"description": "How many people it serves. Leave it out when unknown.",
 			"type": "integer",
 			"minimum": 1
 		},
+		"times": {
+			"description": "How long it takes, in minutes. total is the whole time from start to table, when it's more than the others add up to (rising, chilling, marinating).",
+			"type": "object",
+			"additionalProperties": false,
+			"minProperties": 1,
+			"properties": {
+				"prep": {
+					"description": "Hands-on time before cooking: chopping, mixing, shaping.",
+					"type": "integer",
+					"minimum": 1
+				},
+				"cook": {
+					"description": "Time on the stove or in the oven.",
+					"type": "integer",
+					"minimum": 1
+				},
+				"rest": {
+					"description": "Waiting: rising, chilling, marinating, cooling.",
+					"type": "integer",
+					"minimum": 1
+				},
+				"total": {
+					"description": "Start to table. Leave it out when it's prep, cook and rest added up.",
+					"type": "integer",
+					"minimum": 1
+				}
+			}
+		},
 		"image": {
 			"description": "The photo: a file name in this recipe's folder. Needs imageCredit.",
-			"type": "string",
-			"pattern": "^[A-Za-z0-9_-][A-Za-z0-9._-]*\\.(jpe?g|png|webp)$"
+			"$ref": "#/$defs/imageFile"
 		},
-		"imageCredit": { "$ref": "#/$defs/imageCredit" },
+		"imageCredit": {
+			"$ref": "#/$defs/imageCredit"
+		},
+		"ingredientsImage": {
+			"description": "A photo of the ingredients laid out: a file name in this recipe's folder. Without ingredientsImageCredit it is the cookbook's own photo.",
+			"$ref": "#/$defs/imageFile"
+		},
+		"ingredientsImageCredit": {
+			"$ref": "#/$defs/imageCredit"
+		},
 		"video": {
 			"description": "A video of the recipe being made: a YouTube link (youtube.com/watch?v=..., youtu.be/..., youtube.com/shorts/...). A start time in the link (t=90) is kept.",
 			"type": "string",
@@ -56,38 +98,113 @@
 			"type": "array",
 			"minItems": 1,
 			"items": {
-				"if": { "type": "object", "required": ["section"] },
-				"then": { "$ref": "#/$defs/section" },
-				"else": { "$ref": "#/$defs/line" }
+				"if": {
+					"type": "object",
+					"required": ["section"]
+				},
+				"then": {
+					"$ref": "#/$defs/section"
+				},
+				"else": {
+					"$ref": "#/$defs/line"
+				}
 			}
 		},
 		"directions": {
 			"description": "The steps, in order, one per item, optionally split by sections. A step is its text, or its text and the ingredient lines it uses.",
 			"type": "array",
 			"items": {
-				"if": { "type": "object", "required": ["section"] },
-				"then": { "$ref": "#/$defs/section" },
+				"if": {
+					"type": "object",
+					"required": ["section"]
+				},
+				"then": {
+					"$ref": "#/$defs/section"
+				},
 				"else": {
-					"if": { "type": "object" },
-					"then": { "$ref": "#/$defs/step" },
-					"else": { "$ref": "#/$defs/text" }
+					"if": {
+						"type": "object"
+					},
+					"then": {
+						"$ref": "#/$defs/step"
+					},
+					"else": {
+						"$ref": "#/$defs/text"
+					}
 				}
 			}
 		},
+		"equipment": {
+			"description": "What it needs beyond the usual pots and spoons (\"a 9-inch springform pan\", \"a pasta machine\").",
+			"type": "array",
+			"minItems": 1,
+			"items": {
+				"$ref": "#/$defs/text"
+			}
+		},
 		"notes": {
-			"description": "Tips, variations, history. Paragraphs separated by blank lines.",
+			"description": "The family's words about the recipe: its history, memories, anything else. Paragraphs separated by blank lines. Tips, variations and storage have fields of their own.",
 			"$ref": "#/$defs/text"
+		},
+		"tips": {
+			"description": "Advice for making it well, one per item.",
+			"type": "array",
+			"minItems": 1,
+			"items": {
+				"$ref": "#/$defs/text"
+			}
+		},
+		"variations": {
+			"description": "Other ways to make it, one per item (\"For a white pizza, leave out the sauce.\").",
+			"type": "array",
+			"minItems": 1,
+			"items": {
+				"$ref": "#/$defs/text"
+			}
+		},
+		"storage": {
+			"description": "Making it ahead, keeping, freezing and reheating. Paragraphs separated by blank lines.",
+			"$ref": "#/$defs/text"
+		},
+		"faq": {
+			"description": "Questions people ask about it, with their answers.",
+			"type": "array",
+			"minItems": 1,
+			"items": {
+				"type": "object",
+				"additionalProperties": false,
+				"required": ["question", "answer"],
+				"properties": {
+					"question": {
+						"$ref": "#/$defs/text"
+					},
+					"answer": {
+						"$ref": "#/$defs/text"
+					}
+				}
+			}
 		},
 		"components": {
 			"description": "Ids of other recipes this one uses (a sauce, a dough).",
 			"type": "array",
 			"uniqueItems": true,
-			"items": { "$ref": "#/$defs/uuid" }
+			"items": {
+				"$ref": "#/$defs/uuid"
+			}
+		},
+		"serveWith": {
+			"description": "Ids of other recipes that go well with this one (a side, a sauce, a wine).",
+			"type": "array",
+			"uniqueItems": true,
+			"items": {
+				"$ref": "#/$defs/uuid"
+			}
 		}
 	},
 	"dependentRequired": {
 		"image": ["imageCredit"],
-		"imageCredit": ["image"]
+		"imageCredit": ["image"],
+		"ingredientsImageCredit": ["ingredientsImage"]
 	},
 	"$defs": {
 		"text": {
@@ -98,20 +215,38 @@
 			"type": "string",
 			"pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
 		},
+		"imageFile": {
+			"type": "string",
+			"pattern": "^[A-Za-z0-9_-][A-Za-z0-9._-]*\\.(jpe?g|png|webp)$"
+		},
 		"step": {
-			"description": "A step and the ingredient lines it uses, so a reader can show which go into it.",
+			"description": "A step, with the ingredient lines it uses, so a reader can show which go into it, and a photo of it.",
 			"type": "object",
 			"additionalProperties": false,
 			"required": ["text"],
 			"properties": {
-				"text": { "$ref": "#/$defs/text" },
+				"text": {
+					"$ref": "#/$defs/text"
+				},
 				"uses": {
 					"description": "The lines this step uses, each by its key, or by its name when it has none. A line can be used in several steps.",
 					"type": "array",
 					"minItems": 1,
 					"uniqueItems": true,
-					"items": { "$ref": "#/$defs/text" }
+					"items": {
+						"$ref": "#/$defs/text"
+					}
+				},
+				"image": {
+					"description": "A photo of the step: a file name in this recipe's folder. Without imageCredit it is the cookbook's own photo.",
+					"$ref": "#/$defs/imageFile"
+				},
+				"imageCredit": {
+					"$ref": "#/$defs/imageCredit"
 				}
+			},
+			"dependentRequired": {
+				"imageCredit": ["image"]
 			}
 		},
 		"section": {
@@ -120,7 +255,9 @@
 			"additionalProperties": false,
 			"required": ["section"],
 			"properties": {
-				"section": { "$ref": "#/$defs/text" }
+				"section": {
+					"$ref": "#/$defs/text"
+				}
 			}
 		},
 		"imageCredit": {
@@ -149,9 +286,17 @@
 				}
 			},
 			"if": {
-				"properties": { "license": { "not": { "const": "own" } } }
+				"properties": {
+					"license": {
+						"not": {
+							"const": "own"
+						}
+					}
+				}
 			},
-			"then": { "required": ["source"] }
+			"then": {
+				"required": ["source"]
+			}
 		},
 		"food": {
 			"description": "The food in a nutrition database that this ingredient is, for its nutrition. Checkable against the database itself.",
@@ -180,12 +325,22 @@
 			"additionalProperties": false,
 			"required": ["name"],
 			"properties": {
-				"name": { "$ref": "#/$defs/text" },
-				"food": { "$ref": "#/$defs/food" },
-				"noNutrition": { "const": true },
-				"preparation": { "$ref": "#/$defs/text" }
+				"name": {
+					"$ref": "#/$defs/text"
+				},
+				"food": {
+					"$ref": "#/$defs/food"
+				},
+				"noNutrition": {
+					"const": true
+				},
+				"preparation": {
+					"$ref": "#/$defs/text"
+				}
 			},
-			"not": { "required": ["food", "noNutrition"] }
+			"not": {
+				"required": ["food", "noNutrition"]
+			}
 		},
 		"line": {
 			"description": "One line of the ingredient list: what, how much, and how it's prepared. Readers generate its text (\"2 cups flour, sifted\") from these fields.",
@@ -201,7 +356,9 @@
 					"description": "What it is, in the cookbook's own words, singular where that makes sense (\"egg\", \"olive oil\", \"Rummo rigatoni\").",
 					"$ref": "#/$defs/text"
 				},
-				"food": { "$ref": "#/$defs/food" },
+				"food": {
+					"$ref": "#/$defs/food"
+				},
 				"noNutrition": {
 					"description": "In the recipe but adds no nutrition worth counting (water, food coloring), or isn't food. Instead of `food`.",
 					"const": true
@@ -217,8 +374,14 @@
 					"additionalProperties": false,
 					"required": ["min", "max"],
 					"properties": {
-						"min": { "type": "number", "exclusiveMinimum": 0 },
-						"max": { "type": "number", "exclusiveMinimum": 0 }
+						"min": {
+							"type": "number",
+							"exclusiveMinimum": 0
+						},
+						"max": {
+							"type": "number",
+							"exclusiveMinimum": 0
+						}
 					}
 				},
 				"amount": {
@@ -295,6 +458,10 @@
 					"description": "\"finely chopped\", \"softened\", \"for frying\".",
 					"$ref": "#/$defs/text"
 				},
+				"note": {
+					"description": "Advice about this ingredient: what kind to buy, what to use instead (\"Regular olive oil, not extra virgin: it takes the heat of searing better.\").",
+					"$ref": "#/$defs/text"
+				},
 				"optional": {
 					"description": "The recipe works without it. Left out of nutrition, and needs no amount.",
 					"const": true
@@ -303,7 +470,9 @@
 					"description": "Alternatives at the same amount.",
 					"type": "array",
 					"minItems": 1,
-					"items": { "$ref": "#/$defs/choice" }
+					"items": {
+						"$ref": "#/$defs/choice"
+					}
 				},
 				"text": {
 					"description": "The line exactly as it should be printed, when the fields can't say it. Readers show it instead of generating text.",
@@ -311,10 +480,20 @@
 				}
 			},
 			"allOf": [
-				{ "not": { "required": ["food", "noNutrition"] } },
-				{ "not": { "required": ["quantity", "quantityRange"] } },
 				{
-					"if": { "required": ["amount"] },
+					"not": {
+						"required": ["food", "noNutrition"]
+					}
+				},
+				{
+					"not": {
+						"required": ["quantity", "quantityRange"]
+					}
+				},
+				{
+					"if": {
+						"required": ["amount"]
+					},
 					"then": {
 						"properties": {
 							"quantity": false,
@@ -326,21 +505,38 @@
 					}
 				},
 				{
-					"if": { "required": ["unit"] },
-					"then": { "properties": { "piece": false, "size": false } }
+					"if": {
+						"required": ["unit"]
+					},
+					"then": {
+						"properties": {
+							"piece": false,
+							"size": false
+						}
+					}
 				},
 				{
 					"if": {
 						"anyOf": [
-							{ "required": ["unit"] },
-							{ "required": ["piece"] },
-							{ "required": ["size"] }
+							{
+								"required": ["unit"]
+							},
+							{
+								"required": ["piece"]
+							},
+							{
+								"required": ["size"]
+							}
 						]
 					},
 					"then": {
 						"anyOf": [
-							{ "required": ["quantity"] },
-							{ "required": ["quantityRange"] }
+							{
+								"required": ["quantity"]
+							},
+							{
+								"required": ["quantityRange"]
+							}
 						]
 					}
 				}

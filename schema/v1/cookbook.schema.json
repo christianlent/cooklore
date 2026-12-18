@@ -7,8 +7,12 @@
 	"additionalProperties": false,
 	"required": ["name", "description", "locale", "measures", "categories"],
 	"properties": {
-		"name": { "$ref": "#/$defs/text" },
-		"description": { "$ref": "#/$defs/text" },
+		"name": {
+			"$ref": "#/$defs/text"
+		},
+		"description": {
+			"$ref": "#/$defs/text"
+		},
 		"tagline": {
 			"description": "A line to show under the name.",
 			"$ref": "#/$defs/text"
@@ -27,7 +31,9 @@
 			"type": "array",
 			"minItems": 1,
 			"uniqueItems": true,
-			"items": { "$ref": "#/$defs/text" }
+			"items": {
+				"$ref": "#/$defs/text"
+			}
 		},
 		"letterFromEditor": {
 			"description": "The essay (essays/<slug>.yaml) that opens the cookbook.",
@@ -37,7 +43,9 @@
 			"description": "Further essays to show, in order.",
 			"type": "array",
 			"uniqueItems": true,
-			"items": { "$ref": "#/$defs/slug" }
+			"items": {
+				"$ref": "#/$defs/slug"
+			}
 		},
 		"featured": {
 			"description": "Recipes to show first, in order, each by id, with an optional caption.",
@@ -47,8 +55,12 @@
 				"additionalProperties": false,
 				"required": ["recipe"],
 				"properties": {
-					"recipe": { "$ref": "#/$defs/uuid" },
-					"caption": { "$ref": "#/$defs/text" }
+					"recipe": {
+						"$ref": "#/$defs/uuid"
+					},
+					"caption": {
+						"$ref": "#/$defs/text"
+					}
 				}
 			}
 		},
@@ -60,10 +72,38 @@
 				"additionalProperties": false,
 				"required": ["name"],
 				"properties": {
-					"name": { "$ref": "#/$defs/text" },
+					"name": {
+						"$ref": "#/$defs/text"
+					},
 					"search": {
 						"description": "What finds their recipes (in author, contributor, title or notes) when their name alone doesn't: \"fanny\" for Aunt Fanny.",
 						"$ref": "#/$defs/text"
+					}
+				}
+			}
+		},
+		"collections": {
+			"description": "Named groups of recipes, in the order to show them (\"Christmas Eve\", \"Sunday dinner at Nanny's\"). A recipe can be in several.",
+			"type": "array",
+			"items": {
+				"type": "object",
+				"additionalProperties": false,
+				"required": ["name", "recipes"],
+				"properties": {
+					"name": {
+						"$ref": "#/$defs/text"
+					},
+					"description": {
+						"$ref": "#/$defs/text"
+					},
+					"recipes": {
+						"description": "Recipe ids, in the order to show them.",
+						"type": "array",
+						"minItems": 1,
+						"uniqueItems": true,
+						"items": {
+							"$ref": "#/$defs/uuid"
+						}
 					}
 				}
 			}
