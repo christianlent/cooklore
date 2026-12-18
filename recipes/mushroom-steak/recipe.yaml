@@ -36,7 +36,6 @@ ingredients:
     quantity: 0.5
     piece: soup can
     noNutrition: true
-    text: 1/2 soup can water
   - name: mushrooms
     quantity: 12
     unit: ounce

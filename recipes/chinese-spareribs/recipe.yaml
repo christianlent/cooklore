@@ -50,10 +50,10 @@ ingredients:
   - name: five-spice powder
     quantity: 0.5
     unit: teaspoon
-  - name: spareribs
+  - name: baby spareribs
     quantity: 1
+    piece: rack
     food: { db: usda-fdc, id: 167853, description: "Pork, fresh, spareribs, separable lean and fat, raw" }
-    text: 1 rack of baby spareribs
   - name: honey
     amount: as needed
     preparation: for glazing

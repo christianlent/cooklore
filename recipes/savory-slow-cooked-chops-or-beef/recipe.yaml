@@ -16,7 +16,6 @@ ingredients:
     or:
       - name: chuck steak
         food: { db: usda-fdc, id: 2646174, description: "Beef, chuck, roast, boneless, choice, raw" }
-    text: 4 pork chops or chuck steak
   - name: salt
     food: { db: usda-fdc, id: 173468, description: "Salt, table" }
   - name: pepper

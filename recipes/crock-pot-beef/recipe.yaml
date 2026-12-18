@@ -29,12 +29,10 @@ ingredients:
     quantity: 2
     unit: cup
     food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
-  - name: crushed red pepper
+  - name: dried hot pepper
     quantity: 2
-    piece: dried hot pepper
     preparation: crushed, seeds discarded
     food: { db: usda-fdc, id: 170932, description: "Spices, pepper, red or cayenne" }
-    text: 2 dried hot peppers, crushed, seeds discarded
   - name: garlic
     quantity: 4
     piece: clove

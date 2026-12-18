@@ -10,11 +10,11 @@ imageCredit:
   source: https://pixabay.com/photos/shepherds-pie-mashed-potato-meat-10366225/
   license: pixabay
 ingredients:
-  - name: instant mashed potato flakes
+  - name: mashed potatoes
     quantity: 4
     piece: serving
+    preparation: (instant is fine)
     food: { db: usda-fdc, id: 170445, description: "Potatoes, mashed, dehydrated, flakes without milk, dry form" }
-    text: 4 servings mashed potatoes (instant is fine)
   - name: celery
     preparation: chopped
     food: { db: usda-fdc, id: 169988, description: "Celery, raw" }

@@ -44,7 +44,6 @@ ingredients:
     quantity: 15
     piece: cube
     food: { db: usda-fdc, id: 170845, description: "Cheese, mozzarella, whole milk" }
-    text: 15 cubes mozzarella cheese
   - name: bread crumbs
     amount: as needed
     preparation: for rolling

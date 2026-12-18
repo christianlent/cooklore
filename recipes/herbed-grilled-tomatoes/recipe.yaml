@@ -22,12 +22,10 @@ ingredients:
     quantity: 4
     unit: tablespoon
     food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
-  - name: fresh basil
+  - name: fresh basil leaf
     quantity: 4
-    piece: leaf
     preparation: shredded
     food: { db: usda-fdc, id: 172232, description: "Basil, fresh" }
-    text: 4 fresh basil leaves shredded
   - name: thyme
     quantity: 1
     unit: teaspoon
