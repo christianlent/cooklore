@@ -10,36 +10,44 @@ imageCredit:
   source: https://pixabay.com/photos/quiche-eggs-brunch-breakfast-2067686/
   license: pixabay
 ingredients:
-  - ingredient: plain-croutons
+  - name: plain croutons
     quantity: 2
     unit: cup
-  - ingredient: cheddar-cheese
+    food: { db: usda-fdc, id: 172751, description: "Croutons, plain" }
+  - name: cheddar cheese
     quantity: 8
     unit: ounce
     quantityNote: 2 cups
     preparation: shredded
-  - ingredient: egg
+    food: { db: usda-fdc, id: 328637, description: "Cheese, cheddar" }
+  - name: egg
     quantity: 8
-    unit: egg
     preparation: slightly beaten
-  - ingredient: milk
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: milk
     quantity: 4
     unit: cup
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: prepared-mustard
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: prepared mustard
     quantity: 1
     unit: teaspoon
-  - ingredient: onion-powder
+    food: { db: usda-fdc, id: 172234, description: "Mustard, prepared, yellow" }
+  - name: onion powder
     quantity: 0.25
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 171327, description: "Spices, onion powder" }
+  - name: pepper
     quantity: 2
     unit: dash
-  - ingredient: bacon
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: bacon
     quantity: 8
-    unit: slice
+    piece: slice
+    food: { db: usda-fdc, id: 168277, description: "Pork, cured, bacon, unprepared" }
 directions:
   - Grease a 9x13-inch dish.
   - Combine croutons and shredded cheese and place in bottom of casserole dish.

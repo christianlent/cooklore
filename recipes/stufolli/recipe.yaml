@@ -2,7 +2,6 @@ id: c0958f23-ab17-4ed9-95bd-48b77d76ed32
 title: Struffoli
 categories:
   - Desserts
-servings: 1
 image: stufolli.jpg
 imageCredit:
   by: nataliaaggiato
@@ -10,36 +9,46 @@ imageCredit:
   source: https://pixabay.com/photos/sweet-struffoli-typical-dessert-647314/
   license: pixabay
 ingredients:
-  - ingredient: egg
+  - name: egg
     quantity: 6
-    unit: large egg
-  - ingredient: oil
+    size: large
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: oil
     quantity: 6
     unit: tablespoon
-  - ingredient: baking-powder
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: baking powder
     quantity: 2
     unit: teaspoon
-  - ingredient: flour
+    food: { db: usda-fdc, id: 172803, description: "Leavening agents, baking powder, double-acting, sodium aluminum sulfate" }
+  - name: flour
     amount: as needed
     preparation: sifted, enough to make a soft, pliable dough
-  - ingredient: salt
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: salt
     quantity: 0.25
     unit: teaspoon
-  - ingredient: oil
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: oil
     amount: as needed
     preparation: for deep frying
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
   - section: For the coating
-  - ingredient: honey
+  - name: honey
     quantity: 1.5
     unit: cup
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 169640, description: Honey }
+  - name: sugar
     quantity: 0.5
     unit: cup
-  - ingredient: butter
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: butter
     amount: as needed
     preparation: for greasing the plates and gloves
-  - ingredient: sprinkles
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: sprinkles
     preparation: colored confetti
+    food: { db: usda-fdc, id: 167990, description: "Candies, hard" }
 directions:
   - In a large bowl beat eggs, oil, baking powder, and salt.
   - Gradually add flour (sifting as you add), a little at a time until the dough becomes a soft, pliable consistency.

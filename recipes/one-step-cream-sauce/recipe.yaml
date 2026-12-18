@@ -2,7 +2,6 @@ id: 4006c5fb-8a35-4a4e-aeec-166ea8ab4f1e
 title: One-Step Cream Sauce
 categories:
   - Sauces and Marinades
-servings: 1
 image: one-step-cream-sauce.jpg
 imageCredit:
   by: CrafterChef
@@ -10,22 +9,27 @@ imageCredit:
   source: https://pixabay.com/photos/alfredo-fettuccine-pasta-cheese-8305773/
   license: pixabay
 ingredients:
-  - ingredient: milk
+  - name: milk
     quantity: 1
     unit: cup
     preparation: cold
-  - ingredient: wondra-flour
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: Wondra flour
     quantity: 2
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: salt
     quantity: 0.25
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.125
     unit: teaspoon
-  - ingredient: butter
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: butter
     quantity: 2
     unit: tablespoon
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
 directions:
   - Measure cold milk into saucepan.
   - Thoroughly blend in Wondra, salt and pepper.

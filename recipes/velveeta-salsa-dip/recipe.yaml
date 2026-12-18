@@ -2,7 +2,6 @@ id: 096351a9-9975-473d-beb1-03aad6396976
 title: Velveeta Salsa Dip
 categories:
   - Appetizers and Snacks
-servings: 1
 image: velveeta-salsa-dip.jpg
 imageCredit:
   by: MarcosDaMata
@@ -10,14 +9,16 @@ imageCredit:
   source: https://pixabay.com/photos/mexican-food-gastronomy-food-5078498/
   license: pixabay
 ingredients:
-  - ingredient: velveeta
+  - name: Velveeta
     quantity: 1
     unit: pound
     preparation: cut up
-  - ingredient: salsa
+    food: { db: usda-fdc, id: 171254, description: "Cheese spread, pasteurized process, American" }
+  - name: salsa
     quantity: 8
     unit: ounce
     quantityNote: 1 bottle
+    food: { db: usda-fdc, id: 324038, description: "Sauce, salsa, ready-to-serve" }
 directions:
   - Microwave in a 1 1/2 quart microwavable bowl on HIGH 5 minutes or until Velveeta is melted, stirring after 3 minutes.
   - Serve hot with tortilla chips.

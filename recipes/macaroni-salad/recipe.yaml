@@ -10,33 +10,41 @@ imageCredit:
   source: https://www.flickr.com/photos/57873306@N00/52212756229
   license: cc0-1.0
 ingredients:
-  - ingredient: elbow-macaroni
+  - name: elbow macaroni
     quantity: 1
     unit: pound
-  - ingredient: mayonnaise
+    food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
+  - name: mayonnaise
     quantity: 1
     unit: cup
-  - ingredient: lemon-juice
+    food: { db: usda-fdc, id: 171009, description: "Salad dressing, mayonnaise, regular" }
+  - name: lemon juice
     quantity: 1
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: green-bell-pepper
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: green bell pepper
     quantity: 1
     unit: cup
     preparation: chopped
-  - ingredient: celery
+    food: { db: usda-fdc, id: 170427, description: "Peppers, sweet, green, raw" }
+  - name: celery
     quantity: 1.5
     unit: cup
     preparation: diced
-  - ingredient: carrot
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: carrot
     quantity: 1.5
     unit: cup
     preparation: shredded
+    food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
 directions:
   - Cook elbow macaroni as directed, rinse with cold water, drain and chill.
   - Mix first four ingredients (not macaroni).

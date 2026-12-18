@@ -2,7 +2,6 @@ id: 490f4258-b7fb-4582-a9d6-6d6b4f1d3b69
 title: Tuna Cheese Casserole
 categories:
   - Seafood
-servings: 1
 image: tuna-cheese-casserole.jpg
 imageCredit:
   by: SuanSteinberg1987
@@ -10,21 +9,25 @@ imageCredit:
   source: https://pixabay.com/photos/fish-casserole-albacore-fish-3314639/
   license: pixabay
 ingredients:
-  - ingredient: biscuits
+  - name: refrigerated biscuits
     quantity: 1
-    unit: can
+    piece: can
     preparation: refrigerated
-  - ingredient: tuna
+    food: { db: usda-fdc, id: 172668, description: "Biscuits, plain or buttermilk, refrigerated dough, higher fat" }
+  - name: tuna
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
-  - ingredient: cheese-soup
+    food: { db: usda-fdc, id: 175158, description: "Fish, tuna, white, canned in water, drained solids" }
+  - name: cheddar cheese soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
-  - ingredient: worcestershire-sauce
+    food: { db: usda-fdc, id: 171541, description: "Soup, cheese, canned, condensed" }
+  - name: Worcestershire sauce
     quantity: 1
     unit: teaspoon
+    food: { db: usda-fdc, id: 171610, description: "Sauce, worcestershire" }
 directions:
   - Grease bottom of casserole dish and press biscuits in bottom.
   - Mix other ingredients and pour over the top.

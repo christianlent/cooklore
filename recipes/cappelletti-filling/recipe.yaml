@@ -3,7 +3,6 @@ title: Cappelletti Filling
 author: Nanny
 categories:
   - Pasta, Sauces, Rice, and Grains
-servings: 1
 image: cappelletti-filling.jpg
 imageCredit:
   by: RitaE
@@ -11,39 +10,50 @@ imageCredit:
   source: https://pixabay.com/photos/tortellini-noodles-pasta-italian-3137649/
   license: pixabay
 ingredients:
-  - ingredient: chicken-breast
+  - name: boneless chicken breast
     quantity: 1.5
     unit: pound
-  - ingredient: veal
+    food: { db: usda-fdc, id: 171077, description: "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw" }
+  - name: veal
     quantity: 0.25
     unit: pound
-  - ingredient: prosciutto
+    food: { db: usda-fdc, id: 175268, description: "Veal, leg (top round), separable lean and fat, raw" }
+  - name: prosciutto
     quantity: 0.5
     unit: pound
-  - ingredient: italian-bread
+    food: { db: usda-fdc, id: 168284, description: "Pork, cured, ham, whole, separable lean only, roasted" }
+  - name: Italian bread
     quantity: 0.5
-    unit: loaf
+    piece: loaf
     preparation: stale, softened in chicken bouillon
-  - ingredient: butter
+    food: { db: usda-fdc, id: 174913, description: "Bread, Italian" }
+  - name: butter
     quantity: 0.125
     unit: pound
-  - ingredient: parsley
-  - ingredient: salt
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: parsley
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: chicken-broth
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: chicken broth
     amount: as needed
     preparation: to moisten
-  - ingredient: egg
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
+  - name: egg
     quantity: 2
-    unit: egg
-  - ingredient: parmesan-cheese
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: Parmesan cheese
     quantity: 0.5
     unit: cup
-  - ingredient: nutmeg
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
+  - name: nutmeg
     quantity: 3
     unit: teaspoon
+    food: { db: usda-fdc, id: 171326, description: "Spices, nutmeg, ground" }
 directions:
   - Place butter in pan and cook chicken, veal, parsley, salt and pepper and enough chicken broth to moisten.
   - When cool put chicken and prosciutto through meat grinder, with bread.

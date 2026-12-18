@@ -10,45 +10,46 @@ imageCredit:
   source: https://pixabay.com/photos/sirloin-beef-pot-roast-potatoes-1011583/
   license: pixabay
 ingredients:
-  - ingredient: oil
+  - name: oil
     quantity: 2
     unit: tablespoon
-  - ingredient: beef-chuck-roast
-    quantityRange:
-      min: 3
-      max: 4
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: beef chuck roast
+    quantityRange: { min: 3, max: 4 }
     unit: pound
+    food: { db: usda-fdc, id: 2646174, description: "Beef, chuck, roast, boneless, choice, raw" }
     or:
-      - ingredient: beef-round
-  - ingredient: onion-soup-mix
+      - name: beef round
+        food: { db: usda-fdc, id: 169532, description: 'Beef, round, top round, steak, separable lean and fat, trimmed to 1/8" fat, choice, raw' }
+  - name: onion soup mix
     quantity: 1
-    unit: packet
-  - ingredient: water
+    piece: packet
+    food: { db: usda-fdc, id: 171165, description: "Soup, onion, dry, mix" }
+  - name: water
     quantity: 1
     unit: cup
-  - ingredient: bay-leaf
+    noNutrition: true
+  - name: bay leaf
     quantity: 3
-    unit: leaf
-  - ingredient: onion
-    quantityRange:
-      min: 2
-      max: 3
-    unit: onion
+    food: { db: usda-fdc, id: 170917, description: "Spices, bay leaf" }
+  - name: onion
+    quantityRange: { min: 2, max: 3 }
     preparation: sliced
-  - ingredient: potato
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: potato
     quantity: 6
-    unit: potato
     preparation: quartered
-  - ingredient: carrot
-    quantityRange:
-      min: 6
-      max: 8
-    unit: carrot
+    food: { db: usda-fdc, id: 170026, description: "Potatoes, flesh and skin, raw" }
+  - name: carrot
+    quantityRange: { min: 6, max: 8 }
     preparation: cut in 2" pieces, or 1 pound baby carrots
-  - ingredient: flour
+    food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
+  - name: flour
     quantity: 2
     unit: tablespoon
-    preparation: to thicken (optional)
+    preparation: to thicken
+    optional: true
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
 directions:
   - In large pressure cooker, heat oil, brown roast on all sides.
   - Spoon off fat.

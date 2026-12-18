@@ -10,52 +10,64 @@ imageCredit:
   source: https://www.flickr.com/photos/41284017@N08/54093218603
   license: public-domain-us-government
 ingredients:
-  - ingredient: chili-beans
+  - name: chili beans
     quantity: 32
     unit: ounce
     quantityNote: 2 cans
     preparation: drained, not rinsed (pinto or kidney beans can also be used)
+    food: { db: usda-fdc, id: 175207, description: "Chili with beans, canned" }
     or:
-      - ingredient: kidney-beans
-      - ingredient: pinto-beans
-  - ingredient: onion
+      - name: kidney beans
+        food: { db: usda-fdc, id: 175195, description: "Beans, kidney, red, mature seeds, canned, solids and liquids" }
+      - name: pinto beans
+        food: { db: usda-fdc, id: 175201, description: "Beans, pinto, mature seeds, canned, solids and liquids" }
+  - name: onion
     quantity: 1.5
     unit: cup
     preparation: chopped
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
     quantity: 3
-    unit: clove
+    piece: clove
     preparation: minced
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: oregano
     quantity: 1
     unit: teaspoon
     preparation: dried
-  - ingredient: bay-leaf
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: bay leaf
     quantity: 1
-    unit: leaf
-  - ingredient: chili-powder
+    food: { db: usda-fdc, id: 170917, description: "Spices, bay leaf" }
+  - name: chili powder
     quantity: 2
     unit: tablespoon
-  - ingredient: cumin
+    food: { db: usda-fdc, id: 171319, description: "Spices, chili powder" }
+  - name: cumin
     quantity: 1
     unit: teaspoon
     preparation: ground
-  - ingredient: coriander
+    food: { db: usda-fdc, id: 170923, description: "Spices, cumin seed" }
+  - name: coriander
     quantity: 1
     unit: teaspoon
-  - ingredient: jalapeno-pepper
+    food: { db: usda-fdc, id: 170922, description: "Spices, coriander seed" }
+  - name: jalapeño pepper
     quantity: 1
-    unit: pepper
     preparation: seeded, chopped
-  - ingredient: tomato-juice
+    food: { db: usda-fdc, id: 168576, description: "Peppers, jalapeno, raw" }
+  - name: tomato juice
     quantity: 1
     unit: cup
-  - ingredient: rice
+    food: { db: usda-fdc, id: 170458, description: "Tomato juice, canned, with salt added" }
+  - name: rice
     amount: as needed
     preparation: cooked, for serving (or fat-free soft tortillas)
-  - ingredient: salsa
+    food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
+  - name: salsa
     amount: as needed
     preparation: for topping
+    food: { db: usda-fdc, id: 324038, description: "Sauce, salsa, ready-to-serve" }
 directions:
   - Drain beans in colander (do not rinse).
   - Place in a large pot with the rest of the ingredients. Bring to a boil on medium to high heat then cook on low for about 60 minutes.

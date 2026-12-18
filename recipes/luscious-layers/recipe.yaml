@@ -10,20 +10,25 @@ imageCredit:
   source: https://pixabay.com/photos/chocolate-pudding-vanilla-pudding-5069214/
   license: pixabay
 ingredients:
-  - ingredient: instant-pudding
+  - name: instant pudding mix
     quantity: 1
-    unit: package
+    piece: package
     preparation: any flavor
-  - ingredient: milk
+    food: { db: usda-fdc, id: 168784, description: "Puddings, vanilla, dry mix, instant" }
+  - name: milk
     quantity: 1.5
     unit: cup
     preparation: cold
-  - ingredient: whipped-topping
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: whipped topping
     quantity: 1
     unit: cup
-  - ingredient: whipped-topping
+    food: { db: usda-fdc, id: 170868, description: "Dessert topping, semi solid, frozen" }
+  - name: whipped topping
     amount: as needed
-    preparation: for garnish (optional)
+    preparation: for garnish
+    optional: true
+    food: { db: usda-fdc, id: 170868, description: "Dessert topping, semi solid, frozen" }
 directions:
   - Prepare pudding mix as directed on package, using 1 1/2 cups milk.
   - Spoon 1/4 cup of the pudding into each of 4 dessert glasses.

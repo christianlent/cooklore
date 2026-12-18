@@ -10,28 +10,34 @@ imageCredit:
   source: https://pixabay.com/photos/enjoy-the-meal-casserole-potatoes-6662098/
   license: pixabay
 ingredients:
-  - ingredient: ground-chuck
+  - name: ground chuck
     quantity: 1
     unit: pound
-  - ingredient: onion
+    food: { db: usda-fdc, id: 174036, description: "Beef, ground, 80% lean meat / 20% fat, raw" }
+  - name: onion
     quantity: 0.25
     unit: cup
     preparation: chopped
-  - ingredient: celery
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: celery
     quantity: 0.5
     unit: cup
     preparation: sliced
-  - ingredient: vegetable-soup
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: vegetable soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171163, description: "Soup, vegetable beef, canned, condensed" }
+  - name: salt
     quantity: 0.25
     unit: teaspoon
-  - ingredient: potato
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: potato
     quantity: 1
     unit: cup
     preparation: mashed
+    food: { db: usda-fdc, id: 170026, description: "Potatoes, flesh and skin, raw" }
 directions:
   - In skillet, brown beef and cook celery and onion until tender.
   - Stir to separate meat.

@@ -10,24 +10,30 @@ imageCredit:
   source: https://pixabay.com/photos/broccoli-turnip-greens-friarielli-4822674/
   license: pixabay
 ingredients:
-  - ingredient: broccoli-rabe
+  - name: broccoli rabe
     quantity: 2
     unit: pound
     quantityNote: 2 bunches
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170381, description: "Broccoli raab, raw" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: olive oil
     quantity: 2
     unit: tablespoon
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: garlic
     quantity: 2
-    unit: clove
+    piece: clove
     preparation: chopped or crushed (or more to taste)
-  - ingredient: red-pepper-flakes
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: crushed red pepper
     quantity: 0.125
     unit: teaspoon
+    food: { db: usda-fdc, id: 170932, description: "Spices, pepper, red or cayenne" }
 directions:
   - Bring a large pot of water to a boil.
   - Add 1 tablespoon of salt.

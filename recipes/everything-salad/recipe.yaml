@@ -10,82 +10,94 @@ imageCredit:
   source: https://pixabay.com/photos/pickles-winter-food-vegetable-1875205/
   license: pixabay
 ingredients:
-  - ingredient: cauliflower
+  - name: cauliflower
     quantity: 1
     unit: pound
     preparation: frozen
-  - ingredient: broccoli
+    food: { db: usda-fdc, id: 170398, description: "Cauliflower, frozen, unprepared" }
+  - name: broccoli
     quantity: 1
     unit: pound
     preparation: frozen
-  - ingredient: zucchini
+    food: { db: usda-fdc, id: 170379, description: "Broccoli, raw" }
+  - name: zucchini
     quantity: 2
-    unit: medium zucchini
+    size: medium
     preparation: sliced thick, skin scrubbed and left on
-  - ingredient: celery
+    food: { db: usda-fdc, id: 169291, description: "Squash, summer, zucchini, includes skin, raw" }
+  - name: celery
     quantity: 4
-    unit: stalk
+    piece: stalk
     preparation: sliced, leaves removed
-  - ingredient: carrot
-    quantityRange:
-      min: 2
-      max: 3
-    unit: carrot
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: carrot
+    quantityRange: { min: 2, max: 3 }
     preparation: peeled and sliced
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
+  - name: mushrooms
     quantity: 16
     unit: ounce
     quantityNote: 1 can
     preparation: drained
-  - ingredient: ripe-olives
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: ripe olives
     quantity: 6
     unit: ounce
     quantityNote: 1 can
     preparation: pitted, drained
-  - ingredient: marinated-artichoke-hearts
+    food: { db: usda-fdc, id: 169094, description: "Olives, ripe, canned (small-extra large)" }
+  - name: marinated artichoke hearts
     quantity: 12
     unit: ounce
     quantityNote: 1 jar
     preparation: quartered, oil undrained
-  - ingredient: stuffed-green-olives
+    food: { db: usda-fdc, id: 168386, description: "Artichokes, (globe or french), cooked, boiled, drained, without salt" }
+  - name: pimiento-stuffed green olives
     quantity: 6
     unit: ounce
     quantityNote: 1 jar
     preparation: drained
-  - ingredient: provolone-cheese
-    quantityRange:
-      min: 0.75
-      max: 1
+    food: { db: usda-fdc, id: 332791, description: "Olives, green, Manzanilla, stuffed with pimiento" }
+  - name: provolone cheese
+    quantityRange: { min: 0.75, max: 1 }
     unit: pound
     preparation: cut in 1/2-inch slices, then cubed
-  - ingredient: pepperoni
-    quantityRange:
-      min: 0.5
-      max: 0.75
+    food: { db: usda-fdc, id: 170850, description: "Cheese, provolone" }
+  - name: pepperoni
+    quantityRange: { min: 0.5, max: 0.75 }
     unit: pound
     quantityNote: 2 sticks
     preparation: sliced 1/4 inch thick
-  - ingredient: vinegar
+    food: { db: usda-fdc, id: 174575, description: "Pepperoni, beef and pork, sliced" }
+  - name: vinegar
     quantity: 0.25
     unit: cup
+    food: { db: usda-fdc, id: 172237, description: "Vinegar, distilled" }
     or:
-      - ingredient: cider-vinegar
-  - ingredient: wine-vinegar
+      - name: cider vinegar
+        food: { db: usda-fdc, id: 173469, description: "Vinegar, cider" }
+  - name: wine vinegar
     quantity: 0.25
     unit: cup
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 172240, description: "Vinegar, red wine" }
+  - name: olive oil
     quantity: 0.5
     unit: cup
-  - ingredient: giardiniera
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: giardiniera
     quantity: 1
-    unit: jar
+    piece: jar
     preparation: liquid saved
-  - ingredient: salt
+    food: { db: usda-fdc, id: 169379, description: "Pickles, cucumber, sour" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: garlic-powder
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: garlic powder
     amount: to taste
+    food: { db: usda-fdc, id: 171325, description: "Spices, garlic powder" }
 directions:
   - Place all of the above ingredients in a very large (36 cup food saver or larger) container that has a good fitting lid.
   - Toss together until well mixed.

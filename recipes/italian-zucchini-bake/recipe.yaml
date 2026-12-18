@@ -10,45 +10,55 @@ imageCredit:
   source: https://pixabay.com/photos/casserole-vegetable-casserole-gratin-2770351/
   license: pixabay
 ingredients:
-  - ingredient: vegetable-oil
+  - name: vegetable oil
     quantity: 1
     unit: tablespoon
     preparation: plus more for the dish
-  - ingredient: zucchini
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: zucchini
     quantity: 3
     unit: cup
     preparation: shredded
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169291, description: "Squash, summer, zucchini, includes skin, raw" }
+  - name: onion
     quantity: 0.5
     unit: cup
     preparation: chopped
-  - ingredient: rolled-oats
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: rolled oats
     quantity: 1.25
     unit: cup
     preparation: uncooked
-  - ingredient: part-skim-mozzarella
+    food: { db: usda-fdc, id: 173904, description: "Cereals, oats, regular and quick, not fortified, dry" }
+  - name: part-skim mozzarella cheese
     quantity: 0.25
     unit: cup
     preparation: shredded
-  - ingredient: egg
+    food: { db: usda-fdc, id: 171244, description: "Cheese, mozzarella, low moisture, part-skim" }
+  - name: egg
     quantity: 1
-    unit: egg
-  - ingredient: basil
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: basil
     quantity: 0.5
     unit: teaspoon
+    food: { db: usda-fdc, id: 171317, description: "Spices, basil, dried" }
     or:
-      - ingredient: oregano
+      - name: oregano
         preparation: crushed
-  - ingredient: pepper
+        food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: pepper
     quantity: 0.125
     unit: teaspoon
-  - ingredient: tomato-sauce
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: tomato sauce
     quantity: 8
     unit: ounce
     quantityNote: 1 can
-  - ingredient: cheese
+    food: { db: usda-fdc, id: 170054, description: "Tomato products, canned, sauce" }
+  - name: cheese
     amount: to taste
     preparation: grated
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
 directions:
   - Heat oven to 375°.
   - Coat an 8 inch square baking dish with vegetable oil.

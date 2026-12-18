@@ -2,7 +2,6 @@ id: b3888bb5-27aa-4606-bb88-8e526f74d12d
 title: Eggplant Parmigiana
 categories:
   - Vegetables
-servings: 1
 image: eggplant-parmigiana.jpg
 imageCredit:
   by: Kim Siever
@@ -10,32 +9,49 @@ imageCredit:
   source: https://www.flickr.com/photos/57873306@N00/53861504713
   license: cc0-1.0
 ingredients:
-  - ingredient: eggplant
+  - name: eggplant
     preparation: peeled and sliced
-  - ingredient: egg
-  - ingredient: milk
-  - ingredient: bread-crumbs
-  - ingredient: garlic-powder
-  - ingredient: salt
-  - ingredient: romano-cheese
+    food: { db: usda-fdc, id: 169228, description: "Eggplant, raw" }
+  - name: egg
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: milk
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: bread crumbs
+    food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
+  - name: garlic powder
+    food: { db: usda-fdc, id: 171325, description: "Spices, garlic powder" }
+  - name: salt
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: Romano cheese
     amount: handful
     preparation: grated
-  - ingredient: parsley
-    preparation: fresh, chopped (optional)
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 171249, description: "Cheese, romano" }
+  - name: parsley
+    preparation: fresh, chopped
+    optional: true
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: olive oil
     amount: as needed
     preparation: for frying
-  - ingredient: mozzarella-cheese
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: mozzarella cheese
+    food: { db: usda-fdc, id: 170845, description: "Cheese, mozzarella, whole milk" }
   - section: For the tomato sauce
-  - ingredient: garlic
+  - name: garlic
     preparation: cloves
-  - ingredient: olive-oil
-  - ingredient: tomato-puree
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: olive oil
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: tomato puree
     preparation: (Progresso)
-  - ingredient: water
-  - ingredient: salt
-  - ingredient: basil
+    food: { db: usda-fdc, id: 170546, description: "Tomato products, canned, puree, with salt added" }
+  - name: water
+    noNutrition: true
+  - name: salt
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: basil
     preparation: fresh
+    food: { db: usda-fdc, id: 171317, description: "Spices, basil, dried" }
 directions:
   - Peel and slice eggplant.
   - Dip into egg that has been scrambled with milk.

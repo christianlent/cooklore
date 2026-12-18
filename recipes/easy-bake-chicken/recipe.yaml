@@ -2,7 +2,6 @@ id: c0a978ca-2f7d-48e5-a65f-02b8f14e0554
 title: Easy Bake Chicken
 categories:
   - Poultry
-servings: 1
 image: easy-bake-chicken.jpg
 imageCredit:
   by: pixel1
@@ -10,15 +9,19 @@ imageCredit:
   source: https://pixabay.com/photos/roasted-chicken-thighs-potatoes-1005314/
   license: pixabay
 ingredients:
-  - ingredient: chicken-parts
+  - name: chicken parts
     preparation: your favorite
-  - ingredient: butter
+    food: { db: usda-fdc, id: 171447, description: "Chicken, broilers or fryers, meat and skin, raw" }
+  - name: butter
     quantity: 1
-    unit: stick
+    piece: stick
     preparation: melted
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
-  - ingredient: bread-crumbs
+      - name: margarine
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: bread crumbs
+    food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
 directions:
   - Dip chicken in melted butter or margarine, then in bread crumbs.
   - Place on cookie sheet sprayed with cooking spray.

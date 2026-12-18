@@ -10,36 +10,41 @@ imageCredit:
   source: https://stocksnap.io/photo/fryingpan-food-DFZV36VZW4
   license: cc0-1.0
 ingredients:
-  - ingredient: chicken-breast
-    quantityRange:
-      min: 0.5
-      max: 0.75
+  - name: boneless chicken breast
+    quantityRange: { min: 0.5, max: 0.75 }
     unit: pound
     preparation: cut in bite-size pieces
-  - ingredient: broccoli
+    food: { db: usda-fdc, id: 171077, description: "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw" }
+  - name: broccoli
     quantity: 10
     unit: ounce
     quantityNote: 1 package
     preparation: chopped, defrosted (2 minutes in the microwave, in the box)
-  - ingredient: chicken-broth
+    food: { db: usda-fdc, id: 170379, description: "Broccoli, raw" }
+  - name: chicken broth
     quantity: 12
     unit: ounce
     quantityNote: 1 can
     preparation: plus enough water to make 2 1/2 cups
-  - ingredient: rice-mix
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
+  - name: chicken and broccoli flavored rice mix
     quantity: 1
-    unit: package
-  - ingredient: spaghetti
+    piece: package
+    food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
+  - name: spaghetti
     quantity: 1
     unit: cup
     preparation: thin, cut up in 1-inch pieces
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
+  - name: onion
     quantity: 1
-    unit: small onion
+    size: small
     preparation: sliced
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
     quantity: 4
-    unit: clove
+    piece: clove
     preparation: minced
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
 directions: []
 notes: Instead of the chicken and broccoli rice mix, you can use cheddar broccoli rice mix.

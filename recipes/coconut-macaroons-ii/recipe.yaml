@@ -2,7 +2,6 @@ id: d81ff520-0041-4a9d-8834-86b1e4526a66
 title: Coconut Macaroons II
 categories:
   - Desserts
-servings: 1
 image: coconut-macaroons-ii.jpg
 imageCredit:
   by: NevenaZivanovic
@@ -10,22 +9,25 @@ imageCredit:
   source: https://pixabay.com/photos/cookies-food-dessert-sweet-baking-5322644/
   license: pixabay
 ingredients:
-  - ingredient: angel-food-cake-mix
+  - name: angel food cake mix
     quantity: 1
-    unit: package
-  - ingredient: egg
+    piece: package
+  - name: egg
     quantity: 1
-    unit: egg
-  - ingredient: butter
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: butter
     quantity: 2
     unit: tablespoon
-  - ingredient: water
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: water
     quantity: 0.25
     unit: cup
-  - ingredient: coconut
+    noNutrition: true
+  - name: coconut
     quantity: 2
     unit: cup
     preparation: shredded
+    food: { db: usda-fdc, id: 168586, description: "Nuts, coconut meat, dried (desiccated), sweetened, shredded" }
 directions:
   - Mix all ingredients. Drop by teaspoonfuls and bake at 375° for 8-10 minutes.
 notes: Made from an angel food cake mix.

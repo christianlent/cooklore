@@ -11,52 +11,62 @@ imageCredit:
   license: pixabay
 ingredients:
   - section: For the meatballs
-  - ingredient: ground-turkey
+  - name: ground turkey
     quantity: 1.5
     unit: pound
-  - ingredient: zucchini
+    food: { db: usda-fdc, id: 171505, description: "Turkey, Ground, raw" }
+  - name: zucchini
     quantity: 2
     unit: cup
     preparation: shredded
-  - ingredient: carrot
+    food: { db: usda-fdc, id: 169291, description: "Squash, summer, zucchini, includes skin, raw" }
+  - name: carrot
     quantity: 1.5
     unit: cup
     preparation: shredded
-  - ingredient: italian-bread-crumbs
+    food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
+  - name: Italian bread crumbs
     quantity: 1
     unit: cup
-  - ingredient: onion
+    food: { db: usda-fdc, id: 172806, description: "Bread, crumbs, dry, grated, seasoned" }
+  - name: onion
     quantity: 1
     unit: cup
     preparation: chopped
-  - ingredient: egg
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: egg
     quantity: 2
-    unit: egg
-  - ingredient: black-pepper
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: black pepper
     quantity: 0.25
     unit: teaspoon
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
   - section: For the sauce
-  - ingredient: onion
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: chopped
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
     quantity: 1
-    unit: clove
+    piece: clove
     preparation: minced
-  - ingredient: stewed-tomatoes
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: stewed tomatoes
     quantity: 32
     unit: ounce
     quantityNote: 2 cans
     preparation: crushed
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 170052, description: "Tomatoes, red, ripe, canned, stewed" }
+  - name: mushrooms
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
-  - ingredient: zucchini
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: zucchini
     quantity: 1
     unit: cup
     preparation: sliced
+    food: { db: usda-fdc, id: 169291, description: "Squash, summer, zucchini, includes skin, raw" }
 directions:
   - section: Meatballs
   - In a medium bowl combine all the meatball ingredients and shape into balls.

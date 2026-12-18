@@ -10,56 +10,66 @@ imageCredit:
   source: https://pixabay.com/photos/christmas-dinner-family-dinner-3846972/
   license: pixabay
 ingredients:
-  - ingredient: stuffing-cubes
+  - name: herb-seasoned stuffing cubes
     quantity: 16
     unit: ounce
     quantityNote: 1 package
     preparation: herb-flavored
-  - ingredient: pork-sausage
+    food: { db: usda-fdc, id: 174930, description: "Bread, stuffing, dry mix" }
+  - name: pork sausage
     quantity: 1
     unit: pound
     preparation: roll package, sage or country flavor
-  - ingredient: butter
+    food: { db: usda-fdc, id: 172934, description: "Pork sausage, link/patty, unprepared" }
+  - name: butter
     quantity: 1
     unit: cup
     preparation: (3/4 cup for stuffing, 1/4 cup for basting the turkey)
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
-  - ingredient: celery
+      - name: margarine
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: celery
     quantity: 2
     unit: cup
     preparation: chopped
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: onion
     quantity: 2
     unit: cup
     preparation: chopped
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: parsley
     quantity: 2
     unit: tablespoon
     preparation: fresh minced
-  - ingredient: egg
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: egg
     quantity: 2
-    unit: egg
     preparation: slightly beaten
-  - ingredient: chicken-broth
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: chicken broth
     quantity: 2
     unit: cup
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
     or:
-      - ingredient: turkey-broth
-  - ingredient: pecans
+      - name: turkey broth
+        food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
+  - name: pecans
     quantity: 1
     unit: cup
     preparation: coarsely chopped
-  - ingredient: apple
-    quantityRange:
-      min: 1
-      max: 2
-    unit: apple
-    preparation: peeled and chopped (optional)
-  - ingredient: lemon-juice
+    food: { db: usda-fdc, id: 170182, description: "Nuts, pecans" }
+  - name: apple
+    quantityRange: { min: 1, max: 2 }
+    preparation: peeled and chopped
+    optional: true
+    food: { db: usda-fdc, id: 171688, description: "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)" }
+  - name: lemon juice
     quantity: 1
     unit: tablespoon
     preparation: for the turkey
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
 directions:
   - Saute celery, onion and parsley in 3/4 cup of the butter or margarine.
   - Cook sausage, drain, and add to celery mixture.

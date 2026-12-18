@@ -10,32 +10,38 @@ imageCredit:
   source: https://pixabay.com/photos/food-pork-pork-chop-steak-grill-462875/
   license: pixabay
 ingredients:
-  - ingredient: margarine
+  - name: margarine
     quantity: 2
     unit: tablespoon
-  - ingredient: pork-chop
+    food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: pork chop
     quantity: 4
-    unit: chop
     preparation: boneless, 3/4" thick
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 168242, description: "Pork, fresh, loin, center rib (chops or roasts), bone-in, separable lean and fat, raw" }
+  - name: mushrooms
     quantity: 1.5
     unit: cup
     preparation: sliced
-  - ingredient: rosemary
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: rosemary
     quantity: 0.5
     unit: teaspoon
     preparation: dried crushed
-  - ingredient: cream-of-mushroom-soup
+    food: { db: usda-fdc, id: 171333, description: "Spices, rosemary, dried" }
+  - name: cream of mushroom soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
-  - ingredient: water
+    food: { db: usda-fdc, id: 171155, description: "Soup, cream of mushroom, canned, condensed" }
+  - name: water
     quantity: 2
     unit: tablespoon
-  - ingredient: green-beans
+    noNutrition: true
+  - name: green beans
     quantity: 0.5
     unit: pound
     preparation: cut in 2" pieces (or a 9-ounce package frozen cut green beans)
+    food: { db: usda-fdc, id: 169961, description: "Beans, snap, green, raw" }
 directions:
   - In skillet, in 1 tablespoon hot margarine, cook chops 10 minutes or until browned on both sides.
   - Remove.

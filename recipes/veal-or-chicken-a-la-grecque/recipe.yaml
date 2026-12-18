@@ -10,50 +10,65 @@ imageCredit:
   source: https://pixabay.com/photos/flat-food-gastronomy-tasty-meal-3836181/
   license: pixabay
 ingredients:
-  - ingredient: veal
+  - name: veal
     quantity: 1
     unit: pound
     preparation: cut into medallion-size pieces
+    food: { db: usda-fdc, id: 175268, description: "Veal, leg (top round), separable lean and fat, raw" }
     or:
-      - ingredient: chicken
-  - ingredient: flour
+      - name: chicken
+        food: { db: usda-fdc, id: 171054, description: "Chicken, broilers or fryers, meat only, cooked, roasted" }
+  - name: flour
     amount: as needed
     preparation: for dredging the meat
-  - ingredient: oil
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: oil
     quantity: 2
     unit: tablespoon
-  - ingredient: butter
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: butter
     quantity: 2
     unit: tablespoon
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
-  - ingredient: garlic
+      - name: margarine
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: garlic
     quantity: 3
-    unit: clove
+    piece: clove
     preparation: crushed
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: mushrooms
     quantity: 10
     unit: ounce
     preparation: quartered
-  - ingredient: artichoke-hearts
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: artichoke hearts
     quantity: 10
     unit: ounce
     quantityNote: 1 can
     preparation: quartered and drained (or frozen)
-  - ingredient: tomatoes
+    food: { db: usda-fdc, id: 168386, description: "Artichokes, (globe or french), cooked, boiled, drained, without salt" }
+  - name: tomatoes
     quantity: 1
     unit: cup
-    preparation: diced (optional)
-  - ingredient: lemon-juice
+    preparation: diced
+    optional: true
+    food: { db: usda-fdc, id: 170051, description: "Tomatoes, red, ripe, canned, packed in tomato juice" }
+  - name: lemon juice
     quantity: 2
     unit: tablespoon
-  - ingredient: white-wine
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
+  - name: white wine
     quantity: 0.25
     unit: cup
     preparation: or blush
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 174837, description: "Alcoholic beverage, wine, table, white" }
+  - name: parsley
     preparation: chopped, fresh or dried
-  - ingredient: chicken-broth
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: chicken broth
     quantity: 1
     unit: cup
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
 directions: []

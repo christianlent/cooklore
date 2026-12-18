@@ -10,37 +10,44 @@ imageCredit:
   source: https://pixabay.com/photos/food-quiche-lorraine-quiche-2934024/
   license: pixabay
 ingredients:
-  - ingredient: pie-crust
+  - name: pie crust
     quantity: 1
-    unit: crust
     quantityNote: 9-inch
     preparation: unbaked
-  - ingredient: swiss-cheese
+    food: { db: usda-fdc, id: 167932, description: "Pie crust, refrigerated, regular, unbaked" }
+  - name: Swiss cheese
     quantity: 2
     unit: cup
     preparation: shredded
-  - ingredient: onion
+    food: { db: usda-fdc, id: 171251, description: "Cheese, swiss" }
+  - name: onion
     quantity: 0.5
     unit: cup
     preparation: chopped
-  - ingredient: egg
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: egg
     quantity: 3
-    unit: egg
     preparation: slightly beaten
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: salt
     quantity: 0.75
     unit: teaspoon
-  - ingredient: worcestershire-sauce
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: Worcestershire sauce
     quantity: 1
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 171610, description: "Sauce, worcestershire" }
+  - name: pepper
     quantity: 1
     unit: dash
-  - ingredient: light-cream
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: light cream
     quantity: 1.5
     unit: cup
+    food: { db: usda-fdc, id: 170857, description: "Cream, fluid, light (coffee cream or table cream)" }
     or:
-      - ingredient: evaporated-milk
+      - name: evaporated milk
+        food: { db: usda-fdc, id: 172194, description: "Milk, canned, evaporated, with added vitamin A" }
 directions:
   - Pre-cook pie crust at 400° for 7 minutes. Spread cheese and onion in pie shell.
   - Combine next five ingredients, turn into pie shell.

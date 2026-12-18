@@ -10,58 +10,72 @@ imageCredit:
   source: https://pixabay.com/photos/shepherds-pie-mashed-potato-meat-10366225/
   license: pixabay
 ingredients:
-  - ingredient: instant-mashed-potatoes
+  - name: instant mashed potato flakes
     quantity: 4
-    unit: serving
+    piece: serving
+    food: { db: usda-fdc, id: 170445, description: "Potatoes, mashed, dehydrated, flakes without milk, dry form" }
     text: 4 servings mashed potatoes (instant is fine)
-  - ingredient: celery
+  - name: celery
     preparation: chopped
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: onion
     quantity: 0.5
     unit: cup
     preparation: finely chopped
-  - ingredient: margarine
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: margarine
     quantity: 2
     unit: tablespoon
-  - ingredient: flour
+    food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: flour
     quantity: 2
     unit: tablespoon
-  - ingredient: milk
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: milk
     quantity: 1
     unit: cup
-  - ingredient: beef-broth
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: beef broth
     quantity: 0.75
     unit: cup
     preparation: (or lamb broth)
-  - ingredient: lamb
+    food: { db: usda-fdc, id: 171538, description: "Soup, beef broth or bouillon canned, ready-to-serve" }
+  - name: lamb
     quantity: 2
     unit: cup
     preparation: cooked, cut up
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 174317, description: 'Lamb, leg, sirloin half, separable lean only, trimmed to 1/4" fat, choice, raw' }
+  - name: parsley
     quantity: 1
     unit: tablespoon
     preparation: snipped
-  - ingredient: dill-weed
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: dill weed
     quantity: 0.125
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171322, description: "Spices, dill weed, dried" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
     preparation: or to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.125
     unit: teaspoon
     preparation: or to taste
-  - ingredient: kitchen-bouquet
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: Kitchen Bouquet
     quantity: 0.25
     unit: teaspoon
-  - ingredient: cheddar-cheese
+  - name: cheddar cheese
     quantity: 0.25
     unit: cup
     preparation: sharp, shredded
+    food: { db: usda-fdc, id: 328637, description: "Cheese, cheddar" }
     or:
-      - ingredient: american-cheese
+      - name: American cheese
         preparation: shredded
+        food: { db: usda-fdc, id: 747429, description: "Cheese, American, restaurant" }
 directions:
   - Prepare the mashed potatoes according to package directions.
   - In a skillet cook celery and onion in margarine until tender but not brown.

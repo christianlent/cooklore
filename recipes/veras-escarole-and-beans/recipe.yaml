@@ -5,30 +5,37 @@ categories:
   - Vegetables
 servings: 2
 ingredients:
-  - ingredient: olive-oil
+  - name: olive oil
     quantity: 0.125
     unit: cup
     preparation: (1/4 cup if more is desired)
-  - ingredient: escarole
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: escarole
     quantity: 1
-    unit: head
+    piece: head
     preparation: washed and chopped
-  - ingredient: cannellini-beans
+    food: { db: usda-fdc, id: 168412, description: "Endive, raw" }
+  - name: cannellini beans
     quantity: 16
     unit: ounce
     quantityNote: 1 can
     preparation: (cannellini or any type you like best)
-  - ingredient: salt
+    food: { db: usda-fdc, id: 175204, description: "Beans, white, mature seeds, canned" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: chicken-broth
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: chicken broth
     quantity: 1
     unit: cup
     preparation: or stock (or water)
-  - ingredient: parmesan-cheese
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
+  - name: Parmesan cheese
     amount: as needed
     preparation: for sprinkling
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
 directions:
   - Saute escarole in the oil, with 1 cup of water or defatted chicken stock (canned chicken broth can be used - place the can in the fridge, let chill, open and skim off the top).
   - Add salt and pepper and cook on medium heat until tender.

@@ -10,68 +10,84 @@ imageCredit:
   source: https://pixabay.com/photos/goulash-beef-pig-flesh-meat-dish-4999166/
   license: pixabay
 ingredients:
-  - ingredient: beef-chuck-roast
+  - name: beef chuck roast
     quantity: 2
     unit: pound
     preparation: cut into bite-size pieces
+    food: { db: usda-fdc, id: 2646174, description: "Beef, chuck, roast, boneless, choice, raw" }
     or:
-      - ingredient: chuck-steak
-  - ingredient: crushed-tomatoes
+      - name: chuck steak
+        food: { db: usda-fdc, id: 2646174, description: "Beef, chuck, roast, boneless, choice, raw" }
+  - name: crushed tomatoes
     quantity: 28
     unit: ounce
     quantityNote: 1 can
-  - ingredient: oil
+    food: { db: usda-fdc, id: 170501, description: "Tomatoes, crushed, canned" }
+  - name: oil
     quantity: 1
     unit: tablespoon
-  - ingredient: celery
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: celery
     quantity: 3
-    unit: stalk
+    piece: stalk
     preparation: sliced, with leaves
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: onion
     quantity: 2
-    unit: onion
     preparation: sliced thin
-  - ingredient: water
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: water
     quantity: 0.5
     unit: cup
-  - ingredient: wine
+    noNutrition: true
+  - name: wine
     quantity: 0.5
     unit: cup
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 173185, description: "Alcoholic beverage, wine, table, all" }
+  - name: garlic
     quantity: 1
-    unit: clove
-  - ingredient: dried-parsley
+    piece: clove
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: dried parsley
     quantity: 3
     unit: tablespoon
+    food: { db: usda-fdc, id: 170930, description: "Spices, parsley, dried" }
     or:
-      - ingredient: parsley
+      - name: parsley
         preparation: fresh
-  - ingredient: worcestershire-sauce
+        food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: Worcestershire sauce
     quantity: 2
     unit: tablespoon
-  - ingredient: paprika
-    quantityRange:
-      min: 1
-      max: 2
+    food: { db: usda-fdc, id: 171610, description: "Sauce, worcestershire" }
+  - name: paprika
+    quantityRange: { min: 1, max: 2 }
     unit: teaspoon
-  - ingredient: prepared-mustard
+    food: { db: usda-fdc, id: 171329, description: "Spices, paprika" }
+  - name: prepared mustard
     quantity: 1
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 172234, description: "Mustard, prepared, yellow" }
+  - name: salt
     quantity: 2
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.5
     unit: teaspoon
-  - ingredient: plain-yogurt
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: plain yogurt
     quantity: 0.5
     unit: cup
+    food: { db: usda-fdc, id: 170886, description: "Yogurt, plain, low fat" }
     or:
-      - ingredient: light-sour-cream
-  - ingredient: noodles
+      - name: light sour cream
+        food: { db: usda-fdc, id: 173443, description: "Sour cream, light" }
+  - name: noodles
     quantity: 0.5
     unit: pound
     preparation: cooked until barely limp
+    food: { db: usda-fdc, id: 169731, description: "Noodles, egg, dry, enriched" }
 directions:
   - Spray the pressure cooker with Pam.
   - Heat pot with oil.

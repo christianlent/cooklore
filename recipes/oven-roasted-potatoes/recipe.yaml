@@ -9,18 +9,19 @@ imageCredit:
   source: https://www.rawpixel.com/image/5917456/image-public-domain-nature-food
   license: cc0-1.0
 ingredients:
-  - ingredient: onion-soup-mix
+  - name: onion soup mix
     quantity: 1
-    unit: packet
-  - ingredient: potato
+    piece: packet
+    food: { db: usda-fdc, id: 171165, description: "Soup, onion, dry, mix" }
+  - name: potato
     quantity: 2
     unit: pound
     preparation: cut in chunks
-  - ingredient: olive-oil
-    quantityRange:
-      min: 2
-      max: 3
+    food: { db: usda-fdc, id: 170026, description: "Potatoes, flesh and skin, raw" }
+  - name: olive oil
+    quantityRange: { min: 2, max: 3 }
     unit: tablespoon
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
 directions:
   - Preheat oven to 450°.
   - In large plastic bag, add all ingredients.

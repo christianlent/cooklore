@@ -3,7 +3,6 @@ title: Beer Batter for Fish
 author: Lee Lechman
 categories:
   - Seafood
-servings: 1
 image: beer-batter-for-fish.jpg
 imageCredit:
   by: sarahstierch
@@ -11,18 +10,21 @@ imageCredit:
   source: https://www.flickr.com/photos/7633518@N08/54427415766
   license: cc0-1.0
 ingredients:
-  - ingredient: beer
+  - name: beer
     quantity: 0.5
     unit: cup
-  - ingredient: salt
+    food: { db: usda-fdc, id: 168749, description: "Alcoholic beverage, beer, light" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: egg
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: egg
     quantity: 1
-    unit: egg
-  - ingredient: bisquick
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: Bisquick
     quantity: 1
     unit: cup
+    food: { db: usda-fdc, id: 174902, description: "Biscuits, plain or buttermilk, dry mix" }
 directions:
   - Coat fish in dry Bisquick.
   - Blend the beer, salt, egg and 1 cup of Bisquick. If too thick, add more beer.

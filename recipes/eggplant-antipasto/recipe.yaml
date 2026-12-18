@@ -2,7 +2,6 @@ id: 73f2009a-1b9c-42d9-8169-a865677746fb
 title: Eggplant Antipasto
 categories:
   - Appetizers and Snacks
-servings: 1
 image: eggplant-antipasto.jpg
 imageCredit:
   by: ReinhardThrainer
@@ -10,38 +9,47 @@ imageCredit:
   source: https://pixabay.com/photos/vegetables-antipasti-meal-food-4753583/
   license: pixabay
 ingredients:
-  - ingredient: eggplant
+  - name: eggplant
     quantity: 3
     unit: cup
     preparation: peeled and cubed
-  - ingredient: green-bell-pepper
+    food: { db: usda-fdc, id: 169228, description: "Eggplant, raw" }
+  - name: green bell pepper
     quantity: 0.3333333333333333
     unit: cup
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 170427, description: "Peppers, sweet, green, raw" }
+  - name: mushrooms
     quantity: 0.75
     unit: cup
     preparation: sliced
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: garlic
     quantity: 2
-    unit: clove
+    piece: clove
     preparation: crushed
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: olive oil
     quantity: 0.3333333333333333
     unit: cup
-  - ingredient: tomato-paste
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: tomato paste
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
-  - ingredient: water
+    food: { db: usda-fdc, id: 170459, description: "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)" }
+  - name: water
     quantity: 0.25
     unit: cup
-  - ingredient: red-wine-vinegar
+    noNutrition: true
+  - name: red wine vinegar
     quantity: 2
     unit: tablespoon
-  - ingredient: stuffed-green-olives
+    food: { db: usda-fdc, id: 172240, description: "Vinegar, red wine" }
+  - name: pimiento-stuffed green olives
     quantity: 0.5
     unit: cup
     preparation: sliced
+    food: { db: usda-fdc, id: 332791, description: "Olives, green, Manzanilla, stuffed with pimiento" }
 directions:
   - Place first 6 ingredients in a skillet, saute 18 minutes.
   - Add remaining ingredients and mix well.

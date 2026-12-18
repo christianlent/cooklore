@@ -10,40 +10,49 @@ imageCredit:
   source: https://pixabay.com/photos/fish-fish-plate-plaice-fillets-968829/
   license: pixabay
 ingredients:
-  - ingredient: fish-fillets
+  - name: fish fillets
     quantity: 1
     unit: pound
     preparation: thin
-  - ingredient: onion
+    food: { db: usda-fdc, id: 171955, description: "Fish, cod, Atlantic, raw" }
+  - name: onion
     quantity: 3
-    unit: onion
     preparation: chopped
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: mushrooms
     quantity: 4
     unit: ounce
     quantityNote: 1 can
     preparation: drained
-  - ingredient: shrimp
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: shrimp
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
-  - ingredient: chicken-broth
+    food: { db: usda-fdc, id: 175179, description: "Crustaceans, shrimp, raw" }
+  - name: chicken broth
     quantity: 0.25
     unit: cup
-  - ingredient: lemon-juice
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
+  - name: lemon juice
     quantity: 1
     unit: tablespoon
-  - ingredient: white-wine
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
+  - name: white wine
     quantity: 1
     unit: tablespoon
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 174837, description: "Alcoholic beverage, wine, table, white" }
+  - name: parsley
     quantity: 1
     unit: tablespoon
     preparation: chopped
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - PAM a pot and saute onions.
   - Add rest of ingredients except mushrooms and shrimp.

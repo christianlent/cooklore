@@ -2,7 +2,6 @@ id: d143a86e-6b30-4e93-a90b-e9774567868c
 title: Turkey in a Bag
 categories:
   - Poultry
-servings: 1
 image: turkey-in-a-bag.jpg
 imageCredit:
   by: PublicDomainPictures
@@ -10,12 +9,16 @@ imageCredit:
   source: https://pixabay.com/photos/turkey-oven-dinner-meal-cooking-218742/
   license: pixabay
 ingredients:
-  - ingredient: whole-turkey
-  - ingredient: salt
+  - name: turkey
+    food: { db: usda-fdc, id: 171081, description: "Turkey, whole, meat and skin, raw" }
+  - name: salt
     preparation: generously
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     preparation: generously
-  - ingredient: oil
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: oil
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
 directions:
   - Sprinkle salt and pepper generously inside and outside of the turkey. Rub salt and pepper and some oil on the turkey.
   - Pour the rest of the oil in a large paper bag (you will need two bags for a turkey of 18 pounds or more) and turn the bag until it is completely coated and soaked through. Dump out most of the excess.

@@ -10,22 +10,25 @@ imageCredit:
   source: https://pixabay.com/photos/cheese-baked-pizza-food-dinner-6156628/
   license: pixabay
 ingredients:
-  - ingredient: pepperoni
+  - name: pepperoni
     quantity: 0.25
     unit: pound
     preparation: sliced thin
-  - ingredient: mozzarella-cheese
+    food: { db: usda-fdc, id: 174575, description: "Pepperoni, beef and pork, sliced" }
+  - name: mozzarella cheese
     quantity: 6
     unit: ounce
     preparation: shredded
-  - ingredient: bread-dough
+    food: { db: usda-fdc, id: 170845, description: "Cheese, mozzarella, whole milk" }
+  - name: bread dough
     quantity: 1
     unit: pound
     preparation: frozen
-  - ingredient: egg
+    food: { db: usda-fdc, id: 174924, description: "Bread, white, commercially prepared (includes soft bread crumbs)" }
+  - name: egg
     quantity: 1
-    unit: egg
     preparation: slightly beaten
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
 directions:
   - Take the frozen dough and place it in a dish, cover it with plastic wrap, and let rise about 10-12 hours in the refrigerator.
   - Or let it sit on the counter top about six hours.

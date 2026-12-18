@@ -10,23 +10,29 @@ imageCredit:
   source: https://pixabay.com/photos/soup-broth-food-plate-bowl-fork-698639/
   license: pixabay
 ingredients:
-  - ingredient: ground-chuck
+  - name: ground chuck
     quantity: 1
     unit: pound
-  - ingredient: bread-crumbs
+    food: { db: usda-fdc, id: 174036, description: "Beef, ground, 80% lean meat / 20% fat, raw" }
+  - name: bread crumbs
     quantity: 1
     unit: cup
-  - ingredient: parmesan-cheese
+    food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
+  - name: Parmesan cheese
     quantity: 1
     unit: cup
     preparation: grated
-  - ingredient: egg
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
+  - name: egg
     quantity: 3
-    unit: egg
-  - ingredient: nutmeg
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: nutmeg
     amount: to taste
-  - ingredient: salt
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 171326, description: "Spices, nutmeg, ground" }
+  - name: salt
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Mix all ingredients and shape into small balls.
   - Cook in soup 15 to 20 minutes.

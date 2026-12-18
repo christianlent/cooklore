@@ -2,7 +2,6 @@ id: 8b5cc156-e57f-443b-a073-ad6568e85bcd
 title: Polish Pastries
 categories:
   - Desserts
-servings: 1
 image: polish-pastries.jpg
 imageCredit:
   by: marcinw
@@ -11,48 +10,60 @@ imageCredit:
   license: pixabay
 ingredients:
   - section: For the dough
-  - ingredient: flour
+  - name: flour
     quantity: 4
     unit: cup
-  - ingredient: salt
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: butter
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: butter
     quantity: 1
     unit: cup
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
-  - ingredient: egg-yolk
+      - name: margarine
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: egg yolk
     quantity: 3
-    unit: yolk
-  - ingredient: sour-cream
+    food: { db: usda-fdc, id: 172184, description: "Egg, yolk, raw, fresh" }
+  - name: sour cream
     quantity: 0.5
     unit: cup
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 171257, description: "Cream, sour, cultured" }
+  - name: vanilla
     quantity: 1
     unit: teaspoon
-  - ingredient: yeast
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: yeast
     quantity: 1
-    unit: package
+    piece: package
+    food: { db: usda-fdc, id: 175043, description: "Leavening agents, yeast, baker's, active dry" }
   - section: For the filling
-  - ingredient: egg-white
+  - name: egg white
     quantity: 3
-    unit: white
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 172183, description: "Egg, white, raw, fresh" }
+  - name: sugar
     quantity: 1
     unit: cup
-  - ingredient: pecans
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: pecans
     quantity: 0.75
     unit: cup
+    food: { db: usda-fdc, id: 170182, description: "Nuts, pecans" }
     or:
-      - ingredient: walnuts
+      - name: walnuts
         preparation: ground
-  - ingredient: vanilla
+        food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
+  - name: vanilla
     quantity: 1
     unit: teaspoon
-  - ingredient: confectioners-sugar
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: confectioners' sugar
     amount: as needed
     preparation: for rolling
+    food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
   - Sift together the flour and salt in a large bowl. Cut in butter until particles are the size of small peas.
   - Blend together the egg yolks, sour cream, vanilla, and yeast.

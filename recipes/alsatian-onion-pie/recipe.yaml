@@ -10,37 +10,45 @@ imageCredit:
   source: https://pixabay.com/photos/onioncake-dutch-oven-quiche-fall-4481524/
   license: pixabay
 ingredients:
-  - ingredient: pie-crust
+  - name: pie crust
     quantity: 1
-    unit: crust
     quantityNote: 9-inch
-  - ingredient: bacon
+    food: { db: usda-fdc, id: 167932, description: "Pie crust, refrigerated, regular, unbaked" }
+  - name: bacon
     quantity: 6
-    unit: slice
-  - ingredient: butter
+    piece: slice
+    food: { db: usda-fdc, id: 168277, description: "Pork, cured, bacon, unprepared" }
+  - name: butter
     quantity: 1
     unit: tablespoon
-  - ingredient: onion
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: onion
     quantity: 6
-    unit: large onion
+    size: large
     preparation: thinly sliced
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: flour
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: flour
     quantity: 1
     unit: tablespoon
-  - ingredient: heavy-cream
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: heavy cream
     quantity: 1
     unit: cup
-  - ingredient: egg
+    food: { db: usda-fdc, id: 170859, description: "Cream, fluid, heavy whipping" }
+  - name: egg
     quantity: 4
-    unit: egg
     preparation: beaten with the cream
-  - ingredient: nutmeg
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: nutmeg
     quantity: 0.125
     unit: teaspoon
+    food: { db: usda-fdc, id: 171326, description: "Spices, nutmeg, ground" }
 directions:
   - Preheat oven to 400°.
   - Fry the bacon in a large skillet until just crisp.

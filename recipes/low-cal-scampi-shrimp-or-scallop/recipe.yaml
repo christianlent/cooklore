@@ -10,35 +10,44 @@ imageCredit:
   source: https://pixabay.com/photos/spaghetti-pasta-noodles-food-meal-660748/
   license: pixabay
 ingredients:
-  - ingredient: scallops
+  - name: scallops
     quantity: 1
     unit: pound
+    food: { db: usda-fdc, id: 174220, description: "Mollusks, scallop, mixed species, raw" }
     or:
-      - ingredient: shrimp
-  - ingredient: butter
+      - name: shrimp
+        food: { db: usda-fdc, id: 175179, description: "Crustaceans, shrimp, raw" }
+  - name: butter
     quantity: 1
     unit: tablespoon
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
-  - ingredient: dry-white-wine
+      - name: margarine
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: dry white wine
     quantity: 2
     unit: tablespoon
+    food: { db: usda-fdc, id: 174837, description: "Alcoholic beverage, wine, table, white" }
     or:
-      - ingredient: dry-vermouth
-  - ingredient: garlic
-    quantityRange:
-      min: 2
-      max: 4
-    unit: clove
+      - name: dry vermouth
+        food: { db: usda-fdc, id: 169070, description: "Alcoholic beverage, wine, cooking" }
+  - name: garlic
+    quantityRange: { min: 2, max: 4 }
+    piece: clove
     preparation: minced (or 1/2 teaspoon dried)
-  - ingredient: salt
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: paprika
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: paprika
+    food: { db: usda-fdc, id: 171329, description: "Spices, paprika" }
+  - name: parsley
     quantity: 1
     unit: tablespoon
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
 directions:
   - Melt butter (or margarine) and add to drained scallops, along with the rest of the ingredients.
   - Marinate at least one hour.

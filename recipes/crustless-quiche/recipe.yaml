@@ -10,35 +10,44 @@ imageCredit:
   source: https://pixabay.com/photos/food-meal-plate-vegetable-dish-1285305/
   license: pixabay
 ingredients:
-  - ingredient: bacon
+  - name: bacon
     quantity: 8
-    unit: slice
+    piece: slice
     preparation: cooked
-  - ingredient: swiss-cheese
+    food: { db: usda-fdc, id: 168277, description: "Pork, cured, bacon, unprepared" }
+  - name: Swiss cheese
     quantity: 6
     unit: ounce
-  - ingredient: french-fried-onions
+    food: { db: usda-fdc, id: 171251, description: "Cheese, swiss" }
+  - name: French-fried onions
     quantity: 3
     unit: ounce
     quantityNote: 1 package
-  - ingredient: flour
+    food: { db: usda-fdc, id: 170414, description: "Onion rings, breaded, par fried, frozen, unprepared" }
+  - name: flour
     quantity: 1
     unit: tablespoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: salt
     quantity: 0.75
     unit: teaspoon
-  - ingredient: evaporated-milk
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: evaporated milk
     quantity: 12
     unit: ounce
     quantityNote: 1 can
+    food: { db: usda-fdc, id: 172194, description: "Milk, canned, evaporated, with added vitamin A" }
     or:
-      - ingredient: evaporated-skim-milk
-  - ingredient: egg
+      - name: evaporated skim milk
+        food: { db: usda-fdc, id: 170878, description: "Milk, canned, evaporated, nonfat, with added vitamin A and vitamin D" }
+  - name: egg
     quantity: 4
-    unit: large egg
+    size: large
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
 directions:
   - Spray 10" pan with Pam.
   - Sprinkle crumbled bacon first, then crumbled onion rings and shredded cheddar cheese.

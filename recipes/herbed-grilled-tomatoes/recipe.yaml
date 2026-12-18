@@ -10,34 +10,41 @@ imageCredit:
   source: https://pixabay.com/photos/tomatoes-red-summer-mediterranean-4022488/
   license: pixabay
 ingredients:
-  - ingredient: tomato
+  - name: tomato
     quantity: 2
-    unit: tomato
     preparation: halved crosswise
-  - ingredient: dijon-mustard
+    food: { db: usda-fdc, id: 170457, description: "Tomatoes, red, ripe, raw, year round average" }
+  - name: Dijon mustard
     quantity: 2
     unit: teaspoon
-  - ingredient: bread-crumbs
+    food: { db: usda-fdc, id: 172234, description: "Mustard, prepared, yellow" }
+  - name: bread crumbs
     quantity: 4
     unit: tablespoon
-  - ingredient: fresh-basil
+    food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
+  - name: fresh basil
     quantity: 4
-    unit: leaf
+    piece: leaf
     preparation: shredded
+    food: { db: usda-fdc, id: 172232, description: "Basil, fresh" }
     text: 4 fresh basil leaves shredded
-  - ingredient: thyme
+  - name: thyme
     quantity: 1
     unit: teaspoon
     preparation: (or oregano or rosemary; 1/4 teaspoon if dried)
-  - ingredient: parmesan-cheese
+    food: { db: usda-fdc, id: 170938, description: "Spices, thyme, dried" }
+  - name: Parmesan cheese
     quantity: 2
     unit: teaspoon
     preparation: grated
-  - ingredient: virgin-olive-oil
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
+  - name: virgin olive oil
     quantity: 1
     unit: tablespoon
-  - ingredient: black-pepper
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: black pepper
     preparation: freshly ground
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Brush half of oil over sides and bottoms of tomatoes.
   - Brush tops with mustard.

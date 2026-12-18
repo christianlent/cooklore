@@ -10,42 +10,51 @@ imageCredit:
   source: https://pixabay.com/photos/cakes-cheesecake-quark-cake-eggs-7158351/
   license: pixabay
 ingredients:
-  - ingredient: cream-cheese
+  - name: cream cheese
     quantity: 1
     unit: pound
-  - ingredient: light-sour-cream
+    food: { db: usda-fdc, id: 173418, description: "Cheese, cream" }
+  - name: light sour cream
     quantity: 1
     unit: pint
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 173443, description: "Sour cream, light" }
+  - name: sugar
     quantity: 1
     unit: cup
-  - ingredient: egg
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: egg
     quantity: 5
-    unit: egg
     preparation: separated
-  - ingredient: lemon-juice
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: lemon juice
     quantity: 1
     unit: teaspoon
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
+  - name: vanilla
     quantity: 1
     unit: teaspoon
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
   - section: For the crust
-  - ingredient: zwieback
+  - name: zwieback crumbs
     quantity: 1.5
     unit: cup
     quantityNote: 1/2 package
     preparation: crumbs
-  - ingredient: butter
+    food: { db: usda-fdc, id: 171372, description: Zwieback }
+  - name: butter
     quantity: 1
     unit: tablespoon
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: sugar
     quantity: 2
     unit: tablespoon
-  - ingredient: crushed-pineapple
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: crushed pineapple
     quantity: 16
     unit: ounce
     quantityNote: 1 can
     preparation: well drained
+    food: { db: usda-fdc, id: 169126, description: "Pineapple, canned, juice pack, solids and liquids" }
 directions:
   - Gradually cream sugar and cheese and blend well.
   - Add egg yolks one at a time and blend well.

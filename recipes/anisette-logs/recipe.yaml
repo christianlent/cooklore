@@ -2,7 +2,6 @@ id: 137db9cf-d996-4c3b-ae15-72898d48b23b
 title: Anisette Logs
 categories:
   - Desserts
-servings: 1
 image: anisette-logs.jpg
 imageCredit:
   by: "27707"
@@ -10,41 +9,48 @@ imageCredit:
   source: https://pixabay.com/photos/coffee-coffee-cup-cup-cup-of-coffee-1179790/
   license: pixabay
 ingredients:
-  - ingredient: egg
+  - name: egg
     quantity: 4
-    unit: egg
-  - ingredient: anise-oil
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: anise oil
     quantity: 1
-    unit: bottle
+    piece: bottle
     quantityNote: small
-  - ingredient: canola-oil
+    noNutrition: true
+  - name: canola oil
     quantity: 0.625
     unit: cup
-  - ingredient: baking-powder
+    food: { db: usda-fdc, id: 748278, description: "Oil, canola" }
+  - name: baking powder
     quantity: 4
     unit: teaspoon
-  - ingredient: flour
-    quantityRange:
-      min: 3.5
-      max: 4
+    food: { db: usda-fdc, id: 172803, description: "Leavening agents, baking powder, double-acting, sodium aluminum sulfate" }
+  - name: flour
+    quantityRange: { min: 3.5, max: 4 }
     unit: cup
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: sugar
     quantity: 1
     unit: cup
-  - ingredient: salt
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: salt
     quantity: 1
     unit: pinch
-  - ingredient: walnuts
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: walnuts
     quantity: 1
     unit: cup
     preparation: chopped
-  - ingredient: raisins
+    food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
+  - name: raisins
     quantity: 1
     unit: cup
+    food: { db: usda-fdc, id: 168165, description: "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)" }
   - section: For the icing
-  - ingredient: confectioners-sugar
+  - name: confectioners' sugar
     quantity: 1.5
     unit: cup
+    food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
   - In a large bowl, sift 3 1/2 cups flour with baking powder and salt.
   - Add raisins and nuts.

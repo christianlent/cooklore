@@ -10,51 +10,61 @@ imageCredit:
   source: https://pixabay.com/photos/ossobuco-flesh-calf-veal-beef-2535546/
   license: pixabay
 ingredients:
-  - ingredient: veal
-    quantityRange:
-      min: 1
-      max: 1.5
+  - name: veal
+    quantityRange: { min: 1, max: 1.5 }
     unit: pound
     preparation: cut up
-  - ingredient: stewed-tomatoes
+    food: { db: usda-fdc, id: 175268, description: "Veal, leg (top round), separable lean and fat, raw" }
+  - name: stewed tomatoes
     quantity: 28
     unit: ounce
     quantityNote: 1 can
     preparation: most of the juice removed
-  - ingredient: onion
+    food: { db: usda-fdc, id: 170052, description: "Tomatoes, red, ripe, canned, stewed" }
+  - name: onion
     quantity: 3
-    unit: large onion
+    size: large
     preparation: sliced thick
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
     quantity: 2
-    unit: clove
+    piece: clove
     preparation: minced
-  - ingredient: white-wine
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: white wine
     quantity: 0.5
     unit: cup
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 174837, description: "Alcoholic beverage, wine, table, white" }
+  - name: mushrooms
     quantity: 8
     unit: ounce
     quantityNote: 2 cans
     preparation: stems and pieces, drained
-  - ingredient: oil
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: oil
     quantity: 1
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: oregano
     quantity: 0.25
     unit: teaspoon
-  - ingredient: cornstarch
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: cornstarch
     amount: as needed
     preparation: to thicken, if needed
-  - ingredient: rice
+    food: { db: usda-fdc, id: 169698, description: Cornstarch }
+  - name: rice
     amount: as needed
     preparation: cooked, for serving
+    food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
 directions:
   - Spray the pressure cooker with cooking spray, heat and add oil.
   - Brown veal.

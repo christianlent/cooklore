@@ -10,24 +10,28 @@ imageCredit:
   source: https://stocksnap.io/photo/pasta-dish-ESKJLVMYAG
   license: cc0-1.0
 ingredients:
-  - ingredient: stewed-tomatoes
+  - name: stewed tomatoes
     quantity: 32
     unit: ounce
     quantityNote: 2 cans
-  - ingredient: chicken-broth
+    food: { db: usda-fdc, id: 170052, description: "Tomatoes, red, ripe, canned, stewed" }
+  - name: chicken broth
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
-  - ingredient: oil
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
+  - name: oil
     quantity: 2
     unit: tablespoon
-  - ingredient: italian-seasoning
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: Italian seasoning
     quantity: 1.25
     unit: teaspoon
-  - ingredient: spiral-pasta
+  - name: spiral pasta
     quantity: 12
     unit: ounce
     quantityNote: 1 package
+    food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
 directions:
   - Bring to a boil the stewed tomatoes, chicken broth, oil, and Italian seasoning.
   - Add pasta.

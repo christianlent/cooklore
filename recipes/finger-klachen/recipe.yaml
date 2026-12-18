@@ -10,29 +10,34 @@ imageCredit:
   source: https://pixabay.com/photos/pastries-food-meal-sweets-dessert-9265026/
   license: pixabay
 ingredients:
-  - ingredient: butter
+  - name: butter
     quantity: 1
     unit: cup
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: sugar
     quantity: 0.75
     unit: cup
-  - ingredient: egg-yolk
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: egg yolk
     quantity: 3
-    unit: yolk
-  - ingredient: all-purpose-flour
-    quantityRange:
-      min: 2.5
-      max: 2.625
+    food: { db: usda-fdc, id: 172184, description: "Egg, yolk, raw, fresh" }
+  - name: all-purpose flour
+    quantityRange: { min: 2.5, max: 2.625 }
     unit: cup
     preparation: sifted
-  - ingredient: salt
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: jelly
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: jelly
     preparation: red
-  - ingredient: powdered-sugar
-  - ingredient: slivered-almonds
+    food: { db: usda-fdc, id: 169642, description: Jellies }
+  - name: powdered sugar
+    food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
+  - name: slivered almonds
     preparation: unblanched (1 per cookie)
+    food: { db: usda-fdc, id: 170567, description: "Nuts, almonds" }
 directions:
   - Have the butter and egg yolks at room temperature.
   - Combine butter and sugar.

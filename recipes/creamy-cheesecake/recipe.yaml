@@ -11,38 +11,46 @@ imageCredit:
   license: pixabay
 ingredients:
   - section: For the crust
-  - ingredient: butter
+  - name: butter
     quantity: 0.25
     unit: pound
-  - ingredient: graham-cracker-crumbs
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: graham cracker crumbs
     quantity: 1.5
     unit: cup
-  - ingredient: powdered-sugar
+    food: { db: usda-fdc, id: 174957, description: "Cookies, graham crackers, plain or honey (includes cinnamon)" }
+  - name: powdered sugar
     quantity: 0.3333333333333333
     unit: cup
-  - ingredient: pecans
+    food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
+  - name: pecans
     quantity: 0.5
     unit: cup
     preparation: crushed
+    food: { db: usda-fdc, id: 170182, description: "Nuts, pecans" }
   - section: For the filling
-  - ingredient: cream-cheese
+  - name: cream cheese
     quantity: 24
     unit: ounce
     quantityNote: 3 packages
     preparation: (I use light)
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 173418, description: "Cheese, cream" }
+  - name: sugar
     quantity: 1
     unit: cup
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: vanilla
     quantity: 1.5
     unit: teaspoon
-  - ingredient: egg
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: egg
     quantity: 4
-    unit: egg
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
   - section: For the topping
-  - ingredient: sour-cream
+  - name: sour cream
     quantity: 1
     unit: pint
+    food: { db: usda-fdc, id: 171257, description: "Cream, sour, cultured" }
 directions:
   - section: Crust
   - Melt butter and add to graham cracker crumbs, sugar and crushed pecans.

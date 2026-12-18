@@ -9,33 +9,40 @@ imageCredit:
   source: https://www.rawpixel.com/image/3297268/free-photo-image-bread-blade-loaf
   license: cc0-1.0
 ingredients:
-  - ingredient: ground-round
+  - name: ground round
     quantity: 2
     unit: pound
-  - ingredient: egg
+    food: { db: usda-fdc, id: 174036, description: "Beef, ground, 80% lean meat / 20% fat, raw" }
+  - name: egg
     quantity: 2
-    unit: egg
-  - ingredient: bread-crumbs
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: bread crumbs
     quantity: 1.5
     unit: cup
-  - ingredient: ketchup
+    food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
+  - name: ketchup
     quantity: 0.75
     unit: cup
-  - ingredient: water
+    food: { db: usda-fdc, id: 168556, description: Catsup }
+  - name: water
     quantity: 0.5
     unit: cup
     preparation: warm
-  - ingredient: onion-soup-mix
+    noNutrition: true
+  - name: onion soup mix
     quantity: 1
-    unit: packet
-  - ingredient: bacon
+    piece: packet
+    food: { db: usda-fdc, id: 171165, description: "Soup, onion, dry, mix" }
+  - name: bacon
     quantity: 2
-    unit: slice
-    preparation: optional
-  - ingredient: tomato-sauce
+    piece: slice
+    optional: true
+    food: { db: usda-fdc, id: 168277, description: "Pork, cured, bacon, unprepared" }
+  - name: tomato sauce
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
+    food: { db: usda-fdc, id: 170054, description: "Tomato products, canned, sauce" }
 directions:
   - In a mixing bowl combine ground round, eggs, bread crumbs, ketchup, water and onion soup mix.
   - Mix until well blended.

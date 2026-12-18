@@ -9,25 +9,31 @@ imageCredit:
   source: https://www.rawpixel.com/image/5923570/photo-image-public-domain-free-vegetables
   license: cc0-1.0
 ingredients:
-  - ingredient: russet-potato
+  - name: russet potato
     quantity: 4
-    unit: potato
     preparation: cut in wedges
-  - ingredient: vegetable-oil
+    food: { db: usda-fdc, id: 170027, description: "Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program)" }
+  - name: vegetable oil
     quantity: 1
     unit: tablespoon
-  - ingredient: black-pepper
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: black pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: salt
     quantity: 0.125
     unit: teaspoon
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: garlic
     quantity: 2
-    unit: clove
+    piece: clove
     preparation: minced
-  - ingredient: ketchup
-    preparation: reduced-sodium (optional)
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: ketchup
+    preparation: reduced-sodium
+    optional: true
+    food: { db: usda-fdc, id: 168556, description: Catsup }
 directions:
   - "Place potatoes in a large bowl: add cold water to cover."
   - Let stand for 15 minutes.

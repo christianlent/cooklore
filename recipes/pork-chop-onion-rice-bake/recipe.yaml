@@ -10,31 +10,37 @@ imageCredit:
   source: https://pixabay.com/photos/food-dish-rice-meal-cuisine-meat-5830202/
   license: pixabay
 ingredients:
-  - ingredient: pork-chop
+  - name: pork chop
     quantity: 6
-    unit: chop
     preparation: 1 to 1 1/2 inches thick
-  - ingredient: bacon-fat
+    food: { db: usda-fdc, id: 168242, description: "Pork, fresh, loin, center rib (chops or roasts), bone-in, separable lean and fat, raw" }
+  - name: bacon fat
     quantity: 2
     unit: tablespoon
-  - ingredient: long-grain-rice
+    food: { db: usda-fdc, id: 168324, description: "Pork, bacon, rendered fat, cooked" }
+  - name: long-grain white rice
     quantity: 1
     unit: cup
     preparation: uncooked
-  - ingredient: onion-soup-mix
+    food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
+  - name: onion soup mix
     quantity: 1
-    unit: packet
-  - ingredient: mushrooms
+    piece: packet
+    food: { db: usda-fdc, id: 171165, description: "Soup, onion, dry, mix" }
+  - name: mushrooms
     quantity: 4
     unit: ounce
     quantityNote: 1 can
     preparation: sliced, liquid reserved
-  - ingredient: pimientos
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: pimientos
     quantity: 2
     unit: tablespoon
     preparation: strips chopped
-  - ingredient: water
+    food: { db: usda-fdc, id: 168559, description: "Pimento, canned" }
+  - name: water
     preparation: hot
+    noNutrition: true
 directions:
   - Brown chops in bacon fat.
   - Spread rice in bottom of 13 x 9 inch baking dish.

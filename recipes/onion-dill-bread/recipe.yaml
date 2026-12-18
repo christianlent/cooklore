@@ -2,51 +2,61 @@ id: f7092da0-87f6-4c3f-bdfc-7d0aabe3b72f
 title: Onion Dill Bread
 categories:
   - Yeast Breads
-servings: 1
 image: onion-dill-bread.jpg
 imageCredit:
   by: rawpixel
   source: https://www.rawpixel.com/image/5970492/bread-loaf
   license: cc0-1.0
 ingredients:
-  - ingredient: yeast
+  - name: yeast
     quantity: 2.5
     unit: teaspoon
     quantityNote: 1 package
-  - ingredient: flour
+    food: { db: usda-fdc, id: 175043, description: "Leavening agents, yeast, baker's, active dry" }
+  - name: flour
     quantity: 3.3333333333333335
     unit: cup
-  - ingredient: baking-soda
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: baking soda
     quantity: 0.25
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 175040, description: "Leavening agents, baking soda" }
+  - name: salt
     quantity: 1.5
     unit: teaspoon
-  - ingredient: egg
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: egg
     quantity: 1
-    unit: egg
-  - ingredient: water
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: water
     quantity: 0.25
     unit: cup
-  - ingredient: cottage-cheese
+    noNutrition: true
+  - name: cottage cheese
     quantity: 0.75
     unit: cup
-  - ingredient: sour-cream
+    food: { db: usda-fdc, id: 172179, description: "Cheese, cottage, creamed, large or small curd" }
+  - name: sour cream
     quantity: 0.75
     unit: cup
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 171257, description: "Cream, sour, cultured" }
+  - name: sugar
     quantity: 3
     unit: tablespoon
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: onion
     quantity: 3
     unit: tablespoon
     preparation: dried minced
-  - ingredient: dill-seeds
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: dill seed
     quantity: 2
     unit: tablespoon
-  - ingredient: butter
+    food: { db: usda-fdc, id: 170925, description: "Spices, dill seed" }
+  - name: butter
     quantity: 1.5
     unit: tablespoon
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
 directions:
   - In the order listed, place dry ingredients and egg into bread machine.
   - Warm the next set of ingredients and add them.

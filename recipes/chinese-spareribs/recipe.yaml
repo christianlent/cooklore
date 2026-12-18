@@ -10,44 +10,54 @@ imageCredit:
   source: https://pixabay.com/photos/pork-ribs-barbecue-food-meat-pork-561012/
   license: pixabay
 ingredients:
-  - ingredient: soy-sauce
+  - name: soy sauce
     quantity: 0.5
     unit: cup
-  - ingredient: honey
+    food: { db: usda-fdc, id: 174277, description: Soy sauce made from soy and wheat (shoyu) }
+  - name: honey
     quantity: 1
     unit: tablespoon
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 169640, description: Honey }
+  - name: garlic
     quantity: 2
-    unit: clove
+    piece: clove
     preparation: finely chopped
-  - ingredient: sherry
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: sherry
     quantity: 3
     unit: tablespoon
+    food: { db: usda-fdc, id: 175112, description: "Alcoholic beverage, wine, dessert, dry" }
     or:
-      - ingredient: dry-vermouth
-  - ingredient: ketchup
+      - name: dry vermouth
+        food: { db: usda-fdc, id: 169070, description: "Alcoholic beverage, wine, cooking" }
+  - name: ketchup
     quantity: 4
     unit: tablespoon
-  - ingredient: food-coloring
+    food: { db: usda-fdc, id: 168556, description: Catsup }
+  - name: red food coloring
     quantity: 4
     unit: teaspoon
-  - ingredient: peanut-butter
+    noNutrition: true
+  - name: peanut butter
     quantity: 2
     unit: tablespoon
     preparation: smooth
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 172470, description: "Peanut butter, smooth style, without salt" }
+  - name: sugar
     quantity: 4
     unit: tablespoon
-  - ingredient: five-spice-powder
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: five-spice powder
     quantity: 0.5
     unit: teaspoon
-  - ingredient: spareribs
+  - name: spareribs
     quantity: 1
-    unit: sparerib
+    food: { db: usda-fdc, id: 167853, description: "Pork, fresh, spareribs, separable lean and fat, raw" }
     text: 1 rack of baby spareribs
-  - ingredient: honey
+  - name: honey
     amount: as needed
     preparation: for glazing
+    food: { db: usda-fdc, id: 169640, description: Honey }
 directions:
   - Put all ingredients except ribs in blender.
   - Blend on low until just blended.

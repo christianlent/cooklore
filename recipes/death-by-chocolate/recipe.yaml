@@ -10,31 +10,38 @@ imageCredit:
   source: https://pixabay.com/photos/chocolate-cake-chocolate-coating-3163115/
   license: pixabay
 ingredients:
-  - ingredient: egg
+  - name: egg
     quantity: 4
-    unit: egg
-  - ingredient: sour-cream
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: sour cream
     quantity: 1
     unit: cup
-  - ingredient: water
+    food: { db: usda-fdc, id: 171257, description: "Cream, sour, cultured" }
+  - name: water
     quantity: 0.5
     unit: cup
-  - ingredient: oil
+    noNutrition: true
+  - name: oil
     quantity: 0.5
     unit: cup
-  - ingredient: chocolate-cake-mix
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: chocolate cake mix
     quantity: 1
-    unit: package
-  - ingredient: chocolate-instant-pudding
+    piece: package
+    food: { db: usda-fdc, id: 174935, description: "Cake, pudding-type, chocolate, dry mix" }
+  - name: instant chocolate pudding mix
     quantity: 1
-    unit: package
-  - ingredient: semisweet-chocolate-chips
+    piece: package
+    food: { db: usda-fdc, id: 168779, description: "Puddings, chocolate, dry mix, instant" }
+  - name: semisweet chocolate chips
     quantity: 12
     unit: ounce
     quantityNote: 1 package
-  - ingredient: powdered-sugar
+    food: { db: usda-fdc, id: 167976, description: "Candies, semisweet chocolate" }
+  - name: powdered sugar
     amount: as needed
     preparation: for dusting
+    food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
   - Beat the eggs, sour cream, water and oil together in a large bowl until thoroughly mixed.
   - Add the cake mix and instant pudding mix.

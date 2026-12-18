@@ -9,19 +9,22 @@ imageCredit:
   source: https://www.rawpixel.com/image/3303697/free-photo-image-nut-almond-baking
   license: cc0-1.0
 ingredients:
-  - ingredient: almond-paste
+  - name: almond paste
     quantity: 1
     unit: pound
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 170160, description: "Nuts, almond paste" }
+  - name: sugar
     quantity: 2
     unit: cup
-  - ingredient: egg-white
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: egg white
     quantity: 4
-    unit: white
     preparation: slightly beaten
-  - ingredient: pine-nuts
+    food: { db: usda-fdc, id: 172183, description: "Egg, white, raw, fresh" }
+  - name: pine nuts
     quantity: 3
     unit: ounce
+    food: { db: usda-fdc, id: 170591, description: "Nuts, pine nuts, dried" }
 directions:
   - Cut the almond paste into small pieces and place in the small bowl of mixer.
   - Beat it for a minute or so until smooth and soft.

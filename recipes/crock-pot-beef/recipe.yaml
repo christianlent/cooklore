@@ -10,44 +10,52 @@ imageCredit:
   source: https://pixabay.com/photos/food-thanksgiving-meat-red-meat-7556198/
   license: pixabay
 ingredients:
-  - ingredient: beef-chuck-roast
-    quantityRange:
-      min: 3
-      max: 4
+  - name: beef chuck roast
+    quantityRange: { min: 3, max: 4 }
     unit: pound
+    food: { db: usda-fdc, id: 2646174, description: "Beef, chuck, roast, boneless, choice, raw" }
     or:
-      - ingredient: stew-meat
-  - ingredient: onion-soup-mix
+      - name: stew meat
+        food: { db: usda-fdc, id: 171206, description: "Beef, chuck for stew, separable lean and fat, all grades, raw" }
+  - name: onion soup mix
     quantity: 2
-    unit: packet
-  - ingredient: burgundy-wine
+    piece: packet
+    food: { db: usda-fdc, id: 171165, description: "Soup, onion, dry, mix" }
+  - name: Burgundy wine
     quantity: 2
     unit: cup
-  - ingredient: broth
+    food: { db: usda-fdc, id: 173190, description: "Alcoholic beverage, wine, table, red" }
+  - name: broth
     quantity: 2
     unit: cup
-  - ingredient: red-pepper-flakes
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
+  - name: crushed red pepper
     quantity: 2
-    unit: dried hot pepper
+    piece: dried hot pepper
     preparation: crushed, seeds discarded
+    food: { db: usda-fdc, id: 170932, description: "Spices, pepper, red or cayenne" }
     text: 2 dried hot peppers, crushed, seeds discarded
-  - ingredient: garlic
+  - name: garlic
     quantity: 4
-    unit: clove
-  - ingredient: onion
+    piece: clove
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: minced
-  - ingredient: virgin-olive-oil
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: virgin olive oil
     quantity: 2
     unit: tablespoon
-  - ingredient: cornstarch
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: cornstarch
     quantity: 2
     unit: tablespoon
-  - ingredient: water
+    food: { db: usda-fdc, id: 169698, description: Cornstarch }
+  - name: water
     quantity: 2
     unit: tablespoon
-  - ingredient: gravy-master
+    noNutrition: true
+  - name: Gravy Master
     quantity: 2
     unit: teaspoon
 directions:

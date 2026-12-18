@@ -2,7 +2,6 @@ id: 22bd86e2-2360-442f-b58a-8a2098942351
 title: Saltbread Christmas Ornaments
 categories:
   - Potpourri
-servings: 1
 image: saltbread-christmas-ornaments.jpg
 imageCredit:
   by: Forest Service Alaska Region, USDA
@@ -10,15 +9,18 @@ imageCredit:
   source: https://www.flickr.com/photos/58184989@N07/53744144681
   license: public-domain-us-government
 ingredients:
-  - ingredient: all-purpose-flour
+  - name: all-purpose flour
     quantity: 2
     unit: cup
-  - ingredient: salt
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: salt
     quantity: 0.75
     unit: cup
-  - ingredient: water
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: water
     quantity: 0.75
     unit: cup
+    noNutrition: true
 directions:
   - Process the flour and salt in the bowl of a food processor for about 15 seconds.
   - Then drizzle the water through the feed tube.

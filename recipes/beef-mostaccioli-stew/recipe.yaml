@@ -9,52 +9,65 @@ imageCredit:
   source: https://www.rawpixel.com/image/5908873/image-light-public-domain-green
   license: cc0-1.0
 ingredients:
-  - ingredient: stew-meat
+  - name: stew meat
     quantity: 1.5
     unit: pound
     preparation: cut into 1-inch pieces
-  - ingredient: whole-tomatoes
+    food: { db: usda-fdc, id: 171206, description: "Beef, chuck for stew, separable lean and fat, all grades, raw" }
+  - name: whole tomatoes
     quantity: 16
     unit: ounce
     quantityNote: 1 can
     preparation: cut up
-  - ingredient: onion
+    food: { db: usda-fdc, id: 170051, description: "Tomatoes, red, ripe, canned, packed in tomato juice" }
+  - name: onion
     quantity: 1
     unit: cup
     preparation: sliced
-  - ingredient: carrot
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: carrot
     quantity: 0.5
     unit: cup
     preparation: chopped
-  - ingredient: celery
+    food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
+  - name: celery
     quantity: 0.5
     unit: cup
     preparation: sliced
-  - ingredient: virgin-olive-oil
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: virgin olive oil
     quantity: 1
     unit: tablespoon
     preparation: only needed if it's a lean cut of meat
-  - ingredient: water
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: water
     quantity: 1.5
     unit: cup
-  - ingredient: salt
+    noNutrition: true
+  - name: salt
     quantity: 1.5
     unit: teaspoon
-  - ingredient: paprika
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: paprika
     quantity: 1
     unit: teaspoon
-  - ingredient: chili-powder
+    food: { db: usda-fdc, id: 171329, description: "Spices, paprika" }
+  - name: chili powder
     quantity: 1
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 171319, description: "Spices, chili powder" }
+  - name: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: mostaccioli
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: mostaccioli
     quantity: 1
     unit: cup
     preparation: uncooked
-  - ingredient: mozzarella-cheese
+    food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
+  - name: mozzarella cheese
     preparation: shredded
+    food: { db: usda-fdc, id: 170845, description: "Cheese, mozzarella, whole milk" }
 directions:
   - Place tomatoes, vegetables, oil and beef in the crock pot.
   - Combine water, salt, paprika, chili powder, and pepper.

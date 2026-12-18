@@ -2,7 +2,6 @@ id: 4dfe24d4-bf81-4eb7-b779-1f2201e71484
 title: Mexican Pizza
 categories:
   - Potpourri
-servings: 1
 image: mexican-pizza.jpg
 imageCredit:
   by: U.S. Department of Agriculture
@@ -10,21 +9,29 @@ imageCredit:
   source: https://www.flickr.com/photos/41284017@N08/51918012931
   license: public-domain-us-government
 ingredients:
-  - ingredient: jalapeno-pepper
-  - ingredient: tomatoes
-  - ingredient: lettuce
-  - ingredient: green-onion
-  - ingredient: refried-beans
+  - name: jalapeño pepper
+    food: { db: usda-fdc, id: 168576, description: "Peppers, jalapeno, raw" }
+  - name: tomatoes
+    food: { db: usda-fdc, id: 170051, description: "Tomatoes, red, ripe, canned, packed in tomato juice" }
+  - name: lettuce
+    food: { db: usda-fdc, id: 169248, description: "Lettuce, iceberg (includes crisphead types), raw" }
+  - name: green onion
+    food: { db: usda-fdc, id: 170005, description: "Onions, spring or scallions (includes tops and bulb), raw" }
+  - name: refried beans
     quantity: 16
     unit: ounce
     quantityNote: 1 can
     preparation: warmed
-  - ingredient: corn-tortilla
+    food: { db: usda-fdc, id: 172438, description: "Refried beans, canned, traditional style" }
+  - name: corn tortilla
     amount: as needed
     preparation: for frying
-  - ingredient: monterey-jack-cheese
+    food: { db: usda-fdc, id: 175036, description: "Tortillas, ready-to-bake or -fry, corn" }
+  - name: Monterey Jack cheese
+    food: { db: usda-fdc, id: 170844, description: "Cheese, monterey" }
     or:
-      - ingredient: cheddar-cheese
+      - name: cheddar cheese
+        food: { db: usda-fdc, id: 328637, description: "Cheese, cheddar" }
 directions:
   - Dice vegetables and mix together.
   - Deep fry tortillas and dry with paper towels.

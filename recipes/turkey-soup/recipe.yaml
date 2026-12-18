@@ -2,7 +2,6 @@ id: 0f090856-032f-41cf-8db2-1310e2473dd3
 title: Turkey Soup
 categories:
   - Soups
-servings: 1
 image: turkey-soup.jpg
 imageCredit:
   by: cogdogblog
@@ -10,32 +9,39 @@ imageCredit:
   source: https://www.flickr.com/photos/37996646802@N01/52594691402
   license: cc0-1.0
 ingredients:
-  - ingredient: turkey-carcass
+  - name: turkey carcass
     quantity: 1
-    unit: carcass
     preparation: with some meat left on
-  - ingredient: turkey-giblets
-  - ingredient: turkey
+    noNutrition: true
+  - name: turkey neck and giblets
+    food: { db: usda-fdc, id: 171086, description: "Turkey, whole, neck, meat only, raw" }
+  - name: turkey
     preparation: leftover pieces
-  - ingredient: carrot
+    food: { db: usda-fdc, id: 171481, description: "Turkey, whole, meat only, cooked, roasted" }
+  - name: carrot
     quantity: 1
     unit: pound
     preparation: sliced thin or grated
-  - ingredient: onion
+    food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
+  - name: onion
     quantity: 4
-    unit: large onion
+    size: large
     preparation: sliced thin
-  - ingredient: celery
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: celery
     quantity: 1
-    unit: head
+    piece: head
     preparation: leaves and stalks, sliced thin
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: parsley
     quantity: 1
-    unit: bunch
+    piece: bunch
     preparation: minced fine
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: salt
     amount: to taste
     preparation: (but put some salt in at the beginning of cooking)
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
 directions:
   - Place turkey carcass, neck, giblets and stock in a large pot.
 notes: It makes an extra good soup if you have stock as well.  Stock is what is left in the roasting pan, cooled, and fat removed after congealing.  It's also good to add any chicken stock you've saved from other cooking.

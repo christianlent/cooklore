@@ -2,7 +2,6 @@ id: 825940a1-cfbe-4e42-bde4-50bd6f3cdaeb
 title: Potato Cakes
 categories:
   - Vegetables
-servings: 1
 image: potato-cakes.jpg
 imageCredit:
   by: Azeret76
@@ -10,24 +9,32 @@ imageCredit:
   source: https://pixabay.com/photos/potatoes-potato-pancakes-patties-2905084/
   license: pixabay
 ingredients:
-  - ingredient: potato
+  - name: potato
     quantity: 3
-    unit: large potato
-  - ingredient: romano-cheese
+    size: large
+    food: { db: usda-fdc, id: 170026, description: "Potatoes, flesh and skin, raw" }
+  - name: Romano cheese
     amount: handful
     preparation: grated
-  - ingredient: egg
+    food: { db: usda-fdc, id: 171249, description: "Cheese, romano" }
+  - name: egg
     quantity: 6
-    unit: egg
-  - ingredient: cracker-meal
-  - ingredient: garlic
-  - ingredient: salt
-  - ingredient: pepper
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: cracker meal
+    food: { db: usda-fdc, id: 172746, description: "Crackers, saltines (includes oyster, soda, soup)" }
+  - name: garlic
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: salt
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: parsley
     preparation: fresh
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: olive oil
     amount: as needed
     preparation: for frying (about 1/2" deep)
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
 directions:
   - Cube potatoes and boil until tender.
   - Mash and add ingredients.

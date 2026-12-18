@@ -10,29 +10,37 @@ imageCredit:
   source: https://pixabay.com/photos/rice-risotto-vegetables-mushrooms-4457143/
   license: pixabay
 ingredients:
-  - ingredient: long-grain-rice
+  - name: long-grain white rice
     quantity: 0.5
     unit: cup
-  - ingredient: cream-of-mushroom-soup
+    food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
+  - name: cream of mushroom soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
-  - ingredient: water
+    food: { db: usda-fdc, id: 171155, description: "Soup, cream of mushroom, canned, condensed" }
+  - name: water
     quantity: 1
     unit: cup
-  - ingredient: mushrooms
+    noNutrition: true
+  - name: mushrooms
     quantity: 1
     unit: cup
     preparation: fresh sliced (or 2 small cans of sliced mushrooms)
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: parsley
     quantity: 1
     unit: tablespoon
-  - ingredient: garlic-powder
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: garlic powder
     amount: to taste
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171325, description: "Spices, garlic powder" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Preheat oven to 350°.
   - Spray casserole dish with cooking spray.

@@ -10,31 +10,38 @@ imageCredit:
   source: https://pixabay.com/photos/sandwich-food-movement-roll-snack-5193347/
   license: pixabay
 ingredients:
-  - ingredient: chicken-breast
+  - name: boneless chicken breast
     quantity: 2
-    unit: piece
     preparation: cut in bite-size pieces
+    food: { db: usda-fdc, id: 171077, description: "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw" }
     or:
-      - ingredient: chicken-thigh
-  - ingredient: garlic-powder
+      - name: boneless chicken thigh
+        food: { db: usda-fdc, id: 173627, description: "Chicken, broilers or fryers, dark meat, thigh, meat only, raw" }
+  - name: garlic powder
     quantity: 1
     unit: teaspoon
     preparation: (or 2 teaspoons chopped garlic)
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171325, description: "Spices, garlic powder" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: cayenne-pepper
-    preparation: optional
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: cayenne pepper
+    optional: true
+    food: { db: usda-fdc, id: 170932, description: "Spices, pepper, red or cayenne" }
     or:
-      - ingredient: red-pepper-flakes
-        preparation: optional
-  - ingredient: barbecue-sauce
+      - name: crushed red pepper
+        food: { db: usda-fdc, id: 170932, description: "Spices, pepper, red or cayenne" }
+  - name: barbecue sauce
     quantity: 0.5
     unit: cup
     preparation: your favorite
-  - ingredient: water
+    food: { db: usda-fdc, id: 174523, description: "Sauce, barbecue" }
+  - name: water
     amount: as needed
+    noNutrition: true
 directions:
   - Spray a pan generously with cooking spray, heat and add chicken pieces.
   - Sprinkle with garlic, salt and pepper.

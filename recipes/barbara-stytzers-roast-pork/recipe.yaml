@@ -11,47 +11,58 @@ imageCredit:
   source: https://pixabay.com/photos/pig-roast-crust-roast-pork-rind-685280/
   license: pixabay
 ingredients:
-  - ingredient: pork-loin
+  - name: pork loin
     quantity: 5
     unit: pound
     preparation: rib end, back bone removed
-  - ingredient: salt
+    food: { db: usda-fdc, id: 167818, description: "Pork, fresh, loin, whole, separable lean and fat, raw" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: caraway-seeds
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: caraway seeds
     quantity: 1
     unit: teaspoon
-  - ingredient: worcestershire-sauce
+    food: { db: usda-fdc, id: 170918, description: "Spices, caraway seed" }
+  - name: Worcestershire sauce
     quantity: 1
     unit: teaspoon
-  - ingredient: thyme
+    food: { db: usda-fdc, id: 171610, description: "Sauce, worcestershire" }
+  - name: thyme
     quantity: 0.5
     unit: teaspoon
-  - ingredient: garlic-powder
+    food: { db: usda-fdc, id: 170938, description: "Spices, thyme, dried" }
+  - name: garlic powder
     quantity: 0.5
     unit: teaspoon
-  - ingredient: oil
+    food: { db: usda-fdc, id: 171325, description: "Spices, garlic powder" }
+  - name: oil
     quantity: 1
     unit: teaspoon
-  - ingredient: celery
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: celery
     quantity: 2
-    unit: stalk
+    piece: stalk
     preparation: chopped
-  - ingredient: carrot
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: carrot
     quantity: 1
-    unit: carrot
     preparation: chopped
-  - ingredient: onion
+    food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: chopped
-  - ingredient: dry-white-wine
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: dry white wine
     quantity: 1
     unit: cup
-  - ingredient: brown-gravy
+    food: { db: usda-fdc, id: 174837, description: "Alcoholic beverage, wine, table, white" }
+  - name: brown gravy
     quantity: 1
     unit: cup
+    food: { db: usda-fdc, id: 171564, description: "Gravy, beef, canned, ready-to-serve" }
 directions:
   - Place pork roast in roasting pan.
   - Sprinkle on salt, pepper, caraway seeds, worcestershire sauce, thyme and garlic powder.

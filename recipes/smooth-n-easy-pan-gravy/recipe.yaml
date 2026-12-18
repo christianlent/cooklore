@@ -2,7 +2,6 @@ id: 7302bb02-a6b9-4899-a048-ec84afb03093
 title: Smooth 'n Easy Pan Gravy
 categories:
   - Sauces and Marinades
-servings: 1
 image: smooth-n-easy-pan-gravy.jpg
 imageCredit:
   by: pastel100
@@ -10,22 +9,28 @@ imageCredit:
   source: https://pixabay.com/photos/food-chicken-meal-meat-dinner-3370441/
   license: pixabay
 ingredients:
-  - ingredient: meat-drippings
+  - name: meat drippings
     quantity: 2
     unit: tablespoon
-  - ingredient: wondra-flour
+    food: { db: usda-fdc, id: 171401, description: Lard }
+  - name: Wondra flour
     quantity: 2
     unit: tablespoon
-  - ingredient: milk
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: milk
     quantity: 1
     unit: cup
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
     or:
-      - ingredient: water
+      - name: water
         preparation: cold
-  - ingredient: salt
+        noNutrition: true
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Remove meat to warm place.
   - Pour drippings from pan; skim off excess fat from drippings.

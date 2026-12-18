@@ -3,7 +3,6 @@ title: Christine's Meatballs
 author: Christine
 categories:
   - Meats
-servings: 1
 image: christines-meatballs.jpg
 imageCredit:
   by: MAKY_OREL
@@ -11,44 +10,51 @@ imageCredit:
   source: https://pixabay.com/photos/spaghetti-meat-balls-pasta-lunch-745468/
   license: pixabay
 ingredients:
-  - ingredient: ground-round
-    quantityRange:
-      min: 2.5
-      max: 3
+  - name: ground round
+    quantityRange: { min: 2.5, max: 3 }
     unit: pound
-  - ingredient: italian-bread-crumbs
+    food: { db: usda-fdc, id: 174036, description: "Beef, ground, 80% lean meat / 20% fat, raw" }
+  - name: Italian bread crumbs
     quantity: 2
     unit: cup
-  - ingredient: egg
+    food: { db: usda-fdc, id: 172806, description: "Bread, crumbs, dry, grated, seasoned" }
+  - name: egg
     quantity: 4
-    unit: egg
-  - ingredient: milk
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: milk
     quantity: 1
     unit: cup
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: parsley
     quantity: 1
     unit: cup
-  - ingredient: parmesan-cheese
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: Parmesan cheese
     quantity: 0.5
     unit: cup
     preparation: grated
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
+  - name: olive oil
     quantity: 1
     unit: tablespoon
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: garlic
     quantity: 2
-    unit: clove
+    piece: clove
     preparation: minced
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: minced very fine
-  - ingredient: basil
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: basil
     quantity: 1
     unit: teaspoon
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 171317, description: "Spices, basil, dried" }
+  - name: oregano
     quantity: 1
     unit: teaspoon
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
 directions:
   - Place all ingredients in a large bowl and mix thoroughly.
   - Let stand 1/2 hour.

@@ -2,7 +2,6 @@ id: 010f1260-707d-4a3c-b265-e1d8ef7525ab
 title: Cole Slaw
 categories:
   - Salads and Dressings
-servings: 1
 image: cole-slaw.jpg
 imageCredit:
   by: Wow_Pho
@@ -10,46 +9,53 @@ imageCredit:
   source: https://pixabay.com/photos/appetizer-background-bowl-cabbage-1223859/
   license: pixabay
 ingredients:
-  - ingredient: cabbage
+  - name: cabbage
     quantity: 1
-    unit: head
+    piece: head
     quantityNote: about 12 cups
     preparation: shredded
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169975, description: "Cabbage, raw" }
+  - name: onion
     quantity: 1
-    unit: large onion
+    size: large
     preparation: grated
-  - ingredient: green-bell-pepper
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: green bell pepper
     quantity: 1.5
     unit: cup
     preparation: chopped
-  - ingredient: carrot
-    quantityRange:
-      min: 2
-      max: 3
-    unit: large carrot
+    food: { db: usda-fdc, id: 170427, description: "Peppers, sweet, green, raw" }
+  - name: carrot
+    quantityRange: { min: 2, max: 3 }
+    size: large
     preparation: grated
-  - ingredient: tomato
+    food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
+  - name: tomato
     quantity: 1
-    unit: small tomato
-    preparation: diced (optional)
-  - ingredient: miracle-whip
-    quantityRange:
-      min: 1.5
-      max: 2
+    size: small
+    preparation: diced
+    optional: true
+    food: { db: usda-fdc, id: 170457, description: "Tomatoes, red, ripe, raw, year round average" }
+  - name: Miracle Whip
+    quantityRange: { min: 1.5, max: 2 }
     unit: cup
-  - ingredient: vinegar
+    food: { db: usda-fdc, id: 171004, description: "Salad dressing, KRAFT MIRACLE WHIP FREE Nonfat Dressing" }
+  - name: vinegar
     quantity: 2
     unit: tablespoon
-  - ingredient: lemon-juice
+    food: { db: usda-fdc, id: 172237, description: "Vinegar, distilled" }
+  - name: lemon juice
     quantity: 2
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
+  - name: salt
     quantity: 2
     unit: teaspoon
-  - ingredient: white-pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: white pepper
     quantity: 0.25
     unit: teaspoon
+    food: { db: usda-fdc, id: 170933, description: "Spices, pepper, white" }
 directions:
   - Make dressing by mixing the Miracle Whip, vinegar, lemon juice, salt and pepper.
   - Pour over vegetables and mix well.

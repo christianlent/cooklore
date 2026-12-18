@@ -10,36 +10,46 @@ imageCredit:
   source: https://pixabay.com/photos/cake-cheesecake-cinnamon-sticks-1869227/
   license: pixabay
 ingredients:
-  - ingredient: water
+  - name: water
     preparation: boiling
-  - ingredient: pineapple-chunks
+    noNutrition: true
+  - name: pineapple chunks
     quantity: 20
     unit: ounce
     quantityNote: 1 can
     preparation: canned
+    food: { db: usda-fdc, id: 169126, description: "Pineapple, canned, juice pack, solids and liquids" }
     or:
-      - ingredient: crushed-pineapple
-  - ingredient: gelatin
+      - name: crushed pineapple
+        food: { db: usda-fdc, id: 169126, description: "Pineapple, canned, juice pack, solids and liquids" }
+  - name: gelatin dessert mix
     quantity: 2
-    unit: package
-  - ingredient: instant-nonfat-dry-milk
+    piece: package
+    food: { db: usda-fdc, id: 168775, description: "Gelatin desserts, dry mix" }
+  - name: instant nonfat dry milk
     quantity: 1.5
     unit: cup
-  - ingredient: sugar-substitute
+    food: { db: usda-fdc, id: 171272, description: "Milk, dry, nonfat, instant, with added vitamin A and vitamin D" }
+  - name: sugar substitute
     quantity: 4
-    unit: packet
-  - ingredient: vanilla
+    piece: packet
+    food: { db: usda-fdc, id: 169072, description: "Sweeteners, tabletop, saccharin (sodium saccharin)" }
+  - name: vanilla
     quantity: 2
     unit: teaspoon
-  - ingredient: lemon-juice
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: lemon juice
     quantity: 0.5
     unit: teaspoon
-  - ingredient: butter-flavoring
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
+  - name: butter flavoring
     quantity: 0.5
     unit: teaspoon
-  - ingredient: cinnamon
+    noNutrition: true
+  - name: cinnamon
     amount: as needed
     preparation: for sprinkling
+    food: { db: usda-fdc, id: 171320, description: "Spices, cinnamon, ground" }
 directions:
   - Dissolve gelatin in boiling water. Stir 1-2 minutes.
   - Add milk, pineapple with its juice, and all other ingredients.

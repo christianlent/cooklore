@@ -9,31 +9,38 @@ imageCredit:
   source: https://www.rawpixel.com/image/5927730/photo-image-public-domain-food-chocolate
   license: cc0-1.0
 ingredients:
-  - ingredient: blueberries
+  - name: blueberries
     quantity: 1
     unit: pint
-  - ingredient: all-purpose-flour
+    food: { db: usda-fdc, id: 171711, description: "Blueberries, raw" }
+  - name: all-purpose flour
     quantity: 2
     unit: cup
     preparation: sifted
-  - ingredient: baking-powder
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: baking powder
     quantity: 2
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 172803, description: "Leavening agents, baking powder, double-acting, sodium aluminum sulfate" }
+  - name: salt
     quantity: 1
     unit: dash
-  - ingredient: butter
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: butter
     quantity: 0.5
     unit: cup
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: sugar
     quantity: 1
     unit: cup
-  - ingredient: egg
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: egg
     quantity: 3
-    unit: egg
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: vanilla
     quantity: 1
     unit: teaspoon
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
 directions:
   - Sift together the flour, baking powder, and salt.
   - Set aside.

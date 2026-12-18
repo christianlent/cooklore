@@ -10,38 +10,46 @@ imageCredit:
   source: https://pixabay.com/photos/chicken-soup-soup-food-dinner-3061166/
   license: pixabay
 ingredients:
-  - ingredient: chicken
+  - name: chicken
     quantity: 2.5
     unit: cup
     preparation: cooked, chopped
-  - ingredient: carrot
+    food: { db: usda-fdc, id: 171054, description: "Chicken, broilers or fryers, meat only, cooked, roasted" }
+  - name: carrot
     quantity: 2
-    unit: carrot
     preparation: cut thin on the bias
-  - ingredient: sherry
+    food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
+  - name: sherry
     quantity: 2
     unit: tablespoon
-  - ingredient: soy-sauce
+    food: { db: usda-fdc, id: 175112, description: "Alcoholic beverage, wine, dessert, dry" }
+  - name: soy sauce
     quantity: 2
     unit: tablespoon
-  - ingredient: ginger
+    food: { db: usda-fdc, id: 174277, description: Soy sauce made from soy and wheat (shoyu) }
+  - name: ginger
     quantity: 0.25
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 170926, description: "Spices, ginger, ground" }
+  - name: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: chicken-broth
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: chicken broth
     quantity: 6
     unit: cup
-  - ingredient: linguine
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
+  - name: linguine
     quantity: 2
     unit: ounce
     preparation: broken into pieces
-  - ingredient: pea-pods
+    food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
+  - name: pea pods
     quantity: 6
     unit: ounce
     quantityNote: 1 package
     preparation: frozen
+    food: { db: usda-fdc, id: 170012, description: "Peas, edible-podded, frozen, unprepared" }
 directions:
   - Combine first seven ingredients.
   - Cook on low 9 to 11 hours (or high 4 to 6 hours).

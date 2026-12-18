@@ -10,23 +10,27 @@ imageCredit:
   source: https://www.flickr.com/photos/7633518@N08/54225087395
   license: cc0-1.0
 ingredients:
-  - ingredient: graham-cracker-crust
+  - name: graham cracker crust
     quantity: 1
-    unit: crust
-  - ingredient: instant-pudding
+    food: { db: usda-fdc, id: 167520, description: "Pie Crust, Cookie-type, Graham Cracker, Ready Crust" }
+  - name: instant pudding mix
     quantity: 3
     unit: ounce
     quantityNote: 1 package
-  - ingredient: milk
+    food: { db: usda-fdc, id: 168784, description: "Puddings, vanilla, dry mix, instant" }
+  - name: milk
     quantity: 1.5
     unit: cup
     preparation: cold
-  - ingredient: whipped-topping
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: whipped topping
     quantity: 4
     unit: ounce
-  - ingredient: whipped-topping
+    food: { db: usda-fdc, id: 170868, description: "Dessert topping, semi solid, frozen" }
+  - name: whipped topping
     amount: as needed
     preparation: for serving
+    food: { db: usda-fdc, id: 170868, description: "Dessert topping, semi solid, frozen" }
 directions:
   - Mix pudding mix with milk.
   - Fold in whipped topping, and turn mixture into pie crust.

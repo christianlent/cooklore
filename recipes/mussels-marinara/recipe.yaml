@@ -2,7 +2,6 @@ id: 1b7c827a-ebc6-4890-85c6-633c32025634
 title: Mussels Marinara
 categories:
   - Appetizers and Snacks
-servings: 1
 image: mussels-marinara.jpg
 imageCredit:
   by: yosoo
@@ -10,27 +9,37 @@ imageCredit:
   source: https://pixabay.com/photos/spaghetti-seafood-dining-pasta-3955377/
   license: pixabay
 ingredients:
-  - ingredient: mussels
+  - name: mussels
     preparation: in shells
-  - ingredient: whole-tomatoes
+    food: { db: usda-fdc, id: 174216, description: "Mollusks, mussel, blue, raw" }
+  - name: whole tomatoes
     quantity: 1
-    unit: can
-  - ingredient: crushed-tomatoes
+    piece: can
+    food: { db: usda-fdc, id: 170051, description: "Tomatoes, red, ripe, canned, packed in tomato juice" }
+  - name: crushed tomatoes
     quantity: 1
-    unit: can
-  - ingredient: water
+    piece: can
+    food: { db: usda-fdc, id: 170501, description: "Tomatoes, crushed, canned" }
+  - name: water
     quantity: 1
-    unit: can
-  - ingredient: olive-oil
-  - ingredient: garlic
+    piece: can
+    noNutrition: true
+  - name: olive oil
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: garlic
     quantity: 4
-    unit: clove
+    piece: clove
     preparation: large
-  - ingredient: basil
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: basil
     preparation: fresh
-  - ingredient: linguine
-  - ingredient: salt
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 171317, description: "Spices, basil, dried" }
+  - name: linguine
+    food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
+  - name: salt
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - In a big pot, make the sauce, by first sauteing 4 large cloves garlic.
   - When delicately browned add 1 can whole tomatoes plus 1 can crushed tomatoes with 1 can of water.

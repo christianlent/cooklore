@@ -2,7 +2,6 @@ id: 41a16fda-6de7-452b-8823-f44dabb4ebd9
 title: Pecan and Red Onion Bread
 categories:
   - Yeast Breads
-servings: 1
 image: pecan-and-red-onion-bread.jpg
 imageCredit:
   by: congerdesign
@@ -10,36 +9,45 @@ imageCredit:
   source: https://pixabay.com/photos/bread-loaf-white-bread-baked-food-4642686/
   license: pixabay
 ingredients:
-  - ingredient: yeast
+  - name: yeast
     quantity: 2.5
     unit: teaspoon
     quantityNote: 1 package
-  - ingredient: bread-flour
+    food: { db: usda-fdc, id: 175043, description: "Leavening agents, yeast, baker's, active dry" }
+  - name: bread flour
     quantity: 3
     unit: cup
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 168896, description: "Wheat flour, white, bread, enriched" }
+  - name: sugar
     quantity: 1.5
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: salt
     quantity: 1.5
     unit: teaspoon
-  - ingredient: milk
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: milk
     quantity: 1
     unit: cup
     preparation: warm, plus 1 tablespoon
-  - ingredient: butter
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: butter
     quantity: 0.25
     unit: cup
-  - ingredient: red-onion
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: red onion
     quantity: 0.5
     unit: cup
     preparation: chopped
-  - ingredient: pecans
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: pecans
     quantity: 0.75
     unit: cup
     preparation: chopped
+    food: { db: usda-fdc, id: 170182, description: "Nuts, pecans" }
     or:
-      - ingredient: walnuts
+      - name: walnuts
+        food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
 directions:
   - Combine all ingredients in the order given.
   - Select "manual" option on bread machine.

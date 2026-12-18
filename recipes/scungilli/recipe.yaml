@@ -10,40 +10,50 @@ imageCredit:
   source: https://pixabay.com/photos/seashell-whelk-sea-snail-animal-1523022/
   license: pixabay
 ingredients:
-  - ingredient: scungilli
+  - name: scungilli
     quantity: 3
     unit: pound
     preparation: cooked and cleaned (or three 1 lb. 13 oz. cans, drained, juice saved)
-  - ingredient: oil
+    food: { db: usda-fdc, id: 171983, description: "Mollusks, whelk, unspecified, raw" }
+  - name: oil
     quantity: 0.5
     unit: cup
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: garlic
     quantity: 1
     unit: teaspoon
     preparation: minced (or 1/2 head garlic cloves, pressed)
-  - ingredient: tomato-paste
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: tomato paste
     quantity: 18
     unit: ounce
     quantityNote: 3 cans
-  - ingredient: tomato-puree
+    food: { db: usda-fdc, id: 170459, description: "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)" }
+  - name: tomato puree
     quantity: 28
     unit: ounce
     quantityNote: 1 can
-  - ingredient: burgundy-wine
+    food: { db: usda-fdc, id: 170546, description: "Tomato products, canned, puree, with salt added" }
+  - name: Burgundy wine
     quantity: 0.6666666666666666
     unit: cup
-  - ingredient: salt
+    food: { db: usda-fdc, id: 173190, description: "Alcoholic beverage, wine, table, red" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: black-pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: black pepper
     quantity: 1
     unit: teaspoon
-  - ingredient: cayenne-pepper
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: cayenne pepper
     quantity: 0.5
     unit: teaspoon
+    food: { db: usda-fdc, id: 170932, description: "Spices, pepper, red or cayenne" }
     or:
-      - ingredient: red-pepper-flakes
+      - name: crushed red pepper
         preparation: crushed
+        food: { db: usda-fdc, id: 170932, description: "Spices, pepper, red or cayenne" }
 directions:
   - Cut up scungilli into large slices. Wash in cold water.
   - In a pot, heat the oil and add garlic until lightly browned.

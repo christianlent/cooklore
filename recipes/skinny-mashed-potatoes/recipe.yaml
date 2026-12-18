@@ -10,18 +10,21 @@ imageCredit:
   source: https://pixabay.com/photos/mashed-potatoes-potatoes-meal-food-439984/
   license: pixabay
 ingredients:
-  - ingredient: potato
+  - name: potato
     quantity: 5
-    unit: large potato
+    size: large
     preparation: cut into 1" pieces (about 7 1/2 cups)
-  - ingredient: chicken-broth
+    food: { db: usda-fdc, id: 170026, description: "Potatoes, flesh and skin, raw" }
+  - name: chicken broth
     quantity: 28
     unit: ounce
     quantityNote: 2 cans
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
+  - name: pepper
     quantity: 1
     unit: dash
     preparation: generous
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - In medium saucepan place potatoes and broth.
   - Over high heat, heat to a boil.

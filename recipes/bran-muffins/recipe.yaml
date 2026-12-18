@@ -2,7 +2,6 @@ id: 2b0f674d-b44e-44ba-9a01-2abe2ffd8021
 title: Bran Muffins
 categories:
   - Quick Breads and Muffins
-servings: 1
 image: bran-muffins.jpg
 imageCredit:
   by: shannonlee
@@ -10,49 +9,62 @@ imageCredit:
   source: https://pixabay.com/photos/oatmeal-muffins-cakes-healthy-287760/
   license: pixabay
 ingredients:
-  - ingredient: egg-white
+  - name: egg white
     quantity: 2
-    unit: white
+    food: { db: usda-fdc, id: 172183, description: "Egg, white, raw, fresh" }
     or:
-      - ingredient: egg-substitute
-  - ingredient: oil
+      - name: egg substitute
+        food: { db: usda-fdc, id: 173462, description: "Egg substitute, liquid or frozen, fat free" }
+  - name: oil
     quantity: 0.25
     unit: cup
-  - ingredient: honey
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: honey
     quantity: 0.25
     unit: cup
-  - ingredient: molasses
+    food: { db: usda-fdc, id: 169640, description: Honey }
+  - name: molasses
     quantity: 0.25
     unit: cup
-  - ingredient: plain-yogurt
+    food: { db: usda-fdc, id: 168820, description: Molasses }
+  - name: plain yogurt
     quantity: 1.5
     unit: cup
-  - ingredient: baking-soda
+    food: { db: usda-fdc, id: 170886, description: "Yogurt, plain, low fat" }
+  - name: baking soda
     quantity: 2
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 175040, description: "Leavening agents, baking soda" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
     preparation: scant
-  - ingredient: cinnamon
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: cinnamon
     quantity: 1
     unit: teaspoon
-  - ingredient: nutmeg
+    food: { db: usda-fdc, id: 171320, description: "Spices, cinnamon, ground" }
+  - name: nutmeg
     quantity: 1
     unit: pinch
-  - ingredient: cloves
+    food: { db: usda-fdc, id: 171326, description: "Spices, nutmeg, ground" }
+  - name: cloves
     quantity: 1
     unit: pinch
-  - ingredient: bran
+    food: { db: usda-fdc, id: 171321, description: "Spices, cloves, ground" }
+  - name: bran
     quantity: 2
     unit: cup
     preparation: unprocessed
-  - ingredient: whole-wheat-flour
+    food: { db: usda-fdc, id: 168872, description: "Oat bran, raw" }
+  - name: whole wheat flour
     quantity: 1.5
     unit: cup
-  - ingredient: water
+    food: { db: usda-fdc, id: 790085, description: "Flour, whole wheat, unenriched" }
+  - name: water
     quantity: 0.25
     unit: cup
+    noNutrition: true
 directions:
   - Mix first 5 ingredients together in a bowl.
   - Combine the dry ingredients and add to the ingredients in the bowl.

@@ -10,23 +10,22 @@ imageCredit:
   source: https://pixabay.com/photos/meat-barbecue-roasted-aroma-beef-8192405/
   license: pixabay
 ingredients:
-  - ingredient: beef-roast
-    quantityRange:
-      min: 4
-      max: 5
+  - name: beef roast
+    quantityRange: { min: 4, max: 5 }
     unit: pound
     preparation: frozen
-  - ingredient: onion
+    food: { db: usda-fdc, id: 168675, description: 'Beef, rib, whole (ribs 6-12), separable lean and fat, trimmed to 1/8" fat, choice, raw' }
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: sliced thin
-  - ingredient: burgundy-wine
-    quantityRange:
-      min: 0.5
-      max: 1
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: Burgundy wine
+    quantityRange: { min: 0.5, max: 1 }
     unit: cup
-  - ingredient: salt
+    food: { db: usda-fdc, id: 173190, description: "Alcoholic beverage, wine, table, red" }
+  - name: salt
     preparation: generously
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
 directions:
   - Pour wine over roast.
   - Salt generously, and add sliced onion on top.

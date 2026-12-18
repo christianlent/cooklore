@@ -10,32 +10,39 @@ imageCredit:
   source: https://pixabay.com/photos/meat-pie-pastry-crust-savory-beef-10366168/
   license: pixabay
 ingredients:
-  - ingredient: ground-chuck
+  - name: ground chuck
     quantity: 1
     unit: pound
-  - ingredient: onion
+    food: { db: usda-fdc, id: 174036, description: "Beef, ground, 80% lean meat / 20% fat, raw" }
+  - name: onion
     quantity: 1.5
     unit: cup
     preparation: chopped
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: cheddar-cheese
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: cheddar cheese
     quantity: 1
     unit: cup
     preparation: shredded (about 4 ounces)
-  - ingredient: milk
+    food: { db: usda-fdc, id: 328637, description: "Cheese, cheddar" }
+  - name: milk
     quantity: 1.5
     unit: cup
-  - ingredient: bisquick
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: Bisquick
     quantity: 0.75
     unit: cup
-  - ingredient: egg
+    food: { db: usda-fdc, id: 174902, description: "Biscuits, plain or buttermilk, dry mix" }
+  - name: egg
     quantity: 3
-    unit: egg
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
 directions:
   - Heat oven to 400°. Lightly grease pie plate, 10 x 1 1/2 inches.
   - Cook and stir ground beef and onion until beef is brown; drain.

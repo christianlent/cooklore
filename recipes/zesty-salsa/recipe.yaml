@@ -2,7 +2,6 @@ id: e0146f53-f306-46ef-b05c-66d5bf1158f0
 title: Zesty Salsa
 categories:
   - Sauces and Marinades
-servings: 1
 image: zesty-salsa.jpg
 imageCredit:
   by: TesaPhotography
@@ -10,42 +9,49 @@ imageCredit:
   source: https://pixabay.com/photos/salsa-nachos-mexican-appetizer-hot-840249/
   license: pixabay
 ingredients:
-  - ingredient: tomato
+  - name: tomato
     quantity: 10
     unit: cup
     preparation: peeled, cored, chopped (about 6 pounds)
-  - ingredient: green-bell-pepper
+    food: { db: usda-fdc, id: 170457, description: "Tomatoes, red, ripe, raw, year round average" }
+  - name: green bell pepper
     quantity: 7
     unit: cup
     preparation: seeded, chopped (about 2 1/2 pounds)
-  - ingredient: onion
+    food: { db: usda-fdc, id: 170427, description: "Peppers, sweet, green, raw" }
+  - name: onion
     quantity: 5
     unit: cup
     preparation: chopped (about 1 1/2 pounds)
-  - ingredient: hot-pepper
-    quantityRange:
-      min: 0.5
-      max: 0.75
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: hot pepper
+    quantityRange: { min: 0.5, max: 0.75 }
     unit: cup
     preparation: seeded, chopped (about 1/3 pound)
-  - ingredient: cider-vinegar
+    food: { db: usda-fdc, id: 170106, description: "Peppers, hot chili, red, raw" }
+  - name: cider vinegar
     quantity: 1.25
     unit: cup
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 173469, description: "Vinegar, cider" }
+  - name: garlic
     quantity: 3
-    unit: clove
+    piece: clove
     preparation: minced
-  - ingredient: cilantro
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: cilantro
     quantity: 2
     unit: tablespoon
     preparation: minced
-  - ingredient: salt
+    food: { db: usda-fdc, id: 169997, description: "Coriander (cilantro) leaves, raw" }
+  - name: salt
     quantity: 3
     unit: teaspoon
-  - ingredient: pepper-sauce
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: hot pepper sauce
     quantity: 1
     unit: teaspoon
-    preparation: (optional)
+    optional: true
+    food: { db: usda-fdc, id: 171605, description: "Sauce, chili, peppers, hot, immature green, canned" }
 directions:
   - Combine all ingredients in a large sauce pot.
   - Bring mixture to a boil. Reduce heat and simmer 10 minutes.

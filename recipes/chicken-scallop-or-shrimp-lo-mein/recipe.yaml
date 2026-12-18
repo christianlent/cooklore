@@ -10,56 +10,71 @@ imageCredit:
   source: https://pixabay.com/photos/beef-shrimp-lo-mein-chinese-food-4985993/
   license: pixabay
 ingredients:
-  - ingredient: spaghetti
+  - name: spaghetti
     quantity: 0.25
     unit: pound
     preparation: cooked, drained
-  - ingredient: chicken-breast
+    food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
+  - name: boneless chicken breast
     quantity: 1
     unit: pound
     preparation: cut in bite-size pieces
+    food: { db: usda-fdc, id: 171077, description: "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw" }
     or:
-      - ingredient: scallops
-      - ingredient: shrimp
-  - ingredient: mushrooms
+      - name: scallops
+        food: { db: usda-fdc, id: 174220, description: "Mollusks, scallop, mixed species, raw" }
+      - name: shrimp
+        food: { db: usda-fdc, id: 175179, description: "Crustaceans, shrimp, raw" }
+  - name: mushrooms
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
-  - ingredient: pea-pods
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: pea pods
     quantity: 6
     unit: ounce
     quantityNote: 1 package
     preparation: frozen, defrosted
-  - ingredient: cooking-oil
+    food: { db: usda-fdc, id: 170012, description: "Peas, edible-podded, frozen, unprepared" }
+  - name: cooking oil
     quantity: 2
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: garlic
     quantity: 0.5
     unit: teaspoon
     preparation: minced
-  - ingredient: bamboo-shoots
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: bamboo shoots
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
-  - ingredient: mung-bean-sprouts
+    food: { db: usda-fdc, id: 169212, description: "Bamboo shoots, canned, drained solids" }
+  - name: bean sprouts
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
-  - ingredient: wine
+    food: { db: usda-fdc, id: 169957, description: "Mung beans, mature seeds, sprouted, raw" }
+  - name: wine
     quantity: 1
     unit: tablespoon
-  - ingredient: soy-sauce
+    food: { db: usda-fdc, id: 173185, description: "Alcoholic beverage, wine, table, all" }
+  - name: soy sauce
     quantity: 2
     unit: tablespoon
-  - ingredient: cornstarch
+    food: { db: usda-fdc, id: 174277, description: Soy sauce made from soy and wheat (shoyu) }
+  - name: cornstarch
     quantity: 1
     unit: tablespoon
+    food: { db: usda-fdc, id: 169698, description: Cornstarch }
 directions:
   - Marinate chicken or seafood for 10 minutes or more.
   - Pam a large pan or pot. Heat oil (1 tbs.) Add seafood or chicken, garlic and pea pods.

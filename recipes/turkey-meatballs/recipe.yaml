@@ -10,34 +10,42 @@ imageCredit:
   source: https://pixabay.com/photos/meatballs-boulettes-meat-cake-food-1351068/
   license: pixabay
 ingredients:
-  - ingredient: ground-turkey
+  - name: ground turkey
     quantity: 1
     unit: pound
-  - ingredient: onion
+    food: { db: usda-fdc, id: 171505, description: "Turkey, Ground, raw" }
+  - name: onion
     quantity: 1
-    unit: small onion
+    size: small
     preparation: chopped fine
-  - ingredient: bread-crumbs
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: bread crumbs
     quantity: 0.25
     unit: cup
-  - ingredient: water
+    food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
+  - name: water
     quantity: 1.5
     unit: tablespoon
     preparation: cold
-  - ingredient: egg
+    noNutrition: true
+  - name: egg
     quantity: 1
-    unit: egg
     preparation: slightly beaten
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: cooking-oil
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: cooking oil
     quantity: 2
     unit: tablespoon
-  - ingredient: brown-gravy-mix
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: brown gravy mix
     quantity: 1
-    unit: packet
+    piece: packet
+    food: { db: usda-fdc, id: 171565, description: "Gravy, brown, dry" }
 directions:
   - In bowl combine all ingredients except cooking oil; mix thoroughly.
   - Shape mixture into 1 1/2 to 2" meatballs.

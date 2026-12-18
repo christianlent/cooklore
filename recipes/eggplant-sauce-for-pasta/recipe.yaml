@@ -2,67 +2,78 @@ id: 4b4cf9cc-856f-42e9-9de4-f38f7cd49832
 title: Eggplant Sauce for Pasta
 categories:
   - Pasta, Sauces, Rice, and Grains
-servings: 1
 image: eggplant-sauce-for-pasta.jpg
 imageCredit:
   by: rawpixel
   source: https://www.rawpixel.com/image/5927759/photo-image-public-domain-plant-food
   license: cc0-1.0
 ingredients:
-  - ingredient: eggplant
+  - name: eggplant
     quantity: 1
-    unit: large eggplant
+    size: large
     preparation: cut into 1" cubes
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169228, description: "Eggplant, raw" }
+  - name: onion
     quantity: 2
-    unit: onion
     preparation: sliced
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
     quantity: 2
-    unit: clove
+    piece: clove
     preparation: minced
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: olive oil
     quantity: 1
     unit: tablespoon
-  - ingredient: dry-white-wine
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: dry white wine
     quantity: 0.3333333333333333
     unit: cup
-  - ingredient: whole-tomatoes
+    food: { db: usda-fdc, id: 174837, description: "Alcoholic beverage, wine, table, white" }
+  - name: whole tomatoes
     quantity: 28
     unit: ounce
     quantityNote: 1 can
     preparation: canned
-  - ingredient: tomato-sauce
+    food: { db: usda-fdc, id: 170051, description: "Tomatoes, red, ripe, canned, packed in tomato juice" }
+  - name: tomato sauce
     quantity: 15
     unit: ounce
     quantityNote: 1 can
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 170054, description: "Tomato products, canned, sauce" }
+  - name: mushrooms
     quantity: 0.5
     unit: cup
     preparation: fresh sliced
-  - ingredient: parmesan-cheese
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: Parmesan cheese
     quantity: 0.25
     unit: cup
-  - ingredient: basil
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
+  - name: basil
     quantity: 2
     unit: teaspoon
     preparation: fresh or dried
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 171317, description: "Spices, basil, dried" }
+  - name: parsley
     quantity: 2
     unit: teaspoon
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: oregano
     quantity: 2
     unit: teaspoon
-  - ingredient: sugar
-    quantityRange:
-      min: 1
-      max: 2
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: sugar
+    quantityRange: { min: 1, max: 2 }
     unit: teaspoon
-    preparation: optional
-  - ingredient: salt
+    optional: true
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Using a non-stick pan combine eggplant, onion, and garlic in olive oil and wine.
   - Cook until eggplant is tender - about 1o minutes.

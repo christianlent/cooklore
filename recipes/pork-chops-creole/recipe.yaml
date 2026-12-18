@@ -10,32 +10,38 @@ imageCredit:
   source: https://pixabay.com/photos/the-pork-chop-spinach-tomato-salad-1605695/
   license: pixabay
 ingredients:
-  - ingredient: pork-chop
+  - name: pork chop
     quantity: 6
-    unit: chop
-  - ingredient: oil
+    food: { db: usda-fdc, id: 168242, description: "Pork, fresh, loin, center rib (chops or roasts), bone-in, separable lean and fat, raw" }
+  - name: oil
     quantity: 2
     unit: tablespoon
-  - ingredient: onion
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: sliced
-  - ingredient: stewed-tomatoes
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: stewed tomatoes
     quantity: 28
     unit: ounce
     quantityNote: 1 can
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170052, description: "Tomatoes, red, ripe, canned, stewed" }
+  - name: salt
     quantity: 2
     unit: teaspoon
-  - ingredient: worcestershire-sauce
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: Worcestershire sauce
     quantity: 1
     unit: teaspoon
-  - ingredient: long-grain-rice
+    food: { db: usda-fdc, id: 171610, description: "Sauce, worcestershire" }
+  - name: long-grain white rice
     quantity: 0.75
     unit: cup
     preparation: uncooked
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
+  - name: parsley
     preparation: chopped
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
 directions:
   - Brown chops in oil in skillet.
   - Remove from pan.

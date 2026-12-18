@@ -10,31 +10,38 @@ imageCredit:
   source: https://www.flickr.com/photos/41284017@N08/51667302362
   license: public-domain-us-government
 ingredients:
-  - ingredient: olive-oil
+  - name: olive oil
     quantity: 3
     unit: tablespoon
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: garlic
     quantity: 3
-    unit: clove
+    piece: clove
     preparation: minced
-  - ingredient: cannellini-beans
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: cannellini beans
     quantity: 19
     unit: ounce
     quantityNote: 1 can
     preparation: drained and rinsed
-  - ingredient: escarole
+    food: { db: usda-fdc, id: 175204, description: "Beans, white, mature seeds, canned" }
+  - name: escarole
     quantity: 1
-    unit: head
+    piece: head
     preparation: (small) cut into bite-size pieces
-  - ingredient: black-pepper
+    food: { db: usda-fdc, id: 168412, description: "Endive, raw" }
+  - name: black pepper
     amount: to taste
     preparation: freshly ground
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: oregano
     quantity: 0.5
     unit: teaspoon
-  - ingredient: basil
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: basil
     quantity: 0.5
     unit: teaspoon
+    food: { db: usda-fdc, id: 171317, description: "Spices, basil, dried" }
 directions:
   - Steam escarole for about 15 minutes, or until tender.
   - Set aside, reserving water.

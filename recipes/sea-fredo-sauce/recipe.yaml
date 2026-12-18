@@ -10,53 +10,66 @@ imageCredit:
   source: https://pixabay.com/photos/fettuccine-shrimp-908178/
   license: pixabay
 ingredients:
-  - ingredient: olive-oil
+  - name: olive oil
     quantity: 0.25
     unit: cup
-  - ingredient: margarine
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: margarine
     quantity: 2
     unit: tablespoon
-  - ingredient: cream-cheese
+    food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: cream cheese
     quantity: 3
     unit: ounce
     preparation: light, softened
-  - ingredient: milk
+    food: { db: usda-fdc, id: 173418, description: "Cheese, cream" }
+  - name: milk
     quantity: 1
     unit: cup
-  - ingredient: parmesan-cheese
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: Parmesan cheese
     quantity: 0.5
     unit: cup
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
+  - name: garlic
     quantity: 4
-    unit: clove
+    piece: clove
     preparation: minced
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: onion
     quantity: 2
     unit: teaspoon
     preparation: dried minced
-  - ingredient: basil
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: basil
     quantity: 1
     unit: tablespoon
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 171317, description: "Spices, basil, dried" }
+  - name: oregano
     quantity: 1
     unit: tablespoon
-  - ingredient: old-bay-seasoning
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: Old Bay seasoning
     quantity: 2
     unit: teaspoon
-  - ingredient: white-pepper
+  - name: white pepper
     quantity: 0.5
     unit: teaspoon
-  - ingredient: cornstarch
+    food: { db: usda-fdc, id: 170933, description: "Spices, pepper, white" }
+  - name: cornstarch
     quantity: 1.5
     unit: teaspoon
-  - ingredient: water
+    food: { db: usda-fdc, id: 169698, description: Cornstarch }
+  - name: water
     quantity: 1
     unit: tablespoon
-  - ingredient: imitation-crab
+    noNutrition: true
+  - name: imitation crab
     quantity: 8
     unit: ounce
     quantityNote: 1 package
     preparation: shredded
+    food: { db: usda-fdc, id: 174203, description: "Crustaceans, crab, alaska king, imitation, made from surimi" }
 directions:
   - In a large saucepan, saute garlic and onion in olive oil and margarine.
   - When garlic and onion are slightly brown, melt the cream cheese into the saucepan.

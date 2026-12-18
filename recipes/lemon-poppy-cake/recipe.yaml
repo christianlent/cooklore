@@ -9,33 +9,40 @@ imageCredit:
   source: https://www.rawpixel.com/image/5927932/photo-image-public-domain-food-lemon
   license: cc0-1.0
 ingredients:
-  - ingredient: white-cake-mix
+  - name: white cake mix
     quantity: 1
-    unit: package
-  - ingredient: lemon-instant-pudding
+    piece: package
+    food: { db: usda-fdc, id: 172708, description: "Cake, pudding-type, white, enriched, dry mix" }
+  - name: instant lemon pudding mix
     quantity: 1
-    unit: package
+    piece: package
     quantityNote: 4-serving size
-  - ingredient: egg
+    food: { db: usda-fdc, id: 169654, description: "Puddings, lemon, dry mix, instant" }
+  - name: egg
     quantity: 4
-    unit: egg
-  - ingredient: oil
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: oil
     quantity: 0.75
     unit: cup
-  - ingredient: water
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: water
     quantity: 1
     unit: cup
-  - ingredient: poppy-seeds
+    noNutrition: true
+  - name: poppy seeds
     quantity: 0.25
     unit: cup
+    food: { db: usda-fdc, id: 171330, description: "Spices, poppy seed" }
   - section: For the glaze
-  - ingredient: lemon-juice
+  - name: lemon juice
     quantity: 0.5
     unit: cup
     preparation: fresh or bottled
-  - ingredient: powdered-sugar
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
+  - name: powdered sugar
     quantity: 2
     unit: cup
+    food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
   - Combine all the cake ingredients and beat 5 minutes.
   - Pour into greased and floured bundt pan.

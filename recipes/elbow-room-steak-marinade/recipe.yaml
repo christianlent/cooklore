@@ -2,7 +2,6 @@ id: 7a47ff0f-3553-4e39-86b8-9a599dadcdef
 title: Elbow Room Steak Marinade
 categories:
   - Sauces and Marinades
-servings: 1
 image: elbow-room-steak-marinade.jpg
 imageCredit:
   by: ReinhardThrainer
@@ -10,29 +9,32 @@ imageCredit:
   source: https://pixabay.com/photos/steak-tomahawk-steak-grilled-food-4342500/
   license: pixabay
 ingredients:
-  - ingredient: soy-sauce
+  - name: soy sauce
     quantity: 1
     unit: cup
-  - ingredient: onion
+    food: { db: usda-fdc, id: 174277, description: Soy sauce made from soy and wheat (shoyu) }
+  - name: onion
     quantity: 2
-    unit: large onion
-  - ingredient: garlic
-    quantityRange:
-      min: 2
-      max: 4
-    unit: clove
-  - ingredient: seasoned-salt
+    size: large
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
+    quantityRange: { min: 2, max: 4 }
+    piece: clove
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: seasoned salt
     quantity: 1
     unit: teaspoon
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
     or:
-      - ingredient: beau-monde-seasoning
-      - ingredient: msg
-  - ingredient: gravy-master
+      - name: Beau Monde seasoning
+      - name: MSG
+  - name: Gravy Master
     quantity: 2
     unit: tablespoon
-  - ingredient: wine
+  - name: wine
     quantity: 0.3333333333333333
     unit: cup
+    food: { db: usda-fdc, id: 173185, description: "Alcoholic beverage, wine, table, all" }
 directions:
   - Combine all ingredients in blender until smooth.
   - Use about 1 cup for each steak, 1/4 cup for each chop, or for cubed beef for kabobs.

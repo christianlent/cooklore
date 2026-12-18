@@ -2,7 +2,6 @@ id: 0aa88f82-c315-4b75-a662-985e931a0d80
 title: Caramel Spice Apple Butter
 categories:
   - Potpourri
-servings: 1
 image: caramel-spice-apple-butter.jpg
 imageCredit:
   by: congerdesign
@@ -10,30 +9,38 @@ imageCredit:
   source: https://pixabay.com/photos/jam-apple-jam-apples-windfall-4521020/
   license: pixabay
 ingredients:
-  - ingredient: rome-apple
+  - name: Rome apple
     quantity: 4
     unit: pound
-  - ingredient: granny-smith-apple
+    food: { db: usda-fdc, id: 171688, description: "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)" }
+  - name: Granny Smith apple
     quantity: 4.5
     unit: pound
-  - ingredient: water
+    food: { db: usda-fdc, id: 168203, description: "Apples, raw, granny smith, with skin (Includes foods for USDA's Food Distribution Program)" }
+  - name: water
     quantity: 1
     unit: cup
-  - ingredient: sugar
+    noNutrition: true
+  - name: sugar
     quantity: 4
     unit: cup
-  - ingredient: cinnamon
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: cinnamon
     quantity: 1
     unit: teaspoon
-  - ingredient: cloves
+    food: { db: usda-fdc, id: 171320, description: "Spices, cinnamon, ground" }
+  - name: cloves
     quantity: 0.5
     unit: teaspoon
-  - ingredient: ginger
+    food: { db: usda-fdc, id: 171321, description: "Spices, cloves, ground" }
+  - name: ginger
     quantity: 0.25
     unit: teaspoon
-  - ingredient: lemon-juice
+    food: { db: usda-fdc, id: 170926, description: "Spices, ginger, ground" }
+  - name: lemon juice
     quantity: 2
     unit: tablespoon
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
 directions:
   - Wash apples and cut into pieces;combine with water in a large, covered sauce pot. Cook until soft, about 30 minutes.
   - Press through a food mill; measure 12 cups of apple pulp; and return to sauce pot.

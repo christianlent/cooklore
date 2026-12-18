@@ -9,20 +9,23 @@ imageCredit:
   source: https://www.rawpixel.com/image/5904594/photo-image-public-domain-sunlight-summer
   license: cc0-1.0
 ingredients:
-  - ingredient: onion
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: minced
-  - ingredient: butter
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: butter
     quantity: 2
     unit: tablespoon
-  - ingredient: long-grain-rice
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: long-grain white rice
     quantity: 1
     unit: cup
-  - ingredient: chicken-broth
+    food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
+  - name: chicken broth
     quantity: 2
     unit: cup
     preparation: hot
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
 directions:
   - Saute onion in butter until transparent.
   - Combine onion, rice and hot broth.

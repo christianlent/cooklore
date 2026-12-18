@@ -10,41 +10,50 @@ imageCredit:
   source: https://pixabay.com/photos/cake-pie-tart-nuts-pecan-dessert-5646287/
   license: pixabay
 ingredients:
-  - ingredient: sweet-baking-chocolate
+  - name: sweet baking chocolate
     quantity: 4
     unit: ounce
     preparation: (German's)
+    food: { db: usda-fdc, id: 167977, description: "Candies, sweet chocolate" }
     or:
-      - ingredient: semisweet-baking-chocolate
-  - ingredient: margarine
+      - name: semisweet baking chocolate
+        food: { db: usda-fdc, id: 167976, description: "Candies, semisweet chocolate" }
+  - name: margarine
     quantity: 2
     unit: tablespoon
+    food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
     or:
-      - ingredient: butter
-  - ingredient: sugar
+      - name: butter
+        food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: sugar
     quantity: 0.3333333333333333
     unit: cup
-  - ingredient: light-corn-syrup
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: light corn syrup
     quantity: 1
     unit: cup
+    food: { db: usda-fdc, id: 168837, description: "Syrups, corn, light" }
     or:
-      - ingredient: dark-corn-syrup
-  - ingredient: egg
+      - name: dark corn syrup
+        food: { db: usda-fdc, id: 168836, description: "Syrups, corn, dark" }
+  - name: egg
     quantity: 3
-    unit: egg
     preparation: slightly beaten
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: vanilla
     quantity: 1
     unit: teaspoon
-  - ingredient: pecans
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: pecans
     quantity: 1.25
     unit: cup
     preparation: halves
-  - ingredient: pie-crust
+    food: { db: usda-fdc, id: 170182, description: "Nuts, pecans" }
+  - name: pie crust
     quantity: 1
-    unit: crust
     quantityNote: 9-inch
     preparation: unbaked
+    food: { db: usda-fdc, id: 167932, description: "Pie crust, refrigerated, regular, unbaked" }
 directions:
   - Preheat oven to 350°.
   - Break baking chocolate into small pieces.

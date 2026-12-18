@@ -10,34 +10,43 @@ imageCredit:
   source: https://pixabay.com/photos/rice-rice-dish-paprika-onion-food-3156084/
   license: pixabay
 ingredients:
-  - ingredient: converted-rice
+  - name: converted rice
     quantity: 2
     unit: cup
-  - ingredient: water
+    food: { db: usda-fdc, id: 169707, description: "Rice, white, long-grain, parboiled, enriched, dry" }
+  - name: water
     quantity: 2
     unit: cup
-  - ingredient: parsley
+    noNutrition: true
+  - name: parsley
     quantity: 1
     unit: tablespoon
     preparation: dried or fresh, minced
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: salt
     quantity: 2
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.125
     unit: teaspoon
-  - ingredient: garlic-powder
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: garlic powder
     quantity: 0.5
     unit: teaspoon
-  - ingredient: vegetable-oil
+    food: { db: usda-fdc, id: 171325, description: "Spices, garlic powder" }
+  - name: vegetable oil
     quantity: 0.3333333333333333
     unit: cup
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
     or:
-      - ingredient: olive-oil
-  - ingredient: crushed-tomatoes
+      - name: olive oil
+        food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: crushed tomatoes
     quantity: 28
     unit: ounce
     quantityNote: 1 can
+    food: { db: usda-fdc, id: 170501, description: "Tomatoes, crushed, canned" }
 directions:
   - Place the rice, water, parsley and salt and pepper in oblong (13x9x2) ovenproof pan or casserole.
   - Heat to boiling on top of stove and continue simmering until water is almost all absorbed.

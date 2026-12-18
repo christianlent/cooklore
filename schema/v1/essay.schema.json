@@ -1,0 +1,26 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "https://cooklore.net/schema/v1/essay.schema.json",
+	"title": "Essay",
+	"description": "essays/<slug>.yaml: the letter from the editor, or another essay. See README.md.",
+	"type": "object",
+	"additionalProperties": false,
+	"required": ["heading", "body"],
+	"properties": {
+		"heading": { "$ref": "#/$defs/text" },
+		"body": {
+			"description": "Plain text, paragraphs separated by blank lines. Closing lines of a few words (a signature) are its sign-off.",
+			"$ref": "#/$defs/text"
+		},
+		"pullQuote": {
+			"description": "A sentence from the body to set apart, quoted exactly.",
+			"$ref": "#/$defs/text"
+		}
+	},
+	"$defs": {
+		"text": {
+			"type": "string",
+			"pattern": "\\S"
+		}
+	}
+}

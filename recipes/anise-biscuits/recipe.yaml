@@ -10,31 +10,39 @@ imageCredit:
   source: https://pixabay.com/photos/biscotti-pastries-sweet-biscuits-66510/
   license: pixabay
 ingredients:
-  - ingredient: egg
+  - name: egg
     quantity: 6
-    unit: egg
-  - ingredient: canola-oil
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: canola oil
     quantity: 1
     unit: cup
+    food: { db: usda-fdc, id: 748278, description: "Oil, canola" }
     or:
-      - ingredient: vegetable-oil
-  - ingredient: sugar
+      - name: vegetable oil
+        food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: sugar
     quantity: 1
     unit: cup
-  - ingredient: anise-oil
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: anise oil
     quantity: 1
-    unit: bottle
+    piece: bottle
     quantityNote: small
-  - ingredient: baking-powder
+    noNutrition: true
+  - name: baking powder
     quantity: 4.5
     unit: teaspoon
-  - ingredient: flour
+    food: { db: usda-fdc, id: 172803, description: "Leavening agents, baking powder, double-acting, sodium aluminum sulfate" }
+  - name: flour
     quantity: 3.5
     unit: cup
-  - ingredient: almonds
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: almonds
     quantity: 1
     unit: cup
-    preparation: sliced, if desired
+    preparation: sliced
+    optional: true
+    food: { db: usda-fdc, id: 170567, description: "Nuts, almonds" }
 directions:
   - Beat eggs. Add sugar and beat some more.
   - Add anise and oil and mix well.

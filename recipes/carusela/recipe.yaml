@@ -2,32 +2,38 @@ id: de05738a-e7dc-494d-84a8-57633e5b790b
 title: Carusela
 categories:
   - Appetizers and Snacks
-servings: 1
 image: carusela.jpg
 imageCredit:
   by: rawpixel
   source: https://www.rawpixel.com/image/5967139/grilled-cheese-sandwich
   license: cc0-1.0
 ingredients:
-  - ingredient: french-bread
+  - name: French bread
     quantity: 1
-    unit: loaf
+    piece: loaf
+    food: { db: usda-fdc, id: 172675, description: "Bread, french or vienna (includes sourdough)" }
     or:
-      - ingredient: italian-bread
-  - ingredient: egg
+      - name: Italian bread
+        food: { db: usda-fdc, id: 174913, description: "Bread, Italian" }
+  - name: egg
     quantity: 4
-    unit: egg
     preparation: per loaf of bread
-  - ingredient: milk
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: milk
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: mozzarella-cheese
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: mozzarella cheese
     preparation: cut in small slices
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 170845, description: "Cheese, mozzarella, whole milk" }
+  - name: olive oil
     amount: as needed
     preparation: for frying
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
 directions:
   - Cut bread into thin slices.
   - Scramble eggs and milk and salt and pepper.

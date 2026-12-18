@@ -2,30 +2,34 @@ id: 3243d01b-819f-4fd5-9007-45f26d9cecaf
 title: Buckeyes
 categories:
   - Desserts
-servings: 1
 image: buckeyes.jpg
 imageCredit:
   by: rawpixel
   source: https://www.rawpixel.com/image/5927735/photo-image-public-domain-plant-black-background
   license: cc0-1.0
 ingredients:
-  - ingredient: butter
+  - name: butter
     quantity: 0.5
     unit: pound
     preparation: softened
-  - ingredient: peanut-butter
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: peanut butter
     quantity: 1
     unit: pound
-  - ingredient: powdered-sugar
+    food: { db: usda-fdc, id: 172470, description: "Peanut butter, smooth style, without salt" }
+  - name: powdered sugar
     quantity: 1.5
     unit: pound
-  - ingredient: semisweet-chocolate-chips
+    food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
+  - name: semisweet chocolate chips
     quantity: 12
     unit: ounce
     quantityNote: 1 package
-  - ingredient: unsweetened-chocolate
+    food: { db: usda-fdc, id: 167976, description: "Candies, semisweet chocolate" }
+  - name: unsweetened chocolate
     quantity: 2
     unit: ounce
+    food: { db: usda-fdc, id: 167568, description: "Baking chocolate, unsweetened, squares" }
 directions:
   - Mix together butter, peanut butter and sugar (use hands to do it well).
   - Form into small balls and freeze.

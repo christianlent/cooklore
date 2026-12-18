@@ -11,24 +11,26 @@ imageCredit:
   source: https://pixabay.com/photos/noodles-spaghetti-pasta-knotted-4851996/
   license: pixabay
 ingredients:
-  - ingredient: egg
+  - name: egg
     quantity: 12
-    unit: egg
-  - ingredient: oil
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: oil
     quantity: 0.25
     unit: cup
-  - ingredient: milk
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: milk
     quantity: 1
     unit: cup
-  - ingredient: flour
-    quantityRange:
-      min: 3
-      max: 4
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: flour
+    quantityRange: { min: 3, max: 4 }
     unit: pound
     preparation: as much as it absorbs (about 3 pounds plus 1 more while kneading)
-  - ingredient: salt
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: salt
     quantity: 3
     unit: tablespoon
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
 directions:
   - Beat eggs, oil, milk and salt together in mixmaster until foamy.
   - Add flour until dough is no longer sticky.

@@ -9,39 +9,48 @@ imageCredit:
   source: https://www.rawpixel.com/image/6039149/photo-image-public-domain-coffee-food
   license: cc0-1.0
 ingredients:
-  - ingredient: egg
+  - name: egg
     quantity: 2
-    unit: egg
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: salt
     quantity: 0.125
     unit: teaspoon
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: sugar
     quantity: 0.75
     unit: cup
-  - ingredient: flour
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: flour
     quantity: 0.5
     unit: cup
-  - ingredient: butter
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: butter
     quantity: 1
     unit: tablespoon
     preparation: melted
-  - ingredient: coconut
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: coconut
     quantity: 2
     unit: cup
     preparation: flaked
-  - ingredient: semisweet-chocolate-chips
+    food: { db: usda-fdc, id: 168586, description: "Nuts, coconut meat, dried (desiccated), sweetened, shredded" }
+  - name: semisweet chocolate chips
     quantity: 6
     unit: ounce
     quantityNote: 1 package
-  - ingredient: lemon-rind
+    food: { db: usda-fdc, id: 167976, description: "Candies, semisweet chocolate" }
+  - name: lemon rind
     quantity: 1
     unit: teaspoon
     preparation: grated
+    food: { db: usda-fdc, id: 167749, description: "Lemon peel, raw" }
     or:
-      - ingredient: orange-rind
-  - ingredient: vanilla
+      - name: orange rind
+        food: { db: usda-fdc, id: 169103, description: "Orange peel, raw" }
+  - name: vanilla
     quantity: 1
     unit: teaspoon
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
 directions:
   - Beat eggs and salt until foamy.
   - Gradually add sugar; continue beating until thick and ivory colored, 5 to 7 minutes.

@@ -10,35 +10,42 @@ imageCredit:
   source: https://pixabay.com/photos/cake-pastry-tomatoes-greens-food-50934/
   license: pixabay
 ingredients:
-  - ingredient: zucchini
+  - name: zucchini
     quantity: 3
     unit: cup
     preparation: cut up
-  - ingredient: parmesan-cheese
+    food: { db: usda-fdc, id: 169291, description: "Squash, summer, zucchini, includes skin, raw" }
+  - name: Parmesan cheese
     quantity: 0.5
     unit: cup
     preparation: grated
-  - ingredient: onion
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
+  - name: onion
     quantity: 0.5
     unit: cup
     preparation: finely chopped
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: oregano
     quantity: 0.25
     unit: teaspoon
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: garlic
     quantity: 1
-    unit: clove
+    piece: clove
     preparation: minced
-  - ingredient: oil
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: oil
     quantity: 0.5
     unit: cup
-  - ingredient: egg
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: egg
     quantity: 4
-    unit: egg
     preparation: lightly beaten
-  - ingredient: bisquick
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: Bisquick
     quantity: 1
     unit: cup
+    food: { db: usda-fdc, id: 174902, description: "Biscuits, plain or buttermilk, dry mix" }
 directions:
   - Put all in a casserole dish sprayed with Pam.
   - Bake in a 350° oven for 1 hour.

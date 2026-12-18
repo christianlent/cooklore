@@ -10,44 +10,54 @@ imageCredit:
   source: https://pixabay.com/photos/scallops-seafood-shellfish-food-7404270/
   license: pixabay
 ingredients:
-  - ingredient: scallops
+  - name: scallops
     quantity: 1
     unit: pound
-  - ingredient: onion
+    food: { db: usda-fdc, id: 174220, description: "Mollusks, scallop, mixed species, raw" }
+  - name: onion
     quantity: 0.5
-    unit: onion
     preparation: sliced
-  - ingredient: butter
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: butter
     quantity: 2
     unit: tablespoon
-  - ingredient: cream-of-mushroom-soup
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: cream of mushroom soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
-  - ingredient: white-wine
+    food: { db: usda-fdc, id: 171155, description: "Soup, cream of mushroom, canned, condensed" }
+  - name: white wine
     quantity: 0.25
     unit: cup
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 174837, description: "Alcoholic beverage, wine, table, white" }
+  - name: parsley
     quantity: 1
     unit: tablespoon
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: mushrooms
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
     preparation: drained
-  - ingredient: wondra-flour
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: Wondra flour
     amount: as needed
     preparation: to thicken, if needed
-  - ingredient: bread-crumbs
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: bread crumbs
     quantity: 0.25
     unit: cup
     preparation: buttered
-  - ingredient: parmesan-cheese
+    food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
+  - name: Parmesan cheese
     quantity: 2
     unit: tablespoon
     preparation: grated
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
     or:
-      - ingredient: swiss-cheese
+      - name: Swiss cheese
+        food: { db: usda-fdc, id: 171251, description: "Cheese, swiss" }
 directions:
   - Cook onion and scallops in butter until tender.
   - Stir in soup, wine, parsley and mushrooms.

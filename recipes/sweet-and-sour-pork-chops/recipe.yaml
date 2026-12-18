@@ -10,38 +10,47 @@ imageCredit:
   source: https://pixabay.com/photos/sweet-and-sour-pork-%E5%92%95%E5%99%9C%E8%82%89-chinese-1264563/
   license: pixabay
 ingredients:
-  - ingredient: pork-chop
+  - name: pork chop
     quantity: 1
     unit: pound
     quantityNote: 4 chops
-  - ingredient: beef-broth
+    food: { db: usda-fdc, id: 168242, description: "Pork, fresh, loin, center rib (chops or roasts), bone-in, separable lean and fat, raw" }
+  - name: beef broth
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
     preparation: condensed
-  - ingredient: pineapple-chunks
+    food: { db: usda-fdc, id: 171538, description: "Soup, beef broth or bouillon canned, ready-to-serve" }
+  - name: pineapple chunks
     quantity: 0.5
     unit: cup
     preparation: drained
-  - ingredient: green-bell-pepper
+    food: { db: usda-fdc, id: 169126, description: "Pineapple, canned, juice pack, solids and liquids" }
+  - name: green bell pepper
     quantity: 0.25
     unit: cup
     preparation: chopped
-  - ingredient: ketchup
+    food: { db: usda-fdc, id: 170427, description: "Peppers, sweet, green, raw" }
+  - name: ketchup
     quantity: 0.25
     unit: cup
-  - ingredient: wine-vinegar
+    food: { db: usda-fdc, id: 168556, description: Catsup }
+  - name: wine vinegar
     quantity: 2
     unit: tablespoon
-  - ingredient: brown-sugar
+    food: { db: usda-fdc, id: 172240, description: "Vinegar, red wine" }
+  - name: brown sugar
     quantity: 1
     unit: tablespoon
-  - ingredient: soy-sauce
+    food: { db: usda-fdc, id: 168833, description: "Sugars, brown" }
+  - name: soy sauce
     quantity: 1
     unit: tablespoon
-  - ingredient: dry-mustard
+    food: { db: usda-fdc, id: 174277, description: Soy sauce made from soy and wheat (shoyu) }
+  - name: dry mustard
     quantity: 0.5
     unit: teaspoon
+    food: { db: usda-fdc, id: 170929, description: "Spices, mustard seed, ground" }
 directions:
   - Brown chops on both sides; pour off drippings.
   - Combine remaining ingredients.

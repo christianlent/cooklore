@@ -2,7 +2,6 @@ id: ba687322-4316-4201-836d-db6d0c9891eb
 title: Liver Pate
 categories:
   - Appetizers and Snacks
-servings: 1
 image: liver-pate.jpg
 imageCredit:
   by: phuonghoangthuy
@@ -10,38 +9,42 @@ imageCredit:
   source: https://pixabay.com/photos/bread-pate-english-bread-4965911/
   license: pixabay
 ingredients:
-  - ingredient: chicken-liver
-    quantityRange:
-      min: 12
-      max: 15
-    unit: liver
-  - ingredient: margarine
+  - name: chicken liver
+    quantityRange: { min: 12, max: 15 }
+    food: { db: usda-fdc, id: 171060, description: "Chicken, liver, all classes, raw" }
+  - name: margarine
     quantity: 3
     unit: tablespoon
+    food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
     or:
-      - ingredient: chicken-fat
-  - ingredient: chicken-broth
+      - name: chicken fat
+        food: { db: usda-fdc, id: 173564, description: "Fat, chicken" }
+  - name: chicken broth
     quantity: 0.125
     unit: cup
     preparation: concentrated
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
     or:
-      - ingredient: beef-bouillon
-  - ingredient: worcestershire-sauce
+      - name: beef bouillon
+        food: { db: usda-fdc, id: 171560, description: "Soup, beef broth or bouillon, powder, dry" }
+  - name: Worcestershire sauce
     quantity: 1
     unit: tablespoon
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 171610, description: "Sauce, worcestershire" }
+  - name: parsley
     quantity: 1
     unit: tablespoon
-  - ingredient: onion
-    quantityRange:
-      min: 2
-      max: 3
-    unit: onion
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: onion
+    quantityRange: { min: 2, max: 3 }
     preparation: sliced
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Melt margarine or chicken fat in pan.
   - Add sliced onion and cook until transparent.

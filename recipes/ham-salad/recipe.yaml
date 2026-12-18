@@ -2,7 +2,6 @@ id: a3231ba8-1581-451c-b930-f43133431160
 title: Ham Salad
 categories:
   - Salads and Dressings
-servings: 1
 image: ham-salad.jpg
 imageCredit:
   by: phamkhanhquynhtrang
@@ -10,16 +9,19 @@ imageCredit:
   source: https://pixabay.com/photos/russian-salad-olivier-salad-6754243/
   license: pixabay
 ingredients:
-  - ingredient: ham
+  - name: ham
     quantity: 0.5
     unit: pound
     preparation: extra lean, sliced and cut in 2" thick slices
-  - ingredient: dill-pickle
+    food: { db: usda-fdc, id: 168284, description: "Pork, cured, ham, whole, separable lean only, roasted" }
+  - name: dill pickle
     quantity: 0.5
-    unit: large pickle
-  - ingredient: mayonnaise
+    size: large
+    food: { db: usda-fdc, id: 324653, description: "Pickles, cucumber, dill or kosher dill" }
+  - name: mayonnaise
     quantity: 2
     unit: tablespoon
+    food: { db: usda-fdc, id: 171009, description: "Salad dressing, mayonnaise, regular" }
 directions:
   - Cut up ham in large cubes.
   - Place in processor.

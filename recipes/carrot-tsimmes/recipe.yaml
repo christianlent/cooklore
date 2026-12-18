@@ -9,21 +9,23 @@ imageCredit:
   source: https://www.rawpixel.com/image/6074432/simply-roasted-carrots
   license: cc0-1.0
 ingredients:
-  - ingredient: carrot
+  - name: carrot
     quantity: 2
     unit: pound
-  - ingredient: yams
-    quantityRange:
-      min: 2
-      max: 3
+    food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
+  - name: canned yams
+    quantityRange: { min: 2, max: 3 }
     unit: pound
     preparation: drained
-  - ingredient: honey
+    food: { db: usda-fdc, id: 170083, description: "Sweet potato, canned, syrup pack, solids and liquids" }
+  - name: honey
     quantity: 0.25
     unit: cup
     preparation: or to taste
-  - ingredient: raisins
+    food: { db: usda-fdc, id: 169640, description: Honey }
+  - name: raisins
     preparation: for a little lemon juice and butter
+    food: { db: usda-fdc, id: 168165, description: "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)" }
 directions:
   - Clean, cut and boil carrots in salted water until tender.
   - Drain.

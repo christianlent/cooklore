@@ -10,27 +10,33 @@ imageCredit:
   source: https://pixabay.com/photos/muffin-cupcakes-homemade-pastry-1390368/
   license: pixabay
 ingredients:
-  - ingredient: flour
+  - name: flour
     quantity: 2
     unit: cup
-  - ingredient: salt
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: baking-powder
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: baking powder
     quantity: 4
     unit: teaspoon
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 172803, description: "Leavening agents, baking powder, double-acting, sodium aluminum sulfate" }
+  - name: sugar
     quantity: 2
     unit: tablespoon
-  - ingredient: shortening
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: shortening
     quantity: 3
     unit: tablespoon
-  - ingredient: milk
+    food: { db: usda-fdc, id: 173584, description: "Shortening, vegetable, household, composite" }
+  - name: milk
     quantity: 1
     unit: cup
-  - ingredient: egg
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: egg
     quantity: 1
-    unit: egg
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
 directions:
   - Sift dry ingredients.
   - Mix milk, beaten egg and shortening.

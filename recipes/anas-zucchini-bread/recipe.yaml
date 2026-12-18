@@ -11,40 +11,50 @@ imageCredit:
   source: https://pixabay.com/photos/bowl-spoon-food-cloth-wood-bread-2582782/
   license: pixabay
 ingredients:
-  - ingredient: egg
+  - name: egg
     quantity: 2
-    unit: egg
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
     or:
-      - ingredient: egg-substitute
-  - ingredient: sugar
+      - name: egg substitute
+        food: { db: usda-fdc, id: 173462, description: "Egg substitute, liquid or frozen, fat free" }
+  - name: sugar
     quantity: 0.75
     unit: cup
-  - ingredient: vegetable-oil
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: vegetable oil
     quantity: 0.3333333333333333
     unit: cup
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: vanilla
     quantity: 1
     unit: teaspoon
-  - ingredient: zucchini
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: zucchini
     quantity: 1
     unit: cup
     preparation: grated coarsely
-  - ingredient: flour
+    food: { db: usda-fdc, id: 169291, description: "Squash, summer, zucchini, includes skin, raw" }
+  - name: flour
     quantity: 1.75
     unit: cup
-  - ingredient: baking-powder
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: baking powder
     quantity: 0.5
     unit: teaspoon
-  - ingredient: baking-soda
+    food: { db: usda-fdc, id: 172803, description: "Leavening agents, baking powder, double-acting, sodium aluminum sulfate" }
+  - name: baking soda
     quantity: 0.5
     unit: teaspoon
-  - ingredient: cinnamon
+    food: { db: usda-fdc, id: 175040, description: "Leavening agents, baking soda" }
+  - name: cinnamon
     quantity: 0.5
     unit: teaspoon
-  - ingredient: nuts
+    food: { db: usda-fdc, id: 171320, description: "Spices, cinnamon, ground" }
+  - name: nuts
     quantity: 0.5
     unit: cup
     preparation: chopped
+    food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
 directions:
   - Grease a 9x5x3 inch loaf pan.
   - Preheat oven to 350°. Beat eggs until foamy.

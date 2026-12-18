@@ -3,7 +3,6 @@ title: Aunt Vera's Pizza Dough
 author: Aunt Vera
 categories:
   - Yeast Breads
-servings: 1
 image: aunt-veras-pizza-dough.jpg
 imageCredit:
   by: ClickerHappy
@@ -11,28 +10,32 @@ imageCredit:
   source: https://pixabay.com/photos/new-year-background-dough-cook-943245/
   license: pixabay
 ingredients:
-  - ingredient: water
+  - name: water
     quantity: 0.75
     unit: cup
     preparation: warm
-  - ingredient: sugar
+    noNutrition: true
+  - name: sugar
     quantity: 0.5
     unit: teaspoon
-  - ingredient: yeast
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: yeast
     quantity: 1
-    unit: packet
-  - ingredient: oil
+    piece: packet
+    food: { db: usda-fdc, id: 175043, description: "Leavening agents, yeast, baker's, active dry" }
+  - name: oil
     quantity: 3
     unit: tablespoon
     preparation: (5 tablespoons for a crispier crust)
-  - ingredient: salt
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: flour
-    quantityRange:
-      min: 2
-      max: 2.5
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: flour
+    quantityRange: { min: 2, max: 2.5 }
     unit: cup
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
 directions:
   - Grease bowl.
   - Set aside.

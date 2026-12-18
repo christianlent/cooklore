@@ -2,7 +2,6 @@ id: 813af8ef-98a3-4f82-9b36-3a26122c212a
 title: Coconut Macaroons
 categories:
   - Desserts
-servings: 1
 image: coconut-macaroons.jpg
 imageCredit:
   by: Einladung_zum_Essen
@@ -10,22 +9,26 @@ imageCredit:
   source: https://pixabay.com/photos/advent-cookies-coconut-chocolate-1871511/
   license: pixabay
 ingredients:
-  - ingredient: egg-white
+  - name: egg white
     quantity: 1
-    unit: white
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 172183, description: "Egg, white, raw, fresh" }
+  - name: vanilla
     quantity: 0.25
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: salt
     quantity: 1
     unit: dash
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: sugar
     quantity: 0.3333333333333333
     unit: cup
-  - ingredient: coconut
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: coconut
     quantity: 0.5
     unit: cup
     preparation: shredded
+    food: { db: usda-fdc, id: 168586, description: "Nuts, coconut meat, dried (desiccated), sweetened, shredded" }
 directions:
   - Beat egg white with vanilla and salt until soft peaks form.
   - Gradually add sugar.

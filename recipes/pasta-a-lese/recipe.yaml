@@ -2,7 +2,6 @@ id: 77b40252-ef37-4cbe-8f10-54b6bdd60c42
 title: Pasta a Lese
 categories:
   - Pasta, Sauces, Rice, and Grains
-servings: 1
 image: pasta-a-lese.jpg
 imageCredit:
   by: U.S. Department of Agriculture
@@ -10,15 +9,21 @@ imageCredit:
   source: https://www.flickr.com/photos/41284017@N08/51798577697
   license: public-domain-us-government
 ingredients:
-  - ingredient: anchovy
+  - name: anchovy fillet
     preparation: canned, flat, in olive oil
-  - ingredient: olive-oil
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 174183, description: "Fish, anchovy, european, canned in oil, drained solids" }
+  - name: olive oil
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: garlic
     preparation: fresh
-  - ingredient: linguine
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: linguine
     preparation: fini
-  - ingredient: broccoli
-    preparation: florets, cooked, with their cooking water (optional)
+    food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
+  - name: broccoli
+    preparation: florets, cooked, with their cooking water
+    optional: true
+    food: { db: usda-fdc, id: 170379, description: "Broccoli, raw" }
 directions:
   - Saute anchovies and olive oil with garlic.
   - Pour over al dente pasta that hasn't been completely strained (leave some water).

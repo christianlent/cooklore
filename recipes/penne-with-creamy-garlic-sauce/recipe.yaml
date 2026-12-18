@@ -10,44 +10,58 @@ imageCredit:
   source: https://pixabay.com/photos/pasta-penne-meat-pastry-delicious-2805232/
   license: pixabay
 ingredients:
-  - ingredient: penne
+  - name: penne
     quantity: 1
     unit: pound
+    food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
     or:
-      - ingredient: ziti
-  - ingredient: butter
+      - name: ziti
+        food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
+  - name: butter
     quantity: 2
     unit: tablespoon
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
-  - ingredient: garlic
+      - name: margarine
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: garlic
     quantity: 2
-    unit: clove
+    piece: clove
     preparation: minced
-  - ingredient: all-purpose-flour
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: all-purpose flour
     quantity: 2
     unit: tablespoon
-  - ingredient: chicken-broth
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: chicken broth
     quantity: 0.75
     unit: cup
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
     or:
-      - ingredient: beef-broth
-  - ingredient: milk
+      - name: beef broth
+        food: { db: usda-fdc, id: 171538, description: "Soup, beef broth or bouillon canned, ready-to-serve" }
+  - name: milk
     quantity: 0.75
     unit: cup
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
     or:
-      - ingredient: light-cream
-  - ingredient: parsley
+      - name: light cream
+        food: { db: usda-fdc, id: 170857, description: "Cream, fluid, light (coffee cream or table cream)" }
+  - name: parsley
     quantity: 2
     unit: teaspoon
     preparation: dried
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: parmesan-cheese
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: Parmesan cheese
     quantity: 0.3333333333333333
     unit: cup
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
 directions:
   - Cook pasta according to package directions.
   - Drain.

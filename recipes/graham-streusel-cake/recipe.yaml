@@ -11,41 +11,52 @@ imageCredit:
   license: pixabay
 ingredients:
   - section: For the crumb mixture
-  - ingredient: graham-cracker-crumbs
+  - name: graham cracker crumbs
     quantity: 2
     unit: cup
     quantityNote: 28 squares
-  - ingredient: walnuts
+    food: { db: usda-fdc, id: 174957, description: "Cookies, graham crackers, plain or honey (includes cinnamon)" }
+  - name: walnuts
     quantity: 0.75
     unit: cup
     preparation: chopped
+    food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
     or:
-      - ingredient: pecans
-      - ingredient: almonds
-  - ingredient: brown-sugar
+      - name: pecans
+        food: { db: usda-fdc, id: 170182, description: "Nuts, pecans" }
+      - name: almonds
+        food: { db: usda-fdc, id: 170567, description: "Nuts, almonds" }
+  - name: brown sugar
     quantity: 0.75
     unit: cup
-  - ingredient: cinnamon
+    food: { db: usda-fdc, id: 168833, description: "Sugars, brown" }
+  - name: cinnamon
     quantity: 1.25
     unit: teaspoon
-  - ingredient: butter
+    food: { db: usda-fdc, id: 171320, description: "Spices, cinnamon, ground" }
+  - name: butter
     quantity: 0.75
     unit: cup
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
+      - name: margarine
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
   - section: For the cake
-  - ingredient: lemon-cake-mix
+  - name: lemon cake mix
     quantity: 1
-    unit: package
-  - ingredient: water
+    piece: package
+    food: { db: usda-fdc, id: 172705, description: "Cake, white, dry mix, special dietary (includes lemon-flavored)" }
+  - name: water
     quantity: 1
     unit: cup
-  - ingredient: egg
+    noNutrition: true
+  - name: egg
     quantity: 3
-    unit: egg
-  - ingredient: oil
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: oil
     quantity: 0.3333333333333333
     unit: cup
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
 directions:
   - Follow directions for mixing cake.
   - Pour 2/3 batter into a generously greased 13x9x2" pan.

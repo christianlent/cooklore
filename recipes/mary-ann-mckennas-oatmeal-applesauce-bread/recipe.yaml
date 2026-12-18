@@ -10,40 +10,51 @@ imageCredit:
   source: https://pixabay.com/photos/banana-bread-sweet-baking-delicious-4021875/
   license: pixabay
 ingredients:
-  - ingredient: yeast
+  - name: yeast
     quantity: 1
     unit: tablespoon
-  - ingredient: bread-flour
+    food: { db: usda-fdc, id: 175043, description: "Leavening agents, yeast, baker's, active dry" }
+  - name: bread flour
     quantity: 3
     unit: cup
-  - ingredient: quick-cooking-rolled-oats
+    food: { db: usda-fdc, id: 168896, description: "Wheat flour, white, bread, enriched" }
+  - name: quick-cooking rolled oats
     quantity: 0.3333333333333333
     unit: cup
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 173904, description: "Cereals, oats, regular and quick, not fortified, dry" }
+  - name: sugar
     quantity: 1.5
     unit: tablespoon
-  - ingredient: instant-nonfat-dry-milk
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: instant nonfat dry milk
     quantity: 2
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171272, description: "Milk, dry, nonfat, instant, with added vitamin A and vitamin D" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: apple-pie-spice
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: apple pie spice
     quantity: 2
     unit: teaspoon
-  - ingredient: apple-cider
+    food: { db: usda-fdc, id: 171320, description: "Spices, cinnamon, ground" }
+  - name: apple cider
     quantity: 1
     unit: cup
     preparation: minus 2 tablespoons
+    food: { db: usda-fdc, id: 167771, description: "Apple juice, canned or bottled, unsweetened, with added ascorbic acid" }
     or:
-      - ingredient: apple-juice
-  - ingredient: butter
+      - name: apple juice
+        food: { db: usda-fdc, id: 167771, description: "Apple juice, canned or bottled, unsweetened, with added ascorbic acid" }
+  - name: butter
     quantity: 2
     unit: tablespoon
-  - ingredient: apple
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: apple
     quantity: 1
     unit: cup
     preparation: peeled, chopped
+    food: { db: usda-fdc, id: 171688, description: "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)" }
 directions:
   - Have all ingredients at room temperature.
   - Place all the ingredients in the machine, program for White Bread, and press start.

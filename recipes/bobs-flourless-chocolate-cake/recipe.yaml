@@ -11,30 +11,36 @@ imageCredit:
   source: https://pixabay.com/photos/cake-chocolate-chocolate-cake-1850011/
   license: pixabay
 ingredients:
-  - ingredient: coffee
+  - name: coffee
     quantity: 0.5
     unit: cup
     preparation: strong
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 171890, description: "Beverages, coffee, brewed, prepared with tap water" }
+  - name: sugar
     quantity: 1
     unit: cup
-  - ingredient: unsalted-butter
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: unsalted butter
     quantity: 1
     unit: cup
     preparation: high quality (you'll taste the difference)
-  - ingredient: sweet-baking-chocolate
+    food: { db: usda-fdc, id: 173430, description: "Butter, without salt" }
+  - name: sweet baking chocolate
     quantity: 8
     unit: ounce
     preparation: the best you can get (the richer the better)
-  - ingredient: hazelnuts
+    food: { db: usda-fdc, id: 167977, description: "Candies, sweet chocolate" }
+  - name: hazelnuts
     quantity: 2
     unit: ounce
+    optional: true
+    food: { db: usda-fdc, id: 170581, description: "Nuts, hazelnuts or filberts" }
     or:
-      - ingredient: walnuts
-        preparation: optional
-  - ingredient: egg
+      - name: walnuts
+        food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
+  - name: egg
     quantity: 4
-    unit: egg
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
 directions:
   - Mix together the coffee, sugar, butter and chocolate in a heavy pan over medium heat.
   - Also mix in the nuts if you are using them.

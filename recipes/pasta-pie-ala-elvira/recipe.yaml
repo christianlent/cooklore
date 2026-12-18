@@ -10,31 +10,37 @@ imageCredit:
   source: https://pixabay.com/photos/macaroni-and-cheese-food-cheese-10497825/
   license: pixabay
 ingredients:
-  - ingredient: angel-hair-pasta
+  - name: angel hair pasta
     quantity: 0.5
     unit: pound
     preparation: cooked, drained
-  - ingredient: egg
+    food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
+  - name: egg
     quantity: 4
-    unit: egg
-  - ingredient: ham
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: ham
     quantity: 0.25
     unit: pound
     preparation: chopped or cut in small pieces
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 168284, description: "Pork, cured, ham, whole, separable lean only, roasted" }
+  - name: parsley
     amount: to taste
     preparation: chopped (a piacere o quanto basta)
-  - ingredient: mozzarella-cheese
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: mozzarella cheese
     quantity: 0.5
     unit: cup
     preparation: chopped or cut into small pieces
-  - ingredient: cheddar-cheese
+    food: { db: usda-fdc, id: 170845, description: "Cheese, mozzarella, whole milk" }
+  - name: cheddar cheese
     quantity: 0.5
     unit: cup
     preparation: chopped or cut into small pieces
-  - ingredient: parmesan-cheese
+    food: { db: usda-fdc, id: 328637, description: "Cheese, cheddar" }
+  - name: Parmesan cheese
     amount: to taste
     preparation: grated (a piacere)
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
 directions:
   - Place cooked pasta in large bowl.
   - Add eggs that have been beaten until foamy.

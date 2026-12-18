@@ -10,38 +10,45 @@ imageCredit:
   source: https://pixabay.com/photos/salmon-cakes-pancake-meal-omelette-2851120/
   license: pixabay
 ingredients:
-  - ingredient: crab
+  - name: crab meat
     quantity: 6
     unit: ounce
     quantityNote: 1 can
     preparation: drained
-  - ingredient: swiss-cheese
+    food: { db: usda-fdc, id: 171966, description: "Crustaceans, crab, blue, canned" }
+  - name: Swiss cheese
     quantity: 1
     unit: cup
     preparation: shredded
-  - ingredient: egg
+    food: { db: usda-fdc, id: 171251, description: "Cheese, swiss" }
+  - name: egg
     quantity: 4
-    unit: large egg
-  - ingredient: evaporated-lowfat-milk
+    size: large
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: evaporated lowfat milk
     quantity: 1
     unit: cup
-  - ingredient: onion
+    food: { db: usda-fdc, id: 172194, description: "Milk, canned, evaporated, with added vitamin A" }
+  - name: onion
     quantity: 1
-    unit: onion
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: mushrooms
     quantity: 4
     unit: ounce
     quantityNote: 1 can
     preparation: sliced, sauteed
-  - ingredient: pie-crust
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: pie crust
     quantity: 1
-    unit: crust
     quantityNote: 9-inch
-  - ingredient: salt
+    food: { db: usda-fdc, id: 167932, description: "Pie crust, refrigerated, regular, unbaked" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Sprinkle cheese in pie shell sprayed with Pam.
   - In blender, mix eggs, milk, onion, salt and pepper. Puree.

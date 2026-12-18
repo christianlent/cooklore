@@ -10,32 +10,40 @@ imageCredit:
   source: https://pixabay.com/photos/ham-food-gammon-pork-meat-meal-2063533/
   license: pixabay
 ingredients:
-  - ingredient: ham
+  - name: ham
     quantity: 5
     unit: pound
     preparation: canned, cooked
-  - ingredient: brown-sugar
+    food: { db: usda-fdc, id: 168284, description: "Pork, cured, ham, whole, separable lean only, roasted" }
+  - name: brown sugar
     quantity: 1
     unit: cup
     preparation: (or 1 1/2 cups Brownulated sugar)
-  - ingredient: prepared-mustard
+    food: { db: usda-fdc, id: 168833, description: "Sugars, brown" }
+  - name: prepared mustard
     quantity: 2
     unit: tablespoon
     preparation: (or 2 teaspoons dry mustard; dry mustard is preferred)
-  - ingredient: cloves
+    food: { db: usda-fdc, id: 172234, description: "Mustard, prepared, yellow" }
+  - name: cloves
     quantity: 0.5
     unit: teaspoon
     preparation: ground
-  - ingredient: pineapple-juice
+    food: { db: usda-fdc, id: 171321, description: "Spices, cloves, ground" }
+  - name: pineapple juice
     quantity: 2
     unit: tablespoon
     preparation: plus more as needed
-  - ingredient: cloves
+    food: { db: usda-fdc, id: 168187, description: "Pineapple juice, canned or bottled, unsweetened, with added ascorbic acid" }
+  - name: cloves
     preparation: whole
-  - ingredient: pineapple-slices
+    food: { db: usda-fdc, id: 171321, description: "Spices, cloves, ground" }
+  - name: pineapple slices
     preparation: rings
+    food: { db: usda-fdc, id: 169126, description: "Pineapple, canned, juice pack, solids and liquids" }
     or:
-      - ingredient: pineapple-chunks
+      - name: pineapple chunks
+        food: { db: usda-fdc, id: 169126, description: "Pineapple, canned, juice pack, solids and liquids" }
 directions:
   - Combine brown sugar, mustard, and ground cloves with pineapple juice.
   - Add more juice until moistened (but not runny).

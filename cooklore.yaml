@@ -1,0 +1,15 @@
+# How Cooklore (https://cooklore.net) publishes this cookbook. Not part of
+# the cookbook format: other programs that read cookbooks ignore it.
+
+# The site's look: a folder of the Cooklore repo's sites/cooklore/themes/.
+theme: strands
+# Where it's published, and this repository, which suggestions go to as pull requests.
+site: https://cooklore.net
+repository: christianlent/cooklore
+# The GitHub App that opens those pull requests (its client id).
+githubApp: Iv23liuxtTrcgUvp0o3q
+# Searches suggested under the home page's search box.
+suggestedSearches:
+  - ricotta
+  - anise
+  - clams

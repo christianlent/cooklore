@@ -10,42 +10,53 @@ imageCredit:
   source: https://pixabay.com/photos/beef-stroganoff-food-meal-dinner-693307/
   license: pixabay
 ingredients:
-  - ingredient: round-steak
+  - name: round steak
     quantity: 1.5
     unit: pound
+    food: { db: usda-fdc, id: 169532, description: 'Beef, round, top round, steak, separable lean and fat, trimmed to 1/8" fat, choice, raw' }
     or:
-      - ingredient: roast-beef
-  - ingredient: flour
+      - name: roast beef
+        food: { db: usda-fdc, id: 174570, description: "Roast beef, deli style, prepackaged, sliced" }
+  - name: flour
     quantity: 4
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: shortening
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: shortening
     quantity: 4
     unit: tablespoon
-  - ingredient: onion
+    food: { db: usda-fdc, id: 173584, description: "Shortening, vegetable, household, composite" }
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: thinly sliced
-  - ingredient: beef-broth
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: beef broth
     quantity: 0.25
     unit: cup
+    food: { db: usda-fdc, id: 171538, description: "Soup, beef broth or bouillon canned, ready-to-serve" }
     or:
-      - ingredient: beef-bouillon
-  - ingredient: prepared-mustard
+      - name: beef bouillon
+        food: { db: usda-fdc, id: 171560, description: "Soup, beef broth or bouillon, powder, dry" }
+  - name: prepared mustard
     quantity: 1
     unit: teaspoon
-  - ingredient: sour-cream
+    food: { db: usda-fdc, id: 172234, description: "Mustard, prepared, yellow" }
+  - name: sour cream
     quantity: 0.75
     unit: cup
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 171257, description: "Cream, sour, cultured" }
+  - name: mushrooms
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
 directions:
   - Cut meat into strips.
   - Dust with flour mixed with salt and pepper.

@@ -2,7 +2,6 @@ id: 95cc92bf-6a89-466b-ad2b-26f325e01920
 title: Beef with Ravioli Dumplings
 categories:
   - Meats
-servings: 1
 image: beef-with-ravioli-dumplings.jpg
 imageCredit:
   by: Hansuan_Fabregas
@@ -10,52 +9,65 @@ imageCredit:
   source: https://pixabay.com/photos/stew-beef-food-potatoes-carrots-7556613/
   license: pixabay
 ingredients:
-  - ingredient: flour
+  - name: flour
     quantity: 3
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 1
     unit: dash
-  - ingredient: stew-meat
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: stew meat
     quantity: 1
     unit: pound
     preparation: cubed
-  - ingredient: oil
+    food: { db: usda-fdc, id: 171206, description: "Beef, chuck for stew, separable lean and fat, all grades, raw" }
+  - name: oil
     quantity: 2
     unit: tablespoon
-  - ingredient: onion
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: onion
     quantity: 0.25
     unit: cup
     preparation: chopped
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
     quantity: 1
-    unit: clove
+    piece: clove
     preparation: minced
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: oregano
     quantity: 0.5
     unit: teaspoon
     preparation: crushed
-  - ingredient: peas
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: peas
     quantity: 10
     unit: ounce
     quantityNote: 1 package
     preparation: frozen
-  - ingredient: beef-ravioli
+    food: { db: usda-fdc, id: 170016, description: "Peas, green, frozen, unprepared (Includes foods for USDA's Food Distribution Program)" }
+  - name: beef ravioli
     quantity: 15
     unit: ounce
     quantityNote: 1 can
+    food: { db: usda-fdc, id: 173329, description: "Ravioli, meat-filled, with tomato sauce or meat sauce, canned" }
     or:
-      - ingredient: cheese-ravioli
-  - ingredient: water
+      - name: cheese ravioli
+        food: { db: usda-fdc, id: 173328, description: "Ravioli, cheese-filled, canned" }
+  - name: water
     quantity: 1
     unit: cup
-  - ingredient: parsley
+    noNutrition: true
+  - name: parsley
     quantity: 2
     unit: tablespoon
     preparation: snipped
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
 directions:
   - Combine flour, salt and pepper. Coat beef cubes.
   - Brown.

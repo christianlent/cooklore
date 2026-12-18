@@ -10,34 +10,40 @@ imageCredit:
   source: https://pixabay.com/photos/soup-food-bowl-vegetable-dinner-3262462/
   license: pixabay
 ingredients:
-  - ingredient: clams
+  - name: clams
     quantity: 51
     unit: ounce
     quantityNote: one 3 lb. 3 oz. can
     preparation: chopped, in clam juice (Gorton's)
-  - ingredient: potato
+    food: { db: usda-fdc, id: 171976, description: "Mollusks, clam, mixed species, canned, drained solids" }
+  - name: potato
     quantity: 5
-    unit: potato
     preparation: diced
-  - ingredient: carrot
+    food: { db: usda-fdc, id: 170026, description: "Potatoes, flesh and skin, raw" }
+  - name: carrot
     quantity: 5
-    unit: carrot
     preparation: diced
-  - ingredient: onion
+    food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
+  - name: onion
     quantity: 3
-    unit: onion
-  - ingredient: stewed-tomatoes
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: stewed tomatoes
     quantity: 16
     unit: ounce
     quantityNote: 1 can
-  - ingredient: thyme
+    food: { db: usda-fdc, id: 170052, description: "Tomatoes, red, ripe, canned, stewed" }
+  - name: thyme
     amount: to taste
+    food: { db: usda-fdc, id: 170938, description: "Spices, thyme, dried" }
     or:
-      - ingredient: oregano
-  - ingredient: salt
+      - name: oregano
+        food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Cook everything together (except clams) in clam juice and enough water needed to cover.
   - After vegetables have cooked, add clams and only heat through or the clams will become tough if overcooked.

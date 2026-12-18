@@ -2,7 +2,6 @@ id: 85519111-d0f7-4fd2-99dc-0408f8fd7975
 title: Seasoned Chicken Coating Mix
 categories:
   - Poultry
-servings: 1
 image: seasoned-chicken-coating-mix.jpg
 imageCredit:
   by: WikimediaImages
@@ -10,31 +9,39 @@ imageCredit:
   source: https://pixabay.com/photos/food-eat-diet-fried-chicken-leg-2202358/
   license: pixabay
 ingredients:
-  - ingredient: bread-crumbs
+  - name: bread crumbs
     quantity: 2
     unit: cup
     preparation: fine
-  - ingredient: flour
+    food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
+  - name: flour
     quantity: 0.5
     unit: cup
-  - ingredient: salt
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: salt
     quantity: 4
     unit: teaspoon
-  - ingredient: paprika
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: paprika
     quantity: 4
     unit: teaspoon
-  - ingredient: garlic-powder
+    food: { db: usda-fdc, id: 171329, description: "Spices, paprika" }
+  - name: garlic powder
     quantity: 1
     unit: teaspoon
-  - ingredient: poultry-seasoning
+    food: { db: usda-fdc, id: 171325, description: "Spices, garlic powder" }
+  - name: poultry seasoning
     quantity: 2
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 171331, description: "Spices, poultry seasoning" }
+  - name: pepper
     quantity: 1
     unit: teaspoon
-  - ingredient: shortening
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: shortening
     quantity: 0.5
     unit: cup
+    food: { db: usda-fdc, id: 173584, description: "Shortening, vegetable, household, composite" }
 directions:
   - In a medium-size bowl, combine bread crumbs, flour, salt, paprika, garlic powder, poultry seasoning and pepper.
   - Cut in shortening with two knives or a pastry mixer.

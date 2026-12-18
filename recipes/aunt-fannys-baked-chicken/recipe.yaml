@@ -12,35 +12,45 @@ imageCredit:
   license: pixabay
 ingredients:
   - section: For the marinade
-  - ingredient: salt
+  - name: salt
     quantity: 1.5
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.5
     unit: teaspoon
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: olive oil
     quantity: 2
     unit: tablespoon
     preparation: only if chicken is skinned
-  - ingredient: garlic-powder
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: garlic powder
     quantity: 0.5
     unit: teaspoon
-  - ingredient: paprika
+    food: { db: usda-fdc, id: 171325, description: "Spices, garlic powder" }
+  - name: paprika
     quantity: 1
     unit: tablespoon
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 171329, description: "Spices, paprika" }
+  - name: parsley
     quantity: 2
     unit: tablespoon
-  - ingredient: lemon-juice
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: lemon juice
     quantity: 0.25
     unit: cup
-  - ingredient: white-wine
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
+  - name: white wine
     quantity: 0.75
     unit: cup
+    food: { db: usda-fdc, id: 174837, description: "Alcoholic beverage, wine, table, white" }
     or:
-      - ingredient: rose-wine
-  - ingredient: whole-chicken
+      - name: rosé wine
+        food: { db: usda-fdc, id: 173185, description: "Alcoholic beverage, wine, table, all" }
+  - name: chicken
     preparation: cut up
+    food: { db: usda-fdc, id: 171447, description: "Chicken, broilers or fryers, meat and skin, raw" }
 directions:
   - Shake the marinade ingredients vigorously in a jar.
   - Pour over chicken.

@@ -2,7 +2,6 @@ id: 18d1474b-2f7f-4333-ba3a-d7041d5f8d27
 title: Pepperoni Palm Tree
 categories:
   - Appetizers and Snacks
-servings: 1
 image: pepperoni-palm-tree.jpg
 imageCredit:
   by: Couleur
@@ -10,15 +9,18 @@ imageCredit:
   source: https://pixabay.com/photos/salami-sausage-cut-hearty-fat-2645403/
   license: pixabay
 ingredients:
-  - ingredient: pepperoni
+  - name: pepperoni
     quantity: 1
-    unit: stick
+    piece: stick
     preparation: sliced lengthwise
-  - ingredient: pepperoni
+    food: { db: usda-fdc, id: 174575, description: "Pepperoni, beef and pork, sliced" }
+  - name: pepperoni
     quantity: 1
-    unit: stick
+    piece: stick
     preparation: unsliced
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 174575, description: "Pepperoni, beef and pork, sliced" }
+  - name: parsley
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
 directions:
   - Place the cake decorating nail in one of the styrofoam bases. Nail sticking up, nail head down.
   - Place the two bases together with toothpicks so that the nail is sticking out of the top base.

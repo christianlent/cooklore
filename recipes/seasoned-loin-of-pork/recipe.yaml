@@ -10,25 +10,31 @@ imageCredit:
   source: https://pixabay.com/photos/grill-pork-mustard-food-kitchen-3924463/
   license: pixabay
 ingredients:
-  - ingredient: lemon-juice
+  - name: lemon juice
     quantity: 0.5
     unit: cup
-  - ingredient: soy-sauce
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
+  - name: soy sauce
     quantity: 0.5
     unit: cup
-  - ingredient: marsala
+    food: { db: usda-fdc, id: 174277, description: Soy sauce made from soy and wheat (shoyu) }
+  - name: Marsala
     quantity: 0.5
     unit: cup
-  - ingredient: garlic-powder
+    food: { db: usda-fdc, id: 175112, description: "Alcoholic beverage, wine, dessert, dry" }
+  - name: garlic powder
     quantity: 0.5
     unit: teaspoon
-  - ingredient: ginger
+    food: { db: usda-fdc, id: 171325, description: "Spices, garlic powder" }
+  - name: ginger
     quantity: 2
     unit: tablespoon
     preparation: fresh, chopped (or 2 teaspoons ground ginger)
-  - ingredient: pork-loin
+    food: { db: usda-fdc, id: 170926, description: "Spices, ginger, ground" }
+  - name: pork loin
     quantity: 5
     unit: pound
+    food: { db: usda-fdc, id: 167818, description: "Pork, fresh, loin, whole, separable lean and fat, raw" }
 directions:
   - Combine lemon juice, soy sauce, marsala, garlic powder, and ginger.
   - Pour over pork in shallow dish.

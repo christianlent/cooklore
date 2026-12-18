@@ -2,7 +2,6 @@ id: 3c47d963-54f2-4319-965f-f340a567a587
 title: Clam Dip
 categories:
   - Appetizers and Snacks
-servings: 1
 image: clam-dip.jpg
 imageCredit:
   by: bhumann34
@@ -10,30 +9,37 @@ imageCredit:
   source: https://pixabay.com/photos/food-spinach-artichoke-1179397/
   license: pixabay
 ingredients:
-  - ingredient: clams
+  - name: clams
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
     preparation: chopped
-  - ingredient: sour-cream
+    food: { db: usda-fdc, id: 171976, description: "Mollusks, clam, mixed species, canned, drained solids" }
+  - name: sour cream
     quantity: 1
     unit: cup
-  - ingredient: onion
+    food: { db: usda-fdc, id: 171257, description: "Cream, sour, cultured" }
+  - name: onion
     quantity: 1
     unit: tablespoon
     preparation: minced
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 1
     unit: dash
-  - ingredient: garlic-powder
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: garlic powder
     quantity: 1
     unit: dash
-  - ingredient: worcestershire-sauce
+    food: { db: usda-fdc, id: 171325, description: "Spices, garlic powder" }
+  - name: Worcestershire sauce
     quantity: 1
     unit: teaspoon
+    food: { db: usda-fdc, id: 171610, description: "Sauce, worcestershire" }
 directions:
   - Drain clams and combine with sour cream and remaining ingredients.
   - Chill for 1/2 hour.

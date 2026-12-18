@@ -11,21 +11,25 @@ imageCredit:
   source: https://pixabay.com/photos/dumplings-dough-food-traditional-933378/
   license: pixabay
 ingredients:
-  - ingredient: instant-mashed-potatoes
+  - name: instant mashed potato flakes
     quantity: 12
     unit: cup
-  - ingredient: flour
+    food: { db: usda-fdc, id: 170445, description: "Potatoes, mashed, dehydrated, flakes without milk, dry form" }
+  - name: flour
     quantity: 5
     unit: cup
-  - ingredient: salt
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: salt
     quantity: 4
     unit: teaspoon
-  - ingredient: egg
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: egg
     quantity: 2
-    unit: egg
-  - ingredient: water
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: water
     amount: as needed
     preparation: hot, enough to make a pliable dough
+    noNutrition: true
 directions:
   - Mix potato flakes, flour, salt and eggs; add hot water, enough to make a pliable dough.
   - Roll small portion at a time in flour to thickness of a pen.

@@ -9,50 +9,60 @@ imageCredit:
   source: https://www.rawpixel.com/image/5926638/photo-image-public-domain-plant-food
   license: cc0-1.0
 ingredients:
-  - ingredient: olive-oil
+  - name: olive oil
     quantity: 2
     unit: tablespoon
-  - ingredient: onion
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: chopped
-  - ingredient: celery
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: celery
     quantity: 1
     unit: cup
     preparation: chopped, with leaves
-  - ingredient: garlic
-    quantityRange:
-      min: 2
-      max: 3
-    unit: clove
-  - ingredient: carrot
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: garlic
+    quantityRange: { min: 2, max: 3 }
+    piece: clove
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: carrot
     quantity: 1
     unit: cup
     preparation: grated
-  - ingredient: lentils
+    food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
+  - name: lentils
     quantity: 2
     unit: cup
-  - ingredient: crushed-tomatoes
+    food: { db: usda-fdc, id: 172420, description: "Lentils, raw" }
+  - name: crushed tomatoes
     quantity: 28
     unit: ounce
     quantityNote: 1 can
-  - ingredient: water
+    food: { db: usda-fdc, id: 170501, description: "Tomatoes, crushed, canned" }
+  - name: water
     quantity: 5
     unit: cup
-  - ingredient: salt
+    noNutrition: true
+  - name: salt
     quantity: 1
     unit: tablespoon
-  - ingredient: broccoli-rabe
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: broccoli rabe
     quantity: 1
-    unit: head
-  - ingredient: spaghetti
+    piece: head
+    food: { db: usda-fdc, id: 170381, description: "Broccoli raab, raw" }
+  - name: spaghetti
     quantity: 0.25
     unit: pound
     preparation: broken into 1-inch pieces
-  - ingredient: chicken-broth
+    food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
+  - name: chicken broth
     amount: as needed
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - In hot oil, saute onions, celery, and garlic.
   - Add to the pot carrots, lentils, tomatoes, water, and salt.

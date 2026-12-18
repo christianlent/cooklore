@@ -11,33 +11,42 @@ imageCredit:
   source: https://www.flickr.com/photos/96218136@N08/55065285121
   license: cc0-1.0
 ingredients:
-  - ingredient: milk
+  - name: milk
     quantity: 1
     unit: cup
-  - ingredient: egg
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: egg
     quantity: 2
-    unit: egg
-  - ingredient: lemon-rind
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: lemon rind
     quantity: 0.5
     unit: teaspoon
-  - ingredient: flour
+    food: { db: usda-fdc, id: 167749, description: "Lemon peel, raw" }
+  - name: flour
     quantity: 0.6666666666666666
     unit: cup
     preparation: unsifted
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: sugar
     quantity: 2
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: butter
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: butter
     quantity: 0.25
     unit: cup
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
+      - name: margarine
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
   - section: To serve
-  - ingredient: powdered-sugar
-  - ingredient: lemon-juice
+  - name: powdered sugar
+    food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
+  - name: lemon juice
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
 directions:
   - Blend all ingredients in bowl or blender, beating well.
   - Put the butter or margarine in a pie plate or cake pan and place in the oven until melted.

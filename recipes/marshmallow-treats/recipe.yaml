@@ -10,20 +10,22 @@ imageCredit:
   source: https://pixabay.com/photos/food-eat-diet-quaker-oats-2202393/
   license: pixabay
 ingredients:
-  - ingredient: marshmallows
-    quantityRange:
-      min: 6
-      max: 10
+  - name: marshmallows
+    quantityRange: { min: 6, max: 10 }
     unit: ounce
     preparation: (about 40)
-  - ingredient: butter
+    food: { db: usda-fdc, id: 167995, description: "Candies, marshmallows" }
+  - name: butter
     quantity: 0.25
     unit: cup
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
-  - ingredient: crisp-rice-cereal
+      - name: margarine
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: crisp rice cereal
     quantity: 5
     unit: cup
+    food: { db: usda-fdc, id: 173887, description: "Cereals ready-to-eat, RALSTON CRISP RICE" }
 directions:
   - Melt butter in 3 quart saucepan.
   - Add marshmallows and cook over low heat, stirring constantly, until marshmallows are melted and mixture is syrupy.

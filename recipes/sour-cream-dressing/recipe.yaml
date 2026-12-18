@@ -2,7 +2,6 @@ id: 9bd0f6ac-2baa-47ac-bc48-aa2991651ee1
 title: Sour Cream Dressing
 categories:
   - Salads and Dressings
-servings: 1
 image: sour-cream-dressing.jpg
 imageCredit:
   by: congerdesign
@@ -10,24 +9,30 @@ imageCredit:
   source: https://pixabay.com/photos/salad-dressing-herbs-seasoning-meal-7295630/
   license: pixabay
 ingredients:
-  - ingredient: mayonnaise
+  - name: mayonnaise
     quantity: 2
     unit: cup
-  - ingredient: buttermilk
+    food: { db: usda-fdc, id: 171009, description: "Salad dressing, mayonnaise, regular" }
+  - name: buttermilk
     quantity: 2
     unit: cup
-  - ingredient: dried-parsley
+    food: { db: usda-fdc, id: 170874, description: "Milk, buttermilk, fluid, cultured, lowfat" }
+  - name: dried parsley
     quantity: 1
     unit: teaspoon
-  - ingredient: celery-salt
+    food: { db: usda-fdc, id: 170930, description: "Spices, parsley, dried" }
+  - name: celery salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: onion-salt
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: onion salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: garlic-salt
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: garlic salt
     quantity: 0.5
     unit: teaspoon
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
 directions:
   - Shake well in jar or beat, but do not put in blender.
   - May use as a chip dip or on baked potatoes or as a salad dressing.

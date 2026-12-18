@@ -9,30 +9,37 @@ imageCredit:
   source: https://www.rawpixel.com/image/6055584/free-public-domain-cc0-photo
   license: cc0-1.0
 ingredients:
-  - ingredient: mushrooms
+  - name: mushrooms
     quantity: 13
     unit: ounce
     quantityNote: 2 cans
     preparation: button, drained
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: olive oil
     quantity: 1
     unit: tablespoon
-  - ingredient: cider-vinegar
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: cider vinegar
     quantity: 2
     unit: tablespoon
+    food: { db: usda-fdc, id: 173469, description: "Vinegar, cider" }
     or:
-      - ingredient: wine-vinegar
-  - ingredient: onion
+      - name: wine vinegar
+        food: { db: usda-fdc, id: 172240, description: "Vinegar, red wine" }
+  - name: onion
     quantity: 1
     unit: teaspoon
     preparation: dried minced
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
     quantity: 0.5
     unit: teaspoon
     preparation: minced
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: parsley
     quantity: 1
     unit: teaspoon
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
 directions:
   - Toss the mushrooms with the other ingredients.
   - Refrigerate.

@@ -2,7 +2,6 @@ id: 3e4f8338-40e6-4d3e-a702-d7cec3611231
 title: Velveeta Cheesy Chili Dip
 categories:
   - Appetizers and Snacks
-servings: 1
 image: velveeta-cheesy-chili-dip.jpg
 imageCredit:
   by: cogdogblog
@@ -10,14 +9,16 @@ imageCredit:
   source: https://www.flickr.com/photos/37996646802@N01/51590696109
   license: cc0-1.0
 ingredients:
-  - ingredient: velveeta
+  - name: Velveeta
     quantity: 1
     unit: pound
     preparation: cut up
-  - ingredient: chili
+    food: { db: usda-fdc, id: 171254, description: "Cheese spread, pasteurized process, American" }
+  - name: chili
     quantity: 15
     unit: ounce
     quantityNote: 1 can
+    food: { db: usda-fdc, id: 172097, description: "Chili con carne with beans, canned entree" }
 directions:
   - Microwave in 2-quart microwavable bowl on HIGH for 5 minutes or until Velveeta is melted, stirring after 3 minutes.
   - Serve hot with tortilla chips, French bread chunks, or corn bread sticks.

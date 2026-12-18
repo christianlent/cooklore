@@ -10,41 +10,51 @@ imageCredit:
   source: https://pixabay.com/photos/banana-bread-bread-baking-paper-bag-5237109/
   license: pixabay
 ingredients:
-  - ingredient: whole-wheat-flour
+  - name: whole wheat flour
     quantity: 2
     unit: cup
-  - ingredient: wheat-germ
+    food: { db: usda-fdc, id: 790085, description: "Flour, whole wheat, unenriched" }
+  - name: wheat germ
     quantity: 1
     unit: tablespoon
-  - ingredient: baking-soda
+    food: { db: usda-fdc, id: 168892, description: "Wheat germ, crude" }
+  - name: baking soda
     quantity: 1
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 175040, description: "Leavening agents, baking soda" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: egg
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: egg
     quantity: 2
-    unit: egg
-  - ingredient: banana
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: banana
     quantity: 2
     unit: cup
     preparation: ripe
-  - ingredient: honey
+    food: { db: usda-fdc, id: 173944, description: "Bananas, raw" }
+  - name: honey
     quantity: 0.5
     unit: cup
-  - ingredient: vegetable-oil
+    food: { db: usda-fdc, id: 169640, description: Honey }
+  - name: vegetable oil
     quantity: 0.25
     unit: cup
-  - ingredient: lemon-juice
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: lemon juice
     quantity: 1
     unit: tablespoon
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
+  - name: vanilla
     quantity: 0.5
     unit: teaspoon
-  - ingredient: walnuts
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: walnuts
     quantity: 1
     unit: cup
     preparation: chopped
+    food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
 directions:
   - Measure flour, wheat germ, baking soda and salt into a large bowl.
   - Stir to blend.

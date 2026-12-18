@@ -9,23 +9,28 @@ imageCredit:
   source: https://www.rawpixel.com/image/5927720/photo-image-white-background-public-domain-fruit
   license: cc0-1.0
 ingredients:
-  - ingredient: white-cake-mix
+  - name: white cake mix
     quantity: 1
-    unit: package
+    piece: package
+    food: { db: usda-fdc, id: 172708, description: "Cake, pudding-type, white, enriched, dry mix" }
     or:
-      - ingredient: yellow-cake-mix
-  - ingredient: egg
+      - name: yellow cake mix
+        food: { db: usda-fdc, id: 174946, description: "Cake, pudding-type, yellow, dry mix" }
+  - name: egg
     quantity: 4
-    unit: egg
-  - ingredient: orange-juice
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: orange juice
     quantity: 0.75
     unit: cup
-  - ingredient: oil
+    food: { db: usda-fdc, id: 169098, description: "Orange juice, raw (Includes foods for USDA's Food Distribution Program)" }
+  - name: oil
     quantity: 0.5
     unit: cup
-  - ingredient: lemon-instant-pudding
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: instant lemon pudding mix
     quantity: 1
-    unit: package
+    piece: package
+    food: { db: usda-fdc, id: 169654, description: "Puddings, lemon, dry mix, instant" }
 directions:
   - Mix according to package directions.
   - Bake in 350° oven for 45-50 minutes.

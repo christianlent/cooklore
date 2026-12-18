@@ -9,32 +9,39 @@ imageCredit:
   source: https://www.rawpixel.com/image/5970388/shrimps-salad
   license: cc0-1.0
 ingredients:
-  - ingredient: canned-shrimp
+  - name: canned shrimp
     quantity: 12
     unit: ounce
     quantityNote: 2 cans
     preparation: tiny, drained and rinsed
-  - ingredient: lemon-juice
+    food: { db: usda-fdc, id: 171972, description: "Crustaceans, shrimp, mixed species, canned" }
+  - name: lemon juice
     quantity: 1
     unit: tablespoon
-  - ingredient: celery
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
+  - name: celery
     quantity: 1
     unit: cup
     preparation: minced
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: onion
     quantity: 0.5
-    unit: onion
     preparation: minced
-  - ingredient: bread-crumbs
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: bread crumbs
     quantity: 0.25
     unit: cup
     preparation: fine
-  - ingredient: mayonnaise
+    food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
+  - name: mayonnaise
     quantity: 0.3333333333333333
     unit: cup
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171009, description: "Salad dressing, mayonnaise, regular" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Toss together all ingredients and refrigerate until chilled.

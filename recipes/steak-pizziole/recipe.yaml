@@ -2,7 +2,6 @@ id: 35d21207-6cd1-4f98-9439-c43a6fdc8511
 title: Steak Pizziole
 categories:
   - Meats
-servings: 1
 image: steak-pizziole.jpg
 imageCredit:
   by: RitaE
@@ -10,47 +9,51 @@ imageCredit:
   source: https://pixabay.com/photos/fillet-beef-beef-steak-chanterelles-3693670/
   license: pixabay
 ingredients:
-  - ingredient: round-steak
-    quantityRange:
-      min: 2
-      max: 4
+  - name: round steak
+    quantityRange: { min: 2, max: 4 }
     unit: pound
-  - ingredient: virgin-olive-oil
+    food: { db: usda-fdc, id: 169532, description: 'Beef, round, top round, steak, separable lean and fat, trimmed to 1/8" fat, choice, raw' }
+  - name: virgin olive oil
     quantity: 2
     unit: tablespoon
-  - ingredient: onion
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: onion
     quantity: 1
-    unit: large onion
+    size: large
     preparation: minced
-  - ingredient: garlic
-    quantityRange:
-      min: 4
-      max: 6
-    unit: clove
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
+    quantityRange: { min: 4, max: 6 }
+    piece: clove
     preparation: minced
-  - ingredient: fresh-cayenne-pepper
-    quantityRange:
-      min: 1
-      max: 2
-    unit: pepper
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: fresh cayenne pepper
+    quantityRange: { min: 1, max: 2 }
     preparation: seeded and chopped
-  - ingredient: tomato-paste
+    food: { db: usda-fdc, id: 170106, description: "Peppers, hot chili, red, raw" }
+  - name: tomato paste
     quantity: 13
     unit: ounce
     quantityNote: 2 cans
-  - ingredient: burgundy-wine
+    food: { db: usda-fdc, id: 170459, description: "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)" }
+  - name: Burgundy wine
     quantity: 2
     unit: cup
-  - ingredient: water
+    food: { db: usda-fdc, id: 173190, description: "Alcoholic beverage, wine, table, red" }
+  - name: water
     quantity: 2
     unit: cup
-  - ingredient: beef-bouillon
+    noNutrition: true
+  - name: beef bouillon
     quantity: 2
-    unit: cube
-  - ingredient: salt
+    piece: cube
+    food: { db: usda-fdc, id: 171560, description: "Soup, beef broth or bouillon, powder, dry" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Saute onions, garlic and peppers in olive oil.
   - Add tomato paste, wine, water, and bouillon cubes.

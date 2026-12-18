@@ -10,27 +10,33 @@ imageCredit:
   source: https://stocksnap.io/photo/homemade-cake-IPJ4RYWVJK
   license: cc0-1.0
 ingredients:
-  - ingredient: yellow-cake-mix
+  - name: yellow cake mix
     quantity: 1
-    unit: package
-  - ingredient: chocolate-instant-pudding
+    piece: package
+    food: { db: usda-fdc, id: 174946, description: "Cake, pudding-type, yellow, dry mix" }
+  - name: instant chocolate pudding mix
     quantity: 1
-    unit: package
-  - ingredient: egg
+    piece: package
+    food: { db: usda-fdc, id: 168779, description: "Puddings, chocolate, dry mix, instant" }
+  - name: egg
     quantity: 4
-    unit: egg
-  - ingredient: oil
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: oil
     quantity: 0.5
     unit: cup
-  - ingredient: sour-cream
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: sour cream
     quantity: 0.5
     unit: pint
-  - ingredient: semisweet-chocolate-chips
+    food: { db: usda-fdc, id: 171257, description: "Cream, sour, cultured" }
+  - name: semisweet chocolate chips
     quantity: 6
     unit: ounce
-  - ingredient: confectioners-sugar
+    food: { db: usda-fdc, id: 167976, description: "Candies, semisweet chocolate" }
+  - name: confectioners' sugar
     amount: as needed
     preparation: for dusting
+    food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
   - Blend first five ingredients together.
   - Beat 4 minutes.

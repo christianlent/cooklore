@@ -2,7 +2,6 @@ id: 49cbdf4c-b9c8-434b-b0de-79f3537f35ca
 title: Busy Day Chili
 categories:
   - Meats
-servings: 1
 image: busy-day-chili.jpg
 imageCredit:
   by: kalhh
@@ -10,30 +9,34 @@ imageCredit:
   source: https://pixabay.com/photos/chili-con-carne-chili-cook-378952/
   license: pixabay
 ingredients:
-  - ingredient: ground-chuck
-    quantityRange:
-      min: 1
-      max: 2
+  - name: ground chuck
+    quantityRange: { min: 1, max: 2 }
     unit: pound
-  - ingredient: chili-beans
+    food: { db: usda-fdc, id: 174036, description: "Beef, ground, 80% lean meat / 20% fat, raw" }
+  - name: chili beans
     quantity: 16
     unit: ounce
     quantityNote: 1 can
-  - ingredient: salsa
+    food: { db: usda-fdc, id: 175207, description: "Chili with beans, canned" }
+  - name: salsa
     quantity: 16
     unit: ounce
     quantityNote: 1 jar
-  - ingredient: chili-powder
-    quantityRange:
-      min: 1
-      max: 2
+    food: { db: usda-fdc, id: 324038, description: "Sauce, salsa, ready-to-serve" }
+  - name: chili powder
+    quantityRange: { min: 1, max: 2 }
     unit: tablespoon
-  - ingredient: onion-powder
-  - ingredient: garlic-powder
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171319, description: "Spices, chili powder" }
+  - name: onion powder
+    food: { db: usda-fdc, id: 171327, description: "Spices, onion powder" }
+  - name: garlic powder
+    food: { db: usda-fdc, id: 171325, description: "Spices, garlic powder" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Saute ground chuck, and drain (if time allows, you can add fresh chopped onion and garlic).
   - Mix all ingredients in crock pot.

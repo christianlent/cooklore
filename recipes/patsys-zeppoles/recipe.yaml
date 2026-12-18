@@ -11,26 +11,33 @@ imageCredit:
   source: https://pixabay.com/photos/zeppola-saint-joseph-sweet-5945108/
   license: pixabay
 ingredients:
-  - ingredient: flour
+  - name: flour
     quantity: 2
     unit: pound
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: sugar
     quantity: 1
     unit: tablespoon
-  - ingredient: yeast
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: yeast
     quantity: 1
     unit: ounce
-  - ingredient: salt
+    food: { db: usda-fdc, id: 175043, description: "Leavening agents, yeast, baker's, active dry" }
+  - name: salt
     quantity: 1
     unit: tablespoon
-  - ingredient: water
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: water
     preparation: added until moist
-  - ingredient: oil
+    noNutrition: true
+  - name: oil
     amount: as needed
     preparation: for frying (3 quarts)
-  - ingredient: confectioners-sugar
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: confectioners' sugar
     amount: as needed
     preparation: for sprinkling
+    food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
   - Mix ingredients together.
   - Let dough rise for about one hour.

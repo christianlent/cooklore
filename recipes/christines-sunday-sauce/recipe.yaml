@@ -11,63 +11,63 @@ imageCredit:
   source: https://pixabay.com/photos/minced-meat-cook-meal-minced-meat-4556866/
   license: pixabay
 ingredients:
-  - ingredient: garlic
+  - name: garlic
     quantity: 4
-    unit: clove
+    piece: clove
     preparation: minced
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: minced
-  - ingredient: fresh-cayenne-pepper
-    quantityRange:
-      min: 1
-      max: 2
-    unit: pepper
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: fresh cayenne pepper
+    quantityRange: { min: 1, max: 2 }
     preparation: seeded, chopped (use rubber gloves)
-  - ingredient: virgin-olive-oil
-    quantityRange:
-      min: 0.25
-      max: 0.5
+    food: { db: usda-fdc, id: 170106, description: "Peppers, hot chili, red, raw" }
+  - name: virgin olive oil
+    quantityRange: { min: 0.25, max: 0.5 }
     unit: cup
-  - ingredient: crushed-tomatoes
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: crushed tomatoes
     quantity: 84
     unit: ounce
     quantityNote: 3 cans
-  - ingredient: tomato-paste
-    quantityRange:
-      min: 13
-      max: 19.5
+    food: { db: usda-fdc, id: 170501, description: "Tomatoes, crushed, canned" }
+  - name: tomato paste
+    quantityRange: { min: 13, max: 19.5 }
     unit: ounce
     quantityNote: 2 to 3 cans
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170459, description: "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)" }
+  - name: salt
     quantity: 2
     unit: teaspoon
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: sugar
     quantity: 1
     unit: teaspoon
-  - ingredient: fresh-basil
-    quantityRange:
-      min: 3
-      max: 4
-    unit: leaf
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: fresh basil
+    quantityRange: { min: 3, max: 4 }
+    piece: leaf
+    food: { db: usda-fdc, id: 172232, description: "Basil, fresh" }
     text: 3 to 4 fresh basil leaves or 1 tsp dried
-  - ingredient: oregano
+  - name: oregano
     quantity: 1
     unit: teaspoon
-  - ingredient: burgundy-wine
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: Burgundy wine
     quantity: 1
     unit: cup
-  - ingredient: meatballs
-    quantityRange:
-      min: 10
-      max: 15
-    unit: meatball
+    food: { db: usda-fdc, id: 173190, description: "Alcoholic beverage, wine, table, red" }
+  - name: meatball
+    quantityRange: { min: 10, max: 15 }
     preparation: browned
-  - ingredient: italian-sausage
+    food: { db: usda-fdc, id: 171638, description: "Meatballs, frozen, Italian style" }
+  - name: Italian sausage
     quantity: 4
-    unit: link
+    piece: link
     preparation: browned
+    food: { db: usda-fdc, id: 171631, description: "Sausage, Italian, pork, mild, raw" }
 directions:
   - Saute onions, garlic and hot pepper in 1/4 cup olive oil and saute gently 2 to 3 minutes. Add tomatoes and cook for at least 30 minutes (I try and cook the tomatoes 1 to 2 hours).
   - Add paste, meatballs, sausages and wine.

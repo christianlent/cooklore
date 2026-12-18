@@ -10,45 +10,56 @@ imageCredit:
   source: https://www.flickr.com/photos/37996646802@N01/51578955648
   license: cc0-1.0
 ingredients:
-  - ingredient: cornmeal
+  - name: cornmeal
     quantity: 1
     unit: cup
-  - ingredient: flour
+    food: { db: usda-fdc, id: 168867, description: "Cornmeal, degermed, enriched, yellow" }
+  - name: flour
     quantity: 1
     unit: cup
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: sugar
     quantity: 0.25
     unit: cup
-  - ingredient: baking-powder
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: baking powder
     quantity: 1
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 172803, description: "Leavening agents, baking powder, double-acting, sodium aluminum sulfate" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: white-corn
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: white corn
     quantity: 15
     unit: ounce
     quantityNote: 1 can
+    food: { db: usda-fdc, id: 168542, description: "Corn, sweet, white, canned, vacuum pack, regular pack" }
     or:
-      - ingredient: yellow-corn
-  - ingredient: cream-style-corn
+      - name: yellow corn
+        food: { db: usda-fdc, id: 169216, description: "Corn, sweet, yellow, canned, vacuum pack, regular pack" }
+  - name: cream-style corn
     quantity: 15
     unit: ounce
     quantityNote: 1 can
     preparation: canned
-  - ingredient: butter
+    food: { db: usda-fdc, id: 169215, description: "Corn, sweet, yellow, canned, cream style, regular pack" }
+  - name: butter
     quantity: 0.5
     unit: cup
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
+      - name: margarine
         preparation: melted
-  - ingredient: milk
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: milk
     quantity: 0.25
     unit: cup
-  - ingredient: egg
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: egg
     quantity: 2
-    unit: egg
     preparation: beaten
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
 directions:
   - Combine first five dry ingredients in a large bowl; mix well.
   - Combine corn, butter, milk and eggs.

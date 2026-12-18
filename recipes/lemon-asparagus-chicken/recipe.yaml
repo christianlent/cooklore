@@ -10,38 +10,48 @@ imageCredit:
   source: https://pixabay.com/photos/food-chicken-asparagus-meal-meat-932348/
   license: pixabay
 ingredients:
-  - ingredient: oil
+  - name: oil
     quantity: 1
     unit: tablespoon
-  - ingredient: chicken-breast
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: boneless chicken breast
     quantity: 4
-    unit: piece
-  - ingredient: cream-of-mushroom-soup
+    food: { db: usda-fdc, id: 171077, description: "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw" }
+  - name: cream of mushroom soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
-  - ingredient: asparagus
+    food: { db: usda-fdc, id: 171155, description: "Soup, cream of mushroom, canned, condensed" }
+  - name: asparagus
     quantity: 12
     unit: ounce
     quantityNote: 1 can
     preparation: drained
-  - ingredient: milk
+    food: { db: usda-fdc, id: 168389, description: "Asparagus, raw" }
+  - name: milk
     quantity: 0.25
     unit: cup
-  - ingredient: lemon-juice
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: lemon juice
     quantity: 1
     unit: tablespoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
+  - name: pepper
     quantity: 0.125
     unit: teaspoon
-  - ingredient: noodles
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: noodles
     preparation: hot cooked
-  - ingredient: lemon
+    food: { db: usda-fdc, id: 169731, description: "Noodles, egg, dry, enriched" }
+  - name: lemon
     amount: as needed
     preparation: cut in wedges, for garnish
-  - ingredient: thyme
+    food: { db: usda-fdc, id: 167746, description: "Lemons, raw, without peel" }
+  - name: thyme
     amount: as needed
-    preparation: fresh, for garnish (optional)
+    preparation: fresh, for garnish
+    optional: true
+    food: { db: usda-fdc, id: 170938, description: "Spices, thyme, dried" }
 directions:
   - In skillet, in hot oil, cook chicken 10 minutes or until browned on both sides.
   - Remove; set aside.

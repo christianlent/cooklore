@@ -10,40 +10,50 @@ imageCredit:
   source: https://pixabay.com/photos/food-dinner-restaurant-plate-meal-4807890/
   license: pixabay
 ingredients:
-  - ingredient: scallops
+  - name: scallops
     quantity: 1
     unit: pound
     preparation: washed, drained, big scallops cut
-  - ingredient: crab
+    food: { db: usda-fdc, id: 174220, description: "Mollusks, scallop, mixed species, raw" }
+  - name: crab meat
     quantity: 6
     unit: ounce
     quantityNote: 1 can
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 171966, description: "Crustaceans, crab, blue, canned" }
+  - name: mushrooms
     quantity: 4
     unit: ounce
     quantityNote: 1 can
     preparation: sliced or button
-  - ingredient: cream-of-mushroom-soup
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: cream of mushroom soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
     preparation: undiluted
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 171155, description: "Soup, cream of mushroom, canned, condensed" }
+  - name: garlic
     quantity: 1
     unit: tablespoon
     preparation: minced or crushed
-  - ingredient: white-wine
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: white wine
     quantity: 0.5
     unit: cup
+    food: { db: usda-fdc, id: 174837, description: "Alcoholic beverage, wine, table, white" }
     or:
-      - ingredient: dry-vermouth
-  - ingredient: lemon-juice
+      - name: dry vermouth
+        food: { db: usda-fdc, id: 169070, description: "Alcoholic beverage, wine, cooking" }
+  - name: lemon juice
     quantity: 1
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - About 2 hours before cooking (or longer), marinate scallops in white wine, lemon juice, garlic, salt and pepper and refrigerate.
   - PAM a skillet well, when hot, add scallops, cream of mushroom soup with marinade.

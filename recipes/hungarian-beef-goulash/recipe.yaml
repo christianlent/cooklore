@@ -10,53 +10,67 @@ imageCredit:
   source: https://pixabay.com/photos/goulash-flesh-beef-bread-dumplings-2872112/
   license: pixabay
 ingredients:
-  - ingredient: beef-chuck
+  - name: beef chuck
     quantity: 4
     unit: pound
     preparation: cubed
-  - ingredient: oil
+    food: { db: usda-fdc, id: 2646174, description: "Beef, chuck, roast, boneless, choice, raw" }
+  - name: oil
     quantity: 0.5
     unit: cup
-  - ingredient: onion
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: onion
     quantity: 4
-    unit: large onion
+    size: large
     preparation: sliced
-  - ingredient: paprika
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: paprika
     quantity: 2
     unit: tablespoon
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 171329, description: "Spices, paprika" }
+  - name: parsley
     quantity: 2
     unit: tablespoon
-  - ingredient: water
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: water
     quantity: 4
     unit: cup
-  - ingredient: caraway-seeds
+    noNutrition: true
+  - name: caraway seeds
     quantity: 1
     unit: teaspoon
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 170918, description: "Spices, caraway seed" }
+  - name: garlic
     quantity: 0.5
     unit: teaspoon
     preparation: minced
-  - ingredient: bay-leaf
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: bay leaf
     quantity: 2
-    unit: leaf
-  - ingredient: beef-bouillon
+    food: { db: usda-fdc, id: 170917, description: "Spices, bay leaf" }
+  - name: beef bouillon
     quantity: 5
-    unit: cube
-  - ingredient: bread-flour
+    piece: cube
+    food: { db: usda-fdc, id: 171560, description: "Soup, beef broth or bouillon, powder, dry" }
+  - name: bread flour
     quantity: 0.5
     unit: pound
-  - ingredient: tomato-puree
+    food: { db: usda-fdc, id: 168896, description: "Wheat flour, white, bread, enriched" }
+  - name: tomato puree
     quantity: 1
-    unit: can
+    piece: can
     preparation: large
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170546, description: "Tomato products, canned, puree, with salt added" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: noodles
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: noodles
     amount: as needed
     preparation: or spaetzle, for serving
+    food: { db: usda-fdc, id: 169731, description: "Noodles, egg, dry, enriched" }
 directions:
   - Saute meat (do not brown) and onion.
   - Reduce liquid to half; add paprika, salt and pepper to taste.

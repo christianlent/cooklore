@@ -2,7 +2,6 @@ id: 3bd5b49c-51db-4f03-995b-e9d9fbae272e
 title: Rice Croquettes
 categories:
   - Pasta, Sauces, Rice, and Grains
-servings: 1
 image: rice-croquettes.jpg
 imageCredit:
   by: "52600603"
@@ -10,48 +9,61 @@ imageCredit:
   source: https://pixabay.com/photos/arancini-fried-rice-breadcrumb-10478954/
   license: pixabay
 ingredients:
-  - ingredient: long-grain-rice
+  - name: long-grain white rice
     quantity: 3
     unit: cup
-  - ingredient: water
+    food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
+  - name: water
     quantity: 6
     unit: cup
     preparation: boiling, salted
-  - ingredient: butter
+    noNutrition: true
+  - name: butter
     quantity: 1
-    unit: stick
+    piece: stick
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
+      - name: margarine
         preparation: melted
-  - ingredient: parmesan-cheese
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: Parmesan cheese
     quantity: 1
     unit: cup
-  - ingredient: egg
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
+  - name: egg
     quantity: 2
-    unit: large egg
-  - ingredient: salt
+    size: large
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: mozzarella-cheese
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: mozzarella cheese
     quantity: 1
     unit: pound
     preparation: cut into 3/4" cubes
+    food: { db: usda-fdc, id: 170845, description: "Cheese, mozzarella, whole milk" }
   - section: For the coating
-  - ingredient: egg
+  - name: egg
     quantity: 1
-    unit: egg
-  - ingredient: water
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: water
     quantity: 2
     unit: tablespoon
-  - ingredient: italian-bread-crumbs
+    noNutrition: true
+  - name: Italian bread crumbs
     amount: as needed
     preparation: for coating
-  - ingredient: salt
+    food: { db: usda-fdc, id: 172806, description: "Bread, crumbs, dry, grated, seasoned" }
+  - name: salt
     amount: pinch
-  - ingredient: oil
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: oil
     amount: as needed
     preparation: for deep frying
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
 directions:
   - Cook rice 15 minutes (or according to package directions).
   - To hot rice add melted butter, cheese and beaten egg.

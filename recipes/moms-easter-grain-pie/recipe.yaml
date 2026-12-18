@@ -10,37 +10,43 @@ imageCredit:
   source: https://pixabay.com/photos/apple-pie-pie-party-pastry-sweet-1754010/
   license: pixabay
 ingredients:
-  - ingredient: flour
+  - name: flour
     quantity: 2.5
     unit: cup
     preparation: sifted
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: sugar
     quantity: 2.5
     unit: cup
-  - ingredient: egg
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: egg
     quantity: 8
-    unit: egg
-  - ingredient: shortening
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: shortening
     quantity: 0.3333333333333333
     unit: cup
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 173584, description: "Shortening, vegetable, household, composite" }
+  - name: vanilla
     quantity: 2
     unit: teaspoon
-  - ingredient: lemon-rind
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: lemon rind
     quantity: 1
-    unit: lemon
     preparation: grated (yellow part only)
-  - ingredient: orange-rind
+    food: { db: usda-fdc, id: 167749, description: "Lemon peel, raw" }
+  - name: orange rind
     quantity: 1
-    unit: orange
     preparation: grated (orange part only)
-  - ingredient: ricotta-cheese
+    food: { db: usda-fdc, id: 169103, description: "Orange peel, raw" }
+  - name: ricotta cheese
     quantity: 3
     unit: pound
-  - ingredient: wheat-berries
+    food: { db: usda-fdc, id: 170851, description: "Cheese, ricotta, whole milk" }
+  - name: wheat berries
     quantity: 1
     unit: cup
     preparation: cooked (wheat grain may be found in health food stores)
+    food: { db: usda-fdc, id: 169720, description: "Wheat, soft white" }
 directions:
   - First make the pie crust by blending together flour and shortening.
   - Add 1/2 cup sugar, 2 eggs, 1 teaspoon vanilla and orange and lemon rind.

@@ -10,40 +10,51 @@ imageCredit:
   source: https://pixabay.com/photos/artichoke-meal-vegetables-healthy-2226733/
   license: pixabay
 ingredients:
-  - ingredient: artichoke
+  - name: artichoke
     quantity: 4
-    unit: medium artichoke
-  - ingredient: bread-crumbs
+    size: medium
+    food: { db: usda-fdc, id: 169205, description: "Artichokes, (globe or french), raw" }
+  - name: bread crumbs
     quantity: 1
     unit: cup
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
+  - name: garlic
     quantity: 1
-    unit: clove
+    piece: clove
     preparation: chopped
-  - ingredient: anchovy
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: anchovy fillet
     quantity: 2
-    unit: fillet
-    preparation: chopped (optional)
-  - ingredient: parsley
+    preparation: chopped
+    optional: true
+    food: { db: usda-fdc, id: 174183, description: "Fish, anchovy, european, canned in oil, drained solids" }
+  - name: parsley
     quantity: 1
     unit: tablespoon
     preparation: fresh chopped (or dried)
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
     or:
-      - ingredient: dried-parsley
-  - ingredient: parmesan-cheese
+      - name: dried parsley
+        food: { db: usda-fdc, id: 170930, description: "Spices, parsley, dried" }
+  - name: Parmesan cheese
     quantity: 4
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: olive oil
     quantity: 0.25
     unit: cup
-  - ingredient: water
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: water
     quantity: 1
     unit: cup
     preparation: cold
+    noNutrition: true
 directions:
   - Wash and remove large outer leaves around base.
   - Cut off stems and with a pair of scissors trim point 1 1/2" down from the top.

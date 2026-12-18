@@ -10,61 +10,74 @@ imageCredit:
   source: https://pixabay.com/photos/food-noodles-pasta-bread-plate-2577772/
   license: pixabay
 ingredients:
-  - ingredient: shortening
-  - ingredient: onion
+  - name: shortening
+    food: { db: usda-fdc, id: 173584, description: "Shortening, vegetable, household, composite" }
+  - name: onion
     quantity: 1
     unit: cup
     preparation: chopped
-  - ingredient: celery
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: celery
     quantity: 1
     unit: cup
     preparation: chopped
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: garlic
     quantity: 1
-    unit: clove
+    piece: clove
     preparation: minced
-  - ingredient: crushed-tomatoes
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: crushed tomatoes
     quantity: 28
     unit: ounce
     quantityNote: 1 can
-  - ingredient: tomato-sauce
+    food: { db: usda-fdc, id: 170501, description: "Tomatoes, crushed, canned" }
+  - name: tomato sauce
     quantity: 16
     unit: ounce
     quantityNote: 2 cans
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170054, description: "Tomato products, canned, sauce" }
+  - name: salt
     quantity: 3
     unit: teaspoon
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: sugar
     quantity: 1
     unit: teaspoon
-  - ingredient: worcestershire-sauce
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: Worcestershire sauce
     quantity: 2
     unit: tablespoon
-  - ingredient: chili-sauce
+    food: { db: usda-fdc, id: 171610, description: "Sauce, worcestershire" }
+  - name: chili sauce
     quantity: 1
     unit: teaspoon
-  - ingredient: shrimp
+    food: { db: usda-fdc, id: 171595, description: "Sauce, tomato chili sauce, bottled, with salt" }
+  - name: shrimp
     quantity: 1.5
     unit: pound
     preparation: frozen shelled
-  - ingredient: green-bell-pepper
+    food: { db: usda-fdc, id: 175179, description: "Crustaceans, shrimp, raw" }
+  - name: green bell pepper
     quantity: 1
     unit: cup
     preparation: chopped
-  - ingredient: cornstarch
-    quantityRange:
-      min: 3
-      max: 4
+    food: { db: usda-fdc, id: 170427, description: "Peppers, sweet, green, raw" }
+  - name: cornstarch
+    quantityRange: { min: 3, max: 4 }
     unit: teaspoon
     preparation: if needed
-  - ingredient: water
+    food: { db: usda-fdc, id: 169698, description: Cornstarch }
+  - name: water
     quantity: 1
     unit: tablespoon
     preparation: cold
-  - ingredient: rice
+    noNutrition: true
+  - name: rice
     quantity: 6
     unit: cup
     preparation: hot cooked, for serving
+    food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
 directions:
   - In skillet cook onion, celery, and garlic in shortening until tender but not brown.
   - Add tomatoes, tomato sauce, and next 5 ingredients.

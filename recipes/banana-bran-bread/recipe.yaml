@@ -9,52 +9,66 @@ imageCredit:
   source: https://www.rawpixel.com/image/5927757/photo-image-public-domain-food-free
   license: cc0-1.0
 ingredients:
-  - ingredient: butter
+  - name: butter
     quantity: 0.5
     unit: cup
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
+      - name: margarine
         preparation: softened
-  - ingredient: sugar
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: sugar
     quantity: 0.5
     unit: cup
-  - ingredient: sugar-substitute
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: sugar substitute
     quantity: 5
-    unit: packet
+    piece: packet
     preparation: for additional sweetness
-  - ingredient: egg
+    food: { db: usda-fdc, id: 169072, description: "Sweeteners, tabletop, saccharin (sodium saccharin)" }
+  - name: egg
     quantity: 2
-    unit: egg
-  - ingredient: banana
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: banana
     quantity: 1.5
     unit: cup
     preparation: very ripe, mashed
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 173944, description: "Bananas, raw" }
+  - name: vanilla
     quantity: 1
     unit: teaspoon
-  - ingredient: bran
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: bran
     quantity: 1
     unit: cup
     preparation: unprocessed
-  - ingredient: flour
+    food: { db: usda-fdc, id: 168872, description: "Oat bran, raw" }
+  - name: flour
     quantity: 0.75
     unit: cup
-  - ingredient: whole-wheat-flour
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: whole wheat flour
     quantity: 0.75
     unit: cup
-  - ingredient: baking-powder
+    food: { db: usda-fdc, id: 790085, description: "Flour, whole wheat, unenriched" }
+  - name: baking powder
     quantity: 2
     unit: teaspoon
-  - ingredient: baking-soda
+    food: { db: usda-fdc, id: 172803, description: "Leavening agents, baking powder, double-acting, sodium aluminum sulfate" }
+  - name: baking soda
     quantity: 1
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 175040, description: "Leavening agents, baking soda" }
+  - name: salt
     quantity: 0.25
     unit: teaspoon
-  - ingredient: walnuts
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: walnuts
     quantity: 1
     unit: cup
-    preparation: chopped (optional)
+    preparation: chopped
+    optional: true
+    food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
 directions:
   - In a large bowl, mix butter, sugar, eggs, banana and vanilla.
   - Add bran and let stand 10 minutes.

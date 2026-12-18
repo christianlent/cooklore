@@ -2,7 +2,6 @@ id: d5e71c7a-ec12-4feb-ab81-73f25a17ed7a
 title: Quick Sausage Sauce
 categories:
   - Pasta, Sauces, Rice, and Grains
-servings: 1
 image: quick-sausage-sauce.jpg
 imageCredit:
   by: sarahstierch
@@ -10,31 +9,37 @@ imageCredit:
   source: https://www.flickr.com/photos/7633518@N08/55009223605
   license: cc0-1.0
 ingredients:
-  - ingredient: italian-sausage
+  - name: Italian sausage
     quantity: 6
-    unit: link
-  - ingredient: olive-oil
+    piece: link
+    food: { db: usda-fdc, id: 171631, description: "Sausage, Italian, pork, mild, raw" }
+  - name: olive oil
     quantity: 2
     unit: tablespoon
-  - ingredient: garlic
-    quantityRange:
-      min: 3
-      max: 6
-    unit: clove
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: garlic
+    quantityRange: { min: 3, max: 6 }
+    piece: clove
     preparation: crushed
-  - ingredient: red-wine
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: red wine
     quantity: 0.25
     unit: cup
-  - ingredient: spaghetti-sauce
+    food: { db: usda-fdc, id: 173190, description: "Alcoholic beverage, wine, table, red" }
+  - name: spaghetti sauce
     quantity: 1
-    unit: jar
+    piece: jar
     preparation: large (not marinara)
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171192, description: "Sauce, pasta, spaghetti/marinara, ready-to-serve" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: red-pepper-flakes
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: crushed red pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170932, description: "Spices, pepper, red or cayenne" }
 directions:
   - Heat oil in pot and saute sausage.
   - Add garlic and lightly brown.

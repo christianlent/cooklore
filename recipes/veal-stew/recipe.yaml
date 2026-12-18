@@ -10,56 +10,62 @@ imageCredit:
   source: https://pixabay.com/photos/goulash-flesh-game-meat-971775/
   license: pixabay
 ingredients:
-  - ingredient: olive-oil
+  - name: olive oil
     quantity: 2
     unit: tablespoon
-  - ingredient: veal
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: veal
     quantity: 1
     unit: pound
     preparation: cut up
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 175268, description: "Veal, leg (top round), separable lean and fat, raw" }
+  - name: garlic
     quantity: 1
     unit: tablespoon
     preparation: chopped
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: sliced
-  - ingredient: celery
-    quantityRange:
-      min: 3
-      max: 4
-    unit: stalk
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: celery
+    quantityRange: { min: 3, max: 4 }
+    piece: stalk
     preparation: sliced
-  - ingredient: carrot
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: carrot
     quantity: 5
-    unit: carrot
     preparation: sliced
-  - ingredient: potato
-    quantityRange:
-      min: 3
-      max: 4
-    unit: potato
+    food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
+  - name: potato
+    quantityRange: { min: 3, max: 4 }
     preparation: quartered and sliced
-  - ingredient: dry-vermouth
+    food: { db: usda-fdc, id: 170026, description: "Potatoes, flesh and skin, raw" }
+  - name: dry vermouth
     quantity: 0.25
     unit: cup
-  - ingredient: chicken-broth
+    food: { db: usda-fdc, id: 169070, description: "Alcoholic beverage, wine, cooking" }
+  - name: chicken broth
     quantity: 0.25
     unit: cup
-  - ingredient: cream-of-mushroom-soup
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
+  - name: cream of mushroom soup
     quantity: 21.5
     unit: ounce
     quantityNote: 2 cans
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 171155, description: "Soup, cream of mushroom, canned, condensed" }
+  - name: mushrooms
     quantity: 12
     unit: ounce
     quantityNote: 2 cans
     preparation: sliced (or fresh mushrooms)
-  - ingredient: salt
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Brown veal in about 2 tablespoons olive oil, add garlic and brown.
   - Add vermouth and simmer a minute.

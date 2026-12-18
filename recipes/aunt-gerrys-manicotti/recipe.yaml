@@ -3,7 +3,6 @@ title: Aunt Gerry's Manicotti
 author: Aunt Gerry
 categories:
   - Pasta, Sauces, Rice, and Grains
-servings: 1
 image: aunt-gerrys-manicotti.jpg
 imageCredit:
   by: Juhele_CZ
@@ -12,45 +11,56 @@ imageCredit:
   license: cc0-1.0
 ingredients:
   - section: For the crepes
-  - ingredient: egg
+  - name: egg
     quantity: 12
-    unit: large egg
-  - ingredient: salt
+    size: large
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: water
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: water
     quantity: 0.5
     unit: cup
     preparation: cold
-  - ingredient: flour
+    noNutrition: true
+  - name: flour
     quantity: 2
     unit: cup
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
   - section: For the filling
-  - ingredient: ricotta-cheese
+  - name: ricotta cheese
     quantity: 3
     unit: pound
     quantityNote: 1 container
-  - ingredient: mozzarella-cheese
+    food: { db: usda-fdc, id: 170851, description: "Cheese, ricotta, whole milk" }
+  - name: mozzarella cheese
     quantity: 8
     unit: ounce
     preparation: cut up
-  - ingredient: parmesan-cheese
+    food: { db: usda-fdc, id: 170845, description: "Cheese, mozzarella, whole milk" }
+  - name: Parmesan cheese
     quantity: 0.5
     unit: cup
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
     or:
-      - ingredient: romano-cheese
-  - ingredient: parsley
+      - name: Romano cheese
+        food: { db: usda-fdc, id: 171249, description: "Cheese, romano" }
+  - name: parsley
     quantity: 4
-    unit: sprig
+    piece: sprig
     preparation: cut fine
-  - ingredient: egg
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: egg
     quantity: 2
-    unit: egg
     preparation: slightly beaten
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - section: Crepes
   - In a large mixer blend eggs, salt and water until foamy.

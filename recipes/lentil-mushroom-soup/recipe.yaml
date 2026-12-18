@@ -10,37 +10,43 @@ imageCredit:
   source: https://pixabay.com/photos/lentil-soup-lenses-stew-food-3738547/
   license: pixabay
 ingredients:
-  - ingredient: lentils
+  - name: lentils
     quantity: 0.5
     unit: pound
     quantityNote: 1 1/4 cups
-  - ingredient: carrot
+    food: { db: usda-fdc, id: 172420, description: "Lentils, raw" }
+  - name: carrot
     quantity: 2
-    unit: carrot
     preparation: sliced 1/4" thick
-  - ingredient: onion
+    food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: chopped
-  - ingredient: celery
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: celery
     quantity: 1
     unit: cup
     preparation: chopped
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: parsley
     quantity: 0.25
     unit: cup
     preparation: snipped (or 1 to 2 tablespoons dried)
-  - ingredient: water
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: water
     quantity: 3
     unit: cup
-  - ingredient: cream-of-mushroom-soup
+    noNutrition: true
+  - name: cream of mushroom soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
-  - ingredient: beef-bouillon
+    food: { db: usda-fdc, id: 171155, description: "Soup, cream of mushroom, canned, condensed" }
+  - name: beef bouillon
     quantity: 2
     unit: teaspoon
     preparation: granules
+    food: { db: usda-fdc, id: 171560, description: "Soup, beef broth or bouillon, powder, dry" }
 directions:
   - Combine first five ingredients in crock pot.
   - Stir in water, soup, and beef granules.

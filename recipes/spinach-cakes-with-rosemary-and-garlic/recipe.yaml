@@ -9,46 +9,56 @@ imageCredit:
   source: https://www.rawpixel.com/image/6050067/free-public-domain-cc0-photo
   license: cc0-1.0
 ingredients:
-  - ingredient: spinach
+  - name: spinach
     quantity: 10
     unit: ounce
     quantityNote: 1 package
     preparation: fresh
-  - ingredient: potato
+    food: { db: usda-fdc, id: 169287, description: "Spinach, frozen, chopped or leaf, unprepared (Includes foods for USDA's Food Distribution Program)" }
+  - name: potato
     quantity: 4
-    unit: medium potato
+    size: medium
     preparation: peeled
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 170026, description: "Potatoes, flesh and skin, raw" }
+  - name: olive oil
     quantity: 1
     unit: tablespoon
-  - ingredient: onion
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: onion
     quantity: 1
     unit: cup
     preparation: diced
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
     quantity: 2
     unit: teaspoon
     preparation: minced
-  - ingredient: bread-crumbs
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: bread crumbs
     quantity: 1.5
     unit: cup
-  - ingredient: parmesan-cheese
+    food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
+  - name: Parmesan cheese
     quantity: 1.5
     unit: tablespoon
     preparation: grated
-  - ingredient: egg-white
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
+  - name: egg white
     quantity: 1
-    unit: white
-  - ingredient: kosher-salt
+    food: { db: usda-fdc, id: 172183, description: "Egg, white, raw, fresh" }
+  - name: kosher salt
     quantity: 0.25
     unit: teaspoon
-  - ingredient: rosemary
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: rosemary
     quantity: 1
     unit: teaspoon
     preparation: fresh, minced (or 1/2 teaspoon dried)
-  - ingredient: white-pepper
+    food: { db: usda-fdc, id: 171333, description: "Spices, rosemary, dried" }
+  - name: white pepper
     quantity: 1
     unit: pinch
+    food: { db: usda-fdc, id: 170933, description: "Spices, pepper, white" }
 directions:
   - If using fresh spinach, wash the leaves and place in a large pot over high heat.
   - Cover and cook. stirring occasionally, until leaves are wilted, about three minutes.

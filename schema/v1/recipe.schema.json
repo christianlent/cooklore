@@ -1,0 +1,310 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "https://cooklore.net/schema/v1/recipe.schema.json",
+	"title": "Recipe",
+	"description": "One recipe: recipes/<slug>/recipe.yaml, where <slug> (lowercase words joined by hyphens) is its web address and the folder also holds its photo. See README.md.",
+	"type": "object",
+	"additionalProperties": false,
+	"required": ["id", "title", "categories", "ingredients", "directions"],
+	"properties": {
+		"id": {
+			"description": "Permanent id: a lowercase UUID. Never changes, even when the recipe is renamed or its folder moves. Other files refer to the recipe by it.",
+			"$ref": "#/$defs/uuid"
+		},
+		"title": { "$ref": "#/$defs/text" },
+		"description": {
+			"description": "One or two sentences introducing the dish.",
+			"$ref": "#/$defs/text"
+		},
+		"author": {
+			"description": "Whose recipe it is, written the same way in every recipe (\"Aunt Rose\").",
+			"$ref": "#/$defs/text"
+		},
+		"contributor": {
+			"description": "Who added it to the cookbook, if not the author.",
+			"$ref": "#/$defs/text"
+		},
+		"categories": {
+			"description": "Names from cookbook.yaml's categories.",
+			"type": "array",
+			"minItems": 1,
+			"uniqueItems": true,
+			"items": { "$ref": "#/$defs/text" }
+		},
+		"tags": {
+			"type": "array",
+			"uniqueItems": true,
+			"items": { "$ref": "#/$defs/text" }
+		},
+		"servings": {
+			"description": "How many people it serves. Leave it out when unknown.",
+			"type": "integer",
+			"minimum": 1
+		},
+		"image": {
+			"description": "The photo: a file name in this recipe's folder. Needs imageCredit.",
+			"type": "string",
+			"pattern": "^[A-Za-z0-9_-][A-Za-z0-9._-]*\\.(jpe?g|png|webp)$"
+		},
+		"imageCredit": { "$ref": "#/$defs/imageCredit" },
+		"ingredients": {
+			"type": "array",
+			"minItems": 1,
+			"items": {
+				"if": { "type": "object", "required": ["section"] },
+				"then": { "$ref": "#/$defs/section" },
+				"else": { "$ref": "#/$defs/line" }
+			}
+		},
+		"directions": {
+			"description": "The steps, in order, one per item, optionally split by sections.",
+			"type": "array",
+			"items": {
+				"if": { "type": "object" },
+				"then": { "$ref": "#/$defs/section" },
+				"else": { "$ref": "#/$defs/text" }
+			}
+		},
+		"notes": {
+			"description": "Tips, variations, history. Paragraphs separated by blank lines.",
+			"$ref": "#/$defs/text"
+		},
+		"components": {
+			"description": "Ids of other recipes this one uses (a sauce, a dough).",
+			"type": "array",
+			"uniqueItems": true,
+			"items": { "$ref": "#/$defs/uuid" }
+		}
+	},
+	"dependentRequired": {
+		"image": ["imageCredit"],
+		"imageCredit": ["image"]
+	},
+	"$defs": {
+		"text": {
+			"type": "string",
+			"pattern": "\\S"
+		},
+		"uuid": {
+			"type": "string",
+			"pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+		},
+		"section": {
+			"description": "A heading inside the ingredients or directions (\"For the filling\"). It titles the items after it, up to the next one.",
+			"type": "object",
+			"additionalProperties": false,
+			"required": ["section"],
+			"properties": {
+				"section": { "$ref": "#/$defs/text" }
+			}
+		},
+		"imageCredit": {
+			"description": "Where the photo came from, and the license it's used under.",
+			"type": "object",
+			"additionalProperties": false,
+			"required": ["by", "license"],
+			"properties": {
+				"by": {
+					"description": "Who took it: a person, or the organization that published it.",
+					"$ref": "#/$defs/text"
+				},
+				"via": {
+					"description": "The site it was published on, when that isn't `by` itself (\"Pixabay\").",
+					"$ref": "#/$defs/text"
+				},
+				"source": {
+					"description": "The page it came from. Required unless the license is `own`.",
+					"type": "string",
+					"format": "uri",
+					"pattern": "^https?://"
+				},
+				"license": {
+					"description": "own: given to the cookbook by the photographer. cc0-1.0: https://creativecommons.org/publicdomain/zero/1.0/. public-domain-us-government: a work of the U.S. federal government. pixabay: https://pixabay.com/service/license-summary/.",
+					"enum": ["own", "cc0-1.0", "public-domain-us-government", "pixabay"]
+				}
+			},
+			"if": {
+				"properties": { "license": { "not": { "const": "own" } } }
+			},
+			"then": { "required": ["source"] }
+		},
+		"food": {
+			"description": "The food in a nutrition database that this ingredient is, for its nutrition. Checkable against the database itself.",
+			"type": "object",
+			"additionalProperties": false,
+			"required": ["db", "id"],
+			"properties": {
+				"db": {
+					"description": "usda-fdc: USDA FoodData Central (https://fdc.nal.usda.gov), by FDC id.",
+					"enum": ["usda-fdc"]
+				},
+				"id": {
+					"description": "The food's id in that database.",
+					"type": "integer",
+					"minimum": 1
+				},
+				"description": {
+					"description": "The database's own name for the food, so a reader can see what the id points at without looking it up.",
+					"$ref": "#/$defs/text"
+				}
+			}
+		},
+		"choice": {
+			"description": "An alternative on an ingredient line (\"penne or ziti\"), at the line's amount.",
+			"type": "object",
+			"additionalProperties": false,
+			"required": ["name"],
+			"properties": {
+				"name": { "$ref": "#/$defs/text" },
+				"food": { "$ref": "#/$defs/food" },
+				"noNutrition": { "const": true },
+				"preparation": { "$ref": "#/$defs/text" }
+			},
+			"not": { "required": ["food", "noNutrition"] }
+		},
+		"line": {
+			"description": "One line of the ingredient list: what, how much, and how it's prepared. Readers generate its text (\"2 cups flour, sifted\") from these fields.",
+			"type": "object",
+			"additionalProperties": false,
+			"required": ["name"],
+			"properties": {
+				"name": {
+					"description": "What it is, in the cookbook's own words, singular where that makes sense (\"egg\", \"olive oil\", \"Rummo rigatoni\").",
+					"$ref": "#/$defs/text"
+				},
+				"food": { "$ref": "#/$defs/food" },
+				"noNutrition": {
+					"description": "In the recipe but adds no nutrition worth counting (water, food coloring), or isn't food. Instead of `food`.",
+					"const": true
+				},
+				"quantity": {
+					"description": "How much, as a number (1.5, 0.25): of `unit`, of `piece`, or of the thing itself when neither is given (2 eggs).",
+					"type": "number",
+					"exclusiveMinimum": 0
+				},
+				"quantityRange": {
+					"description": "\"3 1/2 to 4 cups\": instead of quantity. min is less than max.",
+					"type": "object",
+					"additionalProperties": false,
+					"required": ["min", "max"],
+					"properties": {
+						"min": { "type": "number", "exclusiveMinimum": 0 },
+						"max": { "type": "number", "exclusiveMinimum": 0 }
+					}
+				},
+				"amount": {
+					"description": "An amount without a number, instead of quantity: \"salt, to taste\", \"a pinch of nutmeg\". Counted as a teaspoon or so (sprinkle 1, a little 3, as needed 3, handful 12; to taste and dash 1/8, pinch 1/16).",
+					"enum": ["to taste", "pinch", "dash", "sprinkle", "a little", "handful", "as needed"]
+				},
+				"unit": {
+					"description": "What the quantity measures: a name, whose meaning the cookbook's `measures` settles, or a UCUM code (units.json).",
+					"enum": [
+						"pinch",
+						"dash",
+						"teaspoon",
+						"tablespoon",
+						"fluid ounce",
+						"cup",
+						"pint",
+						"quart",
+						"gallon",
+						"milliliter",
+						"deciliter",
+						"liter",
+						"ounce",
+						"pound",
+						"milligram",
+						"gram",
+						"kilogram",
+						"g",
+						"mg",
+						"kg",
+						"[oz_av]",
+						"[lb_av]",
+						"mL",
+						"cL",
+						"dL",
+						"L",
+						"[tsp_us]",
+						"[tbs_us]",
+						"[foz_us]",
+						"[cup_us]",
+						"[pt_us]",
+						"[qt_us]",
+						"[gal_us]",
+						"[tsp_m]",
+						"[tbs_m]",
+						"[foz_m]",
+						"[cup_m]",
+						"[foz_br]",
+						"[pt_br]",
+						"[qt_br]",
+						"[gal_br]"
+					]
+				},
+				"piece": {
+					"description": "For things counted rather than measured, what's counted when it isn't the thing itself, singular: \"clove\" (of garlic), \"can\", \"package\", \"stick\" (of butter), \"slice\". Instead of unit.",
+					"$ref": "#/$defs/text"
+				},
+				"size": {
+					"description": "The size of what's counted (the piece, or the thing itself): \"2 large eggs\", \"1 small can\". Not with unit.",
+					"enum": ["small", "medium", "large", "extra-large", "jumbo"]
+				},
+				"quantityNote": {
+					"description": "Container information kept beside a measured total: \"1 can\" for 10 3/4 ounces.",
+					"$ref": "#/$defs/text"
+				},
+				"preparation": {
+					"description": "\"finely chopped\", \"softened\", \"for frying\".",
+					"$ref": "#/$defs/text"
+				},
+				"optional": {
+					"description": "The recipe works without it. Left out of nutrition, and needs no amount.",
+					"const": true
+				},
+				"or": {
+					"description": "Alternatives at the same amount.",
+					"type": "array",
+					"minItems": 1,
+					"items": { "$ref": "#/$defs/choice" }
+				},
+				"text": {
+					"description": "The line exactly as it should be printed, when the fields can't say it. Readers show it instead of generating text.",
+					"$ref": "#/$defs/text"
+				}
+			},
+			"allOf": [
+				{ "not": { "required": ["food", "noNutrition"] } },
+				{ "not": { "required": ["quantity", "quantityRange"] } },
+				{
+					"if": { "required": ["amount"] },
+					"then": {
+						"properties": {
+							"quantity": false,
+							"quantityRange": false,
+							"unit": false,
+							"piece": false,
+							"size": false
+						}
+					}
+				},
+				{
+					"if": { "required": ["unit"] },
+					"then": { "properties": { "piece": false, "size": false } }
+				},
+				{
+					"if": {
+						"anyOf": [
+							{ "required": ["unit"] },
+							{ "required": ["piece"] },
+							{ "required": ["size"] }
+						]
+					},
+					"then": {
+						"anyOf": [{ "required": ["quantity"] }, { "required": ["quantityRange"] }]
+					}
+				}
+			]
+		}
+	}
+}

@@ -10,43 +10,53 @@ imageCredit:
   source: https://pixabay.com/photos/coxinha-salted-party-food-chicken-4161592/
   license: pixabay
 ingredients:
-  - ingredient: turkey
+  - name: turkey
     quantity: 4
     unit: cup
     preparation: cooked, minced in the food processor
-  - ingredient: cream-of-mushroom-soup
+    food: { db: usda-fdc, id: 171481, description: "Turkey, whole, meat only, cooked, roasted" }
+  - name: cream of mushroom soup
     quantity: 1
     unit: cup
     preparation: undiluted, plus more for the sauce
-  - ingredient: bread-crumbs
+    food: { db: usda-fdc, id: 171155, description: "Soup, cream of mushroom, canned, condensed" }
+  - name: bread crumbs
     quantity: 1
     unit: cup
-  - ingredient: onion
+    food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: pureed in blender with 1 or 2 tablespoons turkey or chicken stock
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: parsley
     quantity: 4
     unit: tablespoon
     preparation: dried
-  - ingredient: nutmeg
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: nutmeg
     quantity: 0.5
     unit: teaspoon
     preparation: ground
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171326, description: "Spices, nutmeg, ground" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: bread-crumbs
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: bread crumbs
     amount: as needed
     preparation: for rolling
-  - ingredient: shortening
+    food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
+  - name: shortening
     amount: as needed
     preparation: for frying
-  - ingredient: milk
+    food: { db: usda-fdc, id: 173584, description: "Shortening, vegetable, household, composite" }
+  - name: milk
     quantity: 2
     unit: tablespoon
     preparation: for the sauce
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
 directions:
   - Combine all ingredients above in large bowl.
   - Taste for salt.

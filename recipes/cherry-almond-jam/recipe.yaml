@@ -2,7 +2,6 @@ id: 1afb9a8a-ba4f-4e36-ac88-416aa81eeab2
 title: Cherry Almond Jam
 categories:
   - Potpourri
-servings: 1
 image: cherry-almond-jam.jpg
 imageCredit:
   by: Nutrition, Food Safety & Health
@@ -10,23 +9,28 @@ imageCredit:
   source: https://www.flickr.com/photos/93936679@N05/51384250842
   license: cc0-1.0
 ingredients:
-  - ingredient: sweet-cherries
+  - name: sweet cherries
     quantity: 36
     unit: ounce
     quantityNote: 3 packages
     preparation: frozen, thawed and drained
-  - ingredient: almond-liqueur
+    food: { db: usda-fdc, id: 171719, description: "Cherries, sweet, raw" }
+  - name: almond liqueur
     quantity: 0.75
     unit: cup
-  - ingredient: lemon-juice
+    food: { db: usda-fdc, id: 175097, description: "Alcoholic beverage, liqueur, coffee, 53 proof" }
+  - name: lemon juice
     quantity: 3
     unit: tablespoon
-  - ingredient: powdered-pectin
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
+  - name: powdered pectin
     quantity: 1
-    unit: package
-  - ingredient: sugar
+    piece: package
+    food: { db: usda-fdc, id: 168821, description: "Pectin, unsweetened, dry mix" }
+  - name: sugar
     quantity: 4.5
     unit: cup
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
 directions:
   - Grind or finely chop cherries.
   - Combine cherries, almond liqueur and lemon juice in a large sauce pot.

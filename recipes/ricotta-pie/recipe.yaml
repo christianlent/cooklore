@@ -10,36 +10,44 @@ imageCredit:
   source: https://pixabay.com/photos/torta-pasqualina-easter-cake-5035833/
   license: pixabay
 ingredients:
-  - ingredient: ricotta-cheese
+  - name: ricotta cheese
     quantity: 3
     unit: pound
-  - ingredient: flour
+    food: { db: usda-fdc, id: 170851, description: "Cheese, ricotta, whole milk" }
+  - name: flour
     quantity: 0.3333333333333333
     unit: cup
-  - ingredient: orange-rind
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: orange rind
     quantity: 3
-    unit: large orange
+    size: large
     preparation: chopped fine
-  - ingredient: lemon-rind
+    food: { db: usda-fdc, id: 169103, description: "Orange peel, raw" }
+  - name: lemon rind
     quantity: 3
-    unit: large lemon
+    size: large
     preparation: chopped fine
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 167749, description: "Lemon peel, raw" }
+  - name: vanilla
     quantity: 2
     unit: tablespoon
-  - ingredient: egg
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: egg
     quantity: 6
-    unit: large egg
-  - ingredient: salt
+    size: large
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: sugar
     quantity: 1.5
     unit: cup
-  - ingredient: pie-crust
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: pie crust
     quantity: 3
-    unit: crust
     preparation: deep dish, unbaked
+    food: { db: usda-fdc, id: 167932, description: "Pie crust, refrigerated, regular, unbaked" }
 directions:
   - section: Orange and lemon rind
   - Using a zester or sharp potato peeler, carefully peel the scrubbed and dried fruit, taking just the rind and none of the white (which is bitter).

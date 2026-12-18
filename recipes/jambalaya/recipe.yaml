@@ -10,38 +10,46 @@ imageCredit:
   source: https://www.flickr.com/photos/37996646802@N01/55473799630
   license: cc0-1.0
 ingredients:
-  - ingredient: bacon
+  - name: bacon
     quantity: 2
-    unit: slice
-  - ingredient: garlic
+    piece: slice
+    food: { db: usda-fdc, id: 168277, description: "Pork, cured, bacon, unprepared" }
+  - name: garlic
     quantity: 1
-    unit: clove
+    piece: clove
     preparation: minced
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: onion
     quantity: 2
-    unit: onion
     preparation: finely chopped
-  - ingredient: tomatoes
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: tomatoes
     quantity: 2
     unit: cup
     preparation: canned
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 170051, description: "Tomatoes, red, ripe, canned, packed in tomato juice" }
+  - name: parsley
     quantity: 1
     unit: tablespoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: worcestershire-sauce
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: Worcestershire sauce
     quantity: 2
     unit: teaspoon
-  - ingredient: rice
+    food: { db: usda-fdc, id: 171610, description: "Sauce, worcestershire" }
+  - name: rice
     quantity: 1
     unit: cup
     preparation: cooked
-  - ingredient: ham
+    food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
+  - name: ham
     quantity: 1
     unit: cup
     preparation: chopped or ground
+    food: { db: usda-fdc, id: 168284, description: "Pork, cured, ham, whole, separable lean only, roasted" }
 directions:
   - In a skillet fry bacon slices until crisp.
   - Remove bacon and saute garlic and onions in the bacon drippings.

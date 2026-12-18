@@ -2,7 +2,6 @@ id: 85533cd2-40b7-4934-956a-cc1f4a1f1fd9
 title: Eggplant Casserole
 categories:
   - Vegetables
-servings: 1
 image: eggplant-casserole.jpg
 imageCredit:
   by: lukinIgor
@@ -10,59 +9,71 @@ imageCredit:
   source: https://pixabay.com/photos/tartar-proper-nutrition-cook-at-home-4236840/
   license: pixabay
 ingredients:
-  - ingredient: eggplant
+  - name: eggplant
     quantity: 2
     unit: pound
     quantityNote: 1 eggplant
-  - ingredient: oil
+    food: { db: usda-fdc, id: 169228, description: "Eggplant, raw" }
+  - name: oil
     quantity: 0.25
     unit: cup
-  - ingredient: onion
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: onion
     quantity: 1
-    unit: large onion
+    size: large
     preparation: minced
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
     quantity: 2
-    unit: clove
+    piece: clove
     preparation: minced
-  - ingredient: tomato
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: tomato
     quantity: 4
-    unit: large tomato
+    size: large
     preparation: ripe, chopped
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 170457, description: "Tomatoes, red, ripe, raw, year round average" }
+  - name: parsley
     quantity: 1
     unit: tablespoon
-  - ingredient: basil
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: basil
     quantity: 1
     unit: tablespoon
     preparation: dried
-  - ingredient: bay-leaf
+    food: { db: usda-fdc, id: 171317, description: "Spices, basil, dried" }
+  - name: bay leaf
     quantity: 1
-    unit: leaf
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170917, description: "Spices, bay leaf" }
+  - name: salt
     quantity: 1.5
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.5
     unit: teaspoon
-  - ingredient: mozzarella-cheese
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: mozzarella cheese
     quantity: 0.5
     unit: pound
     preparation: cubed
-  - ingredient: parmesan-cheese
+    food: { db: usda-fdc, id: 170845, description: "Cheese, mozzarella, whole milk" }
+  - name: Parmesan cheese
     quantity: 0.5
     unit: cup
-  - ingredient: bread-crumbs
-    quantityRange:
-      min: 0.5
-      max: 0.75
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
+  - name: bread crumbs
+    quantityRange: { min: 0.5, max: 0.75 }
     unit: cup
-  - ingredient: butter
+    food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
+  - name: butter
     quantity: 2
     unit: tablespoon
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
+      - name: margarine
         preparation: melted
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
 directions:
   - Cut off ends of eggplant, but do not peel.
   - Cut into 1" cubes.

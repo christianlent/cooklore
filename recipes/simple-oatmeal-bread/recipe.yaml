@@ -2,7 +2,6 @@ id: 42937e02-2efd-46b8-9491-4fb064f6148f
 title: Simple Oatmeal Bread
 categories:
   - Yeast Breads
-servings: 1
 image: simple-oatmeal-bread.jpg
 imageCredit:
   by: stefanoflaviomiriam
@@ -10,34 +9,44 @@ imageCredit:
   source: https://pixabay.com/photos/bread-bakery-food-wheat-4821867/
   license: pixabay
 ingredients:
-  - ingredient: yeast
+  - name: yeast
     quantity: 2.5
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 175043, description: "Leavening agents, yeast, baker's, active dry" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: quick-cooking-rolled-oats
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: quick-cooking rolled oats
     quantity: 0.75
     unit: cup
-  - ingredient: bread-flour
+    food: { db: usda-fdc, id: 173904, description: "Cereals, oats, regular and quick, not fortified, dry" }
+  - name: bread flour
     quantity: 2.5
     unit: cup
-  - ingredient: water
+    food: { db: usda-fdc, id: 168896, description: "Wheat flour, white, bread, enriched" }
+  - name: water
     quantity: 0.75
     unit: cup
     preparation: plus 3 tablespoons
-  - ingredient: butter
+    noNutrition: true
+  - name: butter
     quantity: 1
     unit: tablespoon
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
-      - ingredient: vegetable-oil
-  - ingredient: molasses
+      - name: margarine
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+      - name: vegetable oil
+        food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: molasses
     quantity: 1
     unit: tablespoon
-  - ingredient: honey
+    food: { db: usda-fdc, id: 168820, description: Molasses }
+  - name: honey
     quantity: 1
     unit: tablespoon
+    food: { db: usda-fdc, id: 169640, description: Honey }
 directions:
   - Have all ingredients at room temperature.
   - Place all ingredients in the machine, program for white bread and press start.

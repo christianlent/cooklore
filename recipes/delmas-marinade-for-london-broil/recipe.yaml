@@ -3,7 +3,6 @@ title: Delma's Marinade for London Broil
 author: Delma
 categories:
   - Sauces and Marinades
-servings: 1
 image: delmas-marinade-for-london-broil.jpg
 imageCredit:
   by: Roundhere44
@@ -11,29 +10,34 @@ imageCredit:
   source: https://pixabay.com/photos/flank-steak-steak-grilled-beef-4321560/
   license: pixabay
 ingredients:
-  - ingredient: soy-sauce
+  - name: soy sauce
     quantity: 0.25
     unit: cup
-  - ingredient: red-wine
+    food: { db: usda-fdc, id: 174277, description: Soy sauce made from soy and wheat (shoyu) }
+  - name: red wine
     quantity: 1
     unit: cup
-  - ingredient: onion
+    food: { db: usda-fdc, id: 173190, description: "Alcoholic beverage, wine, table, red" }
+  - name: onion
     quantity: 2
-    unit: onion
     preparation: cut up
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
     quantity: 0.5
     unit: teaspoon
     preparation: minced
-  - ingredient: steak-sauce
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: steak sauce
     quantity: 2
     unit: tablespoon
-  - ingredient: pepper-sauce
+    food: { db: usda-fdc, id: 171825, description: "Sauce, steak, tomato based" }
+  - name: hot pepper sauce
     quantity: 5
     unit: dash
-  - ingredient: hidden-valley-vegetable-herb-salad-mix
+    food: { db: usda-fdc, id: 171605, description: "Sauce, chili, peppers, hot, immature green, canned" }
+  - name: Hidden Valley Vegetable Herb salad dressing mix
     quantity: 1
-    unit: packet
+    piece: packet
 directions:
   - Put all ingredients in blender, and puree.
   - Place meat in pan. Pour enough to cover meat.

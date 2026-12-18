@@ -2,7 +2,6 @@ id: 9ade14fc-c442-4496-b47d-f7d55b899023
 title: Stuffed Flounder
 categories:
   - Seafood
-servings: 1
 image: stuffed-flounder.jpg
 imageCredit:
   by: eatde
@@ -10,28 +9,37 @@ imageCredit:
   source: https://pixabay.com/photos/fish-fillet-vegetables-redfish-8031138/
   license: pixabay
 ingredients:
-  - ingredient: flounder
+  - name: flounder fillet
     preparation: fillets (or sole)
-  - ingredient: crab
+    food: { db: usda-fdc, id: 174196, description: "Fish, flatfish (flounder and sole species), raw" }
+  - name: crab meat
     preparation: chopped
+    food: { db: usda-fdc, id: 171966, description: "Crustaceans, crab, blue, canned" }
     or:
-      - ingredient: imitation-crab
+      - name: imitation crab
         preparation: chopped
-  - ingredient: parmesan-cheese
+        food: { db: usda-fdc, id: 174203, description: "Crustaceans, crab, alaska king, imitation, made from surimi" }
+  - name: Parmesan cheese
     preparation: grated (not as much as in baked clams)
-  - ingredient: cracker-meal
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
+  - name: cracker meal
+    food: { db: usda-fdc, id: 172746, description: "Crackers, saltines (includes oyster, soda, soup)" }
+  - name: olive oil
     amount: as needed
     preparation: to moisten the mixture
-  - ingredient: lemon-juice
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: lemon juice
     amount: a little
     preparation: fresh
-  - ingredient: paprika
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
+  - name: paprika
     amount: as needed
     preparation: for sprinkling
-  - ingredient: lemon
+    food: { db: usda-fdc, id: 171329, description: "Spices, paprika" }
+  - name: lemon
     amount: as needed
     preparation: cut in wedges, for serving
+    food: { db: usda-fdc, id: 167746, description: "Lemons, raw, without peel" }
 directions:
   - Mix the crab meat, Parmesan, cracker meal, olive oil and lemon juice.
   - The mixture should be tight but not too dry.

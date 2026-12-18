@@ -10,27 +10,32 @@ imageCredit:
   source: https://pixabay.com/photos/cake-chocolate-cheese-oreo-dessert-581755/
   license: pixabay
 ingredients:
-  - ingredient: graham-cracker-crust
+  - name: graham cracker crust
     quantity: 1
-    unit: crust
-  - ingredient: milk
+    food: { db: usda-fdc, id: 167520, description: "Pie Crust, Cookie-type, Graham Cracker, Ready Crust" }
+  - name: milk
     quantity: 1.5
     unit: cup
     preparation: cold
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
     or:
-      - ingredient: light-cream
-  - ingredient: vanilla-instant-pudding
+      - name: light cream
+        food: { db: usda-fdc, id: 170857, description: "Cream, fluid, light (coffee cream or table cream)" }
+  - name: instant vanilla pudding mix
     quantity: 3
     unit: ounce
     quantityNote: 1 package
-  - ingredient: whipped-topping
+    food: { db: usda-fdc, id: 168784, description: "Puddings, vanilla, dry mix, instant" }
+  - name: whipped topping
     quantity: 4
     unit: ounce
     preparation: thawed
-  - ingredient: chocolate-sandwich-cookies
+    food: { db: usda-fdc, id: 170868, description: "Dessert topping, semi solid, frozen" }
+  - name: Oreo cookies
     quantity: 1
     unit: cup
     preparation: finely crushed
+    food: { db: usda-fdc, id: 172718, description: "Cookies, chocolate sandwich, with creme filling, regular" }
 directions:
   - Pour cream or milk into a large bowl.
   - Add pudding.

@@ -3,7 +3,6 @@ title: Christine's Pizzelle
 author: Christine
 categories:
   - Desserts
-servings: 1
 image: christines-pizzelle.jpg
 imageCredit:
   by: dannybeth
@@ -11,38 +10,44 @@ imageCredit:
   source: https://pixabay.com/photos/cookies-pizelle-italian-cookies-7789793/
   license: pixabay
 ingredients:
-  - ingredient: egg
+  - name: egg
     quantity: 6
-    unit: egg
     preparation: beaten
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: sugar
     quantity: 1.5
     unit: cup
-  - ingredient: butter
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: butter
     quantity: 1.5
     unit: cup
     preparation: melted
-  - ingredient: flour
-    quantityRange:
-      min: 2
-      max: 3
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: flour
+    quantityRange: { min: 2, max: 3 }
     unit: cup
-  - ingredient: baking-powder
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: baking powder
     quantity: 2
     unit: teaspoon
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 172803, description: "Leavening agents, baking powder, double-acting, sodium aluminum sulfate" }
+  - name: vanilla
     quantity: 1
     unit: tablespoon
-  - ingredient: anise-extract
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: anise extract
     quantity: 1
     unit: tablespoon
-  - ingredient: anise-seeds
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: anise seeds
     quantity: 1
     unit: tablespoon
-  - ingredient: milk
+    food: { db: usda-fdc, id: 171316, description: "Spices, anise seed" }
+  - name: milk
     quantity: 0.5
     unit: cup
     preparation: if needed
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
 directions:
   - Add ingredients in order listed, mixing well after each addition.
   - Mixture thickens as it sits.

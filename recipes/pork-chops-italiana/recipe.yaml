@@ -10,39 +10,47 @@ imageCredit:
   source: https://pixabay.com/photos/pork-chop-grilled-kale-applesauce-1085659/
   license: pixabay
 ingredients:
-  - ingredient: flour
+  - name: flour
     quantity: 3
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: salt
     quantity: 0.25
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: pork-chop
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: pork chop
     quantity: 4
-    unit: chop
     preparation: large
-  - ingredient: oil
+    food: { db: usda-fdc, id: 168242, description: "Pork, fresh, loin, center rib (chops or roasts), bone-in, separable lean and fat, raw" }
+  - name: oil
     quantity: 2
     unit: tablespoon
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: mushrooms
     quantity: 2
     unit: cup
     preparation: sliced
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: onion
     quantity: 1
     unit: cup
     preparation: chopped
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
     quantity: 1
-    unit: clove
+    piece: clove
     preparation: minced
-  - ingredient: stewed-tomatoes
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: stewed tomatoes
     quantity: 14
     unit: ounce
     quantityNote: 1 can
     preparation: Italian-style
+    food: { db: usda-fdc, id: 170052, description: "Tomatoes, red, ripe, canned, stewed" }
 directions:
   - In a bag, combine salt, pepper, and flour.
   - Shake chops in bag to coat.

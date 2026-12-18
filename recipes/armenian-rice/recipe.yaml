@@ -10,22 +10,27 @@ imageCredit:
   source: https://www.rawpixel.com/image/8735076/savory-rice-pilaf
   license: cc0-1.0
 ingredients:
-  - ingredient: butter
+  - name: butter
     quantity: 1
     unit: tablespoon
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
-  - ingredient: vermicelli
+      - name: margarine
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: vermicelli
     quantity: 1
     unit: cup
     preparation: broken into 1/2-inch pieces
-  - ingredient: converted-rice
+    food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
+  - name: converted rice
     quantity: 1.5
     unit: cup
-  - ingredient: chicken-broth
+    food: { db: usda-fdc, id: 169707, description: "Rice, white, long-grain, parboiled, enriched, dry" }
+  - name: chicken broth
     quantity: 3.5
     unit: cup
     preparation: hot
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
 directions:
   - Spray a large skillet with Pam.
   - Over low heat, melt margarine.

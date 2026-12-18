@@ -10,31 +10,39 @@ imageCredit:
   source: https://pixabay.com/photos/sausage-food-roasted-621849/
   license: pixabay
 ingredients:
-  - ingredient: italian-sausage
+  - name: Italian sausage
     quantity: 3
     unit: pound
     preparation: sweet
-  - ingredient: bell-pepper
+    food: { db: usda-fdc, id: 171631, description: "Sausage, Italian, pork, mild, raw" }
+  - name: bell pepper
     quantity: 4
     unit: pound
     preparation: red and green mixed, sliced
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 170427, description: "Peppers, sweet, green, raw" }
+  - name: olive oil
     quantity: 0.25
     unit: cup
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: garlic
     quantity: 1
-    unit: clove
+    piece: clove
     preparation: cut in half
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: parsley
     quantity: 1
     unit: teaspoon
-  - ingredient: salt
-  - ingredient: pepper
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: salt
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: mushrooms
     quantity: 24
     unit: ounce
     quantityNote: 3 cans
     preparation: (or 1 pound fresh, sliced)
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
 directions:
   - In skillet place sausage and about 1/2" of water.
   - Bring to a boil and cook over high heat until water evaporates.

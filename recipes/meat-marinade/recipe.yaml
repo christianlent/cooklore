@@ -2,7 +2,6 @@ id: 9ecb941d-f0c7-4314-ab81-7af467a79caf
 title: Meat Marinade
 categories:
   - Sauces and Marinades
-servings: 1
 image: meat-marinade.jpg
 imageCredit:
   by: Bru-nO
@@ -10,25 +9,28 @@ imageCredit:
   source: https://pixabay.com/photos/flesh-raw-tasty-food-grill-1675017/
   license: pixabay
 ingredients:
-  - ingredient: soy-sauce
+  - name: soy sauce
     quantity: 2
     unit: tablespoon
-  - ingredient: lemon-juice
+    food: { db: usda-fdc, id: 174277, description: Soy sauce made from soy and wheat (shoyu) }
+  - name: lemon juice
     quantity: 2
     unit: tablespoon
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
     or:
-      - ingredient: white-wine
-  - ingredient: barbecue-sauce
-    quantityRange:
-      min: 0.5
-      max: 0.75
+      - name: white wine
+        food: { db: usda-fdc, id: 174837, description: "Alcoholic beverage, wine, table, white" }
+  - name: barbecue sauce
+    quantityRange: { min: 0.5, max: 0.75 }
     unit: cup
-  - ingredient: onion
+    food: { db: usda-fdc, id: 174523, description: "Sauce, barbecue" }
+  - name: onion
     quantity: 1
-    unit: onion
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
     quantity: 2
-    unit: clove
+    piece: clove
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
 directions:
   - Place all ingredients in blender.
   - Puree.

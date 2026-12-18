@@ -2,7 +2,6 @@ id: b12573e6-4ecb-45b8-a7f9-0d46ecef414a
 title: Catfish
 categories:
   - Seafood
-servings: 1
 image: catfish.jpg
 imageCredit:
   by: U.S. Department of Agriculture
@@ -10,12 +9,17 @@ imageCredit:
   source: https://www.flickr.com/photos/41284017@N08/54093218518
   license: public-domain-us-government
 ingredients:
-  - ingredient: vegetable-oil
+  - name: vegetable oil
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
     or:
-      - ingredient: margarine
-  - ingredient: catfish
-  - ingredient: flour
-    preparation: seasoned, if desired
+      - name: margarine
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: catfish fillet
+    food: { db: usda-fdc, id: 175165, description: "Fish, catfish, channel, farmed, raw" }
+  - name: flour
+    preparation: seasoned
+    optional: true
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
 directions:
   - Heat a small amount of vegetable oil or margarine or both in a frying pan until very hot but not smoking. (set electric skillet to 350°).
   - Coat fish with seasoned flour if desired.

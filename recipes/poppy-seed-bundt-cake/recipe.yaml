@@ -10,37 +10,43 @@ imageCredit:
   source: https://pixabay.com/photos/cakes-guglhupf-cute-food-dessert-185793/
   license: pixabay
 ingredients:
-  - ingredient: poppy-seeds
+  - name: poppy seeds
     quantity: 0.25
     unit: cup
-  - ingredient: water
+    food: { db: usda-fdc, id: 171330, description: "Spices, poppy seed" }
+  - name: water
     quantity: 0.6666666666666666
     unit: cup
-  - ingredient: yellow-cake-mix
+    noNutrition: true
+  - name: yellow cake mix
     quantity: 1
-    unit: package
+    piece: package
     preparation: (butter recipe)
-  - ingredient: butter
+    food: { db: usda-fdc, id: 174946, description: "Cake, pudding-type, yellow, dry mix" }
+  - name: butter
     quantity: 0.3333333333333333
     unit: cup
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
+      - name: margarine
         preparation: softened
-  - ingredient: egg
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: egg
     quantity: 3
-    unit: egg
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
   - section: For the lemon glaze
-  - ingredient: confectioners-sugar
+  - name: confectioners' sugar
     quantity: 1
     unit: cup
-  - ingredient: lemon-juice
+    food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
+  - name: lemon juice
     quantity: 1
     unit: tablespoon
-  - ingredient: water
-    quantityRange:
-      min: 1
-      max: 2
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
+  - name: water
+    quantityRange: { min: 1, max: 2 }
     unit: teaspoon
+    noNutrition: true
 directions:
   - Soak poppy seed in 2/3 cup water 30 minutes.
   - Heat oven to 350°.

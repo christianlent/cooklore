@@ -11,41 +11,48 @@ imageCredit:
   source: https://pixabay.com/photos/thick-pig-roast-filet-izod-black-pepper-2336138/
   license: pixabay
 ingredients:
-  - ingredient: pork-chop
+  - name: pork chop
     quantity: 2
-    unit: chop
     preparation: 1" thick
-  - ingredient: oil
+    food: { db: usda-fdc, id: 168242, description: "Pork, fresh, loin, center rib (chops or roasts), bone-in, separable lean and fat, raw" }
+  - name: oil
     quantity: 2
     unit: tablespoon
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: mushrooms
     quantity: 6
     unit: ounce
     quantityNote: 1 can
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: onion
     quantity: 1
-    unit: large onion
+    size: large
     preparation: sliced
-  - ingredient: garlic
-    quantityRange:
-      min: 2
-      max: 3
-    unit: clove
-  - ingredient: burgundy-wine
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
+    quantityRange: { min: 2, max: 3 }
+    piece: clove
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: Burgundy wine
     quantity: 0.5
     unit: cup
-  - ingredient: italian-seasoning
+    food: { db: usda-fdc, id: 173190, description: "Alcoholic beverage, wine, table, red" }
+  - name: Italian seasoning
     quantity: 1
     unit: teaspoon
-  - ingredient: stewed-tomatoes
+  - name: stewed tomatoes
     quantity: 16
     unit: ounce
     quantityNote: 1 can
-  - ingredient: rice
+    food: { db: usda-fdc, id: 170052, description: "Tomatoes, red, ripe, canned, stewed" }
+  - name: rice
     quantity: 0.5
     unit: cup
-  - ingredient: salt
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
+  - name: salt
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Pam pressure cooker.
   - Heat cooker and add oil.

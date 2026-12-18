@@ -10,51 +10,64 @@ imageCredit:
   source: https://stocksnap.io/photo/chocolate-cake-XTNRPGQBYL
   license: cc0-1.0
 ingredients:
-  - ingredient: all-purpose-flour
+  - name: all-purpose flour
     quantity: 2.5
     unit: cup
-  - ingredient: cocoa
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: cocoa
     quantity: 0.5
     unit: cup
-  - ingredient: baking-powder
+    food: { db: usda-fdc, id: 169593, description: "Cocoa, dry powder, unsweetened" }
+  - name: baking powder
     quantity: 2.5
     unit: teaspoon
-  - ingredient: baking-soda
+    food: { db: usda-fdc, id: 172803, description: "Leavening agents, baking powder, double-acting, sodium aluminum sulfate" }
+  - name: baking soda
     quantity: 1.5
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 175040, description: "Leavening agents, baking soda" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: cinnamon
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: cinnamon
     quantity: 1
     unit: teaspoon
-  - ingredient: margarine
+    food: { db: usda-fdc, id: 171320, description: "Spices, cinnamon, ground" }
+  - name: margarine
     quantity: 0.75
     unit: cup
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: sugar
     quantity: 2
     unit: cup
-  - ingredient: egg
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: egg
     quantity: 3
-    unit: egg
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: vanilla
     quantity: 2
     unit: teaspoon
-  - ingredient: orange-rind
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: orange rind
     quantity: 2
     unit: teaspoon
     preparation: grated
-  - ingredient: zucchini
+    food: { db: usda-fdc, id: 169103, description: "Orange peel, raw" }
+  - name: zucchini
     quantity: 2
     unit: cup
     preparation: coarsely shredded
-  - ingredient: milk
+    food: { db: usda-fdc, id: 169291, description: "Squash, summer, zucchini, includes skin, raw" }
+  - name: milk
     quantity: 0.5
     unit: cup
-  - ingredient: nuts
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: nuts
     quantity: 1
     unit: cup
     preparation: chopped
+    food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
 directions:
   - Combine flour, cocoa, baking powder, soda, salt and cinnamon; set aside.
   - Beat together margarine and sugar until smooth.

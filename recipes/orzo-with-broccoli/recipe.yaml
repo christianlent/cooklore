@@ -10,28 +10,35 @@ imageCredit:
   source: https://pixabay.com/photos/noodles-rice-spoon-food-kitchen-3506347/
   license: pixabay
 ingredients:
-  - ingredient: orzo
+  - name: orzo
     quantity: 0.5
     unit: pound
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
+  - name: olive oil
     quantity: 3
     unit: tablespoon
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: garlic
     quantity: 2
-    unit: clove
+    piece: clove
     preparation: pressed
-  - ingredient: broccoli
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: broccoli
     quantity: 3
     unit: cup
-  - ingredient: chicken-broth
+    food: { db: usda-fdc, id: 170379, description: "Broccoli, raw" }
+  - name: chicken broth
     quantity: 0.5
     unit: cup
-  - ingredient: salt
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.25
     unit: teaspoon
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Cook orzo according to package directions.
   - Meanwhile in medium saucepan, heat oil.

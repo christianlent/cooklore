@@ -2,7 +2,6 @@ id: 97e0c2d0-9f0d-4607-9132-8d14b8aeb0a0
 title: Original Chex Party Mix
 categories:
   - Appetizers and Snacks
-servings: 1
 image: original-chex-party-mix.jpg
 imageCredit:
   by: U.S. Department of Agriculture
@@ -10,30 +9,38 @@ imageCredit:
   source: https://www.flickr.com/photos/41284017@N08/51918111918
   license: public-domain-us-government
 ingredients:
-  - ingredient: margarine
+  - name: margarine
     quantity: 0.25
     unit: cup
+    food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
     or:
-      - ingredient: butter
+      - name: butter
         preparation: melted
-  - ingredient: worcestershire-sauce
+        food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: Worcestershire sauce
     quantity: 4.5
     unit: teaspoon
-  - ingredient: seasoned-salt
+    food: { db: usda-fdc, id: 171610, description: "Sauce, worcestershire" }
+  - name: seasoned salt
     quantity: 1.25
     unit: teaspoon
-  - ingredient: chex-cereal
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: Chex cereal
     quantity: 8
     unit: cup
     preparation: your favorite (Corn, Wheat and/or Rice)
-  - ingredient: salted-peanuts
+    food: { db: usda-fdc, id: 173887, description: "Cereals ready-to-eat, RALSTON CRISP RICE" }
+  - name: salted peanuts
     quantity: 1
     unit: cup
+    food: { db: usda-fdc, id: 172431, description: "Peanuts, spanish, oil-roasted, with salt" }
     or:
-      - ingredient: mixed-nuts
-  - ingredient: pretzels
+      - name: mixed nuts
+        food: { db: usda-fdc, id: 168600, description: "Nuts, mixed nuts, oil roasted, with peanuts, with salt added" }
+  - name: pretzels
     quantity: 1
     unit: cup
+    food: { db: usda-fdc, id: 167555, description: "Snacks, pretzels, hard, plain, salted" }
 directions:
   - Combine margarine, worcestershire sauce and seasoned salt; mix well.
   - Pour cereals, nuts and pretzels into a large zipper bag.

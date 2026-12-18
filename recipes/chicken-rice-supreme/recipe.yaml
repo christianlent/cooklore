@@ -10,31 +10,34 @@ imageCredit:
   source: https://pixabay.com/photos/mediterranean-chicken-dish-food-8178024/
   license: pixabay
 ingredients:
-  - ingredient: rice
+  - name: rice
     quantity: 1
     unit: cup
     preparation: uncooked
-  - ingredient: cream-of-mushroom-soup
+    food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
+  - name: cream of mushroom soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
-  - ingredient: water
+    food: { db: usda-fdc, id: 171155, description: "Soup, cream of mushroom, canned, condensed" }
+  - name: water
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
-  - ingredient: onion-soup-mix
-    quantityRange:
-      min: 0.5
-      max: 1
-    unit: packet
-  - ingredient: chicken-breast-bone-in
+    noNutrition: true
+  - name: onion soup mix
+    quantityRange: { min: 0.5, max: 1 }
+    piece: packet
+    food: { db: usda-fdc, id: 171165, description: "Soup, onion, dry, mix" }
+  - name: chicken breast
     quantity: 2
-    unit: breast
     quantityNote: 4 halves
-  - ingredient: slivered-almonds
+    food: { db: usda-fdc, id: 171474, description: "Chicken, broilers or fryers, breast, meat and skin, raw" }
+  - name: slivered almonds
     quantity: 0.5
     unit: cup
-    preparation: optional
+    optional: true
+    food: { db: usda-fdc, id: 170567, description: "Nuts, almonds" }
 directions:
   - Combine rice, soup, water, and onion mix in large casserole dish.
   - Brown chicken and place on top.

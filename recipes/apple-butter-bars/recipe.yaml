@@ -10,29 +10,37 @@ imageCredit:
   source: https://pixabay.com/photos/streusel-cake-apple-cake-to-bake-5171104/
   license: pixabay
 ingredients:
-  - ingredient: all-purpose-flour
+  - name: all-purpose flour
     quantity: 1.5
     unit: cup
-  - ingredient: baking-soda
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: baking soda
     quantity: 1
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 175040, description: "Leavening agents, baking soda" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: quick-cooking-rolled-oats
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: quick-cooking rolled oats
     quantity: 2.5
     unit: cup
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 173904, description: "Cereals, oats, regular and quick, not fortified, dry" }
+  - name: sugar
     quantity: 1.5
     unit: cup
-  - ingredient: butter
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: butter
     quantity: 1
     unit: cup
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
-  - ingredient: apple-butter
+      - name: margarine
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: apple butter
     quantity: 1.5
     unit: cup
+    food: { db: usda-fdc, id: 168816, description: "Fruit butters, apple" }
 directions:
   - Combine flour, baking soda, and salt in a large bowl; add oats and sugar.
   - Stir in butter, and mix well.

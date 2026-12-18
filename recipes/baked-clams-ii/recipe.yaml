@@ -2,21 +2,22 @@ id: 126bb2c5-1bbf-4261-b431-2c4e802311f5
 title: Baked Clams II
 categories:
   - Appetizers and Snacks
-servings: 1
 ingredients:
-  - ingredient: clam
-    quantityRange:
-      min: 20
-      max: 24
-    unit: clam
-  - ingredient: garlic
+  - name: clam
+    quantityRange: { min: 20, max: 24 }
+    food: { db: usda-fdc, id: 174214, description: "Mollusks, clam, mixed species, raw" }
+  - name: garlic
     quantity: 3
-    unit: clove
-  - ingredient: bacon
+    piece: clove
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: bacon
     quantity: 1
-    unit: package
-  - ingredient: bread-crumbs
-  - ingredient: lemon-juice
+    piece: package
+    food: { db: usda-fdc, id: 168277, description: "Pork, cured, bacon, unprepared" }
+  - name: bread crumbs
+    food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
+  - name: lemon juice
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
 directions:
   - Open clams.
   - Put in blender (juice also - very important!).

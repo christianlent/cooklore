@@ -9,17 +9,21 @@ imageCredit:
   source: https://www.rawpixel.com/image/5903810/photo-image-background-public-domain-food
   license: cc0-1.0
 ingredients:
-  - ingredient: devils-food-cake-mix
+  - name: devil's food cake mix
     quantity: 1
-    unit: package
-  - ingredient: egg
+    piece: package
+    food: { db: usda-fdc, id: 174935, description: "Cake, pudding-type, chocolate, dry mix" }
+  - name: egg
     quantity: 1
-    unit: egg
-  - ingredient: water
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: water
     quantity: 0.25
     unit: cup
-  - ingredient: nuts
-    preparation: chopped (optional)
+    noNutrition: true
+  - name: nuts
+    preparation: chopped
+    optional: true
+    food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
 directions:
   - Mix egg, water and cake mix (batter will be very thick).
   - Press the batter into a greased 9x13x2-inch pan.

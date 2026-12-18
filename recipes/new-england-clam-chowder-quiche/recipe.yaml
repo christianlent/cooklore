@@ -10,33 +10,35 @@ imageCredit:
   source: https://www.flickr.com/photos/57873306@N00/51798134155
   license: cc0-1.0
 ingredients:
-  - ingredient: clam-chowder
+  - name: New England clam chowder
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
-  - ingredient: onion
+    food: { db: usda-fdc, id: 171547, description: "Soup, clam chowder, new england, canned, condensed" }
+  - name: onion
     quantity: 0.5
-    unit: onion
     preparation: chopped fine
-  - ingredient: sour-cream
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: sour cream
     quantity: 0.5
     unit: cup
-  - ingredient: egg
+    food: { db: usda-fdc, id: 171257, description: "Cream, sour, cultured" }
+  - name: egg
     quantity: 4
-    unit: egg
     preparation: slightly beaten
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: oregano
     quantity: 0.25
     unit: teaspoon
-  - ingredient: american-cheese
-    quantityRange:
-      min: 4
-      max: 5
-    unit: slice
-  - ingredient: pie-crust
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: American cheese
+    quantityRange: { min: 4, max: 5 }
+    piece: slice
+    food: { db: usda-fdc, id: 747429, description: "Cheese, American, restaurant" }
+  - name: pie crust
     quantity: 1
-    unit: crust
     preparation: unbaked
+    food: { db: usda-fdc, id: 167932, description: "Pie crust, refrigerated, regular, unbaked" }
 directions:
   - Preheat oven to 400°.
   - Mix first 5 ingredients.

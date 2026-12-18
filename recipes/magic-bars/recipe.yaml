@@ -9,30 +9,37 @@ imageCredit:
   source: https://www.rawpixel.com/image/6039935/photo-image-public-domain-fruit-food
   license: cc0-1.0
 ingredients:
-  - ingredient: butter
+  - name: butter
     quantity: 0.5
     unit: cup
     preparation: melted
-  - ingredient: graham-cracker-crumbs
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: graham cracker crumbs
     quantity: 1.5
     unit: cup
-  - ingredient: walnuts
+    food: { db: usda-fdc, id: 174957, description: "Cookies, graham crackers, plain or honey (includes cinnamon)" }
+  - name: walnuts
     quantity: 1
     unit: cup
     preparation: chopped
+    food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
     or:
-      - ingredient: pecans
-  - ingredient: semisweet-chocolate-chips
+      - name: pecans
+        food: { db: usda-fdc, id: 170182, description: "Nuts, pecans" }
+  - name: semisweet chocolate chips
     quantity: 1
     unit: cup
-  - ingredient: sweetened-coconut
+    food: { db: usda-fdc, id: 167976, description: "Candies, semisweet chocolate" }
+  - name: sweetened coconut
     quantity: 1.3333333333333333
     unit: cup
     quantityNote: 3 1/2 ounces
     preparation: shredded
-  - ingredient: sweetened-condensed-milk
+    food: { db: usda-fdc, id: 168586, description: "Nuts, coconut meat, dried (desiccated), sweetened, shredded" }
+  - name: sweetened condensed milk
     quantity: 1.3333333333333333
     unit: cup
+    food: { db: usda-fdc, id: 171275, description: "Milk, canned, condensed, sweetened" }
 directions:
   - Pour margarine into a 9x13" pan; tilt to cover bottom evenly.
   - Sprinkle with graham cracker crumbs.

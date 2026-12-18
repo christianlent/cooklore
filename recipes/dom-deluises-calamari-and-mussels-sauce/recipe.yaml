@@ -10,56 +10,65 @@ imageCredit:
   source: https://pixabay.com/photos/mussels-food-fishing-restaurant-5342679/
   license: pixabay
 ingredients:
-  - ingredient: mussels
+  - name: mussels
     quantity: 3
     unit: pound
     preparation: in shells
-  - ingredient: squid
+    food: { db: usda-fdc, id: 174216, description: "Mollusks, mussel, blue, raw" }
+  - name: squid
     quantity: 3
     unit: pound
     preparation: sliced and cleaned (Grippa brand)
-  - ingredient: burgundy-wine
+    food: { db: usda-fdc, id: 174223, description: "Mollusks, squid, mixed species, raw" }
+  - name: Burgundy wine
     quantity: 1
     unit: cup
-  - ingredient: onion
+    food: { db: usda-fdc, id: 173190, description: "Alcoholic beverage, wine, table, red" }
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: chopped
-  - ingredient: garlic
-    quantityRange:
-      min: 8
-      max: 10
-    unit: clove
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
+    quantityRange: { min: 8, max: 10 }
+    piece: clove
     preparation: minced
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: olive oil
     quantity: 0.5
     unit: cup
-  - ingredient: crushed-tomatoes
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: crushed tomatoes
     quantity: 112
     unit: ounce
     quantityNote: 4 cans
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 170501, description: "Tomatoes, crushed, canned" }
+  - name: oregano
     quantity: 1
     unit: teaspoon
-  - ingredient: basil
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: basil
     quantity: 3
     unit: teaspoon
-  - ingredient: parsley
-    quantityRange:
-      min: 3
-      max: 4
+    food: { db: usda-fdc, id: 171317, description: "Spices, basil, dried" }
+  - name: parsley
+    quantityRange: { min: 3, max: 4 }
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: black-pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: black pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: red-pepper-flakes
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: crushed red pepper
     amount: to taste
-  - ingredient: linguine
+    food: { db: usda-fdc, id: 170932, description: "Spices, pepper, red or cayenne" }
+  - name: linguine
     quantity: 2
     unit: pound
+    food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
 directions:
   - Clean mussels and cut up calamari.
   - Saute onion and garlic in olive oil.

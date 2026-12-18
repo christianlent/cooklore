@@ -10,28 +10,35 @@ imageCredit:
   source: https://pixabay.com/photos/pie-dessert-sweet-fresh-homemade-5498157/
   license: pixabay
 ingredients:
-  - ingredient: berries
+  - name: berries
     quantity: 2
     unit: pint
     quantityNote: 1 quart
-  - ingredient: water
+    food: { db: usda-fdc, id: 171711, description: "Blueberries, raw" }
+  - name: water
     quantity: 0.5
     unit: cup
+    noNutrition: true
     or:
-      - ingredient: berry-juice
-  - ingredient: equal
+      - name: berry juice
+        food: { db: usda-fdc, id: 167797, description: "Fruit juice smoothie, BOLTHOUSE FARMS, BERRY BOOST" }
+  - name: Equal sweetener
     quantity: 20
-    unit: packet
+    piece: packet
+    food: { db: usda-fdc, id: 169657, description: "Sweeteners, tabletop, aspartame, EQUAL, packets" }
     or:
-      - ingredient: sugar-substitute
-  - ingredient: cornstarch
+      - name: sugar substitute
+        food: { db: usda-fdc, id: 169072, description: "Sweeteners, tabletop, saccharin (sodium saccharin)" }
+  - name: cornstarch
     quantity: 3
     unit: tablespoon
-  - ingredient: whipped-topping
+    food: { db: usda-fdc, id: 169698, description: Cornstarch }
+  - name: whipped topping
     preparation: thawed
-  - ingredient: graham-cracker-crust
+    food: { db: usda-fdc, id: 170868, description: "Dessert topping, semi solid, frozen" }
+  - name: graham cracker crust
     quantity: 1
-    unit: crust
+    food: { db: usda-fdc, id: 167520, description: "Pie Crust, Cookie-type, Graham Cracker, Ready Crust" }
 directions:
   - In blender place 1 cup of berries, water or juice, sweetener and cornstarch.
   - Puree.

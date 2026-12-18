@@ -10,30 +10,36 @@ imageCredit:
   source: https://pixabay.com/photos/beef-food-meal-restaurant-4162800/
   license: pixabay
 ingredients:
-  - ingredient: short-grain-rice
+  - name: short-grain rice
     quantity: 3
     unit: cup
-  - ingredient: sesame-oil
+    food: { db: usda-fdc, id: 168881, description: "Rice, white, short-grain, enriched, uncooked" }
+  - name: sesame oil
     quantity: 2
     unit: tablespoon
-  - ingredient: beef-round
+    food: { db: usda-fdc, id: 171016, description: "Oil, sesame, salad or cooking" }
+  - name: beef round
     quantity: 1
     unit: pound
     preparation: thinly shaved
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169532, description: 'Beef, round, top round, steak, separable lean and fat, trimmed to 1/8" fat, choice, raw' }
+  - name: onion
     quantity: 1
-    unit: large onion
+    size: large
     preparation: sliced
-  - ingredient: water
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: water
     quantity: 1
     unit: cup
-  - ingredient: soy-sauce
+    noNutrition: true
+  - name: soy sauce
     quantity: 4
     unit: tablespoon
-  - ingredient: mirin
+    food: { db: usda-fdc, id: 174277, description: Soy sauce made from soy and wheat (shoyu) }
+  - name: mirin
     quantity: 4
     unit: tablespoon
-  - ingredient: powdered-dashi
+  - name: dashi powder
     quantity: 2
     unit: teaspoon
 directions:

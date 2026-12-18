@@ -10,37 +10,45 @@ imageCredit:
   source: https://www.flickr.com/photos/41284017@N08/51668073866
   license: public-domain-us-government
 ingredients:
-  - ingredient: ground-chuck
+  - name: ground chuck
     quantity: 1
     unit: pound
-  - ingredient: onion
+    food: { db: usda-fdc, id: 174036, description: "Beef, ground, 80% lean meat / 20% fat, raw" }
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: sliced thinly
-  - ingredient: green-bell-pepper
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: green bell pepper
     quantity: 0.5
     unit: cup
     preparation: chopped
-  - ingredient: mixed-vegetables
+    food: { db: usda-fdc, id: 170427, description: "Peppers, sweet, green, raw" }
+  - name: mixed vegetables
     quantity: 16
     unit: ounce
     quantityNote: 1 can
     preparation: undrained
-  - ingredient: tomato-sauce
+    food: { db: usda-fdc, id: 170471, description: "Vegetables, mixed, frozen, unprepared" }
+  - name: tomato sauce
     quantity: 8
     unit: ounce
     quantityNote: 1 can
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 170054, description: "Tomato products, canned, sauce" }
+  - name: oregano
     quantity: 1
     unit: teaspoon
-  - ingredient: noodles
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: noodles
     quantity: 0.5
     unit: pound
     preparation: cooked very al dente
-  - ingredient: salt
+    food: { db: usda-fdc, id: 169731, description: "Noodles, egg, dry, enriched" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Cook noodles and drain.
   - In skillet brown beef, onion and green pepper.

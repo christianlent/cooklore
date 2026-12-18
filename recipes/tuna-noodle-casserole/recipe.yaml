@@ -10,37 +10,42 @@ imageCredit:
   source: https://pixabay.com/photos/potato-casserole-potato-gratin-3586488/
   license: pixabay
 ingredients:
-  - ingredient: cream-of-mushroom-soup
+  - name: cream of mushroom soup
     quantity: 21.5
     unit: ounce
     quantityNote: 2 cans
     preparation: blended with the milk
-  - ingredient: milk
+    food: { db: usda-fdc, id: 171155, description: "Soup, cream of mushroom, canned, condensed" }
+  - name: milk
     quantity: 1
     unit: cup
-  - ingredient: tuna
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: tuna
     quantity: 13
     unit: ounce
     quantityNote: 2 cans
     preparation: flaked and drained
-  - ingredient: onion
+    food: { db: usda-fdc, id: 175158, description: "Fish, tuna, white, canned in water, drained solids" }
+  - name: onion
     quantity: 0.5
     unit: cup
     preparation: chopped finely
-  - ingredient: cheddar-cheese
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: cheddar cheese
     quantity: 1.5
     unit: cup
     preparation: shredded
-  - ingredient: noodles
-    quantityRange:
-      min: 0.75
-      max: 1
+    food: { db: usda-fdc, id: 328637, description: "Cheese, cheddar" }
+  - name: noodles
+    quantityRange: { min: 0.75, max: 1 }
     unit: pound
     preparation: cooked
-  - ingredient: nutmeg
+    food: { db: usda-fdc, id: 169731, description: "Noodles, egg, dry, enriched" }
+  - name: nutmeg
     quantity: 1
     unit: pinch
-    preparation: (optional)
+    optional: true
+    food: { db: usda-fdc, id: 171326, description: "Spices, nutmeg, ground" }
 directions:
   - Mix all ingredients together (except for half of the cheese).
   - Place in buttered (large) casserole.

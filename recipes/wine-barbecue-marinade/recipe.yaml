@@ -2,7 +2,6 @@ id: bb3d56eb-90f9-4f5a-a0ca-19a75804bcbc
 title: Wine Barbecue Marinade
 categories:
   - Sauces and Marinades
-servings: 1
 image: wine-barbecue-marinade.jpg
 imageCredit:
   by: "4666192"
@@ -10,37 +9,46 @@ imageCredit:
   source: https://pixabay.com/photos/bbq-barbeque-meal-food-flesh-2123432/
   license: pixabay
 ingredients:
-  - ingredient: dry-red-wine
+  - name: dry red wine
     quantity: 1
     unit: cup
-  - ingredient: vinegar
+    food: { db: usda-fdc, id: 173190, description: "Alcoholic beverage, wine, table, red" }
+  - name: vinegar
     quantity: 0.5
     unit: cup
-  - ingredient: vegetable-oil
+    food: { db: usda-fdc, id: 172237, description: "Vinegar, distilled" }
+  - name: vegetable oil
     quantity: 1
     unit: cup
-  - ingredient: onion
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: onion
     quantity: 2
-    unit: onion
     preparation: quartered
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
     quantity: 2
-    unit: clove
-  - ingredient: salt
+    piece: clove
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: salt
     quantity: 1.5
     unit: tablespoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 1
     unit: teaspoon
-  - ingredient: cayenne-pepper
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: cayenne pepper
     quantity: 1
     unit: dash
-  - ingredient: thyme
+    food: { db: usda-fdc, id: 170932, description: "Spices, pepper, red or cayenne" }
+  - name: thyme
     quantity: 1
     unit: dash
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 170938, description: "Spices, thyme, dried" }
+  - name: oregano
     quantity: 1
     unit: dash
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
 directions:
   - Put all ingredients into blender.
   - Cover and blend until smooth.

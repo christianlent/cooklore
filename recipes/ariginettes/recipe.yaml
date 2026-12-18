@@ -2,7 +2,6 @@ id: b99fbfaa-2079-426d-a704-1753ad1df042
 title: Ariginettes
 categories:
   - Desserts
-servings: 1
 image: ariginettes.jpg
 imageCredit:
   by: LUM3N
@@ -10,53 +9,65 @@ imageCredit:
   source: https://pixabay.com/photos/cookies-pastries-biscuits-1886760/
   license: pixabay
 ingredients:
-  - ingredient: egg
+  - name: egg
     quantity: 4
-    unit: egg
-  - ingredient: egg-yolk
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: egg yolk
     quantity: 2
-    unit: yolk
-  - ingredient: shortening
+    food: { db: usda-fdc, id: 172184, description: "Egg, yolk, raw, fresh" }
+  - name: shortening
     quantity: 1
     unit: cup
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 173584, description: "Shortening, vegetable, household, composite" }
+  - name: sugar
     quantity: 1
     unit: cup
-  - ingredient: orange
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: orange
     quantity: 1
-    unit: orange
     preparation: rind and juice
+    food: { db: usda-fdc, id: 169097, description: "Oranges, raw, all commercial varieties" }
     or:
-      - ingredient: lemon
+      - name: lemon
         preparation: rind and juice
-  - ingredient: milk
+        food: { db: usda-fdc, id: 167746, description: "Lemons, raw, without peel" }
+  - name: milk
     quantity: 1
     unit: cup
-  - ingredient: flour
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: flour
     quantity: 5
     unit: cup
-  - ingredient: baking-powder
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: baking powder
     quantity: 5
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 172803, description: "Leavening agents, baking powder, double-acting, sodium aluminum sulfate" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: anisette
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: anisette
     quantity: 2
     unit: tablespoon
+    food: { db: usda-fdc, id: 175097, description: "Alcoholic beverage, liqueur, coffee, 53 proof" }
   - section: For the icing
-  - ingredient: powdered-sugar
+  - name: powdered sugar
     quantity: 2
     unit: cup
-  - ingredient: water
+    food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
+  - name: water
     quantity: 2
     unit: tablespoon
     preparation: hot
-  - ingredient: anise-extract
+    noNutrition: true
+  - name: anise extract
     quantity: 1
     unit: teaspoon
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
     or:
-      - ingredient: lemon-extract
+      - name: lemon extract
+        food: { db: usda-fdc, id: 173471, description: Vanilla extract }
 directions:
   - Beat together the eggs, egg yolks, shortening, and sugar until light and creamy. Add the orange rind and juice, milk, and the 2 tablespoons of anisette.
   - Put aside.

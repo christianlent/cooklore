@@ -10,42 +10,52 @@ imageCredit:
   source: https://pixabay.com/photos/bread-banana-food-healthy-homemade-2459926/
   license: pixabay
 ingredients:
-  - ingredient: yeast
+  - name: yeast
     quantity: 2.5
     unit: teaspoon
-  - ingredient: bread-flour
+    food: { db: usda-fdc, id: 175043, description: "Leavening agents, yeast, baker's, active dry" }
+  - name: bread flour
     quantity: 1.5
     unit: cup
-  - ingredient: whole-wheat-flour
+    food: { db: usda-fdc, id: 168896, description: "Wheat flour, white, bread, enriched" }
+  - name: whole wheat flour
     quantity: 1.5
     unit: cup
-  - ingredient: salt
+    food: { db: usda-fdc, id: 790085, description: "Flour, whole wheat, unenriched" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: banana
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: banana
     quantity: 2
-    unit: medium banana
+    size: medium
     preparation: ripe, sliced right into the pan
-  - ingredient: honey
+    food: { db: usda-fdc, id: 173944, description: "Bananas, raw" }
+  - name: honey
     quantity: 0.25
     unit: cup
-  - ingredient: water
+    food: { db: usda-fdc, id: 169640, description: Honey }
+  - name: water
     quantity: 0.25
     unit: cup
     preparation: warm
-  - ingredient: egg
+    noNutrition: true
+  - name: egg
     quantity: 1
-    unit: egg
-  - ingredient: oil
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: oil
     quantity: 0.25
     unit: cup
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: vanilla
     quantity: 0.5
     unit: teaspoon
-  - ingredient: poppy-seeds
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: poppy seeds
     quantity: 1
     unit: teaspoon
-    preparation: optional
+    optional: true
+    food: { db: usda-fdc, id: 171330, description: "Spices, poppy seed" }
 directions:
   - Add ingredients into the pan in the order listed.
   - Select White Bread and push start.

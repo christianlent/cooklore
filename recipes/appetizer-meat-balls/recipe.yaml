@@ -10,35 +10,45 @@ imageCredit:
   license: cc0-1.0
 ingredients:
   - section: For the meatballs
-  - ingredient: lean-ground-beef
+  - name: lean ground beef
     quantity: 1
     unit: pound
-  - ingredient: salt
+    food: { db: usda-fdc, id: 174030, description: "Beef, ground, 90% lean meat / 10% fat, raw" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: ketchup
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: ketchup
     quantity: 0.25
     unit: cup
+    food: { db: usda-fdc, id: 168556, description: Catsup }
     or:
-      - ingredient: chili-sauce
-  - ingredient: worcestershire-sauce
+      - name: chili sauce
+        food: { db: usda-fdc, id: 171595, description: "Sauce, tomato chili sauce, bottled, with salt" }
+  - name: Worcestershire sauce
     quantity: 1
     unit: tablespoon
-  - ingredient: onion
+    food: { db: usda-fdc, id: 171610, description: "Sauce, worcestershire" }
+  - name: onion
     quantity: 0.25
     unit: cup
     preparation: finely chopped
-  - ingredient: corn-flake-crumbs
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: corn flake crumbs
     quantity: 0.5
     unit: cup
-  - ingredient: evaporated-milk
+    food: { db: usda-fdc, id: 174648, description: "Cereals ready-to-eat, RALSTON Corn Flakes" }
+  - name: evaporated milk
     quantity: 0.5
     unit: cup
+    food: { db: usda-fdc, id: 172194, description: "Milk, canned, evaporated, with added vitamin A" }
   - section: To serve
-  - ingredient: barbecue-sauce
+  - name: barbecue sauce
+    food: { db: usda-fdc, id: 174523, description: "Sauce, barbecue" }
 directions:
   - Mix the ground beef, salt, pepper, ketchup, Worcestershire sauce, onion, corn flake crumbs and evaporated milk.
   - Shape beef mixture into about 3 dozen tiny meatballs, using a teaspoon of mixture for each one.

@@ -2,7 +2,6 @@ id: 8d4ac5e8-0720-4df2-bd20-498ba03ff0ff
 title: Potato Salad
 categories:
   - Salads and Dressings
-servings: 1
 image: potato-salad.jpg
 imageCredit:
   by: Sinawa
@@ -10,37 +9,40 @@ imageCredit:
   source: https://pixabay.com/photos/potato-salad-meal-food-tasty-4836552/
   license: pixabay
 ingredients:
-  - ingredient: potato
+  - name: potato
     quantity: 5
     unit: pound
-  - ingredient: water
+    food: { db: usda-fdc, id: 170026, description: "Potatoes, flesh and skin, raw" }
+  - name: water
     quantity: 0.75
     unit: cup
     preparation: cold
-  - ingredient: wine-vinegar
-    quantityRange:
-      min: 2
-      max: 3
+    noNutrition: true
+  - name: wine vinegar
+    quantityRange: { min: 2, max: 3 }
     unit: tablespoon
-  - ingredient: salt
-  - ingredient: pepper
-  - ingredient: onion
+    food: { db: usda-fdc, id: 172240, description: "Vinegar, red wine" }
+  - name: salt
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: grated
-  - ingredient: green-bell-pepper
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: green bell pepper
     quantity: 2
-    unit: pepper
     preparation: chopped fine
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 170427, description: "Peppers, sweet, green, raw" }
+  - name: sugar
     quantity: 1
     unit: teaspoon
-  - ingredient: mayonnaise
-    quantityRange:
-      min: 2
-      max: 3
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: mayonnaise
+    quantityRange: { min: 2, max: 3 }
     unit: tablespoon
     preparation: or more to taste
+    food: { db: usda-fdc, id: 171009, description: "Salad dressing, mayonnaise, regular" }
 directions:
   - In saucepan, cover potatoes with salted water.
   - When water boils cook 20 minutes in jackets.

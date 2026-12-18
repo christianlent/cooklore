@@ -2,7 +2,6 @@ id: dd15ecfa-3037-4b9f-8ddb-c8f897adfc45
 title: Turkey Stuffing
 categories:
   - Poultry
-servings: 1
 image: turkey-stuffing.jpg
 imageCredit:
   by: cogdogblog
@@ -10,22 +9,28 @@ imageCredit:
   source: https://www.flickr.com/photos/37996646802@N01/54886425718
   license: cc0-1.0
 ingredients:
-  - ingredient: stuffing-cubes
+  - name: herb-seasoned stuffing cubes
     quantity: 1
-    unit: package
+    piece: package
+    food: { db: usda-fdc, id: 174930, description: "Bread, stuffing, dry mix" }
   - section: Variations
-  - ingredient: celery
+  - name: celery
     preparation: chopped, sauteed
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: onion
     preparation: chopped, sauteed
-  - ingredient: artichoke-hearts
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: artichoke hearts
     quantity: 1
-    unit: can
+    piece: can
     preparation: drained and quartered
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 168386, description: "Artichokes, (globe or french), cooked, boiled, drained, without salt" }
+  - name: mushrooms
     quantity: 2
-    unit: small can
+    size: small
+    piece: can
     preparation: drained, sliced
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
 directions:
   - Prepare stuffing according to package directions.
   - "Variations: before adding the water you can add sauteed chopped celery and onions, then add them to the water and mix in the bread cubes. Or add the artichoke hearts, or the mushrooms."

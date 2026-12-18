@@ -2,7 +2,6 @@ id: 0145e2b1-8fe1-4e5b-ac01-7094f0218c06
 title: Polenta
 categories:
   - Pasta, Sauces, Rice, and Grains
-servings: 1
 image: polenta.jpg
 imageCredit:
   by: Jodiepedia
@@ -10,16 +9,20 @@ imageCredit:
   source: https://www.flickr.com/photos/75126686@N00/52890105409
   license: cc0-1.0
 ingredients:
-  - ingredient: water
+  - name: water
     quantity: 8
     unit: cup
+    noNutrition: true
     or:
-      - ingredient: broth
-  - ingredient: polenta
+      - name: broth
+        food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
+  - name: polenta
     quantity: 1
     unit: pound
-  - ingredient: salt
+    food: { db: usda-fdc, id: 168867, description: "Cornmeal, degermed, enriched, yellow" }
+  - name: salt
     preparation: for the water
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
 directions:
   - Bring water or broth to a boil in a large pot.
   - Add salt, only to water; broth may be sufficiently salted.

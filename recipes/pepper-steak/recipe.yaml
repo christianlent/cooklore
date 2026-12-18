@@ -10,52 +10,62 @@ imageCredit:
   source: https://pixabay.com/photos/black-pepper-steak-chinese-food-4991988/
   license: pixabay
 ingredients:
-  - ingredient: round-steak
-    quantityRange:
-      min: 1.5
-      max: 2
+  - name: round steak
+    quantityRange: { min: 1.5, max: 2 }
     unit: pound
     preparation: thinly sliced
-  - ingredient: vegetable-oil
+    food: { db: usda-fdc, id: 169532, description: 'Beef, round, top round, steak, separable lean and fat, trimmed to 1/8" fat, choice, raw' }
+  - name: vegetable oil
     quantity: 0.25
     unit: cup
-  - ingredient: tomatoes
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: tomatoes
     quantity: 28
     unit: ounce
     quantityNote: 1 can
     preparation: cut up
-  - ingredient: water
+    food: { db: usda-fdc, id: 170051, description: "Tomatoes, red, ripe, canned, packed in tomato juice" }
+  - name: water
     quantity: 0.75
     unit: cup
-  - ingredient: onion
+    noNutrition: true
+  - name: onion
     quantity: 2
-    unit: small onion
+    size: small
     preparation: sliced
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
     quantity: 0.25
     unit: teaspoon
     preparation: minced
-  - ingredient: onion-gravy-mix
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: onion gravy mix
     quantity: 1
-    unit: packet
-  - ingredient: worcestershire-sauce
+    piece: packet
+    food: { db: usda-fdc, id: 171172, description: "Gravy, onion, dry, mix" }
+  - name: Worcestershire sauce
     quantity: 1.5
     unit: teaspoon
-  - ingredient: green-bell-pepper
+    food: { db: usda-fdc, id: 171610, description: "Sauce, worcestershire" }
+  - name: green bell pepper
     quantity: 2
-    unit: pepper
     preparation: sliced in strips
-  - ingredient: flour
+    food: { db: usda-fdc, id: 170427, description: "Peppers, sweet, green, raw" }
+  - name: flour
     amount: as needed
     preparation: for dredging
-  - ingredient: salt
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: rice
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: rice
     quantity: 2
     unit: cup
     preparation: uncooked, cooked for serving
+    food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
 directions:
   - Brown floured meat in vegetable oil in pressure cooker.
   - In a large bowl, mix together tomatoes, water, onions, garlic, gravy mix, Worcestershire sauce, peppers, and salt and pepper to taste.

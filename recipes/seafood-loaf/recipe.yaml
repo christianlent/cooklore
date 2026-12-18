@@ -10,30 +10,36 @@ imageCredit:
   source: https://pixabay.com/photos/new-years-eve-salmon-fish-seafood-518032/
   license: pixabay
 ingredients:
-  - ingredient: salmon
+  - name: salmon
     quantity: 16
     unit: ounce
     quantityNote: 1 can
-  - ingredient: cream-of-mushroom-soup
+    food: { db: usda-fdc, id: 175175, description: "Fish, salmon, pink, canned, drained solids" }
+  - name: cream of mushroom soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
+    food: { db: usda-fdc, id: 171155, description: "Soup, cream of mushroom, canned, condensed" }
     or:
-      - ingredient: cream-of-celery-soup
-  - ingredient: bread-crumbs
+      - name: cream of celery soup
+        food: { db: usda-fdc, id: 171540, description: "Soup, cream of celery, canned, condensed" }
+  - name: bread crumbs
     quantity: 1
     unit: cup
     preparation: fine
-  - ingredient: egg
+    food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
+  - name: egg
     quantity: 2
-    unit: egg
-  - ingredient: onion
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: onion
     quantity: 0.5
     unit: cup
     preparation: chopped
-  - ingredient: lemon-juice
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: lemon juice
     quantity: 1
     unit: tablespoon
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
 directions:
   - Drain salmon; save 1/4 cup liquid.
   - Remove skin and bones from salmon; flake.

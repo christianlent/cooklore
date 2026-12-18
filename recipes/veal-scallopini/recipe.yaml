@@ -10,39 +10,49 @@ imageCredit:
   source: https://pixabay.com/photos/piccata-milanese-flesh-eggs-cheese-3917422/
   license: pixabay
 ingredients:
-  - ingredient: veal-scallops
+  - name: veal scallops
     quantity: 1.5
     unit: pound
-  - ingredient: water
+    food: { db: usda-fdc, id: 175268, description: "Veal, leg (top round), separable lean and fat, raw" }
+  - name: water
     quantity: 1
     unit: cup
-  - ingredient: dry-white-wine
+    noNutrition: true
+  - name: dry white wine
     quantity: 1
     unit: cup
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 174837, description: "Alcoholic beverage, wine, table, white" }
+  - name: garlic
     quantity: 1
-    unit: clove
+    piece: clove
     preparation: crushed
-  - ingredient: rosemary
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: rosemary
     quantity: 0.25
     unit: teaspoon
     preparation: crushed
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171333, description: "Spices, rosemary, dried" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     preparation: a few grains
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: mushrooms
     quantity: 0.5
     unit: pound
     preparation: thinly sliced
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: parsley
     quantity: 2
     unit: tablespoon
     preparation: finely chopped
-  - ingredient: vegetable-oil
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: vegetable oil
     amount: as needed
     preparation: for brushing the pan
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
 directions:
   - Place a large skillet over moderate heat.
   - Brush pan lightly with oil.

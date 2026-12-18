@@ -10,12 +10,14 @@ imageCredit:
   source: https://pixabay.com/photos/roast-beef-beef-flesh-steak-cook-4703583/
   license: pixabay
 ingredients:
-  - ingredient: beef-roast
+  - name: beef roast
+    food: { db: usda-fdc, id: 168675, description: 'Beef, rib, whole (ribs 6-12), separable lean and fat, trimmed to 1/8" fat, choice, raw' }
   - section: For the pan gravy
-  - ingredient: chicken-broth
+  - name: chicken broth
     quantity: 1
     unit: quart
     preparation: (good white stock)
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
 directions:
   - Preheat the oven to 500°.
   - Roast the beef for five minutes per pound.

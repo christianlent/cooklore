@@ -11,40 +11,46 @@ imageCredit:
   source: https://pixabay.com/photos/veal-fillet-food-served-gastronomy-1148212/
   license: pixabay
 ingredients:
-  - ingredient: oil
+  - name: oil
     amount: a little
-  - ingredient: veal-chop
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: veal chop
     quantity: 6
-    unit: chop
-  - ingredient: onion
+    food: { db: usda-fdc, id: 173823, description: "Veal, loin, separable lean and fat, raw" }
+  - name: onion
     quantity: 2
-    unit: onion
-  - ingredient: wine
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: wine
     quantity: 0.5
     unit: cup
     preparation: any kind
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 173185, description: "Alcoholic beverage, wine, table, all" }
+  - name: mushrooms
     quantity: 6
     unit: ounce
     quantityNote: 1 can
     preparation: liquid reserved
-  - ingredient: cream-of-mushroom-soup
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: cream of mushroom soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171155, description: "Soup, cream of mushroom, canned, condensed" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: dill-seeds
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: dill seed
     quantity: 1
     unit: teaspoon
-  - ingredient: potato
-    quantityRange:
-      min: 1
-      max: 2
+    food: { db: usda-fdc, id: 170925, description: "Spices, dill seed" }
+  - name: potato
+    quantityRange: { min: 1, max: 2 }
     unit: pound
     preparation: small whole (or sliced)
+    food: { db: usda-fdc, id: 170026, description: "Potatoes, flesh and skin, raw" }
 directions:
   - Brown veal chops in pressure cooker, in a little oil.
   - In blender, puree onion with wine and half of liquid from mushrooms.

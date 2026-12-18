@@ -10,43 +10,51 @@ imageCredit:
   source: https://pixabay.com/photos/quiche-vegetable-cakes-bacon-1403459/
   license: pixabay
 ingredients:
-  - ingredient: pie-crust
+  - name: pie crust
     quantity: 1
-    unit: crust
     quantityNote: 9-inch
     preparation: unbaked
-  - ingredient: asparagus
+    food: { db: usda-fdc, id: 167932, description: "Pie crust, refrigerated, regular, unbaked" }
+  - name: asparagus
     quantity: 10
     unit: ounce
     quantityNote: 1 package
     preparation: spears or tips
-  - ingredient: milk
+    food: { db: usda-fdc, id: 168389, description: "Asparagus, raw" }
+  - name: milk
     quantity: 0.75
     unit: cup
-  - ingredient: half-and-half
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: half-and-half
     quantity: 0.75
     unit: cup
-  - ingredient: onion
+    food: { db: usda-fdc, id: 171255, description: "Cream, fluid, half and half" }
+  - name: onion
     quantity: 0.5
     unit: cup
     preparation: finely chopped
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: nutmeg
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: nutmeg
     quantity: 0.25
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 171326, description: "Spices, nutmeg, ground" }
+  - name: pepper
     quantity: 1
     unit: dash
-  - ingredient: egg
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: egg
     quantity: 3
-    unit: egg
     preparation: slightly beaten
-  - ingredient: swiss-cheese
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: Swiss cheese
     quantity: 1
     unit: cup
     preparation: shredded
+    food: { db: usda-fdc, id: 171251, description: "Cheese, swiss" }
 directions:
   - Bake pie shell at 400° for 8 to 10 minutes.
   - Prepare asparagus as directed on package; drain.

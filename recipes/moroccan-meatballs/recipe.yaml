@@ -10,43 +10,55 @@ imageCredit:
   source: https://pixabay.com/photos/meatballs-flesh-minced-meat-dinner-4511773/
   license: pixabay
 ingredients:
-  - ingredient: parsley
+  - name: parsley
     quantity: 2
     unit: tablespoon
-  - ingredient: cilantro
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: cilantro
     quantity: 2
     unit: tablespoon
-  - ingredient: paprika
+    food: { db: usda-fdc, id: 169997, description: "Coriander (cilantro) leaves, raw" }
+  - name: paprika
     quantity: 1
     unit: tablespoon
-  - ingredient: cumin
+    food: { db: usda-fdc, id: 171329, description: "Spices, paprika" }
+  - name: cumin
     quantity: 1
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170923, description: "Spices, cumin seed" }
+  - name: salt
     quantity: 1
     unit: tablespoon
-  - ingredient: cayenne-pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: cayenne pepper
     quantity: 1
     unit: teaspoon
-  - ingredient: cinnamon
+    food: { db: usda-fdc, id: 170932, description: "Spices, pepper, red or cayenne" }
+  - name: cinnamon
     quantity: 1
     unit: teaspoon
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 171320, description: "Spices, cinnamon, ground" }
+  - name: garlic
     quantity: 1
     unit: teaspoon
     preparation: minced
-  - ingredient: basmati-rice
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: basmati rice
     quantity: 3
     unit: cup
-  - ingredient: tomato
+    food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
+  - name: tomato
     quantity: 4
-    unit: large tomato
-  - ingredient: onion
+    size: large
+    food: { db: usda-fdc, id: 170457, description: "Tomatoes, red, ripe, raw, year round average" }
+  - name: onion
     quantity: 1
-    unit: large onion
-  - ingredient: ground-beef
+    size: large
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: ground beef
     quantity: 4
     unit: pound
+    food: { db: usda-fdc, id: 174036, description: "Beef, ground, 80% lean meat / 20% fat, raw" }
 directions:
   - Begin cooking the basmati rice.
   - Combine spices (parsley, cilantro, paprika, cumin, salt, cayenne, cinnamon, garlic) and divide into two portions (each around 4 tablespoons).

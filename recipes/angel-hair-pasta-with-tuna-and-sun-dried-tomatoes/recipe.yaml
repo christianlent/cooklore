@@ -10,40 +10,37 @@ imageCredit:
   source: https://pixabay.com/photos/food-linguini-pasta-tuna-olives-1485030/
   license: pixabay
 ingredients:
-  - ingredient: olive-oil
-    quantityRange:
-      min: 0.25
-      max: 0.5
+  - name: olive oil
+    quantityRange: { min: 0.25, max: 0.5 }
     unit: cup
-  - ingredient: angel-hair-pasta
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: angel hair pasta
     quantity: 0.5
     unit: pound
-  - ingredient: sun-dried-tomatoes
-    quantityRange:
-      min: 5
-      max: 6
-    unit: piece
+    food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
+  - name: sun-dried tomato
+    quantityRange: { min: 5, max: 6 }
     preparation: in oil, chopped
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 169384, description: "Tomatoes, sun-dried, packed in oil, drained" }
+  - name: parsley
     quantity: 2
     unit: tablespoon
     preparation: chopped
-  - ingredient: garlic
-    quantityRange:
-      min: 1
-      max: 2
-    unit: clove
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: garlic
+    quantityRange: { min: 1, max: 2 }
+    piece: clove
     preparation: chopped
-  - ingredient: tuna
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: tuna
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
     preparation: packed in water, flaked
-  - ingredient: capers
-    quantityRange:
-      min: 6
-      max: 7
-    unit: piece
+    food: { db: usda-fdc, id: 175158, description: "Fish, tuna, white, canned in water, drained solids" }
+  - name: caper
+    quantityRange: { min: 6, max: 7 }
+    food: { db: usda-fdc, id: 172238, description: "Capers, canned" }
 directions:
   - section: Sauce
   - Saute garlic in olive oil on medium heat.

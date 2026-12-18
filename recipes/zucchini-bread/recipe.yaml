@@ -10,37 +10,45 @@ imageCredit:
   source: https://pixabay.com/photos/coconut-sweets-sweet-confectionery-182857/
   license: pixabay
 ingredients:
-  - ingredient: bisquick
+  - name: Bisquick
     quantity: 2
     unit: cup
-  - ingredient: zucchini
+    food: { db: usda-fdc, id: 174902, description: "Biscuits, plain or buttermilk, dry mix" }
+  - name: zucchini
     quantity: 1.5
     unit: cup
     preparation: shredded
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 169291, description: "Squash, summer, zucchini, includes skin, raw" }
+  - name: sugar
     quantity: 0.75
     unit: cup
-  - ingredient: vegetable-oil
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: vegetable oil
     quantity: 0.25
     unit: cup
-  - ingredient: egg
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: egg
     quantity: 3
-    unit: egg
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: vanilla
     quantity: 1
     unit: teaspoon
-  - ingredient: cinnamon
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: cinnamon
     quantity: 2
     unit: teaspoon
     preparation: ground
-  - ingredient: nutmeg
+    food: { db: usda-fdc, id: 171320, description: "Spices, cinnamon, ground" }
+  - name: nutmeg
     quantity: 1
     unit: teaspoon
     preparation: ground
-  - ingredient: walnuts
+    food: { db: usda-fdc, id: 171326, description: "Spices, nutmeg, ground" }
+  - name: walnuts
     quantity: 0.5
     unit: cup
     preparation: chopped
+    food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
 directions:
   - Preheat oven to 350°. Grease bottom only of 9x5x3" loaf pan.
   - Combine all ingredients and mix on low speed of an electric mixer for 30 seconds, then on medium speed for 1 minute.

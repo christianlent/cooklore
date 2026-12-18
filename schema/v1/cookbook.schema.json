@@ -1,0 +1,86 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "https://cooklore.net/schema/v1/cookbook.schema.json",
+	"title": "Cookbook",
+	"description": "cookbook.yaml, at the cookbook's root: what the cookbook is called, how it measures, and its front matter. See README.md.",
+	"type": "object",
+	"additionalProperties": false,
+	"required": ["name", "description", "locale", "measures", "categories"],
+	"properties": {
+		"name": { "$ref": "#/$defs/text" },
+		"description": { "$ref": "#/$defs/text" },
+		"tagline": {
+			"description": "A line to show under the name.",
+			"$ref": "#/$defs/text"
+		},
+		"locale": {
+			"description": "The BCP 47 language tag of the content, with its region (en-US, en-GB, it-IT): the language it's written in, and how numbers and dates are shown.",
+			"type": "string",
+			"pattern": "^[a-z]{2,3}(-[A-Z][a-z]{3})?-([A-Z]{2}|[0-9]{3})$"
+		},
+		"measures": {
+			"description": "What the recipes' unit names mean (units.json): us (US customary: a 236.6 mL cup), metric (a 250 mL cup, 5 mL teaspoon), or imperial (British: a 568 mL pint).",
+			"enum": ["us", "metric", "imperial"]
+		},
+		"categories": {
+			"description": "Every category a recipe may use, in the order to show them.",
+			"type": "array",
+			"minItems": 1,
+			"uniqueItems": true,
+			"items": { "$ref": "#/$defs/text" }
+		},
+		"letterFromEditor": {
+			"description": "The essay (essays/<slug>.yaml) that opens the cookbook.",
+			"$ref": "#/$defs/slug"
+		},
+		"essays": {
+			"description": "Further essays to show, in order.",
+			"type": "array",
+			"uniqueItems": true,
+			"items": { "$ref": "#/$defs/slug" }
+		},
+		"featured": {
+			"description": "Recipes to show first, in order, each by id, with an optional caption.",
+			"type": "array",
+			"items": {
+				"type": "object",
+				"additionalProperties": false,
+				"required": ["recipe"],
+				"properties": {
+					"recipe": { "$ref": "#/$defs/uuid" },
+					"caption": { "$ref": "#/$defs/text" }
+				}
+			}
+		},
+		"people": {
+			"description": "The people whose recipes these are, in the order to show them.",
+			"type": "array",
+			"items": {
+				"type": "object",
+				"additionalProperties": false,
+				"required": ["name"],
+				"properties": {
+					"name": { "$ref": "#/$defs/text" },
+					"search": {
+						"description": "What finds their recipes (in author, contributor, title or notes) when their name alone doesn't: \"fanny\" for Aunt Fanny.",
+						"$ref": "#/$defs/text"
+					}
+				}
+			}
+		}
+	},
+	"$defs": {
+		"text": {
+			"type": "string",
+			"pattern": "\\S"
+		},
+		"slug": {
+			"type": "string",
+			"pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+		},
+		"uuid": {
+			"type": "string",
+			"pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+		}
+	}
+}

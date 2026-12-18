@@ -9,37 +9,43 @@ imageCredit:
   source: https://www.rawpixel.com/image/5922180/photo-image-public-domain-free-vegetable
   license: cc0-1.0
 ingredients:
-  - ingredient: chowder-clam
+  - name: chowder clam
     quantity: 24
-    unit: clam
     preparation: in the shell, juice saved
-  - ingredient: salt-pork
+    food: { db: usda-fdc, id: 174214, description: "Mollusks, clam, mixed species, raw" }
+  - name: salt pork
     quantity: 1
     unit: pound
-  - ingredient: potato
+    food: { db: usda-fdc, id: 168287, description: "Pork, cured, salt pork, raw" }
+  - name: potato
     quantity: 12
-    unit: potato
     preparation: diced
-  - ingredient: carrot
+    food: { db: usda-fdc, id: 170026, description: "Potatoes, flesh and skin, raw" }
+  - name: carrot
     quantity: 12
-    unit: carrot
     preparation: diced
-  - ingredient: onion
+    food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
+  - name: onion
     quantity: 4
-    unit: onion
-  - ingredient: whole-tomatoes
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: whole tomatoes
     quantity: 28
     unit: ounce
     quantityNote: 1 can
     preparation: canned
-  - ingredient: thyme
+    food: { db: usda-fdc, id: 170051, description: "Tomatoes, red, ripe, canned, packed in tomato juice" }
+  - name: thyme
     amount: to taste
+    food: { db: usda-fdc, id: 170938, description: "Spices, thyme, dried" }
     or:
-      - ingredient: oregano
-  - ingredient: salt
+      - name: oregano
+        food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Open clams and save juice.
   - Strain through a handkerchief to remove sand.

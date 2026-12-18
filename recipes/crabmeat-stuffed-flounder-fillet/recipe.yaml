@@ -10,46 +10,54 @@ imageCredit:
   source: https://www.flickr.com/photos/7633518@N08/55009223545
   license: cc0-1.0
 ingredients:
-  - ingredient: flounder
-    quantityRange:
-      min: 0.75
-      max: 1
+  - name: flounder fillet
+    quantityRange: { min: 0.75, max: 1 }
     unit: pound
     quantityNote: 6 to 8 fillets
-  - ingredient: crab
+    food: { db: usda-fdc, id: 174196, description: "Fish, flatfish (flounder and sole species), raw" }
+  - name: crab meat
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
     preparation: drained, flaked
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 171966, description: "Crustaceans, crab, blue, canned" }
+  - name: mushrooms
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
     preparation: stems and pieces
-  - ingredient: dry-vermouth
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: dry vermouth
     quantity: 0.25
     unit: cup
+    food: { db: usda-fdc, id: 169070, description: "Alcoholic beverage, wine, cooking" }
     or:
-      - ingredient: white-wine
-  - ingredient: onion
+      - name: white wine
+        food: { db: usda-fdc, id: 174837, description: "Alcoholic beverage, wine, table, white" }
+  - name: onion
     quantity: 0.5
-    unit: onion
-  - ingredient: bread-crumbs
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: bread crumbs
     quantity: 0.3333333333333333
     unit: cup
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
+  - name: parsley
     quantity: 1
     unit: tablespoon
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: oregano
     quantity: 0.5
     unit: teaspoon
-  - ingredient: garlic-powder
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: garlic powder
     quantity: 0.25
     unit: teaspoon
-  - ingredient: cream-of-mushroom-soup
+    food: { db: usda-fdc, id: 171325, description: "Spices, garlic powder" }
+  - name: cream of mushroom soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
+    food: { db: usda-fdc, id: 171155, description: "Soup, cream of mushroom, canned, condensed" }
 directions:
   - Place 1/2 can of mushrooms, vermouth, and onion in blender.
   - Puree.

@@ -10,24 +10,29 @@ imageCredit:
   source: https://www.rawpixel.com/image/8734503/candied-yams-thanksgiving-dessert
   license: cc0-1.0
 ingredients:
-  - ingredient: yams
+  - name: canned yams
     quantity: 40
     unit: ounce
     quantityNote: 1 can
-  - ingredient: butter
+    food: { db: usda-fdc, id: 170083, description: "Sweet potato, canned, syrup pack, solids and liquids" }
+  - name: butter
     quantity: 0.5
     unit: cup
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: sugar
     quantity: 1
     unit: cup
     preparation: if preferred
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
     or:
-      - ingredient: brown-sugar
+      - name: brown sugar
         preparation: if preferred
-  - ingredient: syrup
+        food: { db: usda-fdc, id: 168833, description: "Sugars, brown" }
+  - name: syrup
     quantity: 1
     unit: cup
     preparation: from the can
+    food: { db: usda-fdc, id: 169127, description: "Pineapple, canned, light syrup pack, solids and liquids" }
 directions:
   - Place yams in shallow baking dish.
   - Combine syrup from can, sugar, and butter in saucepan, stirring to a boil to thicken.

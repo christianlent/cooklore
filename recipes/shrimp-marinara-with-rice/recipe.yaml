@@ -10,46 +10,57 @@ imageCredit:
   source: https://pixabay.com/photos/fried-rice-shrimp-food-dish-meal-7576680/
   license: pixabay
 ingredients:
-  - ingredient: olive-oil
+  - name: olive oil
     quantity: 0.25
     unit: cup
-  - ingredient: onion
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: onion
     quantity: 1
-    unit: large onion
+    size: large
     preparation: sliced thin
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
     quantity: 0.25
     unit: teaspoon
     preparation: minced (or 6 fresh garlic cloves, minced)
-  - ingredient: crushed-tomatoes
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: crushed tomatoes
     quantity: 28
     unit: ounce
     quantityNote: 1 can
-  - ingredient: shrimp
+    food: { db: usda-fdc, id: 170501, description: "Tomatoes, crushed, canned" }
+  - name: shrimp
     quantity: 2
     unit: pound
     preparation: peeled, cleaned
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 175179, description: "Crustaceans, shrimp, raw" }
+  - name: oregano
     quantity: 1
     unit: teaspoon
-  - ingredient: italian-seasoning
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: Italian seasoning
     quantity: 1
     unit: teaspoon
-  - ingredient: basil
+  - name: basil
     quantity: 1
     unit: teaspoon
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 171317, description: "Spices, basil, dried" }
+  - name: parsley
     quantity: 2
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: red-wine
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: red wine
     quantity: 0.5
     unit: cup
+    food: { db: usda-fdc, id: 173190, description: "Alcoholic beverage, wine, table, red" }
 directions:
   - Heat oil in large skillet.
   - Add sliced onion and garlic.

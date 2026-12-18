@@ -10,46 +10,55 @@ imageCredit:
   license: cc0-1.0
 ingredients:
   - section: For the filling
-  - ingredient: egg-white
+  - name: egg white
     quantity: 2
-    unit: white
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 172183, description: "Egg, white, raw, fresh" }
+  - name: sugar
     quantity: 0.3333333333333333
     unit: cup
-  - ingredient: flour
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: flour
     quantity: 2
     unit: tablespoon
-  - ingredient: sweetened-coconut
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: sweetened coconut
     quantity: 1.75
     unit: cup
     preparation: shredded
+    food: { db: usda-fdc, id: 168586, description: "Nuts, coconut meat, dried (desiccated), sweetened, shredded" }
   - section: For the cake
-  - ingredient: chocolate-cake-mix
+  - name: chocolate cake mix
     quantity: 1
-    unit: package
-  - ingredient: chocolate-instant-pudding
+    piece: package
+    food: { db: usda-fdc, id: 174935, description: "Cake, pudding-type, chocolate, dry mix" }
+  - name: instant chocolate pudding mix
     quantity: 1
-    unit: package
-  - ingredient: egg
+    piece: package
+    food: { db: usda-fdc, id: 168779, description: "Puddings, chocolate, dry mix, instant" }
+  - name: egg
     quantity: 2
-    unit: egg
-  - ingredient: egg-yolk
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: egg yolk
     quantity: 2
-    unit: yolk
-  - ingredient: water
+    food: { db: usda-fdc, id: 172184, description: "Egg, yolk, raw, fresh" }
+  - name: water
     quantity: 1.25
     unit: cup
-  - ingredient: oil
+    noNutrition: true
+  - name: oil
     quantity: 0.3333333333333333
     unit: cup
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
   - section: For the glaze
-  - ingredient: milk
+  - name: milk
     quantity: 1
     unit: tablespoon
-  - ingredient: powdered-sugar
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: powdered sugar
     quantity: 1
     unit: cup
     preparation: sifted
+    food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
   - Beat egg whites until foamy.
   - Gradually add sugar and beat until mixture forms stiff shiny peaks.

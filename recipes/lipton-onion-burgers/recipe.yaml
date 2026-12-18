@@ -9,16 +9,19 @@ imageCredit:
   source: https://www.rawpixel.com/image/5904695/free-burger-image-public-domain-food-cc0-photo
   license: cc0-1.0
 ingredients:
-  - ingredient: onion-soup-mix
+  - name: onion soup mix
     quantity: 1
-    unit: packet
-  - ingredient: ground-chuck
+    piece: packet
+    food: { db: usda-fdc, id: 171165, description: "Soup, onion, dry, mix" }
+  - name: ground chuck
     quantity: 2
     unit: pound
-  - ingredient: water
+    food: { db: usda-fdc, id: 174036, description: "Beef, ground, 80% lean meat / 20% fat, raw" }
+  - name: water
     quantity: 0.5
     unit: cup
     preparation: cold
+    noNutrition: true
 directions:
   - In large bowl, combine all ingredients.
   - Shape into 8 patties.

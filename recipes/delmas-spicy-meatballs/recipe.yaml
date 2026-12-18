@@ -3,7 +3,6 @@ title: Delma's Spicy Meatballs
 author: Delma
 categories:
   - Meats
-servings: 1
 image: delmas-spicy-meatballs.jpg
 imageCredit:
   by: Kim Siever
@@ -11,38 +10,43 @@ imageCredit:
   source: https://www.flickr.com/photos/57873306@N00/51860816931
   license: cc0-1.0
 ingredients:
-  - ingredient: ground-beef
+  - name: ground beef
     quantity: 1
     unit: pound
-  - ingredient: italian-bread-crumbs
+    food: { db: usda-fdc, id: 174036, description: "Beef, ground, 80% lean meat / 20% fat, raw" }
+  - name: Italian bread crumbs
     quantity: 1
     unit: cup
     preparation: moistened
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 172806, description: "Bread, crumbs, dry, grated, seasoned" }
+  - name: parsley
     quantity: 1
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: garlic-powder
-    quantityRange:
-      min: 0.25
-      max: 0.5
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: garlic powder
+    quantityRange: { min: 0.25, max: 0.5 }
     unit: teaspoon
-  - ingredient: egg
+    food: { db: usda-fdc, id: 171325, description: "Spices, garlic powder" }
+  - name: egg
     quantity: 1
-    unit: egg
     preparation: slightly beaten with 1 tablespoon water
-  - ingredient: italian-seasoning
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: Italian seasoning
     quantity: 1
     unit: teaspoon
-  - ingredient: parmesan-cheese
+  - name: Parmesan cheese
     quantity: 0.3333333333333333
     unit: cup
     preparation: grated
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
 directions:
   - Thoroughly mix all ingredients with hands until blended. Shape into balls.
   - Line a cookie sheet with aluminum foil and spray with cooking spray.

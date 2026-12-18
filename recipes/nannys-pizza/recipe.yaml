@@ -3,7 +3,6 @@ title: Nanny's Pizza
 author: Nanny
 categories:
   - Yeast Breads
-servings: 1
 image: nannys-pizza.jpg
 imageCredit:
   by: sarahstierch
@@ -11,36 +10,46 @@ imageCredit:
   source: https://www.flickr.com/photos/7633518@N08/54241475534
   license: cc0-1.0
 ingredients:
-  - ingredient: flour
+  - name: flour
     quantity: 2.5
     unit: pound
-  - ingredient: yeast
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: yeast
     quantity: 2
-    unit: packet
+    piece: packet
     preparation: dissolved in warm water
-  - ingredient: oil
-    quantityRange:
-      min: 2
-      max: 3
+    food: { db: usda-fdc, id: 175043, description: "Leavening agents, yeast, baker's, active dry" }
+  - name: oil
+    quantityRange: { min: 2, max: 3 }
     unit: tablespoon
-  - ingredient: water
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: water
     amount: as needed
     preparation: warm, enough to make a soft dough
-  - ingredient: salt
+    noNutrition: true
+  - name: salt
     amount: to taste
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
   - section: For the topping
-  - ingredient: pizza-sauce
+  - name: pizza sauce
     quantity: 20
     unit: ounce
     quantityNote: 2 cans
-  - ingredient: mozzarella-cheese
+    food: { db: usda-fdc, id: 172880, description: "Sauce, pizza, canned, ready-to-serve" }
+  - name: mozzarella cheese
     quantity: 2
     unit: pound
-  - ingredient: oregano
-  - ingredient: oil
-  - ingredient: parmesan-cheese
-  - ingredient: salt
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 170845, description: "Cheese, mozzarella, whole milk" }
+  - name: oregano
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: oil
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: Parmesan cheese
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
+  - name: salt
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - Mix together adding enough water to make soft dough.
   - Knead.

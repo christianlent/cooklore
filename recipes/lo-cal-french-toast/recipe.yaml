@@ -10,25 +10,31 @@ imageCredit:
   source: https://pixabay.com/photos/breakfast-french-toast-morning-3483644/
   license: pixabay
 ingredients:
-  - ingredient: whole-wheat-bread
+  - name: whole wheat bread
     quantity: 1
-    unit: loaf
+    piece: loaf
     quantityNote: 24 slices
-  - ingredient: egg
+    food: { db: usda-fdc, id: 172688, description: "Bread, whole-wheat, commercially prepared" }
+  - name: egg
     quantity: 5
-    unit: large egg
-  - ingredient: lowfat-milk
+    size: large
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: lowfat milk
     quantity: 3
     unit: cup
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 170872, description: "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D" }
+  - name: vanilla
     quantity: 1
     unit: tablespoon
-  - ingredient: cinnamon
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: cinnamon
     quantity: 2
     unit: teaspoon
-  - ingredient: sugar-substitute
+    food: { db: usda-fdc, id: 171320, description: "Spices, cinnamon, ground" }
+  - name: sugar substitute
     quantity: 5
-    unit: packet
+    piece: packet
+    food: { db: usda-fdc, id: 169072, description: "Sweeteners, tabletop, saccharin (sodium saccharin)" }
 directions:
   - Mix all ingredients except the bread well in blender.
   - Pour half into deep dish.

@@ -2,7 +2,6 @@ id: 0c9045c6-a2b0-453b-9cc8-1c6f4225a745
 title: Cheesecake Tarts
 categories:
   - Desserts
-servings: 1
 image: cheesecake-tarts.jpg
 imageCredit:
   by: RitaE
@@ -10,21 +9,26 @@ imageCredit:
   source: https://pixabay.com/photos/cheesecake-dessert-fruits-quark-5838905/
   license: pixabay
 ingredients:
-  - ingredient: cream-cheese
+  - name: cream cheese
     quantity: 16
     unit: ounce
     quantityNote: 2 packages
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 173418, description: "Cheese, cream" }
+  - name: sugar
     quantity: 0.5
     unit: cup
-  - ingredient: egg
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: egg
     quantity: 2
-    unit: egg
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: vanilla
     quantity: 1
     unit: teaspoon
-  - ingredient: vanilla-wafers
-  - ingredient: fruit-pie-filling
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: vanilla wafers
+    food: { db: usda-fdc, id: 174974, description: "Cookies, vanilla wafers, higher fat" }
+  - name: fruit pie filling
+    food: { db: usda-fdc, id: 168824, description: "Pie fillings, canned, cherry" }
 directions:
   - Blend cream cheese with sugar, eggs, and vanilla.
   - Beat until smooth.

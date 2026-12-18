@@ -2,7 +2,6 @@ id: aca4f6eb-fade-4ce1-8959-9c41809671f4
 title: All 'Round Tomato Barbeque Sauce
 categories:
   - Sauces and Marinades
-servings: 1
 image: all-round-tomato-barbeque-sauce.jpg
 imageCredit:
   by: Tjena
@@ -10,26 +9,32 @@ imageCredit:
   source: https://pixabay.com/photos/tomato-sauce-tomato-puree-2729689/
   license: pixabay
 ingredients:
-  - ingredient: tomato-soup
+  - name: tomato soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
-  - ingredient: sweet-pickle-relish
+    food: { db: usda-fdc, id: 172882, description: "Soup, tomato, canned, condensed" }
+  - name: sweet pickle relish
     quantity: 0.25
     unit: cup
-  - ingredient: onion
+    food: { db: usda-fdc, id: 168561, description: "Pickle relish, sweet" }
+  - name: onion
     quantity: 0.25
     unit: cup
     preparation: chopped
-  - ingredient: brown-sugar
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: brown sugar
     quantity: 1
     unit: tablespoon
-  - ingredient: vinegar
+    food: { db: usda-fdc, id: 168833, description: "Sugars, brown" }
+  - name: vinegar
     quantity: 1
     unit: tablespoon
-  - ingredient: worcestershire-sauce
+    food: { db: usda-fdc, id: 172237, description: "Vinegar, distilled" }
+  - name: Worcestershire sauce
     quantity: 1
     unit: tablespoon
+    food: { db: usda-fdc, id: 171610, description: "Sauce, worcestershire" }
 directions:
   - Combine all ingredients.
   - Cover; simmer until onion is cooked and flavors blend.

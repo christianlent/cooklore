@@ -11,28 +11,34 @@ imageCredit:
   source: https://pixabay.com/photos/chicken-grilled-healthy-food-meat-583761/
   license: pixabay
 ingredients:
-  - ingredient: whole-chicken
-    quantityRange:
-      min: 2.5
-      max: 3
+  - name: chicken
+    quantityRange: { min: 2.5, max: 3 }
     unit: pound
     quantityNote: 1 chicken
     preparation: cut up
-  - ingredient: onion
+    food: { db: usda-fdc, id: 171447, description: "Chicken, broilers or fryers, meat and skin, raw" }
+  - name: onion
     quantity: 2
-    unit: onion
     preparation: sliced
-  - ingredient: garlic-powder
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic powder
     amount: to taste
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 171325, description: "Spices, garlic powder" }
+  - name: oregano
     amount: to taste
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: oil
-  - ingredient: water
-  - ingredient: white-wine
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: oil
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: water
+    noNutrition: true
+  - name: white wine
+    food: { db: usda-fdc, id: 174837, description: "Alcoholic beverage, wine, table, white" }
 directions:
   - Brown chicken well in small amounts of oil in deep heavy skillet (electric fry pan is perfect).
   - Remove chicken to separate plate.

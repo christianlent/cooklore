@@ -1,0 +1,317 @@
+{
+	"$comment": "Cookbook format v1: what each unit a recipe line may give means. A line's `unit` is either a name from `names` (its meaning depends on the cookbook's `measures`: us, metric or imperial) or a code from `ucum`. Every meaning is a UCUM expression (https://ucum.org/ucum) with its exact value in milliliters or grams, so it can be checked against UCUM itself. US customary values are NIST's; the metric cup is 250 mL (Australia, Canada, New Zealand, most British cookbooks), which UCUM writes as 250.mL; a metric cookbook's fluid ounce, pint, quart and gallon are the imperial ones; a dash is 1/8 and a pinch 1/16 of a teaspoon.",
+	"ucum": {
+		"g": {
+			"g": 1
+		},
+		"mg": {
+			"g": 0.001
+		},
+		"kg": {
+			"g": 1000
+		},
+		"[oz_av]": {
+			"g": 28.349523125
+		},
+		"[lb_av]": {
+			"g": 453.59237
+		},
+		"mL": {
+			"mL": 1
+		},
+		"cL": {
+			"mL": 10
+		},
+		"dL": {
+			"mL": 100
+		},
+		"L": {
+			"mL": 1000
+		},
+		"[tsp_us]": {
+			"mL": 4.92892159375
+		},
+		"[tbs_us]": {
+			"mL": 14.78676478125
+		},
+		"[foz_us]": {
+			"mL": 29.5735295625
+		},
+		"[cup_us]": {
+			"mL": 236.5882365
+		},
+		"[pt_us]": {
+			"mL": 473.176473
+		},
+		"[qt_us]": {
+			"mL": 946.352946
+		},
+		"[gal_us]": {
+			"mL": 3785.411784
+		},
+		"[tsp_m]": {
+			"mL": 5
+		},
+		"[tbs_m]": {
+			"mL": 15
+		},
+		"[foz_m]": {
+			"mL": 30
+		},
+		"[cup_m]": {
+			"mL": 240
+		},
+		"[foz_br]": {
+			"mL": 28.4130625
+		},
+		"[pt_br]": {
+			"mL": 568.26125
+		},
+		"[qt_br]": {
+			"mL": 1136.5225
+		},
+		"[gal_br]": {
+			"mL": 4546.09
+		}
+	},
+	"names": {
+		"pinch": {
+			"us": {
+				"ucum": "[tsp_us]/16",
+				"mL": 0.308057599609375
+			},
+			"metric": {
+				"ucum": "[tsp_m]/16",
+				"mL": 0.3125
+			},
+			"imperial": {
+				"ucum": "[tsp_m]/16",
+				"mL": 0.3125
+			}
+		},
+		"dash": {
+			"us": {
+				"ucum": "[tsp_us]/8",
+				"mL": 0.61611519921875
+			},
+			"metric": {
+				"ucum": "[tsp_m]/8",
+				"mL": 0.625
+			},
+			"imperial": {
+				"ucum": "[tsp_m]/8",
+				"mL": 0.625
+			}
+		},
+		"teaspoon": {
+			"us": {
+				"ucum": "[tsp_us]",
+				"mL": 4.92892159375
+			},
+			"metric": {
+				"ucum": "[tsp_m]",
+				"mL": 5
+			},
+			"imperial": {
+				"ucum": "[tsp_m]",
+				"mL": 5
+			}
+		},
+		"tablespoon": {
+			"us": {
+				"ucum": "[tbs_us]",
+				"mL": 14.78676478125
+			},
+			"metric": {
+				"ucum": "[tbs_m]",
+				"mL": 15
+			},
+			"imperial": {
+				"ucum": "[tbs_m]",
+				"mL": 15
+			}
+		},
+		"fluid ounce": {
+			"us": {
+				"ucum": "[foz_us]",
+				"mL": 29.5735295625
+			},
+			"metric": {
+				"ucum": "[foz_br]",
+				"mL": 28.4130625
+			},
+			"imperial": {
+				"ucum": "[foz_br]",
+				"mL": 28.4130625
+			}
+		},
+		"cup": {
+			"us": {
+				"ucum": "[cup_us]",
+				"mL": 236.5882365
+			},
+			"metric": {
+				"ucum": "250.mL",
+				"mL": 250
+			},
+			"imperial": {
+				"ucum": "250.mL",
+				"mL": 250
+			}
+		},
+		"pint": {
+			"us": {
+				"ucum": "[pt_us]",
+				"mL": 473.176473
+			},
+			"metric": {
+				"ucum": "[pt_br]",
+				"mL": 568.26125
+			},
+			"imperial": {
+				"ucum": "[pt_br]",
+				"mL": 568.26125
+			}
+		},
+		"quart": {
+			"us": {
+				"ucum": "[qt_us]",
+				"mL": 946.352946
+			},
+			"metric": {
+				"ucum": "[qt_br]",
+				"mL": 1136.5225
+			},
+			"imperial": {
+				"ucum": "[qt_br]",
+				"mL": 1136.5225
+			}
+		},
+		"gallon": {
+			"us": {
+				"ucum": "[gal_us]",
+				"mL": 3785.411784
+			},
+			"metric": {
+				"ucum": "[gal_br]",
+				"mL": 4546.09
+			},
+			"imperial": {
+				"ucum": "[gal_br]",
+				"mL": 4546.09
+			}
+		},
+		"milliliter": {
+			"us": {
+				"ucum": "mL",
+				"mL": 1
+			},
+			"metric": {
+				"ucum": "mL",
+				"mL": 1
+			},
+			"imperial": {
+				"ucum": "mL",
+				"mL": 1
+			}
+		},
+		"deciliter": {
+			"us": {
+				"ucum": "dL",
+				"mL": 100
+			},
+			"metric": {
+				"ucum": "dL",
+				"mL": 100
+			},
+			"imperial": {
+				"ucum": "dL",
+				"mL": 100
+			}
+		},
+		"liter": {
+			"us": {
+				"ucum": "L",
+				"mL": 1000
+			},
+			"metric": {
+				"ucum": "L",
+				"mL": 1000
+			},
+			"imperial": {
+				"ucum": "L",
+				"mL": 1000
+			}
+		},
+		"ounce": {
+			"us": {
+				"ucum": "[oz_av]",
+				"g": 28.349523125
+			},
+			"metric": {
+				"ucum": "[oz_av]",
+				"g": 28.349523125
+			},
+			"imperial": {
+				"ucum": "[oz_av]",
+				"g": 28.349523125
+			}
+		},
+		"pound": {
+			"us": {
+				"ucum": "[lb_av]",
+				"g": 453.59237
+			},
+			"metric": {
+				"ucum": "[lb_av]",
+				"g": 453.59237
+			},
+			"imperial": {
+				"ucum": "[lb_av]",
+				"g": 453.59237
+			}
+		},
+		"milligram": {
+			"us": {
+				"ucum": "mg",
+				"g": 0.001
+			},
+			"metric": {
+				"ucum": "mg",
+				"g": 0.001
+			},
+			"imperial": {
+				"ucum": "mg",
+				"g": 0.001
+			}
+		},
+		"gram": {
+			"us": {
+				"ucum": "g",
+				"g": 1
+			},
+			"metric": {
+				"ucum": "g",
+				"g": 1
+			},
+			"imperial": {
+				"ucum": "g",
+				"g": 1
+			}
+		},
+		"kilogram": {
+			"us": {
+				"ucum": "kg",
+				"g": 1000
+			},
+			"metric": {
+				"ucum": "kg",
+				"g": 1000
+			},
+			"imperial": {
+				"ucum": "kg",
+				"g": 1000
+			}
+		}
+	}
+}

@@ -10,35 +10,39 @@ imageCredit:
   source: https://www.flickr.com/photos/37996646802@N01/51605944880
   license: cc0-1.0
 ingredients:
-  - ingredient: split-peas
+  - name: split peas
     quantity: 1
     unit: pound
     preparation: washed and soaked
-  - ingredient: water
+    food: { db: usda-fdc, id: 172428, description: "Peas, green, split, mature seeds, raw" }
+  - name: water
     quantity: 10
     unit: cup
-  - ingredient: carrot
+    noNutrition: true
+  - name: carrot
     quantity: 1
     unit: pound
     preparation: sliced very thin
-  - ingredient: onion
+    food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
+  - name: onion
     quantity: 3
-    unit: onion
     preparation: minced (or 1/3 cup dried minced onion)
-  - ingredient: celery
-    quantityRange:
-      min: 1.5
-      max: 2
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: celery
+    quantityRange: { min: 1.5, max: 2 }
     unit: cup
     preparation: with leaves
-  - ingredient: chicken-bouillon
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: chicken bouillon
     quantity: 10
     unit: teaspoon
     preparation: granules
-  - ingredient: ham
+    food: { db: usda-fdc, id: 171562, description: "Soup, chicken broth or bouillon, dry" }
+  - name: ham
     quantity: 0.5
     unit: pound
     preparation: diced
+    food: { db: usda-fdc, id: 168284, description: "Pork, cured, ham, whole, separable lean only, roasted" }
 directions:
   - Wash and soak peas in cold water for 1 to 2 hours.
   - Drain.

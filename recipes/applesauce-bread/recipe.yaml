@@ -10,42 +10,53 @@ imageCredit:
   source: https://pixabay.com/photos/pumpkin-bread-baking-bread-food-1821552/
   license: pixabay
 ingredients:
-  - ingredient: yeast
+  - name: yeast
     quantity: 2.5
     unit: teaspoon
-  - ingredient: bread-flour
+    food: { db: usda-fdc, id: 175043, description: "Leavening agents, yeast, baker's, active dry" }
+  - name: bread flour
     quantity: 2.25
     unit: cup
-  - ingredient: whole-wheat-flour
+    food: { db: usda-fdc, id: 168896, description: "Wheat flour, white, bread, enriched" }
+  - name: whole wheat flour
     quantity: 0.75
     unit: cup
-  - ingredient: salt
+    food: { db: usda-fdc, id: 790085, description: "Flour, whole wheat, unenriched" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: sugar
     quantity: 4
     unit: tablespoon
-  - ingredient: cinnamon
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: cinnamon
     quantity: 0.5
     unit: teaspoon
-  - ingredient: nutmeg
+    food: { db: usda-fdc, id: 171320, description: "Spices, cinnamon, ground" }
+  - name: nutmeg
     quantity: 1
     unit: pinch
-  - ingredient: applesauce
+    food: { db: usda-fdc, id: 171326, description: "Spices, nutmeg, ground" }
+  - name: applesauce
     quantity: 0.6666666666666666
     unit: cup
     preparation: warmed
-  - ingredient: butter
+    food: { db: usda-fdc, id: 167772, description: "Applesauce, canned, unsweetened, with added ascorbic acid" }
+  - name: butter
     quantity: 1
     unit: tablespoon
-  - ingredient: apple-juice
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: apple juice
     quantity: 0.5
     unit: cup
     preparation: warmed
-  - ingredient: apple
+    food: { db: usda-fdc, id: 167771, description: "Apple juice, canned or bottled, unsweetened, with added ascorbic acid" }
+  - name: apple
     quantity: 0.5
     unit: cup
     preparation: grated
+    food: { db: usda-fdc, id: 171688, description: "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)" }
 directions:
   - Put all ingredients in the order listed into the bread machine.
   - Select White Bread and press start.

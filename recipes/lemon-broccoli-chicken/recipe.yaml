@@ -9,30 +9,38 @@ imageCredit:
   source: https://www.rawpixel.com/image/5905312/photo-image-public-domain-blue-green
   license: cc0-1.0
 ingredients:
-  - ingredient: chicken-breast
+  - name: boneless chicken breast
     quantity: 1
     unit: pound
     quantityNote: 4 halves
-  - ingredient: cream-of-broccoli-soup
+    food: { db: usda-fdc, id: 171077, description: "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw" }
+  - name: cream of broccoli soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
-  - ingredient: garlic-powder
+    food: { db: usda-fdc, id: 171178, description: "Soup, broccoli cheese, canned, condensed, commercial" }
+  - name: garlic powder
     quantity: 0.5
     unit: teaspoon
+    food: { db: usda-fdc, id: 171325, description: "Spices, garlic powder" }
     or:
-      - ingredient: garlic
+      - name: garlic
         preparation: minced
-  - ingredient: milk
+        food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: milk
     quantity: 0.25
     unit: cup
-  - ingredient: lemon-juice
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: lemon juice
     quantity: 1
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - In pan place 1 tablespoon of oil.
   - Sprinkle garlic and allow to turn golden.

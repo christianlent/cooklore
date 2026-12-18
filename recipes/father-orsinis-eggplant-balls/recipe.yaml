@@ -10,40 +10,51 @@ imageCredit:
   source: https://pixabay.com/photos/meat-balls-polpette-meal-dish-5726264/
   license: pixabay
 ingredients:
-  - ingredient: olive-oil
+  - name: olive oil
     quantity: 3
     unit: tablespoon
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: garlic
     quantity: 3
-    unit: clove
-  - ingredient: eggplant
+    piece: clove
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: eggplant
     quantity: 1
-    unit: large eggplant
+    size: large
     preparation: peeled and diced
-  - ingredient: water
+    food: { db: usda-fdc, id: 169228, description: "Eggplant, raw" }
+  - name: water
     quantity: 1
     unit: tablespoon
-  - ingredient: italian-bread-crumbs
+    noNutrition: true
+  - name: Italian bread crumbs
     quantity: 1
     unit: cup
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 172806, description: "Bread, crumbs, dry, grated, seasoned" }
+  - name: parsley
     quantity: 0.5
     unit: cup
     preparation: fresh chopped
-  - ingredient: egg
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: egg
     quantity: 2
-    unit: egg
     preparation: beaten
-  - ingredient: parmesan-cheese
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: Parmesan cheese
     quantity: 0.5
     unit: cup
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
+  - name: olive oil
     amount: as needed
     preparation: for frying
-  - ingredient: marinara-sauce
-    preparation: if desired
-  - ingredient: mozzarella-cheese
-    preparation: grated, if desired
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: marinara sauce
+    optional: true
+    food: { db: usda-fdc, id: 171192, description: "Sauce, pasta, spaghetti/marinara, ready-to-serve" }
+  - name: mozzarella cheese
+    preparation: grated
+    optional: true
+    food: { db: usda-fdc, id: 170845, description: "Cheese, mozzarella, whole milk" }
 directions:
   - In a large saucepan, heat oil and gently saute garlic until golden brown.
   - Add diced eggplant and the tablespoon of water, and cover. Reduce heat and gently steam until eggplant is very soft.

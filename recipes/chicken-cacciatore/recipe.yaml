@@ -10,43 +10,46 @@ imageCredit:
   source: https://pixabay.com/photos/chicken-liver-liver-with-vegetables-2786322/
   license: pixabay
 ingredients:
-  - ingredient: chicken-parts
-    quantityRange:
-      min: 3
-      max: 4
+  - name: chicken parts
+    quantityRange: { min: 3, max: 4 }
     unit: pound
-  - ingredient: red-wine
+    food: { db: usda-fdc, id: 171447, description: "Chicken, broilers or fryers, meat and skin, raw" }
+  - name: red wine
     quantity: 1
     unit: cup
-  - ingredient: water
+    food: { db: usda-fdc, id: 173190, description: "Alcoholic beverage, wine, table, red" }
+  - name: water
     quantity: 1
     unit: cup
-  - ingredient: virgin-olive-oil
-    quantityRange:
-      min: 2
-      max: 3
+    noNutrition: true
+  - name: virgin olive oil
+    quantityRange: { min: 2, max: 3 }
     unit: tablespoon
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: garlic
     quantity: 3
-    unit: clove
-  - ingredient: onion
+    piece: clove
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: minced
-  - ingredient: fresh-cayenne-pepper
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: fresh cayenne pepper
     quantity: 1
-    unit: pepper
     preparation: seeded, minced
-  - ingredient: chicken-bouillon-cube
+    food: { db: usda-fdc, id: 170106, description: "Peppers, hot chili, red, raw" }
+  - name: chicken bouillon cube
     quantity: 2
-    unit: cube
-  - ingredient: tomato-paste
+    food: { db: usda-fdc, id: 171563, description: "Soup, chicken broth cubes, dry" }
+  - name: tomato paste
     quantity: 12
     unit: ounce
     quantityNote: 2 cans
-  - ingredient: black-pepper
+    food: { db: usda-fdc, id: 170459, description: "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)" }
+  - name: black pepper
     quantity: 0.25
     unit: teaspoon
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - In a large skillet, saute garlic, onion, and pepper.
   - Cook until tender but not brown.

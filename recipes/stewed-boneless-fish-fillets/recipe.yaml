@@ -10,35 +10,43 @@ imageCredit:
   source: https://pixabay.com/photos/vietnamese-food-fish-stock-4927534/
   license: pixabay
 ingredients:
-  - ingredient: oil
-  - ingredient: fish-fillets
+  - name: oil
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: fish fillets
     quantity: 1
     unit: pound
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 171955, description: "Fish, cod, Atlantic, raw" }
+  - name: garlic
     quantity: 2
-    unit: clove
-  - ingredient: onion
+    piece: clove
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: onion
     quantity: 2
-    unit: onion
     preparation: sliced
-  - ingredient: stewed-tomatoes
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: stewed tomatoes
     quantity: 16
     unit: ounce
     quantityNote: 1 can
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 170052, description: "Tomatoes, red, ripe, canned, stewed" }
+  - name: parsley
     quantity: 1
     unit: tablespoon
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: oregano
     quantity: 1
     unit: teaspoon
-  - ingredient: lemon
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: lemon
     quantity: 1
-    unit: lemon
     preparation: sliced
-  - ingredient: salt
+    food: { db: usda-fdc, id: 167746, description: "Lemons, raw, without peel" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - In a pan sprayed with cooking spray, brown garlic and onions in a little oil.
   - Add tomatoes, spices, salt and pepper to taste.

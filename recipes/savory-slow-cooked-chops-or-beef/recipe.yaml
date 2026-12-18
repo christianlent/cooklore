@@ -10,55 +10,68 @@ imageCredit:
   source: https://pixabay.com/photos/dinner-pork-chop-4929395/
   license: pixabay
 ingredients:
-  - ingredient: pork-chop
+  - name: pork chop
     quantity: 4
-    unit: chop
+    food: { db: usda-fdc, id: 168242, description: "Pork, fresh, loin, center rib (chops or roasts), bone-in, separable lean and fat, raw" }
     or:
-      - ingredient: chuck-steak
+      - name: chuck steak
+        food: { db: usda-fdc, id: 2646174, description: "Beef, chuck, roast, boneless, choice, raw" }
     text: 4 pork chops or chuck steak
-  - ingredient: salt
-  - ingredient: pepper
-  - ingredient: marsala
+  - name: salt
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: Marsala
     quantity: 0.5
     unit: cup
-  - ingredient: water
+    food: { db: usda-fdc, id: 175112, description: "Alcoholic beverage, wine, dessert, dry" }
+  - name: water
     quantity: 0.5
     unit: cup
     preparation: hot
-  - ingredient: beef-bouillon
+    noNutrition: true
+  - name: beef bouillon
     quantity: 2
-    unit: cube
-  - ingredient: onion
+    piece: cube
+    food: { db: usda-fdc, id: 171560, description: "Soup, beef broth or bouillon, powder, dry" }
+  - name: onion
     quantity: 2
-    unit: large onion
+    size: large
     preparation: sliced
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: olive oil
     quantity: 2
     unit: tablespoon
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: garlic
     quantity: 1
-    unit: clove
+    piece: clove
     preparation: halved
-  - ingredient: carrot
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: carrot
     quantity: 6
-    unit: carrot
     preparation: peeled and chunked
-  - ingredient: potato
+    food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
+  - name: potato
     quantity: 6
-    unit: small potato
+    size: small
     preparation: quartered
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 170026, description: "Potatoes, flesh and skin, raw" }
+  - name: mushrooms
     quantity: 6
     unit: ounce
     quantityNote: 1 can
     preparation: drained
-  - ingredient: brown-gravy-mix
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: brown gravy mix
     quantity: 1
-    unit: packet
-  - ingredient: water
+    piece: packet
+    food: { db: usda-fdc, id: 171565, description: "Gravy, brown, dry" }
+  - name: water
     quantity: 1
     unit: cup
     preparation: for the gravy (more if needed)
+    noNutrition: true
 directions:
   - Brown meat and garlic in olive oil in Chef's Pot heated to 350°.
   - Sprinkle meat with salt and pepper.

@@ -2,7 +2,6 @@ id: 23afeb20-54c8-4588-828d-6d7bb0aa1872
 title: Potato Pancakes
 categories:
   - Vegetables
-servings: 1
 image: potato-pancakes.jpg
 imageCredit:
   by: Taken
@@ -10,30 +9,37 @@ imageCredit:
   source: https://pixabay.com/photos/potato-pancakes-latkes-fried-meal-544701/
   license: pixabay
 ingredients:
-  - ingredient: egg
+  - name: egg
     quantity: 1
-    unit: egg
-  - ingredient: water
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: water
     quantity: 1
     unit: cup
     preparation: cold
-  - ingredient: instant-mashed-potatoes
+    noNutrition: true
+  - name: instant mashed potato flakes
     quantity: 0.5
     unit: cup
-  - ingredient: onion-flakes
+    food: { db: usda-fdc, id: 170445, description: "Potatoes, mashed, dehydrated, flakes without milk, dry form" }
+  - name: dried onion flakes
     quantity: 1
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170002, description: "Onions, dehydrated flakes" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: pancake-mix
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: pancake mix
     quantity: 0.25
     unit: cup
-  - ingredient: oil
+    food: { db: usda-fdc, id: 172772, description: "Pancakes, plain, dry mix, complete (includes buttermilk)" }
+  - name: oil
     amount: as needed
     preparation: for frying
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
 directions:
   - In a small bowl, beat egg with fork until blended.
   - Add water and mix well.

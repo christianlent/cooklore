@@ -10,38 +10,47 @@ imageCredit:
   source: https://www.flickr.com/photos/41284017@N08/51667299222
   license: public-domain-us-government
 ingredients:
-  - ingredient: zucchini
+  - name: zucchini
     quantity: 3
     unit: cup
     preparation: peeled, chopped
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169291, description: "Squash, summer, zucchini, includes skin, raw" }
+  - name: onion
     quantity: 1
-    unit: small onion
+    size: small
     preparation: chopped
-  - ingredient: egg
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: egg
     quantity: 4
-    unit: egg
-  - ingredient: oil
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: oil
     quantity: 0.5
     unit: cup
-  - ingredient: parmesan-cheese
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: Parmesan cheese
     quantity: 0.5
     unit: cup
-  - ingredient: bisquick
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
+  - name: Bisquick
     quantity: 1
     unit: cup
-  - ingredient: salt
+    food: { db: usda-fdc, id: 174902, description: "Biscuits, plain or buttermilk, dry mix" }
+  - name: salt
     quantity: 0.25
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: marjoram
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: marjoram
     quantity: 0.5
     unit: teaspoon
-  - ingredient: dried-parsley
+    food: { db: usda-fdc, id: 170928, description: "Spices, marjoram, dried" }
+  - name: dried parsley
     quantity: 1
     unit: teaspoon
+    food: { db: usda-fdc, id: 170930, description: "Spices, parsley, dried" }
 directions:
   - Mix all together until well coated.
   - Spread into buttered 13x9 baking dish.

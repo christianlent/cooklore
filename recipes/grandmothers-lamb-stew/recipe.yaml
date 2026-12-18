@@ -10,49 +10,61 @@ imageCredit:
   source: https://pixabay.com/photos/lamb-stew-meat-food-dinner-meal-1342395/
   license: pixabay
 ingredients:
-  - ingredient: oil
-  - ingredient: lamb
+  - name: oil
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: lamb
     quantity: 1
     unit: pound
     preparation: boneless, cut in cubes
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 174317, description: 'Lamb, leg, sirloin half, separable lean only, trimmed to 1/4" fat, choice, raw' }
+  - name: garlic
     quantity: 1
-    unit: clove
+    piece: clove
     preparation: minced (or 1/2 teaspoon dried)
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: oregano
     quantity: 2
     unit: teaspoon
-  - ingredient: onion-soup-mix
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: onion soup mix
     quantity: 1
-    unit: packet
+    piece: packet
     preparation: mixed with 1/2 cup hot water
-  - ingredient: celery
+    food: { db: usda-fdc, id: 171165, description: "Soup, onion, dry, mix" }
+  - name: celery
     quantity: 1
     unit: cup
     preparation: with leaves, sliced
-  - ingredient: stewed-tomatoes
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: stewed tomatoes
     quantity: 16
     unit: ounce
     quantityNote: 1 can
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170052, description: "Tomatoes, red, ripe, canned, stewed" }
+  - name: salt
     quantity: 1.5
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: wine
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: wine
     quantity: 0.5
     unit: cup
-  - ingredient: potato
+    food: { db: usda-fdc, id: 173185, description: "Alcoholic beverage, wine, table, all" }
+  - name: potato
     quantity: 32
     unit: ounce
     quantityNote: 2 cans
     preparation: sliced (or 4 to 5 large fresh potatoes)
-  - ingredient: green-beans
+    food: { db: usda-fdc, id: 170026, description: "Potatoes, flesh and skin, raw" }
+  - name: green beans
     quantity: 16
     unit: ounce
     quantityNote: 1 can
     preparation: added after the stew is cooked
+    food: { db: usda-fdc, id: 169961, description: "Beans, snap, green, raw" }
 directions:
   - Spray the pressure cooker with cooking spray and add oil.
   - Brown lamb and garlic.

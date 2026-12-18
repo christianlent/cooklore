@@ -2,7 +2,6 @@ id: 014e340a-36b0-4765-a7d3-96f026473868
 title: Chicken and Sausage Cassoulet
 categories:
   - Poultry
-servings: 1
 image: chicken-and-sausage-cassoulet.jpg
 imageCredit:
   by: Tjena
@@ -10,58 +9,71 @@ imageCredit:
   source: https://pixabay.com/photos/restaurant-tjena-kitchen-bean-2729708/
   license: pixabay
 ingredients:
-  - ingredient: dry-navy-beans
+  - name: dry navy beans
     quantity: 1.25
     unit: cup
-  - ingredient: pork-sausage
+    food: { db: usda-fdc, id: 173745, description: "Beans, navy, mature seeds, raw" }
+  - name: pork sausage
     quantity: 0.5
     unit: pound
     preparation: bulk
-  - ingredient: whole-chicken
-    quantityRange:
-      min: 2
-      max: 3
+    food: { db: usda-fdc, id: 172934, description: "Pork sausage, link/patty, unprepared" }
+  - name: chicken
+    quantityRange: { min: 2, max: 3 }
     unit: pound
     preparation: cut up
-  - ingredient: carrot
+    food: { db: usda-fdc, id: 171447, description: "Chicken, broilers or fryers, meat and skin, raw" }
+  - name: carrot
     quantity: 0.5
     unit: cup
     preparation: finely chopped
-  - ingredient: celery
+    food: { db: usda-fdc, id: 170393, description: "Carrots, raw" }
+  - name: celery
     quantity: 0.5
     unit: cup
     preparation: chopped
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: onion
     quantity: 0.5
     unit: cup
     preparation: chopped
-  - ingredient: tomato-juice
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: tomato juice
     quantity: 1.5
     unit: cup
-  - ingredient: worcestershire-sauce
+    food: { db: usda-fdc, id: 170458, description: "Tomato juice, canned, with salt added" }
+  - name: Worcestershire sauce
     quantity: 1
     unit: tablespoon
-  - ingredient: beef-bouillon
+    food: { db: usda-fdc, id: 171610, description: "Sauce, worcestershire" }
+  - name: beef bouillon
     quantity: 2
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171560, description: "Soup, beef broth or bouillon, powder, dry" }
+  - name: salt
     quantity: 1
     unit: teaspoon
-  - ingredient: basil
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: basil
     quantity: 0.5
     unit: teaspoon
     preparation: crushed
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 171317, description: "Spices, basil, dried" }
+  - name: oregano
     quantity: 0.5
     unit: teaspoon
     preparation: crushed
-  - ingredient: paprika
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: paprika
     quantity: 0.5
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171329, description: "Spices, paprika" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
 directions:
   - section: In advance
   - Cook navy beans for 1 1/2 hours.

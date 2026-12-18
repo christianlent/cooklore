@@ -10,29 +10,35 @@ imageCredit:
   source: https://pixabay.com/photos/swirl-apple-strudel-apple-fruit-3700357/
   license: pixabay
 ingredients:
-  - ingredient: phyllo-dough
+  - name: phyllo dough
     quantity: 1
-    unit: package
+    piece: package
     quantityNote: 8 leaves
-  - ingredient: apple-pie-filling
+    food: { db: usda-fdc, id: 172791, description: Phyllo dough }
+  - name: apple pie filling
     quantity: 16
     unit: ounce
     quantityNote: 1 can
-  - ingredient: walnuts
+    food: { db: usda-fdc, id: 168822, description: "Pie fillings, apple, canned" }
+  - name: walnuts
     quantity: 8
     unit: ounce
     preparation: chopped
-  - ingredient: golden-raisins
+    food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
+  - name: golden raisins
     quantity: 1
     unit: cup
     preparation: soaked in brandy
-  - ingredient: butter
+    food: { db: usda-fdc, id: 168164, description: "Raisins, golden, seedless" }
+  - name: butter
     quantity: 1
     unit: pound
     preparation: melted (1/2 pound for the strudel)
-  - ingredient: powdered-sugar
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: powdered sugar
     amount: as needed
     preparation: for dusting
+    food: { db: usda-fdc, id: 169656, description: "Sugars, powdered" }
 directions:
   - Mix together the pie filling, walnuts, and the raisins soaked in brandy.
   - Melt 1/2 pound of butter.

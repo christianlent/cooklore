@@ -10,39 +10,46 @@ imageCredit:
   source: https://pixabay.com/photos/food-healthy-food-potatos-2930764/
   license: pixabay
 ingredients:
-  - ingredient: lean-ground-beef
+  - name: lean ground beef
     quantity: 1
     unit: pound
-  - ingredient: onion
+    food: { db: usda-fdc, id: 174030, description: "Beef, ground, 90% lean meat / 10% fat, raw" }
+  - name: onion
     quantity: 0.5
     unit: cup
     preparation: chopped
-  - ingredient: taco-seasoning-mix
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: taco seasoning mix
     quantity: 1
-    unit: packet
-  - ingredient: green-chilies
+    piece: packet
+    food: { db: usda-fdc, id: 172243, description: "Seasoning mix, dry, taco, original" }
+  - name: green chilies
     quantity: 4
     unit: ounce
     quantityNote: 1 can
     preparation: drained
-  - ingredient: reduced-fat-milk
+    food: { db: usda-fdc, id: 170426, description: "Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids" }
+  - name: 2% milk
     quantity: 1.25
     unit: cup
-  - ingredient: egg
+    food: { db: usda-fdc, id: 171267, description: "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D" }
+  - name: egg
     quantity: 2
-    unit: egg
-  - ingredient: bisquick
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: Bisquick
     quantity: 1
     unit: cup
     preparation: reduced-fat
-  - ingredient: tomato
+    food: { db: usda-fdc, id: 174902, description: "Biscuits, plain or buttermilk, dry mix" }
+  - name: tomato
     quantity: 1
-    unit: tomato
     preparation: chopped
-  - ingredient: mozzarella-cheese
+    food: { db: usda-fdc, id: 170457, description: "Tomatoes, red, ripe, raw, year round average" }
+  - name: mozzarella cheese
     quantity: 0.5
     unit: cup
     preparation: shredded
+    food: { db: usda-fdc, id: 170845, description: "Cheese, mozzarella, whole milk" }
 directions:
   - Heat oven to 400°.
   - Grease pie plate.

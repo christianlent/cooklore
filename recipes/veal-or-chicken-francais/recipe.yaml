@@ -10,44 +10,57 @@ imageCredit:
   source: https://pixabay.com/photos/food-restaurant-fried-chicken-plate-3338309/
   license: pixabay
 ingredients:
-  - ingredient: veal
+  - name: veal
     quantity: 1
     unit: pound
+    food: { db: usda-fdc, id: 175268, description: "Veal, leg (top round), separable lean and fat, raw" }
     or:
-      - ingredient: chicken-cutlets
-  - ingredient: flour
+      - name: chicken cutlet
+        food: { db: usda-fdc, id: 171077, description: "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw" }
+  - name: flour
     amount: as needed
     preparation: for dredging
-  - ingredient: oil
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: oil
     amount: as needed
     preparation: for frying (1 tablespoon per batch)
-  - ingredient: onion
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: onion
     quantity: 1
-    unit: large onion
-  - ingredient: mushrooms
+    size: large
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: mushrooms
     quantity: 13
     unit: ounce
     quantityNote: 2 cans
     preparation: drained very well (or 1/2 pound fresh)
-  - ingredient: sherry
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: sherry
     quantity: 0.5
     unit: cup
-  - ingredient: water
+    food: { db: usda-fdc, id: 175112, description: "Alcoholic beverage, wine, dessert, dry" }
+  - name: water
     quantity: 1
     unit: cup
-  - ingredient: chicken-bouillon
+    noNutrition: true
+  - name: chicken bouillon
     quantity: 0.75
     unit: teaspoon
     preparation: (chicken base)
-  - ingredient: butter
+    food: { db: usda-fdc, id: 171562, description: "Soup, chicken broth or bouillon, dry" }
+  - name: butter
     quantity: 1
     unit: tablespoon
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
-  - ingredient: black-pepper
+      - name: margarine
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: black pepper
     amount: to taste
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: oregano
     amount: to taste
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
 directions:
   - Pound cutlets thin.
   - Dredge in flour.

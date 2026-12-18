@@ -2,7 +2,6 @@ id: 08ab84ed-5d52-4fe5-88a6-b91fd2c447c1
 title: Baked Clams
 categories:
   - Appetizers and Snacks
-servings: 1
 image: baked-clams.jpg
 imageCredit:
   by: garten-gg
@@ -10,40 +9,50 @@ imageCredit:
   source: https://pixabay.com/photos/background-meal-food-shellfish-4419108/
   license: pixabay
 ingredients:
-  - ingredient: butter
+  - name: butter
     quantity: 0.5
-    unit: stick
+    piece: stick
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
-  - ingredient: garlic
+      - name: margarine
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: garlic
     quantity: 1
     unit: teaspoon
     preparation: minced
-  - ingredient: italian-bread-crumbs
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: Italian bread crumbs
     quantity: 1.5
     unit: cup
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 172806, description: "Bread, crumbs, dry, grated, seasoned" }
+  - name: oregano
     quantity: 1
     unit: teaspoon
-  - ingredient: parmesan-cheese
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: Parmesan cheese
     quantity: 2
     unit: tablespoon
-  - ingredient: dry-vermouth
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
+  - name: dry vermouth
     quantity: 2
     unit: tablespoon
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 169070, description: "Alcoholic beverage, wine, cooking" }
+  - name: parsley
     quantity: 2
     unit: tablespoon
-  - ingredient: clams
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: clams
     quantity: 13
     unit: ounce
     quantityNote: 2 cans
     preparation: minced
-  - ingredient: clams
+    food: { db: usda-fdc, id: 171976, description: "Mollusks, clam, mixed species, canned, drained solids" }
+  - name: clams
     quantity: 21.5
     unit: ounce
     quantityNote: 2 cans
     preparation: whole baby
+    food: { db: usda-fdc, id: 171976, description: "Mollusks, clam, mixed species, canned, drained solids" }
 directions:
   - Melt the margarine in large pot or pan.
   - Lightly brown the garlic in it.

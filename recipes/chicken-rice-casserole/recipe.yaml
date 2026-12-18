@@ -10,43 +10,53 @@ imageCredit:
   source: https://www.flickr.com/photos/41284017@N08/51667239857
   license: public-domain-us-government
 ingredients:
-  - ingredient: long-grain-rice
+  - name: long-grain white rice
     quantity: 1
     unit: cup
-  - ingredient: onion
+    food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
+  - name: onion
     quantity: 0.5
     unit: cup
     preparation: chopped
-  - ingredient: butter
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: butter
     quantity: 0.5
     unit: cup
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
+      - name: margarine
         preparation: melted
-  - ingredient: chicken-broth
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: chicken broth
     quantity: 2.5
     unit: cup
-  - ingredient: green-bell-pepper
+    food: { db: usda-fdc, id: 174536, description: "Soup, chicken broth, ready-to-serve" }
+  - name: green bell pepper
     quantity: 0.5
     unit: cup
     preparation: chopped or thinly sliced
-  - ingredient: celery
+    food: { db: usda-fdc, id: 170427, description: "Peppers, sweet, green, raw" }
+  - name: celery
     quantity: 0.5
     unit: cup
     preparation: diced
-  - ingredient: chicken
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: chicken
     quantity: 1.5
     unit: cup
     preparation: cooked, cut up
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 171054, description: "Chicken, broilers or fryers, meat only, cooked, roasted" }
+  - name: mushrooms
     quantity: 4
     unit: ounce
     quantityNote: 1 can
     preparation: sliced, drained
-  - ingredient: american-cheese
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: American cheese
     quantity: 2
-    unit: slice
+    piece: slice
     preparation: halved diagonally
+    food: { db: usda-fdc, id: 747429, description: "Cheese, American, restaurant" }
 directions:
   - In medium skillet brown rice and onion in butter over medium heat, stirring occasionally.
   - Add broth, green pepper, and celery.

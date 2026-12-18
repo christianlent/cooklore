@@ -2,7 +2,6 @@ id: 9ba2841b-5885-41fb-833a-0a6af1a1ea0d
 title: Fig Jam
 categories:
   - Potpourri
-servings: 1
 image: fig-jam.jpg
 imageCredit:
   by: Mrdidg
@@ -10,20 +9,24 @@ imageCredit:
   source: https://pixabay.com/photos/figs-jam-sugar-glass-pots-fruit-5552248/
   license: pixabay
 ingredients:
-  - ingredient: figs
+  - name: figs
     quantity: 5
     unit: pound
     quantityNote: about 2 quarts chopped
     preparation: fresh
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 173021, description: "Figs, raw" }
+  - name: sugar
     quantity: 6
     unit: cup
-  - ingredient: water
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: water
     quantity: 0.75
     unit: cup
-  - ingredient: lemon-juice
+    noNutrition: true
+  - name: lemon juice
     quantity: 0.25
     unit: cup
+    food: { db: usda-fdc, id: 167747, description: "Lemon juice, raw" }
 directions:
   - section: To prepare the chopped figs
   - Cover figs with boiling water.

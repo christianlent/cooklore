@@ -10,46 +10,58 @@ imageCredit:
   source: https://pixabay.com/photos/pasta-pastry-hot-italy-food-2938710/
   license: pixabay
 ingredients:
-  - ingredient: butter
+  - name: butter
     quantity: 2
     unit: tablespoon
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
-  - ingredient: chicken-breast
+      - name: margarine
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: boneless chicken breast
     quantity: 1
     unit: pound
     preparation: cut in strips or cubes
-  - ingredient: onion
+    food: { db: usda-fdc, id: 171077, description: "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw" }
+  - name: onion
     quantity: 1
-    unit: large onion
+    size: large
     preparation: sliced thin
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: garlic
     quantity: 1
-    unit: clove
+    piece: clove
     preparation: minced
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: parsley
     quantity: 1
     unit: tablespoon
-  - ingredient: dill-seeds
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: dill seed
     quantity: 1
     unit: teaspoon
-  - ingredient: cream-of-mushroom-soup
+    food: { db: usda-fdc, id: 170925, description: "Spices, dill seed" }
+  - name: cream of mushroom soup
     quantity: 10.75
     unit: ounce
     quantityNote: 1 can
+    food: { db: usda-fdc, id: 171155, description: "Soup, cream of mushroom, canned, condensed" }
     or:
-      - ingredient: cream-of-chicken-soup
-  - ingredient: wine
+      - name: cream of chicken soup
+        food: { db: usda-fdc, id: 171146, description: "Soup, cream of chicken, canned, condensed" }
+  - name: wine
     quantity: 0.3333333333333333
     unit: cup
-  - ingredient: oregano
+    food: { db: usda-fdc, id: 173185, description: "Alcoholic beverage, wine, table, all" }
+  - name: oregano
     quantity: 1
     unit: teaspoon
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 171328, description: "Spices, oregano, dried" }
+  - name: mushrooms
     quantity: 6.5
     unit: ounce
     quantityNote: 1 can
     preparation: stems and pieces
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
 directions:
   - Brown chicken in skillet in the butter or margarine along with onion and garlic.
   - When chicken is browned add rest of ingredients except mushrooms.

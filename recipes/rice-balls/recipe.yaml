@@ -2,7 +2,6 @@ id: 962d1159-4301-4507-b6b7-454035e9b905
 title: Rice Balls
 categories:
   - Pasta, Sauces, Rice, and Grains
-servings: 1
 image: rice-balls.jpg
 imageCredit:
   by: tifanitopan
@@ -10,40 +9,50 @@ imageCredit:
   source: https://pixabay.com/photos/arancini-rice-italy-fried-meal-10233159/
   license: pixabay
 ingredients:
-  - ingredient: rice
+  - name: rice
     quantity: 1.5
     unit: cup
-  - ingredient: parmesan-cheese
+    food: { db: usda-fdc, id: 168877, description: "Rice, white, long-grain, regular, raw, enriched" }
+  - name: Parmesan cheese
     quantity: 0.25
     unit: cup
-  - ingredient: butter
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
+  - name: butter
     quantity: 0.5
-    unit: stick
+    piece: stick
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
-  - ingredient: egg
+      - name: margarine
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: egg
     quantity: 2
-    unit: egg
     preparation: slightly beaten
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: parsley
     amount: a little
     preparation: chopped
-  - ingredient: salt
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: salt
     amount: to taste
     preparation: (a piacere)
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
     preparation: (a piacere)
-  - ingredient: mozzarella-cheese
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: mozzarella cheese
     quantity: 15
-    unit: cube
+    piece: cube
+    food: { db: usda-fdc, id: 170845, description: "Cheese, mozzarella, whole milk" }
     text: 15 cubes mozzarella cheese
-  - ingredient: bread-crumbs
+  - name: bread crumbs
     amount: as needed
     preparation: for rolling
-  - ingredient: oil
+    food: { db: usda-fdc, id: 174928, description: "Bread, crumbs, dry, grated, plain" }
+  - name: oil
     amount: as needed
     preparation: for frying
+    food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
 directions:
   - Boil rice, strain, and while still hot add butter or margarine, cheese, parsley, and salt and pepper.
   - Mix well.

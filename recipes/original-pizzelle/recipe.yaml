@@ -11,28 +11,32 @@ imageCredit:
   source: https://stocksnap.io/photo/waffle-cookies-2NYCAXVIYK
   license: cc0-1.0
 ingredients:
-  - ingredient: egg
+  - name: egg
     quantity: 7
-    unit: egg
-  - ingredient: flour
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: flour
     quantity: 5
     unit: cup
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: sugar
     quantity: 1.5
     unit: cup
-  - ingredient: shortening
-    quantityRange:
-      min: 0.75
-      max: 1
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: shortening
+    quantityRange: { min: 0.75, max: 1 }
     unit: cup
     preparation: melted
+    food: { db: usda-fdc, id: 173584, description: "Shortening, vegetable, household, composite" }
     or:
-      - ingredient: oil
-  - ingredient: anise-seeds
+      - name: oil
+        food: { db: usda-fdc, id: 172370, description: "Oil, vegetable, soybean, refined" }
+  - name: anise seeds
     amount: to taste
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 171316, description: "Spices, anise seed" }
+  - name: vanilla
     quantity: 1
     unit: teaspoon
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
 directions:
   - Beat eggs, add sugar, then oil, vanilla, and flour a little at a time.
   - Add anise seed. Dough should be soft but not runny.

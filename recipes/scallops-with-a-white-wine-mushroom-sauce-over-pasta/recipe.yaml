@@ -10,53 +10,65 @@ imageCredit:
   source: https://pixabay.com/photos/food-restaurant-cafe-dining-dinner-3669932/
   license: pixabay
 ingredients:
-  - ingredient: bay-scallops
+  - name: bay scallops
     quantity: 1
     unit: pound
-  - ingredient: butter
+    food: { db: usda-fdc, id: 174220, description: "Mollusks, scallop, mixed species, raw" }
+  - name: butter
     quantity: 2
     unit: tablespoon
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
-  - ingredient: olive-oil
+      - name: margarine
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: olive oil
     quantity: 2
     unit: tablespoon
-  - ingredient: garlic
-    quantityRange:
-      min: 5
-      max: 8
-    unit: clove
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: garlic
+    quantityRange: { min: 5, max: 8 }
+    piece: clove
     preparation: minced
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: parsley
     quantity: 2
     unit: tablespoon
     preparation: fresh or dried, minced
-  - ingredient: basil
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: basil
     quantity: 1
     unit: teaspoon
     preparation: fresh or dried, minced
-  - ingredient: white-wine
+    food: { db: usda-fdc, id: 171317, description: "Spices, basil, dried" }
+  - name: white wine
     quantity: 0.25
     unit: cup
-  - ingredient: evaporated-milk
+    food: { db: usda-fdc, id: 174837, description: "Alcoholic beverage, wine, table, white" }
+  - name: evaporated milk
     quantity: 0.5
     unit: cup
-  - ingredient: cream-of-mushroom-soup
+    food: { db: usda-fdc, id: 172194, description: "Milk, canned, evaporated, with added vitamin A" }
+  - name: cream of mushroom soup
     quantity: 21.5
     unit: ounce
     quantityNote: 2 cans
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 171155, description: "Soup, cream of mushroom, canned, condensed" }
+  - name: mushrooms
     quantity: 13
     unit: ounce
     quantityNote: 2 cans
     preparation: sliced and drained (or 1 pound fresh mushrooms)
-  - ingredient: salt
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: linguine
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: linguine
     amount: as needed
     preparation: or other pasta, cooked, for serving
+    food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
 directions:
   - Melt butter in large pan or pot.
   - Heat butter and oil and lightly brown garlic.

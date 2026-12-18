@@ -9,29 +9,33 @@ imageCredit:
   source: https://www.rawpixel.com/image/5969607/chicken-salad
   license: cc0-1.0
 ingredients:
-  - ingredient: turkey
+  - name: turkey
     quantity: 4
     unit: cup
+    food: { db: usda-fdc, id: 171481, description: "Turkey, whole, meat only, cooked, roasted" }
     or:
-      - ingredient: chicken
+      - name: chicken
         preparation: cooked
-  - ingredient: celery
-    quantityRange:
-      min: 3
-      max: 4
-    unit: stalk
+        food: { db: usda-fdc, id: 171054, description: "Chicken, broilers or fryers, meat only, cooked, roasted" }
+  - name: celery
+    quantityRange: { min: 3, max: 4 }
+    piece: stalk
     preparation: minced
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: minced
-  - ingredient: mayonnaise
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: mayonnaise
     quantity: 0.5
     unit: cup
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171009, description: "Salad dressing, mayonnaise, regular" }
+  - name: salt
     amount: to taste
-  - ingredient: white-pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: white pepper
     amount: to taste
+    food: { db: usda-fdc, id: 170933, description: "Spices, pepper, white" }
 directions:
   - Place chunks of turkey in food processor.
   - Process until coarsely chopped.

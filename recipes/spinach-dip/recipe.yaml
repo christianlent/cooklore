@@ -2,7 +2,6 @@ id: 73dab16c-1895-48b4-ad3d-6391cdc78692
 title: Spinach Dip
 categories:
   - Appetizers and Snacks
-servings: 1
 image: spinach-dip.jpg
 imageCredit:
   by: bhumann34
@@ -10,24 +9,27 @@ imageCredit:
   source: https://pixabay.com/photos/food-dip-chips-chips-and-dip-1179399/
   license: pixabay
 ingredients:
-  - ingredient: sour-cream
+  - name: sour cream
     quantity: 15
     unit: ounce
     quantityNote: 1 container
     preparation: light or regular
-  - ingredient: spinach
+    food: { db: usda-fdc, id: 171257, description: "Cream, sour, cultured" }
+  - name: spinach
     quantity: 10
     unit: ounce
     quantityNote: 1 package
     preparation: frozen chopped, thawed and squeezed dry
-  - ingredient: onion
+    food: { db: usda-fdc, id: 169287, description: "Spinach, frozen, chopped or leaf, unprepared (Includes foods for USDA's Food Distribution Program)" }
+  - name: onion
     quantity: 1
-    unit: onion
     preparation: grated
-  - ingredient: vegetable-soup-mix
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: vegetable soup mix
     quantity: 1
-    unit: packet
+    piece: packet
     preparation: (Knorr's)
+    food: { db: usda-fdc, id: 171166, description: "Soup, cream of vegetable, dry, powder" }
 directions:
   - Blend all ingredients together thoroughly.
   - Cover and refrigerate at least 1/2 hour before serving.

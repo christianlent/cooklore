@@ -10,39 +10,48 @@ imageCredit:
   source: https://pixabay.com/photos/soup-vegetable-soup-minestrone-soup-4774291/
   license: pixabay
 ingredients:
-  - ingredient: garlic
+  - name: garlic
     quantity: 2
-    unit: clove
-  - ingredient: parsley
+    piece: clove
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: parsley
     quantity: 2
     unit: tablespoon
-  - ingredient: rosemary
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: rosemary
     quantity: 0.25
     unit: teaspoon
-  - ingredient: olive-oil
+    food: { db: usda-fdc, id: 171333, description: "Spices, rosemary, dried" }
+  - name: olive oil
     quantity: 2
     unit: tablespoon
-  - ingredient: anchovy
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: anchovy fillet
     quantity: 2
-    unit: anchovy
     preparation: chopped
-  - ingredient: plum-tomatoes
+    food: { db: usda-fdc, id: 174183, description: "Fish, anchovy, european, canned in oil, drained solids" }
+  - name: plum tomatoes
     quantity: 16
     unit: ounce
     quantityNote: 1 can
-  - ingredient: chickpeas
+    food: { db: usda-fdc, id: 170051, description: "Tomatoes, red, ripe, canned, packed in tomato juice" }
+  - name: chickpeas
     quantity: 15
     unit: ounce
     quantityNote: 1 can
-  - ingredient: tubettini
+    food: { db: usda-fdc, id: 175206, description: "Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, solids and liquids" }
+  - name: tubettini
     quantity: 1
     unit: cup
+    food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
     or:
-      - ingredient: small-pasta
+      - name: small pasta
         preparation: uncooked
-  - ingredient: parmesan-cheese
+        food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
+  - name: Parmesan cheese
     amount: as needed
     preparation: for sprinkling
+    food: { db: usda-fdc, id: 171247, description: "Cheese, parmesan, grated" }
 directions:
   - Chop together the garlic, parsley, and rosemary.
   - Saute in olive oil until garlic is lightly browned.

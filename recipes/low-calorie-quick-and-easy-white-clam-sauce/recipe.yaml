@@ -10,32 +10,40 @@ imageCredit:
   source: https://pixabay.com/photos/pasta-spaghetti-clams-street-food-3483010/
   license: pixabay
 ingredients:
-  - ingredient: olive-oil
+  - name: olive oil
     quantity: 2
     unit: tablespoon
-  - ingredient: garlic
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: garlic
     quantity: 0.5
     unit: teaspoon
     preparation: minced (or 3 to 4 fresh cloves, minced; fresh preferred)
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 169230, description: "Garlic, raw" }
+  - name: parsley
     quantity: 1
     unit: tablespoon
-  - ingredient: clams
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: clams
     quantity: 6
     unit: ounce
     quantityNote: 1 can
     preparation: minced
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171976, description: "Mollusks, clam, mixed species, canned, drained solids" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: spaghetti
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: spaghetti
     quantity: 0.5
     unit: pound
+    food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
     or:
-      - ingredient: linguine
+      - name: linguine
+        food: { db: usda-fdc, id: 169736, description: "Pasta, dry, enriched" }
 directions:
   - Heat oil, and brown garlic lightly.
   - Add remainder of ingredients and spices.

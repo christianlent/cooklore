@@ -10,20 +10,25 @@ imageCredit:
   source: https://pixabay.com/photos/vegetables-polenta-paprika-cheese-1952718/
   license: pixabay
 ingredients:
-  - ingredient: cream-cheese
+  - name: cream cheese
     quantity: 6
     unit: ounce
     quantityNote: 1 package
-  - ingredient: blue-cheese
+    food: { db: usda-fdc, id: 173418, description: "Cheese, cream" }
+  - name: blue cheese
     quantity: 3
     unit: ounce
     quantityNote: 1 package
+    food: { db: usda-fdc, id: 172175, description: "Cheese, blue" }
   - section: For rolling
-  - ingredient: paprika
-  - ingredient: nuts
+  - name: paprika
+    food: { db: usda-fdc, id: 171329, description: "Spices, paprika" }
+  - name: nuts
     preparation: chopped
-  - ingredient: parsley
+    food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
+  - name: parsley
     preparation: chopped
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
 directions:
   - Soften cream cheese.
   - Mix cream cheese and blue cheese together.

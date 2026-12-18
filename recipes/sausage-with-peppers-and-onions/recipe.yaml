@@ -10,24 +10,29 @@ imageCredit:
   source: https://pixabay.com/photos/grill-flesh-grilling-grilled-1459888/
   license: pixabay
 ingredients:
-  - ingredient: italian-sausage
+  - name: Italian sausage
     quantity: 1
     unit: pound
     preparation: slightly frozen, sliced
-  - ingredient: onion
+    food: { db: usda-fdc, id: 171631, description: "Sausage, Italian, pork, mild, raw" }
+  - name: onion
     quantity: 2
-    unit: large onion
-  - ingredient: green-bell-pepper
+    size: large
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: green bell pepper
     quantity: 2
-    unit: large pepper
-  - ingredient: olive-oil
+    size: large
+    food: { db: usda-fdc, id: 170427, description: "Peppers, sweet, green, raw" }
+  - name: olive oil
     quantity: 3
     unit: tablespoon
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: mushrooms
     quantity: 13
     unit: ounce
     quantityNote: 2 cans
     preparation: sliced
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
 directions:
   - Slice onion into rings or slices and green peppers into thin slices.
   - Place green peppers and onions into fry-pan with the hot oil and cook for 10 minutes on medium flame.

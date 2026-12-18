@@ -10,28 +10,34 @@ imageCredit:
   source: https://pixabay.com/photos/cakes-sponge-cake-box-cake-5251207/
   license: pixabay
 ingredients:
-  - ingredient: shortening
+  - name: shortening
     quantity: 0.5
     unit: cup
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 173584, description: "Shortening, vegetable, household, composite" }
+  - name: sugar
     quantity: 1
     unit: cup
-  - ingredient: egg
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: egg
     quantity: 2
-    unit: egg
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: vanilla
     quantity: 1
     unit: tablespoon
-  - ingredient: milk
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: milk
     quantity: 1
     unit: cup
-  - ingredient: all-purpose-flour
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: all-purpose flour
     quantity: 2
     unit: cup
     preparation: sifted
-  - ingredient: baking-powder
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: baking powder
     quantity: 4
     unit: teaspoon
+    food: { db: usda-fdc, id: 172803, description: "Leavening agents, baking powder, double-acting, sodium aluminum sulfate" }
 directions:
   - In a bowl, cream shortening and sugar; add eggs and beat with electric hand mixer until blended.
   - Add flavoring, then alternate milk and flour. Beat at least 3 minutes, add baking powder and beat one more minutes.

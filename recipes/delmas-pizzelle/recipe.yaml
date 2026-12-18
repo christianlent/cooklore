@@ -11,41 +11,51 @@ imageCredit:
   source: https://pixabay.com/photos/coffee-coffee-pot-cup-coffee-shop-1587081/
   license: pixabay
 ingredients:
-  - ingredient: egg
+  - name: egg
     quantity: 6
-    unit: egg
     preparation: lightly beaten
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: sugar
     quantity: 2
     unit: cup
-  - ingredient: butter
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: butter
     quantity: 1
     unit: cup
+    food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
     or:
-      - ingredient: margarine
+      - name: margarine
         preparation: melted
-  - ingredient: flour
+        food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
+  - name: flour
     quantity: 3
     unit: cup
     preparation: sifted
-  - ingredient: baking-powder
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: baking powder
     quantity: 2
     unit: teaspoon
-  - ingredient: vanilla
+    food: { db: usda-fdc, id: 172803, description: "Leavening agents, baking powder, double-acting, sodium aluminum sulfate" }
+  - name: vanilla
     quantity: 4
     unit: teaspoon
-  - ingredient: milk
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: milk
     quantity: 0.75
     unit: cup
-  - ingredient: anise-extract
+    food: { db: usda-fdc, id: 171265, description: "Milk, whole, 3.25% milkfat, with added vitamin D" }
+  - name: anise extract
     quantity: 2
     unit: tablespoon
-  - ingredient: anise-seeds
+    food: { db: usda-fdc, id: 173471, description: Vanilla extract }
+  - name: anise seeds
     quantity: 2
     unit: tablespoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171316, description: "Spices, anise seed" }
+  - name: salt
     quantity: 1
     unit: teaspoon
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
 directions:
   - Beat ingredients together with wire whip or hand beater, beginning with eggs and adding each successive ingredient, sifting flour and powder together, right into the mixture,, a little at a time.
   - Mix well with each ingredient.

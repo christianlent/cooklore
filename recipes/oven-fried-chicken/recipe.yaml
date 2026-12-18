@@ -10,33 +10,40 @@ imageCredit:
   source: https://pixabay.com/photos/fried-chicken-chicken-1207252/
   license: pixabay
 ingredients:
-  - ingredient: margarine
+  - name: margarine
     quantity: 1
     unit: tablespoon
+    food: { db: usda-fdc, id: 171018, description: "Margarine, regular, hard, soybean (hydrogenated)" }
     or:
-      - ingredient: butter
-      - ingredient: butter-spray
-  - ingredient: bisquick
+      - name: butter
+        food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+      - name: butter spray
+        food: { db: usda-fdc, id: 173410, description: "Butter, salted" }
+  - name: Bisquick
     quantity: 1
     unit: cup
+    food: { db: usda-fdc, id: 174902, description: "Biscuits, plain or buttermilk, dry mix" }
     or:
-      - ingredient: pancake-mix
-  - ingredient: paprika
+      - name: pancake mix
+        food: { db: usda-fdc, id: 172772, description: "Pancakes, plain, dry mix, complete (includes buttermilk)" }
+  - name: paprika
     quantity: 1.5
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 171329, description: "Spices, paprika" }
+  - name: salt
     quantity: 1.25
     unit: teaspoon
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     quantity: 0.25
     unit: teaspoon
-  - ingredient: whole-chicken
-    quantityRange:
-      min: 2.5
-      max: 3
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: chicken
+    quantityRange: { min: 2.5, max: 3 }
     unit: pound
     quantityNote: 1 chicken
     preparation: cut up
+    food: { db: usda-fdc, id: 171447, description: "Chicken, broilers or fryers, meat and skin, raw" }
 directions:
   - Heat oven to 425°.
   - Melt margarine in oblong pan 13x9x2".

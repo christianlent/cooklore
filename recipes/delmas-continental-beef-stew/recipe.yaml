@@ -11,58 +11,62 @@ imageCredit:
   source: https://pixabay.com/photos/gourmet-food-photo-taiwan-667595/
   license: pixabay
 ingredients:
-  - ingredient: stew-meat
-    quantityRange:
-      min: 1
-      max: 1.5
+  - name: stew meat
+    quantityRange: { min: 1, max: 1.5 }
     unit: pound
     preparation: cut in small cubes
-  - ingredient: olive-oil
-    quantityRange:
-      min: 2
-      max: 3
+    food: { db: usda-fdc, id: 171206, description: "Beef, chuck for stew, separable lean and fat, all grades, raw" }
+  - name: olive oil
+    quantityRange: { min: 2, max: 3 }
     unit: tablespoon
-  - ingredient: onion
+    food: { db: usda-fdc, id: 171413, description: "Oil, olive, salad or cooking" }
+  - name: onion
     quantity: 2
-    unit: onion
     preparation: sliced
-  - ingredient: potato
-    quantityRange:
-      min: 4
-      max: 6
-    unit: large potato
+    food: { db: usda-fdc, id: 170000, description: "Onions, raw" }
+  - name: potato
+    quantityRange: { min: 4, max: 6 }
+    size: large
     preparation: sliced
-  - ingredient: celery
+    food: { db: usda-fdc, id: 170026, description: "Potatoes, flesh and skin, raw" }
+  - name: celery
     quantity: 1
     unit: cup
     preparation: chopped, with leaves
-  - ingredient: parsley
-    quantityRange:
-      min: 2
-      max: 3
+    food: { db: usda-fdc, id: 169988, description: "Celery, raw" }
+  - name: parsley
+    quantityRange: { min: 2, max: 3 }
     unit: tablespoon
     preparation: fresh or dried
-  - ingredient: baby-carrots
+    food: { db: usda-fdc, id: 170416, description: "Parsley, fresh" }
+  - name: baby carrots
     quantity: 0.5
     unit: pound
-  - ingredient: burgundy-wine
+    food: { db: usda-fdc, id: 168568, description: "Carrots, baby, raw" }
+  - name: Burgundy wine
     quantity: 0.5
     unit: cup
-  - ingredient: paprika
+    food: { db: usda-fdc, id: 173190, description: "Alcoholic beverage, wine, table, red" }
+  - name: paprika
     quantity: 1
     unit: teaspoon
-  - ingredient: mushrooms
+    food: { db: usda-fdc, id: 171329, description: "Spices, paprika" }
+  - name: mushrooms
     quantity: 4
     unit: ounce
     quantityNote: 1 can
     preparation: liquid reserved
-  - ingredient: salt
+    food: { db: usda-fdc, id: 169254, description: "Mushrooms, canned, drained solids" }
+  - name: salt
     amount: to taste
-  - ingredient: pepper
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: pepper
     amount: to taste
-  - ingredient: wondra-flour
+    food: { db: usda-fdc, id: 170931, description: "Spices, pepper, black" }
+  - name: Wondra flour
     amount: as needed
     preparation: for sprinkling
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
 directions:
   - section: Pressure cooker method
   - Brown beef well in oil in pressure cooker or pot.

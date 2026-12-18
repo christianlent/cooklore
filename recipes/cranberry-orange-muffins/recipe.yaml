@@ -10,42 +10,49 @@ imageCredit:
   source: https://stocksnap.io/photo/baked-muffin-PZ9GVDJHE6
   license: cc0-1.0
 ingredients:
-  - ingredient: flour
+  - name: flour
     quantity: 2
     unit: cup
-  - ingredient: sugar
+    food: { db: usda-fdc, id: 168894, description: "Wheat flour, white, all-purpose, enriched, bleached" }
+  - name: sugar
     quantity: 0.75
     unit: cup
-  - ingredient: baking-powder
+    food: { db: usda-fdc, id: 169655, description: "Sugars, granulated" }
+  - name: baking powder
     quantity: 2
     unit: teaspoon
-  - ingredient: salt
+    food: { db: usda-fdc, id: 172803, description: "Leavening agents, baking powder, double-acting, sodium aluminum sulfate" }
+  - name: salt
     quantity: 0.5
     unit: teaspoon
-    preparation: optional
-  - ingredient: egg
+    optional: true
+    food: { db: usda-fdc, id: 173468, description: "Salt, table" }
+  - name: egg
     quantity: 1
-    unit: egg
     preparation: slightly beaten
-  - ingredient: orange-rind
+    food: { db: usda-fdc, id: 171287, description: "Egg, whole, raw, fresh" }
+  - name: orange rind
     quantity: 1
     unit: teaspoon
     preparation: grated
-  - ingredient: orange-juice
+    food: { db: usda-fdc, id: 169103, description: "Orange peel, raw" }
+  - name: orange juice
     quantity: 0.6666666666666666
     unit: cup
-  - ingredient: canola-oil
+    food: { db: usda-fdc, id: 169098, description: "Orange juice, raw (Includes foods for USDA's Food Distribution Program)" }
+  - name: canola oil
     quantity: 0.25
     unit: cup
-  - ingredient: cranberries
-    quantityRange:
-      min: 1
-      max: 1.5
+    food: { db: usda-fdc, id: 748278, description: "Oil, canola" }
+  - name: cranberries
+    quantityRange: { min: 1, max: 1.5 }
     unit: cup
-  - ingredient: walnuts
+    food: { db: usda-fdc, id: 171722, description: "Cranberries, raw" }
+  - name: walnuts
     quantity: 0.25
     unit: cup
     preparation: chopped
+    food: { db: usda-fdc, id: 170187, description: "Nuts, walnuts, english" }
 directions:
   - Spray muffin tins with cooking spray.
   - In large bowl combine flour, sugar, baking powder and salt.
