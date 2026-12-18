@@ -7,9 +7,13 @@ cookbooks; Cooklore (cooklore.net) is one.
 
 Published at `https://cooklore.net/schema/v1/`. A cookbook keeps an
 unedited copy of the version it's written to in its own `schema/v1/`, so
-its checks run without fetching anything. A version never changes once
-published: a change that could make a valid cookbook invalid, or change
-what a valid one means, is a new version in a new folder.
+its checks run without fetching anything. A published version may gain
+optional fields, which leave every valid cookbook valid and meaning what
+it did (a cookbook that uses one needs a copy that has it). Any other
+change (one that could make a valid cookbook invalid, or change what a
+valid one means) is a new version in a new folder.
+
+Added to version 1 since it was first published: a recipe's `video`.
 
 ## Layout
 

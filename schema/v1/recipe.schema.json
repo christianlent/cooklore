@@ -47,6 +47,11 @@
 			"pattern": "^[A-Za-z0-9_-][A-Za-z0-9._-]*\\.(jpe?g|png|webp)$"
 		},
 		"imageCredit": { "$ref": "#/$defs/imageCredit" },
+		"video": {
+			"description": "A video of the recipe being made: a YouTube link (youtube.com/watch?v=..., youtu.be/..., youtube.com/shorts/...). A start time in the link (t=90) is kept.",
+			"type": "string",
+			"pattern": "^https://(www\\.|m\\.)?(youtube\\.com/(watch\\?([^#]*&)?v=|shorts/|embed/|live/)|youtu\\.be/)[A-Za-z0-9_-]{11}([?&#][^\\s]*)?$"
+		},
 		"ingredients": {
 			"type": "array",
 			"minItems": 1,
